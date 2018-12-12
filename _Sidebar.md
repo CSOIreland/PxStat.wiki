@@ -1,16 +1,16 @@
- * [APIDocumentation](https://github.com/DeclanBuckley/hello-world/wiki/APIDocumentation)
+ * [APIDocumentation](https://github.com/PCAxis/PXStat/wiki/APIDocumentation)
   * Data
-    * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Matrix)
-    * [Release](https://github.com/DeclanBuckley/hello-world/wiki/Release)
+    * [Matrix](https://github.com/PCAxis/PXStat/wiki/Matrix)
+    * [Release](https://github.com/PCAxis/PXStat/wiki/Release)
   * Security
-    * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Account)
-    * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Group)
-    * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Privilege)
+    * [Account](https://github.com/PCAxis/PXStat/wiki/Account)
+    * [Group](https://github.com/PCAxis/PXStat/wiki/Group)
+    * [Privilege](https://github.com/PCAxis/PXStat/wiki/Privilege)
   * System
     * Navigation
-      * [Product](https://github.com/DeclanBuckley/hello-world/wiki/Product)
-      * [Subject](https://github.com/DeclanBuckley/hello-world/wiki/Subject)
+      * [Product](https://github.com/PCAxis/PXStat/wiki/Product)
+      * [Subject](https://github.com/PCAxis/PXStat/wiki/Subject)
     * Settings
-      * [Copyright](https://github.com/DeclanBuckley/hello-world/wiki/Copyright)
-      * [Format](https://github.com/DeclanBuckley/hello-world/wiki/Format)
-      * [Language](https://github.com/DeclanBuckley/hello-world/wiki/API_Language)
+      * [Copyright](https://github.com/PCAxis/PXStat/wiki/Copyright)
+      * [Format](https://github.com/PCAxis/PXStat/wiki/Format)
+      * [Language](https://github.com/PCAxis/PXStat/wiki/API_Language)
