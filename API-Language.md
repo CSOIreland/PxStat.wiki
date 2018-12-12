@@ -1,5 +1,5 @@
 ## Read
-The Read method is used to return one or more Languages.This has a public anonymous access. If a valid ``Language ISO code`` is passed in, the method will attempt to read a corresponding entry from the database. If no ``Language ISO code`` is passed in, the method will return all languages. If no data found, a ``null is returned``.
+The Read method is used to return one or more Languages related to the Matrix. If a valid ``Language ISO code`` is passed in, the method will attempt to read a corresponding entry from the database. If no ``Language ISO code`` is passed in, the method will return all languages. If no data found, a ``null is returned``.
 
 **Authentication:** `Anonymous` 
 
