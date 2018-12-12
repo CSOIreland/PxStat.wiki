@@ -1,7 +1,7 @@
  * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
   * Data
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
-    * [Release](https://github.com/PC-Axis/PXStat/wiki/Release)
+    * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
   * Security
     * [Account](https://github.com/PC-Axis/PXStat/wiki/Account)
     * [Group](https://github.com/PC-Axis/PXStat/wiki/Group)
