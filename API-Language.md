@@ -33,15 +33,14 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| string | | Example : en |
-| `LngIsoName `| string | | Example: English |
+| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** `Array` of `Object`
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| string | Example: en |
-| `LngIsoName `| string | Example: English |
+| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 
 ## Update
@@ -57,15 +56,14 @@ Administrator or Power user only. Updates a language entity. Only the ``LngIsoNa
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| string | | Example : en |
-| `LngIsoName `| string | | Example: English |
+| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** `Array` of `Object`
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| string | | Example : en |
-| `LngIsoName `| string | | Example: English |
+| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 ## Delete
  Administrator or Power user only. This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
@@ -80,14 +78,13 @@ Administrator or Power user only. Updates a language entity. Only the ``LngIsoNa
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| string | | Example : en |
-| `LngIsoName `| string | | Example: English |
+| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** `Array` of `Object`
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| string | | Example : en |
-| `LngIsoName `| string | | Example: English |
+| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 
