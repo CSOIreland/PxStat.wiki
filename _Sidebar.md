@@ -13,4 +13,4 @@
     * Settings
       * [Copyright](https://github.com/PCAxis/PXStat/wiki/Copyright)
       * [Format](https://github.com/PCAxis/PXStat/wiki/Format)
-      * [Language](https://github.com/PCAxis/PXStat/wiki/API_Language)
+      * [Language](https://github.com/PCAxis/PXStat.wiki.git/wiki/API_Language)
