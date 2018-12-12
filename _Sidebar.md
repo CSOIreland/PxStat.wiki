@@ -1,8 +1,8 @@
  * [APIDocumentation](https://github.com/DeclanBuckley/hello-world/wiki/APIDocumentation)
-  * [Data](https://github.com/DeclanBuckley/hello-world/wiki/Data)
+  * Data
     * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Matrix)
     * [Release](https://github.com/DeclanBuckley/hello-world/wiki/Release)
-  * [Security](https://github.com/DeclanBuckley/hello-world/wiki/Security)
+  * Security
     * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Account)
     * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Group)
     * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Privilege)
