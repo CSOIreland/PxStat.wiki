@@ -21,11 +21,11 @@ The Read method is used to return one or more Languages related to the Matrix. I
 | `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 ## Create
- The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. This has restricted access to Administrator or Power User only. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
+ The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Privilege :** `Power User` 
 
 **Method:** `PxStat.System.Settings.Language.Language_API.Create`
 
