@@ -11,7 +11,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
 **Return:** `Array` [ `Object` ]
 
