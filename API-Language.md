@@ -44,7 +44,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 
 ## Update
-Administrator or Power user only. Updates a language entity. Only the ``LngIsoName`` can be changed.
+Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 **Authentication:** `Anonymous` 
 
@@ -66,7 +66,7 @@ Administrator or Power user only. Updates a language entity. Only the ``LngIsoNa
 | `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 ## Delete
- Administrator or Power user only. This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
+ This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
 **Authentication:** `Anonymous` 
 
