@@ -11,15 +11,15 @@ The Read method is used to return one or more Languages.This has a public anonym
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | | Blah blah blah |
-| `LngIsoName `| Integer | | Blah blah blah |
+| `LngIsoCode `| String | | Example: en |
+| `LngIsoName `| String | | Example: English |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| String | Blah blah blah |
-| `LngIsoName `| String  |Blah blah blah |
+| `LngIsoCode `| String | Example: en |
+| `LngIsoName `| String  |Example : English |
 
 ## Create
  The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. This has restricted access to Administrator or Power User only. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
@@ -34,40 +34,61 @@ The Read method is used to return one or more Languages.This has a public anonym
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| string | | Blah blah blah |
-| `LngIsoName `| string | | Blah blah blah |
+| `LngIsoCode `| string | | Example : en |
+| `LngIsoName `| string | | Example: English |
 
 **Return:** `Array` of `Object`
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| string | Blah blah blah |
-| `LngIsoName `| string |Blah blah blah |
+| `LngIsoCode `| string | Example: en |
+| `LngIsoName `| string | Example: English |
 
 
 ## Update
-This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
+Administrator or Power user only. Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Privilege :** `Power User` 
 
-**Method:** `PxStat.System.Settings.Language_API.Update`
+**Method:** `PxStat.System.Settings.Language.Language_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| string | | Blah blah blah |
-| `LngIsoName `| string | | Blah blah blah |
+| `LngIsoCode `| string | | Example : en |
+| `LngIsoName `| string | | Example: English |
 
 **Return:** `Array` of `Object`
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| string | Blah blah blah |
-| `LngIsoName `| string |Blah blah blah |
+| `LngIsoCode `| string | | Example : en |
+| `LngIsoName `| string | | Example: English |
 
+## Delete
+ Administrator or Power user only. This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
+**Authentication:** `Anonymous` 
+
+**Privilege :** `Power User` 
+
+**Method:** `PxStat.System.Settings.Language.Language_API.Delete.`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `LngIsoCode `| string | | Example : en |
+| `LngIsoName `| string | | Example: English |
+
+**Return:** `Array` of `Object`
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| `LngIsoCode `| string | | Example : en |
+| `LngIsoName `| string | | Example: English |
 
 
