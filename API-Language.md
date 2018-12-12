@@ -1,0 +1,45 @@
+## Create
+This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
+
+**Authentication:** `Anonymous` 
+
+**Privilege :** `None` 
+
+**Method:** `PxStat.System.Settings.Language_API.Read`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `LngIsoCode `| String | | Blah blah blah |
+| `LngIsoName `| Integer | | Blah blah blah |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| `LngIsoCode `| String | Blah blah blah |
+| `LngIsoName `| String  |Blah blah blah |
+
+## Read
+This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
+
+**Authentication:** `Anonymous` 
+
+**Privilege :** `None` 
+
+**Method:** `PxStat.System.Settings.Language_API.Read`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `LngIsoCode `| string | | Blah blah blah |
+| `LngIsoName `| string | | Blah blah blah |
+
+**Return:** `Array` of `Object`
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| `LngIsoCode `| string | Blah blah blah |
+| `LngIsoName `| string |Blah blah blah |
