@@ -5,7 +5,7 @@ The Read method is used to return one or more Languages.This has a public anonym
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Language_API.Read`
+**Method:** `PxStat.System.Settings.Language.Language_API.Read`
 
 **Parameters:**
 
@@ -22,13 +22,13 @@ The Read method is used to return one or more Languages.This has a public anonym
 | `LngIsoName `| String  |Blah blah blah |
 
 ## Create
-This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
+ The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. This has restricted access to Administrator or Power User only. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
 
 **Authentication:** `Anonymous` 
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Language_API.Create`
+**Method:** `PxStat.System.Settings.Language.Language_API.Create`
 
 **Parameters:**
 
