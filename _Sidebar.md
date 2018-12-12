@@ -1,16 +1,16 @@
- * [APIDocumentation](https://github.com/PCAxis/PXStat/wiki/APIDocumentation)
+ * [APIDocumentation](https://github.com/PC-Axis/PXStat/wiki/APIDocumentation)
   * Data
-    * [Matrix](https://github.com/PCAxis/PXStat/wiki/Matrix)
-    * [Release](https://github.com/PCAxis/PXStat/wiki/Release)
+    * [Matrix](https://github.com/PC-Axis/PXStat/wiki/Matrix)
+    * [Release](https://github.com/PC-Axis/PXStat/wiki/Release)
   * Security
-    * [Account](https://github.com/PCAxis/PXStat/wiki/Account)
-    * [Group](https://github.com/PCAxis/PXStat/wiki/Group)
-    * [Privilege](https://github.com/PCAxis/PXStat/wiki/Privilege)
+    * [Account](https://github.com/PC-Axis/PXStat/wiki/Account)
+    * [Group](https://github.com/PC-Axis/PXStat/wiki/Group)
+    * [Privilege](https://github.com/PC-Axis/PXStat/wiki/Privilege)
   * System
     * Navigation
-      * [Product](https://github.com/PCAxis/PXStat/wiki/Product)
-      * [Subject](https://github.com/PCAxis/PXStat/wiki/Subject)
+      * [Product](https://github.com/PC-Axis/PXStat/wiki/Product)
+      * [Subject](https://github.com/PC-Axis/PXStat/wiki/Subject)
     * Settings
-      * [Copyright](https://github.com/PCAxis/PXStat/wiki/Copyright)
-      * [Format](https://github.com/PCAxis/PXStat/wiki/Format)
-      * [Language](https://github.com/PCAxis/PXStat.wiki.git/wiki/API_Language)
+      * [Copyright](https://github.com/PC-Axis/PXStat/wiki/Copyright)
+      * [Format](https://github.com/PC-Axis/PXStat/wiki/Format)
+      * [Language](https://github.com/PC-Axis/PXStat.wiki.git/wiki/API_Language)
