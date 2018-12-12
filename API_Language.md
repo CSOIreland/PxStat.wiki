@@ -1,4 +1,4 @@
-## Create
+## Read
 This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
 
 **Authentication:** `Anonymous` 
@@ -21,14 +21,14 @@ This method without any parameters will return the featured models from the fron
 | `LngIsoCode `| String | Blah blah blah |
 | `LngIsoName `| String  |Blah blah blah |
 
-## Read
+## Create
 This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
 
 **Authentication:** `Anonymous` 
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Language_API.Read`
+**Method:** `PxStat.System.Settings.Language_API.Create`
 
 **Parameters:**
 
@@ -43,3 +43,31 @@ This method without any parameters will return the featured models from the fron
 | :--- | :--- |  :--- | 
 | `LngIsoCode `| string | Blah blah blah |
 | `LngIsoName `| string |Blah blah blah |
+
+
+## Update
+This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
+
+**Authentication:** `Anonymous` 
+
+**Privilege :** `None` 
+
+**Method:** `PxStat.System.Settings.Language_API.Update`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `LngIsoCode `| string | | Blah blah blah |
+| `LngIsoName `| string | | Blah blah blah |
+
+**Return:** `Array` of `Object`
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| `LngIsoCode `| string | Blah blah blah |
+| `LngIsoName `| string |Blah blah blah |
+
+
+
+
