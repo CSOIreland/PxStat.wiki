@@ -1,5 +1,5 @@
 ## Read
-The Read method is used to return one or more Languages related to the Matrix. If a valid ``Language ISO code`` is passed in, the method will attempt to read a corresponding entry from the database. If no ``Language ISO code`` is passed in, the method will return all languages. If no data found, a ``null is returned``.
+The Read method is used to return one or more Languages related to the Matrix. If a valid `LngIsoCode` is passed in, the method will return the corresponding language. If the default value for  `LngIsoCode` is passed in, the method will return all languages. 
 
 **Authentication:** `Anonymous` 
 
@@ -11,15 +11,14 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | | Example: en |
-| `LngIsoName `| String | | Example: English |
+| `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| String | Example: en |
-| `LngIsoName `| String  |Example : English |
+| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 ## Create
  The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. This has restricted access to Administrator or Power User only. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
