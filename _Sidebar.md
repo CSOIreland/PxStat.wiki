@@ -1,4 +1,4 @@
- * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/API-Documentation)
+ * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
   * Data
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/Matrix)
     * [Release](https://github.com/PC-Axis/PXStat/wiki/Release)
