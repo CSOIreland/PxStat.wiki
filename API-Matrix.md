@@ -1,90 +1,97 @@
 ## Read
-The Read method is used to return one or more Languages related to the Matrix. If a valid `LngIsoCode` is passed in, the method will return the corresponding language. If the default value for  `LngIsoCode` is passed in, the method will return all languages. 
 
-**Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Authentication:** `` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Read`
+**Privilege :** `` 
+
+**Method:** ``
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| |  |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+| |  |  |
+| |   | |
 
 ## Create
- The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
+ 
 
-**Authentication:** `Anonymous` 
+**Authentication:** `` 
 
-**Privilege :** `Power User` 
+**Privilege :** `` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Create`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-
-
-## Validate
-Updates a language entity. Only the ``LngIsoName`` can be changed.
-
-**Authentication:** `Anonymous` 
-
-**Privilege :** `Power User` 
-
-**Method:** `PxStat.System.Settings.Language.Language_API.Update`
+**Method:** ``
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| |  |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+|`` |  |  |
+|`` |  |  |
+|`` |  |  |
+|`` |  |  |
 
-## ReadCodeList
- This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
-**Authentication:** `Anonymous` 
+## Update
 
-**Privilege :** `Power User` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Delete.`
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+|``|  |  |  |
+|`` |  |  |  |
+|`` |  |  |  |
+|`` |  |  |  |
+|`` |  |  |  |
+
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+|`` |  |  |
+|``|   | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
 
 
