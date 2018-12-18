@@ -17,9 +17,9 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode` |  |  |
-|`CprValue` | String  |  |
-|`CprUrl` | String  |  |
+|`CprCode` | String | varchar(32) |
+|`CprValue` | String  | varchar(256) |
+|`CprUrl` | String  | varchar(2048) |
 
 ## Create
 Entry point to the API method - Creates a new Copyright
@@ -35,7 +35,9 @@ Entry point to the API method - Creates a new Copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CprCode`  | String |  | |
+|`CprValue` | String |  | |
+|`CprUrl`   | String |  | |
 
 **Return:** `Array` [ `Object` ]
 
