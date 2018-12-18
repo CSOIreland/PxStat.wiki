@@ -1,11 +1,11 @@
 ## Read
-Entry point to the API method - Reads Copyright
+Entry point to the API method - Reads Copyright. Return the list of entities that have been found.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `` 
+**Privilege :** `None` 
 
-**Method:** ``
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
 
 **Parameters:**
 
@@ -28,7 +28,7 @@ Entry point to the API method - Creates a new Copyright
 
 **Privilege :** `None` 
 
-**Method:** ``
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
 
 **Parameters:**
 
@@ -54,7 +54,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `` 
 
-**Method:** ``
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
 
 **Parameters:**
 
@@ -81,7 +81,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `` 
 
-**Method:** ``
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
 
 **Parameters:**
 
