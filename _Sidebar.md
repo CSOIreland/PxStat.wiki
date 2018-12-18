@@ -19,7 +19,7 @@
       * [Keyword_Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword_Subject)
     * Settings
       * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
-      * [Format](https://github.com/PC-Axis/PXStat/wiki/API_Format)
+      * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
       * [Language](https://github.com/PC-Axis/PXStat/wiki/API-Language)
       * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
 
