@@ -35,18 +35,18 @@ Entry point to the API method - Creates a new Copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode`  | String |  | |
-|`CprValue` | String |  | |
-|`CprUrl`   | String |  | |
+|`CprCode`  | String | None | varchar(32) |
+|`CprValue` | String | None | varchar(256) |
+|`CprUrl`   | String | None | varchar(2048)|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+|`CprCode`  | String | varchar(32)  |
+|`CprValue` | String | varchar(256) |
+|`CprUrl`   | String | varchar(2048) |
+
 
 
 ## Update
@@ -63,26 +63,27 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`CprCodeOld` | String  |  | varchar(32)  |
+|`CprCodeNew` | String  |  | varchar(32) |
+|`CprValue`   | String  |  | varchar(256) |
+|`CprUrl`     | String  |  | varchar(2048) |
+
 
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+|`CprCodeNew` | String  | varchar(32)  |
+|`CprValue`   | String  | varchar(256) |
+|`CprUrl`     | String  | varchar(2048) |
 
 ## Delete
  Entry point to the API method - Deletes a Copyright
 
 **Authentication:** `` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
 
@@ -90,13 +91,10 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `CprCode`| String |  | varchar(32) |
 
-**Return:** `Array` [ `Object` ]
+**Return:** Message.
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+
 
 
