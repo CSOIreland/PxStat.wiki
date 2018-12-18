@@ -17,7 +17,7 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCodeOld` | String | The existing copyright code to be changed. |
+|`` |  |  |
 |`` |   | |
 
 ## Create
