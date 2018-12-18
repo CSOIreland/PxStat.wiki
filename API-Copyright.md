@@ -17,15 +17,15 @@
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`CprCodeOld` | String | The existing copyright code to be changed. |
+|`` |   | |
 
 ## Create
  
 
-**Authentication:** `` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `` 
+**Privilege :** `None` 
 
 **Method:** ``
 
@@ -33,7 +33,7 @@
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`` |  |  | |
 
 **Return:** `Array` [ `Object` ]
 
