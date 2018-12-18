@@ -11,14 +11,15 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`CprCode` | Integer | null | Returns all entities from the Copyright Table.|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+|`CprCode` |  |  |
+|`CprValue` | String  |  |
+|`CprUrl` | String  |  |
 
 ## Create
 Entry point to the API method - Creates a new Copyright
