@@ -11,7 +11,7 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | null | Returns all entities from the Copyright Table.|
+|`CprCode` | Integer | null | varchar(32)|
 
 **Return:** `Array` [ `Object` ]
 
