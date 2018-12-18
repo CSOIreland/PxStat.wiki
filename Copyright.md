@@ -5,7 +5,7 @@ Entry point to the API method - Reads Copyright
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Read`
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
 
 **Parameters:**
 
@@ -27,7 +27,7 @@ Entry point to the API method - Reads Copyright
 
 **Privilege :** `Power User` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Create`
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
 
 **Parameters:**
 
@@ -50,7 +50,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `Power User` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Update`
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
 
 **Parameters:**
 
@@ -72,7 +72,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `Power User` 
 
-**Method:** `PxStat.System.Settings.Language.Language_API.Delete.`
+**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
 
 **Parameters:**
 
