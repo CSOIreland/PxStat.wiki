@@ -1,5 +1,5 @@
 ## Read
-
+Entry point to the API method - Reads Copyright
 
 **Authentication:** `` 
 
