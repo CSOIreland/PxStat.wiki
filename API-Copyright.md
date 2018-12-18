@@ -1,7 +1,7 @@
 ## Read
 Entry point to the API method - Reads Copyright
 
-**Authentication:** `` 
+**Authentication:** `Anonymous` 
 
 **Privilege :** `` 
 
@@ -21,6 +21,7 @@ Entry point to the API method - Reads Copyright
 |`` |   | |
 
 ## Create
+Entry point to the API method - Creates a new Copyright
  
 
 **Authentication:** `Anonymous` 
@@ -46,6 +47,7 @@ Entry point to the API method - Reads Copyright
 
 
 ## Update
+Entry point to the API method - Updates an existing copyright
 
 
 **Authentication:** `` 
