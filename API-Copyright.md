@@ -27,7 +27,7 @@ Entry point to the API method - Creates a new Copyright
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Privilege :** `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
 
@@ -53,9 +53,9 @@ Entry point to the API method - Creates a new Copyright
 Entry point to the API method - Updates an existing copyright
 
 
-**Authentication:** `` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
 
@@ -81,7 +81,7 @@ Entry point to the API method - Updates an existing copyright
 ## Delete
  Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `` 
+**Authentication:** `Anonymous` 
 
 **Privilege :** `PowerUser` 
 
