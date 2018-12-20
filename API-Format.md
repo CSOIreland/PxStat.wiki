@@ -11,90 +11,15 @@ Entry point to the API method - Reads a Format entry
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`FrmType`    | String | null | varchar(32)|
-|`FrmVersion` | String | null | varchar(32)|
+|`FrmType`    | String | PX   | File type of PX|
+|`FrmVersion` | String | null | The version of the PX file e.g. '2013'|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`FrmType`    | String | null | varchar(32)|
-|`FrmVersion` | String | null | varchar(32)|
-
-## Create
-Entry point to the API method - Creates a new Copyright
- 
-
-**Authentication:** `Anonymous` 
-
-**Privilege :** `PowerUser` 
-
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`CprCode`  | String | None | varchar(32) |
-|`CprValue` | String | None | varchar(256) |
-|`CprUrl`   | String | None | varchar(2048)|
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CprCode`  | String | varchar(32)  |
-|`CprValue` | String | varchar(256) |
-|`CprUrl`   | String | varchar(2048) |
-
-
-
-## Update
-Entry point to the API method - Updates an existing copyright
-
-
-**Authentication:** `Anonymous` 
-
-**Privilege :** `PowerUser` 
-
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`CprCodeOld` | String  |  | varchar(32)  |
-|`CprCodeNew` | String  |  | varchar(32) |
-|`CprValue`   | String  |  | varchar(256) |
-|`CprUrl`     | String  |  | varchar(2048) |
-
-
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CprCodeNew` | String  | varchar(32)  |
-|`CprValue`   | String  | varchar(256) |
-|`CprUrl`     | String  | varchar(2048) |
-
-## Delete
- Entry point to the API method - Deletes a Copyright
-
-**Authentication:** `Anonymous` 
-
-**Privilege :** `PowerUser` 
-
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| `CprCode`| String |  | varchar(32) |
-
-**Return:** Message.
-
+|`FrmType`    | String | PX   | File type of PX|
+|`FrmVersion` | String | null | The version of the PX file e.g. '2013'|
 
 
 
