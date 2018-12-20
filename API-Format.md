@@ -1,25 +1,25 @@
 ## Read
-Entry point to the API method - Reads Copyright. Return the list of entities that have been found.
+Entry point to the API method - Reads a Format entry
 
 **Authentication:** `Anonymous` 
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
+**Method:** `PxStat.System.Settings.Format.Format_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | null | varchar(32)|
+|`FrmType`    | String | null | varchar(32)|
+|`FrmVersion` | String | null | varchar(32)|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode` | String | varchar(32) |
-|`CprValue` | String  | varchar(256) |
-|`CprUrl` | String  | varchar(2048) |
+|`FrmType`    | String | null | varchar(32)|
+|`FrmVersion` | String | null | varchar(32)|
 
 ## Create
 Entry point to the API method - Creates a new Copyright
