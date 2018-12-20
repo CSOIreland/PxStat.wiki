@@ -12,7 +12,7 @@ If no CcnUsername is supplied then the assumption is the request is for the curr
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+| GrpCode|  |  | |
 
 **Return:** `Array` [ `Object` ]
 
