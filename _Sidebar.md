@@ -13,10 +13,14 @@
 
   * System
     * Navigation
+      * [Alert](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
+      * [Keyword](https://github.com/PC-Axis/PXStat/wiki/API-Keyword)
+      * [Keyword_Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword_Product)
+      * [Keyword_Release](https://github.com/PC-Axis/PXStat/wiki/API-Keyword_Release)
+      * [Keyword_Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword_Subject)
       * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
       * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
-      * [Keyword_Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword_Product)
-      * [Keyword_Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword_Subject)
+   
     * Settings
       * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
       * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
