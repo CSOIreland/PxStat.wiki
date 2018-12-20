@@ -12,14 +12,18 @@ If no CcnUsername is supplied then the assumption is the request is for the curr
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| GrpCode|  |  | |
+| `GrpCode`| String |  | Optional   |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`GrpCode`         |  |  |  |
+|`GrpName`         |  |  |  |
+|`GrpContactName`  |  |  |  |
+|`GrpContactPhone` |  |  |  |
+|`GrpContactEmail` |  |  |  |
+
 
 ## Create
 Creates a new Group. Requires a valid Group Code, Group Name and Group Contact .User must be either an Administrator or a Power User. 
@@ -34,7 +38,11 @@ Creates a new Group. Requires a valid Group Code, Group Name and Group Contact .
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|``|  |  |  |
+|`` |  |  |  |
+|`` |  |  |  |
+|`` |  |  |  |
+|`` |  |  |  |
 
 **Return:** `Array` [ `Object` ]
 
