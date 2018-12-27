@@ -23,7 +23,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 ## Create
  The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `Power User` 
 
@@ -46,7 +46,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 ## Update
 Updates a language entity. Only the ``LngIsoName`` can be changed.
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `Power User` 
 
@@ -68,7 +68,7 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 ## Delete
  This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `Power User` 
 
