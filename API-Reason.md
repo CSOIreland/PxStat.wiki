@@ -1,7 +1,7 @@
 ## Read
 Entry point to the API method - Reads a Reason. Return the list of entities that have been found.
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` or `Moderator` 
 
@@ -26,9 +26,9 @@ Entry point to the API method - Reads a Reason. Return the list of entities that
 Entry point to the API method -  Creates a Reason
  
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
-**Privilege :** `PowerUser/Moderator` 
+**Privilege :** `PowerUser` or `Moderator`
 
 **Method:** `PxStat.System.Settings.Reason.Reason_API..Create`
 
@@ -54,9 +54,9 @@ Entry point to the API method -  Creates a Reason
 Entry point to the API method - Updates an existing copyright
 
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
-**Privilege :** `PowerUser/Moderator` 
+**Privilege :** `PowerUser` or `Moderator`
 
 **Method:** `PxStat.System.Settings.Reason.Reason_API..Update`
 
@@ -82,9 +82,9 @@ Entry point to the API method - Updates an existing copyright
 ## Delete
  Entry point to the API method - Deletes a Reason
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows:** 
 
-**Privilege :** `PowerUser/Moderator` 
+**Privilege:** `PowerUser` or `Moderator`
 
 **Method:** `PxStat.System.Settings.Reason.Reason_API..Delete`
 
