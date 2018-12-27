@@ -3,7 +3,7 @@ Entry point to the API method - Reads a Reason. Return the list of entities that
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `PowerUser/Moderator.` 
+**Privilege :** `PowerUser`,`Moderator` 
 
 **Method:** `PxStat.System.Settings.Reason.Reason_API.Read`
 
