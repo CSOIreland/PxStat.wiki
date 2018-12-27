@@ -25,7 +25,7 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 Entry point to the API method - Creates a new Copyright
  
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
@@ -53,7 +53,7 @@ Entry point to the API method - Creates a new Copyright
 Entry point to the API method - Updates an existing copyright
 
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
@@ -81,7 +81,7 @@ Entry point to the API method - Updates an existing copyright
 ## Delete
  Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
