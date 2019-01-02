@@ -1,5 +1,5 @@
 ## Read
-
+Reads record(s) from the TD_Product table
 
 **Authentication:** `Windows` 
 
@@ -22,7 +22,7 @@
 |`PrcCode` | Integer  |  | 
 
 ## Create
- 
+Inserts a new record into the TD_Product table 
 
 **Authentication:** `Windows` 
 
@@ -47,6 +47,7 @@
 
 
 ## Update
+Updates record(s) from the TD_Product table
 
 
 **Authentication:** `Windows` 
