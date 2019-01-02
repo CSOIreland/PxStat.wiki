@@ -21,7 +21,7 @@ Reads record(s) from the TD_Subject table
 |`SbjValue` | String  |  |
 
 ## Create
- 
+Inserts a new record into the TD_Subject table 
 
 **Authentication:** `Windows` 
 
@@ -33,20 +33,19 @@ Reads record(s) from the TD_Subject table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`SbjValue` |  |  |  |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+|`SbjValue` | String |  |
+|`userName` | String  |  |
+
 
 
 ## Update
-
+Updates record(s) from the TD_Subject table
 
 **Authentication:** `Windows` 
 
@@ -58,22 +57,21 @@ Reads record(s) from the TD_Subject table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`SbjCode`  | Integer   |  |  |
+|`SbjValue` | String    |  |  |
+
 
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
+|`SbjCode`  | Integer  |  |
+|`SbjValue` | String   |  |
+|`userName` | String   |  |
 
 ## Delete
- Entry point to the API method - Deletes a Copyright
+Deletes record(s) from the TD_Subject table
 
 **Authentication:** `Windows` 
 
@@ -85,13 +83,13 @@ Reads record(s) from the TD_Subject table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `SbjCode`| Integer |  |  |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+| `SbjCode`| Integer | |
+| `userName`| String | |
 
 
