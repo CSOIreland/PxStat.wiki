@@ -1,11 +1,11 @@
 ## Read
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
 **Privilege :** `` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Read`
 
 **Parameters:**
 
@@ -23,11 +23,11 @@
 ## Create
  
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
 **Privilege :** `` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Create`
 
 **Parameters:**
 
@@ -48,11 +48,11 @@
 ## Update
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
 **Privilege :** `` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Update`
 
 **Parameters:**
 
@@ -73,13 +73,13 @@
 |``|   | |
 
 ## Delete
- Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `` 
+
+**Authentication:** `Windows` 
 
 **Privilege :** `` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Delete`
 
 **Parameters:**
 
