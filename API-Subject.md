@@ -1,33 +1,33 @@
 ## Read
+Reads record(s) from the TD_Subject table
 
+**Authentication:** `Windows` 
 
-**Authentication:** `` 
+**Privilege :** `PowerUser` 
 
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Subject.Subject_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`SbjCode` | String |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`SbjCode`  | String  |  |
+|`SbjValue` | String  |  |
 
 ## Create
  
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Subject.Subject_API.Create`
 
 **Parameters:**
 
@@ -48,11 +48,11 @@
 ## Update
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Subject.Subject_API.Update`
 
 **Parameters:**
 
@@ -70,16 +70,16 @@
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`` |  |  |
-|``|   | |
+|`` |  |  |
 
 ## Delete
  Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Subject.Subject_API.Delete`
 
 **Parameters:**
 
