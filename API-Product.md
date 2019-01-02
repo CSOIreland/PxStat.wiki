@@ -1,11 +1,11 @@
 ## Read
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Product.Product_API.Read`
 
 **Parameters:**
 
@@ -23,11 +23,11 @@
 ## Create
  
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Product.Product_API.Create`
 
 **Parameters:**
 
@@ -48,50 +48,51 @@
 ## Update
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Product.Product_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`PrcCode`  | Integer |  |  |
+|`SbjCode`  | Integer |  |  |
+|`PrcValue` | String |  |  |
+
 
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+|`PrcCode` | Integer   |  |
+|`SbjCode` | Integer   |  |
+|`PrcValue`| String    |  |
+|`userName`| String    |  |
 
 ## Delete
- Entry point to the API method - Deletes a Copyright
+ Deletes record(s) from the TD_Product table
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.System.Navigation.Product.Product_API.Delete`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `PrcCode`| Integer | | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+| `PrcCode`| String | |
+| `userName`| String | |
 
 
