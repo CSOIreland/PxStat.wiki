@@ -11,14 +11,15 @@
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`SbjCode` | Integer  |  | |
+|`PrcCode` | Integer  |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`SbjCode` | Integer  |  | 
+|`PrcCode` | Integer  |  | 
 
 ## Create
  
@@ -33,16 +34,16 @@
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`PrcValue`  | String |  | |
+|`SbjCode`   | Integer |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+|`PSbjCodercValue` | String  |  |
+|`SbjCode`         | Integer |  |
+|`userName`        | String  |  |
 
 
 ## Update
