@@ -1,72 +1,71 @@
 ## Read
-Entry point to the API method - Reads Copyright. Return the list of entities that have been found.
+Reads a Keyword Release. Optional parameters are KrlCode and RlsCode
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
-**Privilege :** `None` 
+**Privilege :** `PowerUser` or `Moderator`  
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
+**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | null | A code to describe the copyright owner of the statistical data |
+|`RlsCode`  | Integer |  |  |
+|`KrlValue` | String  |  |  |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode`  | String  | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String  | The name of the copyright entity  |
-|`CprUrl`   | String  | The url address of the copyright entity |
+|`KrlCode`  | Integer  |   |
+
 
 ## Create
-Entry point to the API method - Creates a new Copyright
+Creates a non-mandatory Release Keyword
  
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
+**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode`  | String | None | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String | None | The name of the copyright entity  |
-|`CprUrl`   | String | None | The url address of the copyright entity |
+|`RlsCode`   | Integer |  |   |
+|`KrlValue`  | String  |  |   |
+
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode`  | String | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String | The name of the copyright entity  |
-|`CprUrl`   | String | The url address of the copyright entity  |
+|`KrlValue`  | String |   |
+|`KrlMandatoryFlag` | Bit |   |
+|`RlsCode`  | Integer |   |
 
 
 
 ## Update
-Entry point to the API method - Updates an existing copyright
+Updates a Release Keyword
 
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
+**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCodeOld` | String  |  | The original code to describe the copyright owner of the statistical data  |
-|`CprCodeNew` | String  |  | The updated code to describe the copyright owner of the statistical data |
-|`CprValue`   | String  |  | The name of the copyright entity |
-|`CprUrl`     | String  |  | The url address of the copyright entity  |
+|`KrlCode`  | Integer  |  |  |
+|`KrlValue` | String  |  |  |
+
 
 
 
@@ -74,27 +73,30 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCodeNew` | String  | A code to describe the copyright owner of the statistical data  |
-|`CprValue`   | String  | The name of the copyright entity  |
-|`CprUrl`     | String  | The url address of the copyright entity  |
+|`KrlValue` | String  |  |
+
 
 ## Delete
- Entry point to the API method - Deletes a Copyright
+Deletes a Release Keyword 
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
+**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Delete`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `CprCode`| String |  | A code to describe the copyright owner of the statistical data  |
+| `KrlCode`| Integer |  |   |
 
-**Return:** Message.
-
+**Return:** 
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`RlsCode`           | Integer  |  |
+|`KrlMandatoryFlag`  | Bit  |  |
+|`KrlCode`           | String  |  |
 
 
 
