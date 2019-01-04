@@ -5,7 +5,7 @@ Entry point to the API method - Reads a Format entry
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Format.Format_API.Read`
+**Method:** `PxStat.System.Settings.Format_API.Read`
 
 **Parameters:**
 
