@@ -1,59 +1,82 @@
 ## Read
-Entry point to the API method - Reads Copyright. Return the list of entities that have been found.
+Reads one or more Alerts, including alerts set in the future.
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
-**Privilege :** `None` 
+**Privilege :** `PowerUser`  
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
+**Method:** `PxStat.System.Navigation.Alert.Alert_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | null | A code to describe the copyright owner of the statistical data |
+|`LrtCode` | Integer |  |  |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode`  | String  | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String  | The name of the copyright entity  |
-|`CprUrl`   | String  | The url address of the copyright entity |
+|`LrtCode`  | Integer  |   |
+
+## ReadLive
+Reads one or more alerts but only if they are in the past
+
+**Authentication:** `Windows` 
+
+**Privilege :** `PowerUser` or `Moderator` ????? - Should this be the same as read??????? is this active???
+
+**Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`` |  |  |  |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|``   |   |   |
+|``   |   |   |
+|``   |   |   |
+
+
 
 ## Create
-Entry point to the API method - Creates a new Copyright
+
  
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
+**Method:** `PxStat.System.Navigation.Alert.Alert_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode`  | String | None | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String | None | The name of the copyright entity  |
-|`CprUrl`   | String | None | The url address of the copyright entity |
+|``   |  |  |   |
+|``   |  |  |   |
+|``   |  |  |   |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode`  | String | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String | The name of the copyright entity  |
-|`CprUrl`   | String | The url address of the copyright entity  |
+|``   |  |   |
+|``   |  |   |
+|``   |  |   |
 
 
 
 ## Update
-Entry point to the API method - Updates an existing copyright
 
 
-**Authentication:** `Anonymous` 
+
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
@@ -63,10 +86,10 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCodeOld` | String  |  | The original code to describe the copyright owner of the statistical data  |
-|`CprCodeNew` | String  |  | The updated code to describe the copyright owner of the statistical data |
-|`CprValue`   | String  |  | The name of the copyright entity |
-|`CprUrl`     | String  |  | The url address of the copyright entity  |
+|`` |   |  |   |
+|`` |   |  |  |
+|``   |   |  |  |
+|``     |   |  |   |
 
 
 
@@ -74,14 +97,14 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCodeNew` | String  | A code to describe the copyright owner of the statistical data  |
-|`CprValue`   | String  | The name of the copyright entity  |
-|`CprUrl`     | String  | The url address of the copyright entity  |
+|``     |   |   |
+|``     |   |   |
+|``     |   |   |
 
 ## Delete
- Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `Anonymous` 
+
+**Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` 
 
@@ -91,7 +114,7 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `CprCode`| String |  | A code to describe the copyright owner of the statistical data  |
+| ``|  |  |  |
 
 **Return:** Message.
 
