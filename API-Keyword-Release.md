@@ -5,7 +5,7 @@ Reads a Keyword Release. Optional parameters are KrlCode and RlsCode
 
 **Privilege :** `PowerUser` or `Moderator`  
 
-**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Read`
+**Method:** `PxStat.System.Navigation.Keyword_Release_API.Read`
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Updates a Release Keyword
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Update`
+**Method:** `PxStat.System.Navigation.Keyword_Release_API.Update`
 
 **Parameters:**
 
@@ -83,7 +83,7 @@ Deletes a Release Keyword
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Delete`
+**Method:** `PxStat.System.Navigation.Keyword_Release_API.Delete`
 
 **Parameters:**
 
