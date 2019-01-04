@@ -5,7 +5,7 @@ Reads record(s) from the TD_Product table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Product.Product_API.Read`
+**Method:** `PxStat.System.Navigation.Product_API.Read`
 
 **Parameters:**
 
@@ -28,7 +28,7 @@ Inserts a new record into the TD_Product table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Product.Product_API.Create`
+**Method:** `PxStat.System.Navigation.Product_API.Create`
 
 **Parameters:**
 
@@ -54,7 +54,7 @@ Updates record(s) from the TD_Product table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Product.Product_API.Update`
+**Method:** `PxStat.System.Navigation.Product_API.Update`
 
 **Parameters:**
 
@@ -82,7 +82,7 @@ Updates record(s) from the TD_Product table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Product.Product_API.Delete`
+**Method:** `PxStat.System.Navigation.Product_API.Delete`
 
 **Parameters:**
 
