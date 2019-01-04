@@ -5,7 +5,7 @@ Reads record(s) from the TD_Subject table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Subject.Subject_API.Read`
+**Method:** `PxStat.System.Navigation.Subject_API.Read`
 
 **Parameters:**
 
@@ -27,7 +27,7 @@ Inserts a new record into the TD_Subject table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Subject.Subject_API.Create`
+**Method:** `PxStat.System.Navigation.Subject_API.Create`
 
 **Parameters:**
 
@@ -51,7 +51,7 @@ Updates record(s) from the TD_Subject table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Subject.Subject_API.Update`
+**Method:** `PxStat.System.Navigation.Subject_API.Update`
 
 **Parameters:**
 
@@ -77,7 +77,7 @@ Deletes record(s) from the TD_Subject table
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Subject.Subject_API.Delete`
+**Method:** `PxStat.System.Navigation.Subject_API.Delete`
 
 **Parameters:**
 
