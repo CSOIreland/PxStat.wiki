@@ -5,7 +5,7 @@ Reads product keywords
 
 **Privilege :** `PowerUser`  
 
-**Method:** `PxStat.System.Navigation.Keyword_Product.Keyword_Product_API.Read`
+**Method:** `PxStat.System.Navigation.Keyword_Product_API.Read`
 
 **Parameters:**
 
@@ -31,7 +31,7 @@ Creates a non-mandatory product keyword
 
 **Privilege :** `PowerUser`   
 
-**Method:** `PxStat.System.Navigation.Keyword_Product.Keyword_Product_API.Create`
+**Method:** `PxStat.System.Navigation.Keyword_Product_API.Create`
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Updates a product keyword. Update and retrieve the number of updated rows.
 
 **Privilege :** `PowerUser`  
 
-**Method:** `PxStat.System.Navigation.Keyword_Product.Keyword_Product_API.Update`
+**Method:** `PxStat.System.Navigation.Keyword_Product_API.Update`
 
 **Parameters:**
 
@@ -84,7 +84,7 @@ Updates a product keyword. Update and retrieve the number of updated rows.
 
 **Privilege :** `PowerUser`  
 
-**Method:** `PxStat.System.Navigation.Keyword_Product.Keyword_Product_API.Delete`
+**Method:** `PxStat.System.Navigation.Keyword_Product_API.Delete`
 
 **Parameters:**
 
