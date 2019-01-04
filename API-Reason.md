@@ -5,7 +5,7 @@ Entry point to the API method - Reads a Reason. Return the list of entities that
 
 **Privilege :** `PowerUser` or `Moderator` 
 
-**Method:** `PxStat.System.Settings.Reason.Reason_API.Read`
+**Method:** `PxStat.System.Settings.Reason_API.Read`
 
 **Parameters:**
 
@@ -30,7 +30,7 @@ Entry point to the API method -  Creates a Reason
 
 **Privilege :** `PowerUser` or `Moderator`
 
-**Method:** `PxStat.System.Settings.Reason.Reason_API..Create`
+**Method:** `PxStat.System.Settings.Reason_API..Create`
 
 **Parameters:**
 
@@ -58,7 +58,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `PowerUser` or `Moderator`
 
-**Method:** `PxStat.System.Settings.Reason.Reason_API..Update`
+**Method:** `PxStat.System.Settings.Reason_API..Update`
 
 **Parameters:**
 
@@ -86,7 +86,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege:** `PowerUser` or `Moderator`
 
-**Method:** `PxStat.System.Settings.Reason.Reason_API..Delete`
+**Method:** `PxStat.System.Settings.Reason_API..Delete`
 
 **Parameters:**
 
