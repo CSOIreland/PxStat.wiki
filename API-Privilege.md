@@ -1,97 +1,23 @@
 ## Read
+Reads a Privilege entity. Read Privileges. Null @PrvCode input parameter will result in all privileges being returned. 
+-- Otherwise it returns the privilege corresponding to the @PrvCode
 
+**Authentication:** `Windows` 
 
-**Authentication:** `` 
+**Privilege :** `PowerUser` or `Moderator`
 
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| |  |  | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
-
-## Create
- 
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `PxStat.Security.Privilege_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+| `PrvCode` | Integer |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-
-
-## Update
-
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
-
-## Delete
- Entry point to the API method - Deletes a Copyright
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+|`PrvCode` | Integer  |  |
 
 
