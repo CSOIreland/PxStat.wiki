@@ -24,10 +24,10 @@ Reads one or more alerts but only if they are in the past
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator` ????? - Should this be the same as read??????? is this active???
+**Privilege :** `PowerUser` or `Moderator` 
+
 ```diff
-+ this text is highlighted in green
-- this text is highlighted in red
+- ????? - Should this be the same as read??????? is this active???
 ```
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
