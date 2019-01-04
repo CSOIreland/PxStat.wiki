@@ -5,7 +5,7 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
+**Method:** `PxStat.System.Settings.Copyright_API.Read`
 
 **Parameters:**
 
@@ -29,7 +29,7 @@ Entry point to the API method - Creates a new Copyright
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Create`
+**Method:** `PxStat.System.Settings.Copyright_API.Create`
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
+**Method:** `PxStat.System.Settings.Copyright_API.Update`
 
 **Parameters:**
 
@@ -85,7 +85,7 @@ Entry point to the API method - Updates an existing copyright
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
+**Method:** `PxStat.System.Settings.Copyright_API.Delete`
 
 **Parameters:**
 
