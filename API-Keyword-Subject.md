@@ -5,7 +5,7 @@ Reads a subject keyword
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Read`
+**Method:** `PxStat.System.Navigation.Keyword_Subject_API.Read`
 
 **Parameters:**
 
@@ -28,7 +28,7 @@ Reads a subject keyword
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Create`
+**Method:** `PxStat.System.Navigation.Keyword_Subject_API.Create`
 
 **Parameters:**
 
@@ -54,7 +54,7 @@ Updates a subject keyword.
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Update`
+**Method:** `PxStat.System.Navigation.Keyword_Subject_API.Update`
 
 **Parameters:**
 
@@ -80,7 +80,7 @@ Deletes a subject keyword. Delete a record on the TD_Keyword_Subject table.
 
 **Privilege :** `PowerUser` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Subject.Keyword_Subject_API.Delete`
+**Method:** `PxStat.System.Navigation.Keyword_Subject_API.Delete`
 
 **Parameters:**
 
