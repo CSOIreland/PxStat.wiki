@@ -11,7 +11,7 @@ Entry point to the API method - Reads Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CcnUsername` |String  |  | |
 
 **Return:** `Array` [ `Object` ]
 
@@ -33,7 +33,8 @@ Entry point to the API method - Reads the currently logged in user
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`` | String |  | |
+|`` | String |  | |
 
 **Return:** `Array` [ `Object` ]
 
@@ -78,7 +79,8 @@ Entry point to the API method - Creates an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CcnUsername` | String |  | |
+|`PrvCode`     | String |  | |
 
 **Return:** `Array` [ `Object` ]
 
@@ -103,11 +105,8 @@ Entry point to the API method - Updates an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`CcnUsername` | String |  | |
+|`PrvCode`     | String |  | |
 
 
 **Return:** `Array` [ `Object` ]
