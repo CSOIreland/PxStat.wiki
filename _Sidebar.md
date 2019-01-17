@@ -1,4 +1,17 @@
- * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
+ <details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+
+
+* [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
   * Data
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
     * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
