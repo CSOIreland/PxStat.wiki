@@ -30,7 +30,7 @@ Entry point to the API method - Gets a list of the different Trace criteria. No 
 
 **Privilege :** `PowerUser` or `Moderator`
 
-**Method:** `PxStat.Security.Trace_API.Read`
+**Method:** `PxStat.Security.Trace_API.ReadType`
 
 **Parameters:**
 
