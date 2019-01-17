@@ -1,44 +1,48 @@
 ## Read
 Entry point to the API method - Reads trace entries
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` or `Moderator`
 
-**Method:** ``
+**Method:** `PxStat.Security.Trace_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`StartDate`          | DateTime  |  | |
+|`EndDate`            | DateTime  |  | |
+|`AuthenticationType` | DateTime  |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`StartDate`          | DateTime  |  | 
+|`EndDate`            | DateTime  |  | 
+|`AuthenticationType` | DateTime  |  | 
 
 ## ReadType
-Entry point to the API method - Gets a list of the different Trace criteria
+Entry point to the API method - Gets a list of the different Trace criteria. No parameters are passed hence no validation takes place
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` or `Moderator`
 
-**Method:** ``
+**Method:** `PxStat.Security.Trace_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|``  |   |  | |
+
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`` |   |  |
+|`` |   |  |
 
