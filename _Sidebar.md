@@ -1,15 +1,5 @@
- <details><summary>CLICK ME</summary>
+ <details><summary>API DOCUMENTATION</summary>
 <p>
-
-#### yes, even hidden code blocks!
-
-```python
-print("hello world!")
-```
-
-</p>
-</details>
-
 
 * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
   * Data
@@ -47,6 +37,12 @@ print("hello world!")
       * [WorkflowPublish](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowPublish)
       * [WorkflowRequest](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
       * [WorkflowResponse](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
+
+
+</p>
+</details>
+
+
 
 
 
