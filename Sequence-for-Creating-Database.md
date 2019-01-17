@@ -3,7 +3,7 @@
 ---------------------------
 **1.** Create new DB and owner user with login.
 
-<details><summary>Create new DB and owner user with login.  </summary>
+<details><summary>Create new DB and owner user with login.</summary>
 <p>
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Database.png)
@@ -11,6 +11,7 @@
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Database2.png)
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database3.png)
+<br/>
 </p>
 </details>
 
