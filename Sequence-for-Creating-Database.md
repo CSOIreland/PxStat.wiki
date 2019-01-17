@@ -3,6 +3,8 @@
 ---------------------------
 **1.** Create new DB and owner user with login.
 
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Database.png)
+
 **2.** Create user **`pxstat`** with login.
 
 **3.** Manually create database as DB owner.
