@@ -44,10 +44,11 @@
 
  <details><summary>USER DOCUMENTATION</summary>
 <p>
-* [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
+
   * Data
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
     * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
+
   * Security
     * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
     * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
