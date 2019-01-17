@@ -1,24 +1,24 @@
 ## Read
+Returns the complete information for a given release based on profile.
 
+**Authentication:** `Windows` 
 
-**Authentication:** `` 
+**Privilege :** `PowerUser` or `Moderator`
 
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `Pxstat.Data.Release_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`RlsCode` | Integer  |  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|`` |  |  |
+|`` |   | |
 
 ## Create
  
@@ -33,7 +33,7 @@
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|`` |  |  | |
 
 **Return:** `Array` [ `Object` ]
 
