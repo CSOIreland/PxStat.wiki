@@ -7,6 +7,8 @@
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Database2.png)
 
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database3.png)
+
 **2.** Create user **`pxstat`** with login.
 
 **3.** Manually create database as DB owner.
