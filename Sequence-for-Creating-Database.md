@@ -3,7 +3,7 @@
 ---------------------------
 **1.** Create DB owner user with login.
 
-**2.** Create user `**pxstat**` with login.
+**2.** Create user **`pxstat`** with login.
 
 **3.** Manually create database as DB owner.
 
