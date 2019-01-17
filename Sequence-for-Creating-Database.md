@@ -1,3 +1,6 @@
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/CSO_Logo_.png)
+
+
 # **Sequence for creating database**.
 ---------------------------
 **1.** Create DB owner user with login.
