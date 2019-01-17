@@ -1,7 +1,7 @@
 
 # **Sequence for creating database**.
 ---------------------------
-**1.** Create DB owner user with login.
+**1.** Create new DB and owner user with login.
 
 **2.** Create user **`pxstat`** with login.
 
