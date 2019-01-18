@@ -9,6 +9,8 @@ Create a new database:
  
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
 
+![very good|512x397](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
+
 <img src="https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png" width="2000" height="500">
 
 [![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
