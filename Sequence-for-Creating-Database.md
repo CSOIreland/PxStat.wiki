@@ -15,6 +15,12 @@ Click ok to continue once you have selected the database owner:
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database3.png)
 
+Create a new User 
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database4.png)
+
+Add user Pxstat and the DBO schema.
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database5.png)
+
 </p>
 </details>
 <br/>
