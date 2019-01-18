@@ -9,6 +9,8 @@ Create a new database:
  
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
 
+<img src="https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png" width="100" height="100">
+
 [![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
 
 Name the Database and add an owner: 
