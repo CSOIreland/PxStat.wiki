@@ -109,6 +109,10 @@ We have successfully completed the configuration. Now, it’s time to apply the 
 
 •	Click default Proceed to finish radio button
 
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption9.png)
+
+•	Verify the summary of settings and click Finish
+
 
 </p>
 </details>
