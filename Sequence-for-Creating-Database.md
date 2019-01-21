@@ -7,7 +7,7 @@
 <p>
 Create a new database:
  
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.PNG)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
 
 Name the Database and add an owner: 
 
