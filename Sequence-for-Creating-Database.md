@@ -46,8 +46,10 @@ Add user Pxstat and the DBO schema.
 <details><summary>Manually create encryption keys on database as DB owner.</summary>
 <p>
 
-Use the Object Explorer to locate the database –  
+Use the Object Explorer to locate the database – 
+ 
 •	Go to the Security tab 
+
 •	Select the Always Encrypted Keys option 
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption1.png)
