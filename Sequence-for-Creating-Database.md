@@ -39,9 +39,24 @@ Add user Pxstat and the DBO schema.
 <br/>
 
 
-**3.** Manually create database as DB owner.
+**3.** Note : Add certificate to store on the Server first, if required?????????????????????????????????.
 
 **4.** Manually create encryption keys on database as DB owner.
+
+<details><summary>Manually create encryption keys on database as DB owner.</summary>
+<p>
+
+Use the Object Explorer to locate the database –  
+•	Go to the Security tab 
+•	Select the Always Encrypted Keys option 
+
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption1.png)
+
+</p>
+</details>
+<br/>
+
+
 
 **5.** Run svn update on directory to ensure all files are up to date.
  
