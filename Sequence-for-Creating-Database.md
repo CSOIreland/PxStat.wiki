@@ -17,6 +17,17 @@ Click ok to continue once you have selected the database owner:
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database3.png)
 
+</p>
+</details>
+<br/>
+
+
+
+**2.** Create user **`pxstat`** with login.
+
+<details><summary>Create user **`pxstat`** with login</summary>
+<p>
+
 Create a new User 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database4.png)
 
@@ -27,9 +38,6 @@ Add user Pxstat and the DBO schema.
 </details>
 <br/>
 
-
-
-**2.** Create user **`pxstat`** with login.
 
 **3.** Manually create database as DB owner.
 
