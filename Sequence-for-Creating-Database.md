@@ -9,9 +9,6 @@ Create a new database:
  
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Shark.json)
-
-
 Name the Database and add an owner: 
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database2.png)
