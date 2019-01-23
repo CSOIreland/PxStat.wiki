@@ -18,9 +18,9 @@
     * Navigation
       * [Alert](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
       * [Keyword](https://github.com/PC-Axis/PXStat/wiki/API-Keyword)
-      * [Keyword  _Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Product)
-      * [Keyword  _Release](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Release)
-      * [Keyword  _Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
+      * [Keyword  Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Product)
+      * [Keyword  Release](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Release)
+      * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
       * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
       * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
    
