@@ -1,8 +1,3 @@
-var s = "JavaScript syntax highlighting";
-alert(s);
-
-
-
 # **Sequence for creating database**.
 ---------------------------
 **1.** Create new DB and owner user with login.
