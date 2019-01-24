@@ -118,7 +118,6 @@ We have successfully completed the configuration. Now, it’s time to apply the 
 <br/>
 
 
-
 **5.** Run svn update on directory to ensure all files are up to date.
  
 **6.** Change datamodel.sql to point to new database (eg. Pxstat.live). Do a global replace to change the pxstat.model database name to the new name.
@@ -126,3 +125,10 @@ We have successfully completed the configuration. Now, it’s time to apply the 
 **7.** Run datamodel.sql (Tables, Users, Database Roles).
 
 **8.** Run powershell with DB owner credentials.
+
+> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote. 
+
+
+
+
+
