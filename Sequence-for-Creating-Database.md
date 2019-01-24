@@ -1,3 +1,7 @@
+var s = "JavaScript syntax highlighting";
+alert(s);
+
+
 
 # **Sequence for creating database**.
 ---------------------------
