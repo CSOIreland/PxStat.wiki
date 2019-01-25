@@ -8,6 +8,7 @@
   * Security
     * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
     * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
+    * [Analytic](https://github.com/PC-Axis/PXStat/wiki/API-Analytic)
     * [Group](https://github.com/PC-Axis/PXStat/wiki/API-Group)
     * [GroupAccount](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
     * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
