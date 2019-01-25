@@ -1,36 +1,11 @@
 ## Read
-Reads one or more Alerts, including alerts set in the future.
-
-**Authentication:** `Windows` 
-
-**Privilege :** `PowerUser`  
-
-**Method:** `PxStat.System.Navigation.Alert.Alert_API.Read`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`LrtCode` | Integer |  |  |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`LrtCode`  | Integer  |   |
-
-## ReadLive
-Reads one or more alerts but only if they are in the past
+API's to read analytics. All API's take a parameter of ExcludeInternal (true/false). If this parameter is asserted, it means that the requester wishes to exclude certain IP addresses from the calculations. A comma separated list of such IP addresses is held in the API config file.
 
 **Authentication:** `Windows` 
 
 **Privilege :** `PowerUser` or `Moderator` 
 
-```diff
-- ????? - Should this be the same as read??????? is this active???
-```
-
-**Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
+**Method:** `PxStat.Security.Analytic_API.Read`
 
 **Parameters:**
 
@@ -42,10 +17,5 @@ Reads one or more alerts but only if they are in the past
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|``   |   |   |
-|``   |   |   |
-|``   |   |   |
-
-
-
+|``  |   |   |
 
