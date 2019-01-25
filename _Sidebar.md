@@ -1,4 +1,4 @@
- <details><summary>API DOCUMENTATION</summary>
+ <details><summary>PUBLIC API DOCUMENTATION</summary>
 <p>
 
 * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
