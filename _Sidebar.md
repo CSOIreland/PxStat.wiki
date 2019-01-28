@@ -45,10 +45,9 @@
 
 <details><summary>USER DOCUMENTATION</summary>
 <p>
-* Creating Database
- 
- *[Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
-
+* [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
+  * Data
+    * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
 </p>
  </details>
  
