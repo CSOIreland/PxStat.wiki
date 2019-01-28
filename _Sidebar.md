@@ -42,7 +42,7 @@
 
 </p>
 </details>
-</br>
+<br/>
 <details><summary>Installation Guide</summary>
 <p> 
 
@@ -50,7 +50,7 @@
     * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 </p>
  </details>
-</br>
+<br/>
 <details><summary>User Guide</summary>
 <p> 
 
