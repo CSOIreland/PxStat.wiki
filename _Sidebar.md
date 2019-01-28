@@ -50,7 +50,8 @@
     * [Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
   * User Guide
-    * Upload Data
+<p>    
+   * Upload Data
      * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
 
    * Releases
@@ -78,7 +79,7 @@
 
    * Developer
       * [Developer](https://github.com/PC-Axis/PXStat/wiki/Developer)
-
+</p>
 
 
  
