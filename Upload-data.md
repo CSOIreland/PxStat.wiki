@@ -1,7 +1,7 @@
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Upload4.png)
 
-![An image](https://github.com/PC-Axis/PxStat/blob/master/Images/Upload4.png) <!-- .element height="50%" width="50%" -->
+![An image](https://github.com/PC-Axis/PxStat/blob/master/Images/Upload4.png) <!-- .element height="100%" width="100%" -->
 
 <img src="https://github.com/PC-Axis/PxStat/blob/master/Images/Upload4.png" height="200%" width="200%">
       
