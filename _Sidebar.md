@@ -58,16 +58,16 @@
  * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
 
     * Releases
-     * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
+      * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
     * Manage
-     * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
-     * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
-     * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
-     * [Products](https://github.com/PC-Axis/PXStat/wiki/Products) 
-     * [Alerts](https://github.com/PC-Axis/PXStat/wiki/Alerts)
-     * [Tracing](https://github.com/PC-Axis/PXStat/wiki/Tracing)
-     * [Analytics](https://github.com/PC-Axis/PXStat/wiki/Analytics)
+      * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
+      * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
+      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
+      * [Products](https://github.com/PC-Axis/PXStat/wiki/Products) 
+      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/Alerts)
+      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/Tracing)
+      * [Analytics](https://github.com/PC-Axis/PXStat/wiki/Analytics)
 
     * Configuration
       * [Languages](https://github.com/PC-Axis/PXStat/wiki/Languages)
