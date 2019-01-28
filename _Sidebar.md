@@ -54,11 +54,10 @@
 <details><summary>User Guide</summary>
 <p> 
 
-* Upload Data
- * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
 
-    * Releases
-      * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
+    * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
+
+    * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
     * Manage
       * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
