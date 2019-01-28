@@ -1,5 +1,3 @@
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/CSO_Logo_.png)
-
 User Guide
 
   * Upload Data
@@ -25,7 +23,9 @@ User Guide
 
    * Keywords
     * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
+
     * [Products](https://github.com/PC-Axis/PXStat/wiki/Products)
+
     * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
  
   * Developer
