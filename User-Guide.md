@@ -1,3 +1,4 @@
 User Guide
 
-https://img.shields.io/github/languages/code-size/badges/shields.svg
+  * Creating Database
+    * [Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
