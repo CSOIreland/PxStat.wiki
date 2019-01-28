@@ -49,7 +49,6 @@
   * Creating Database
     * [Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
-  * User Guide
  <details><summary>User Guide</summary>
 <p>    
    * Upload Data
