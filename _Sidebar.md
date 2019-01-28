@@ -55,7 +55,7 @@
 <p> 
 
 
-    * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
+   * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
 
     * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
