@@ -59,7 +59,7 @@
 
    * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
-    * Manage
+   * Manage
       * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
       * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
       * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
@@ -68,18 +68,18 @@
       * [Tracing](https://github.com/PC-Axis/PXStat/wiki/Tracing)
       * [Analytics](https://github.com/PC-Axis/PXStat/wiki/Analytics)
 
-    * Configuration
+   * Configuration
       * [Languages](https://github.com/PC-Axis/PXStat/wiki/Languages)
       * [Formats](https://github.com/PC-Axis/PXStat/wiki/Formats)
       * [Copyrights](https://github.com/PC-Axis/PXStat/wiki/Copyrights)
       * [Reasons](https://github.com/PC-Axis/PXStat/wiki/Reasons) 
 
-    * Keywords
+   * Keywords
       * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
       * [Products](https://github.com/PC-Axis/PXStat/wiki/Products)
       * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases) 
 
-   * Developer
+  * Developer
       * [Developer](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
 
