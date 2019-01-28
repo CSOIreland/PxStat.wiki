@@ -23,9 +23,7 @@ User Guide
 
    * Keywords
     * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
-
     * [Products](https://github.com/PC-Axis/PXStat/wiki/Products)
-
     * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
  
   * Developer
