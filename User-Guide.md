@@ -1,3 +1,6 @@
+https://github.com/PC-Axis/PxStat/blob/master/CSO_Logo_.png
+
+
 User Guide
 
   * Creating Database
