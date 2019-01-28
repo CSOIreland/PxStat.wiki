@@ -50,7 +50,7 @@
     * [Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
   * User Guide
-    * [User Guide](https://github.com/PC-Axis/PXStat/wiki/User Guide)
+    * [User Guide](https://github.com/PC-Axis/PXStat/wiki/User-Guide)
  
 </p>
 </details>
