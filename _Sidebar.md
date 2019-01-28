@@ -46,25 +46,24 @@
  <details><summary>USER DOCUMENTATION</summary>
 <p>
 
-  * Creating Database
-    * [Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
+    * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
  <details><summary>User Guide</summary>
 <p>    
-   * Upload Data
-     * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
+    * Upload Data
+      * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
 
-   * Releases
-     * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
+    * Releases
+      * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
-   * Manage
-     * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
-     * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
-     * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
-     * [Products](https://github.com/PC-Axis/PXStat/wiki/Products) 
-     * [Alerts](https://github.com/PC-Axis/PXStat/wiki/Alerts)
-     * [Tracing](https://github.com/PC-Axis/PXStat/wiki/Tracing)
-     * [Analytics](https://github.com/PC-Axis/PXStat/wiki/Analytics)
+    * Manage
+      * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
+      * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
+      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
+      * [Products](https://github.com/PC-Axis/PXStat/wiki/Products) 
+      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/Alerts)
+      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/Tracing)
+      * [Analytics](https://github.com/PC-Axis/PXStat/wiki/Analytics)
 
     * Configuration
       * [Languages](https://github.com/PC-Axis/PXStat/wiki/Languages)
