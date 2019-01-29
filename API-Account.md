@@ -228,3 +228,22 @@ Tests if a user is in Active Directory. If no CcnUsername is passed then the api
 |`CcnUsername` | String | null |AD Account username |
 
 **Return:** `true` or `false` 
+
+
+## ReadIsApprover
+Tests if a user is an approver by they type of group membership. If no CcnUsername is passed then the api will test the current user.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` `Power User` `Moderator`  
+
+**Method:** `PxStat.Security.Account_API.ReadIsApprover`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`CcnUsername` | String | null |AD Account username |
+
+**Return:** `true` or `false` 
+
