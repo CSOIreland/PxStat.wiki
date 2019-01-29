@@ -1,5 +1,5 @@
 ## Read
-Entry point to the API method - Reads Account
+Reads Account
 
 **Authentication:** `Windows` 
 
@@ -21,7 +21,7 @@ Entry point to the API method - Reads Account
 |`` |   | |
 
 ## ReadCurrent
-Entry point to the API method - Reads the currently logged in user
+Reads the currently logged in user
 
 **Authentication:** `` 
 
@@ -45,7 +45,7 @@ Entry point to the API method - Reads the currently logged in user
 
 
 ## ReadCurrentAccess
-Entry point to the API method - Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
+Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
 
 **Authentication:** `` 
 
