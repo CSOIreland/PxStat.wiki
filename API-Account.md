@@ -107,9 +107,9 @@ Creates an Account
 ## Update
 Updates an Account
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` 
 
 **Method:** `PxStat.Security.Account_API.Update`
 
@@ -117,16 +117,10 @@ Updates an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String |  | |
-|`PrvCode`     | String |  | |
+|`CcnUsername` | String |  |AD Account username |
+|`PrvCode`     | String |  |Code for user privilege|
 
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+**Return:** `success` or `error` 
 
 ## Delete
 Deletes an Account
