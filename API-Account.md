@@ -20,7 +20,10 @@ If not, then details for all users will be returned.
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`` |  |  |
-|`` |   | |
+|`` |  |  |
+|`` |  |  |
+|`` |  |  |
+|`` |  |  |
 
 ## ReadCurrent
 Reads the currently logged in user
