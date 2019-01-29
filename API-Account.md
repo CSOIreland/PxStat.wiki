@@ -42,12 +42,15 @@ privilege will be returned.
 |`` | String |  | |
 |`` | String |  | |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Account` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+|`CcnUsername` |string  |AD Account username  |
+|`PrvCode` | string | Code for user privilege |
+|`PrvValue` | string | Privilege description |
+|`CcnEmail` | string | Email of the account |
+|`CcnName` | string | First and last names of user  |
 
 
 ## ReadCurrentAccess
