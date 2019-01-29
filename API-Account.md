@@ -30,7 +30,7 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 
 **Authentication:** `` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
 **Method:** `PxStat.Security.Account_API.ReadCurrent`
 
@@ -66,7 +66,7 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 
 **Authentication:** `` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
 **Method:** `PxStat.Security.Account_API.ReadCurrentAccess`
 
