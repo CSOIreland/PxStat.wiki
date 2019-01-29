@@ -140,11 +140,11 @@ Deletes an Account
 **Return:** `success` or `error` 
 
 ## ReadIsAdministrator
-Tests if a user is an administrator
+Tests if a user is an administrator.  If no CcnUsername is passed then the api will test the current user.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
 **Method:** `PxStat.Security.Account_API.ReadIsAdministrator`
 
@@ -152,22 +152,17 @@ Tests if a user is an administrator
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CcnUsername` | String | null |AD Account username |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+**Return:** `true` or `false` 
 
 
 ## ReadIsModerator
-Tests if a user is a Moderator
+Tests if a user is a Moderator.  If no CcnUsername is passed then the api will test the current user.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
 **Method:** `PxStat.Security.Account_API.ReadIsModerator`
 
@@ -175,14 +170,9 @@ Tests if a user is a Moderator
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CcnUsername` | String | null |AD Account username |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+**Return:** `true` or `false` 
 
 
 ## ReadIsPowerUser
@@ -205,11 +195,11 @@ Tests if a user is a power user. If no CcnUsername is passed then the api will t
 
 
 ## ReadIsRegistered
-Tests if a user is registered on the system
+Tests if a user is registered on the system. If no CcnUsername is passed then the api will test the current user.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
 **Method:** `PxStat.Security.Account_API.ReadIsRegistered`
 
@@ -217,34 +207,24 @@ Tests if a user is registered on the system
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CcnUsername` | String | null |AD Account username |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+**Return:** `true` or `false` 
 
 
 ## ReadIsInAD
-Tests if a user is in Active Directory
+Tests if a user is in Active Directory. If no CcnUsername is passed then the api will test the current user.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
-**Method:** `PxStat.Security.Account_API.ReadInAD`
+**Method:** `PxStat.Security.Account_API.ReadIsInAD`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`CcnUsername` | String | null |AD Account username |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+**Return:** `true` or `false` 
