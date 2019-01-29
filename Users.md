@@ -3,6 +3,10 @@
 
 ```
 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 
 **Show Entries :** A drop down menu at the top of the screen allows a person to select the number of Users that will be displayed on screen. You can select from 10,25, 50 or all entries.
 
