@@ -11,9 +11,9 @@ If not, then details for all users will be returned.
 
 **Parameters:**
 
-| Name | Type | Default | Description |
-| :--- | :--- | :--- | :--- | :-- |
-|`CcnUsername` |String  | null |AD Account username  |
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`CcnUsername` | String | null | |
 
 **Return:** `Array` [ `Account` ]
 
