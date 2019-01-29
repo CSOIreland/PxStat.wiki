@@ -54,6 +54,7 @@ privilege will be returned.
 
 
 UserGroups:
+
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`GccCode` |string  |Group code  |
