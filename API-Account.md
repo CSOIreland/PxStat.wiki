@@ -1,7 +1,7 @@
 ## Read
 Reads Account - If a CcnUsername parameter is supplied then details for that user will be returned.
 
-If not, then all user details will be returned.
+If not, then details for all users will be returned.
 
 **Authentication:** `Windows` 
 
