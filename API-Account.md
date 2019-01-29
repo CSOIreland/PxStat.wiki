@@ -71,10 +71,10 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 **Method:** `PxStat.Security.Account_API.ReadCurrentAccess`
 
 **Parameters:**
+No Parameters are defined
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
 
 **Return:** `Array` [ `Object` ]
 
