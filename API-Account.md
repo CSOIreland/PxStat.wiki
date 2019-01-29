@@ -231,7 +231,7 @@ Tests if a user is in Active Directory. If no CcnUsername is passed then the api
 
 
 ## ReadIsApprover
-Tests if a user is an approver by they type of group membership. If no CcnUsername is passed then the api will test the current user.
+Tests if a user is a Release approver by they type of group membership. If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
 
@@ -243,6 +243,7 @@ Tests if a user is an approver by they type of group membership. If no CcnUserna
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+|`RlsCode` | Int| |Release Code |
 |`CcnUsername` | String | null |AD Account username |
 
 **Return:** `true` or `false` 
