@@ -13,7 +13,7 @@ If not, then details for all users will be returned.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null | |
+|`CcnUsername` | String | null | AD username |
 
 **Return:** `Array` [ `Account` ]
 
