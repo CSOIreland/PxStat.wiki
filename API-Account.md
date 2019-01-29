@@ -19,11 +19,11 @@ If not, then details for all users will be returned.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+|`CcnUsername` |string  |AD Account username  |
+|`PrvCode` | string | Code for user privilege |
+|`PrvValue` | string | Privilege description |
+|`CcnEmail` | string | Email of the account |
+|`CcnName` | string | First and last names of user  |
 
 ## ReadCurrent
 Reads the currently logged in user
