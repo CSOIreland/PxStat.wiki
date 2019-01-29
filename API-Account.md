@@ -5,7 +5,7 @@ If not, then details for all users will be returned.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Power User` `Moderator`  
+**Privilege :** `Administrator` `Power User` `Moderator`  
 
 **Method:** `PxStat.Security.Account_API.Read`
 
@@ -39,8 +39,7 @@ privilege will be returned.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` | String |  | |
-|`` | String |  | |
+|`PrvCode` | String |null  |Privilege Code |
 
 **Return:** `Array` [ `Account` ]
 
