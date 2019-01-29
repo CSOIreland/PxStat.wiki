@@ -125,9 +125,9 @@ Updates an Account
 ## Delete
 Deletes an Account
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` 
 
 **Method:** `PxStat.Security.Account_API.Delete`
 
@@ -135,15 +135,9 @@ Deletes an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+|`CcnUsername` | String |  |AD Account username |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
-
+**Return:** `success` or `error` 
 
 ## ReadIsAdministrator
 Tests if a user is an administrator
