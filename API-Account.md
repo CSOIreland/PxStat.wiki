@@ -67,7 +67,7 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 |`` |   | |
 
 ## Create
-Entry point to the API method - Creates an Account 
+Creates an Account 
 
 **Authentication:** `` 
 
@@ -93,7 +93,7 @@ Entry point to the API method - Creates an Account
 
 
 ## Update
-Entry point to the API method - Updates an Account
+Updates an Account
 
 **Authentication:** `` 
 
@@ -117,7 +117,7 @@ Entry point to the API method - Updates an Account
 |``|   | |
 
 ## Delete
-Entry point to the API method - Deletes an Account
+Deletes an Account
 
 **Authentication:** `` 
 
@@ -140,7 +140,7 @@ Entry point to the API method - Deletes an Account
 
 
 ## ReadIsAdministrator
-Entry point to the API method - Tests if a user is an administrator
+Tests if a user is an administrator
 
 **Authentication:** `` 
 
@@ -163,7 +163,7 @@ Entry point to the API method - Tests if a user is an administrator
 
 
 ## ReadIsModerator
-Entry point to the API method - Tests if a user is a Moderator
+Tests if a user is a Moderator
 
 **Authentication:** `` 
 
@@ -186,7 +186,7 @@ Entry point to the API method - Tests if a user is a Moderator
 
 
 ## ReadIsPowerUser
-Entry point to the API method - Tests if a user is a power user
+Tests if a user is a power user
 
 **Authentication:** `` 
 
@@ -209,7 +209,7 @@ Entry point to the API method - Tests if a user is a power user
 
 
 ## ReadIsRegistered
-Entry point to the API method - Tests if a user is registered on the system
+Tests if a user is registered on the system
 
 **Authentication:** `` 
 
@@ -232,7 +232,7 @@ Entry point to the API method - Tests if a user is registered on the system
 
 
 ## ReadIsInAD
-Entry point to the API method - Tests if a user is in Active Directory
+Tests if a user is in Active Directory
 
 **Authentication:** `` 
 
