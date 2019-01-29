@@ -26,8 +26,7 @@ If not, then details for all users will be returned.
 |`CcnName` | string | First and last names of user  |
 
 ## ReadCurrent
-Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied then all users with that 
-privilege will be returned.
+Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied then all users with that privilege will be returned. 
 
 **Authentication:** `` 
 
