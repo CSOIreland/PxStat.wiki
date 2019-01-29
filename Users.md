@@ -4,7 +4,7 @@ Users Menu option.
 
 **Add  User:** An 'Add User' button on screen allows a person to add users to the database. To do this you must be registered as a Power User or an Administrator. Administrators can add anyone to the database but Power Users can only add Power Users or Moderators. 
 <br/>    
- An 'Add User' window will appear allowing a person to add a User. Mandatory fields will be marked with a red asterix. Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
+ An 'Add User' pop up window will appear allowing a person to add a User. Mandatory fields will be marked with a red asterix. Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
 **Update User :** 
 
