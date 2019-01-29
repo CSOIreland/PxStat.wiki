@@ -1,4 +1,13 @@
 Users Menu option. 
 
-Show Entries :shit: 
+**Show Entries :** 
 
+**Add  User:**
+
+**Update User :** 
+
+**Delete User :**
+
+**Search:**
+
+**Navigation :** 
