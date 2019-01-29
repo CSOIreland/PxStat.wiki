@@ -1,5 +1,6 @@
 ```diff
-+ ## Users page options.
++ ## Users page options
+
 ```
 
 
