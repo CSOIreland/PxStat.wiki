@@ -8,7 +8,7 @@ Users Menu option.
 
 **Update User :** An edit icon next to the Username allows a person to update users access to the database. To do this you must be registered as a Power User or an Administrator. Administrators can update anyone in the Active Directory but Power Users can only update Power Users or Moderators. 
 <br/>    
-
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Edit.gif)
 **Delete User :** A 'Delete' button on screen allows a person to delete users from the database. To do this you must be registered as a Power User or an Administrator. Administrators can delete anyone to the database but Power Users can only delete Power Users or Moderators. 
 
 **Search:** A search bar allows a person to search for a User based on their name. 
