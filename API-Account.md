@@ -9,8 +9,8 @@ Reads Account
 
 **Parameters:**
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
+| Name | Type | Default | Description  | Mandatory |
+| :--- | :--- | :--- | :--- | :-- |
 |`CcnUsername` |String  |  | |
 
 **Return:** `Array` [ `Object` ]
