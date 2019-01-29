@@ -38,6 +38,7 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+|`CcnUsername` | String | null | AD username |
 |`PrvCode` | String |null  |Privilege Code |
 
 **Return:** `Array` [ `Account` ]
