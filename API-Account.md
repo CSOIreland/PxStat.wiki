@@ -28,7 +28,7 @@ If not, then details for all users will be returned.
 ## ReadCurrent
 Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied then the user will be returned only if that parameter the user has that privilege. If a CcnUsername is supplied then details for that user will be returned.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
 **Privilege :** `Administrator` `Power User` `Moderator`  
 
@@ -64,7 +64,7 @@ UserGroups:
 ## ReadCurrentAccess
 Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
 **Privilege :** `Administrator` `Power User` `Moderator`  
 
