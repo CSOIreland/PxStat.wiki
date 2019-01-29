@@ -100,14 +100,8 @@ Creates an Account
 |`CcnUsername` | String |  |AD Account username |
 |`PrvCode`     | String |  |Code for user privilege|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
 
 
 ## Update
