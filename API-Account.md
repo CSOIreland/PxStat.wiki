@@ -50,7 +50,15 @@ privilege will be returned.
 |`PrvValue` | string | Privilege description |
 |`CcnEmail` | string | Email of the account |
 |`CcnName` | string | First and last names of user  |
+|`UserGroups` | Array of Group| Groups to which the user belongs |
 
+
+UserGroups:
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`GccCode` |string  |Group code  |
+|`GccName` | string | Group name |
+|`GccApproveFlag` | bool| true if the user is a Group Approver |
 
 ## ReadCurrentAccess
 Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
