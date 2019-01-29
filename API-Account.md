@@ -11,7 +11,7 @@ Reads Account
 
 | Name | Type | Default | Description  | Mandatory |
 | :--- | :--- | :--- | :--- | :-- |
-|`CcnUsername` |String  |  | |
+|`CcnUsername` |String  |  | | N |
 
 **Return:** `Array` [ `Object` ]
 
