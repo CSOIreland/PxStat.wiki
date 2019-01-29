@@ -87,9 +87,9 @@ No Parameters are defined
 ## Create
 Creates an Account 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` 
 
 **Method:** `PxStat.Security.Account_API.Create`
 
@@ -97,8 +97,8 @@ Creates an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String |  | |
-|`PrvCode`     | String |  | |
+|`CcnUsername` | String |  |AD Account username |
+|`PrvCode`     | String |  |Code for user privilege|
 
 **Return:** `Array` [ `Object` ]
 
