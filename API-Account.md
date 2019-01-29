@@ -15,7 +15,7 @@ If not, then details for all users will be returned.
 | :--- | :--- | :--- | :--- | :-- |
 |`CcnUsername` |String  | |AD Account username | N |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Account` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
