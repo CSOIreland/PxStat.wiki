@@ -80,8 +80,9 @@ No Parameters are defined
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+|`CcnUsername` |string  |AD Account username  |
+|`PrvCode` | string | Code for user privilege |
+|`PrvValue` | string | Privilege description |
 
 ## Create
 Creates an Account 
