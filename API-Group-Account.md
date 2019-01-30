@@ -51,11 +51,11 @@ Create the GroupAccount, i.e. creates a Group Membership.
 
 
 ## Update
-Updates a Group account entry, i.e. changes the value of the Approver Flag. Entry point to the API method - Updates a Group Membership.
+Updates a Group account entry, i.e. changes the value of the Approver Flag. 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PXstat.Security.GroupAccount_API.Update`
 
@@ -63,27 +63,22 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag. Entr
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GccCode`         | String  |  |  |
-|`CcnUsername`     | String  |  |  |
-|`GccApproveFlag`  | Bit     |  |  |
+|`GccCode`         | String  |  |Group Code |
+|`CcnUsername`     | String  |  |AD username  |
+|`GccApproveFlag`  | Bit     |  | Indicates whether or not the user is a Release Approver for this Group |
 
 
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CcnUsernameUpdater`    | String   |  |
-|`CcnUsernameUpdatedUser`| String   |  |
-|`GrpCode`               | String   |  |
-|`GrpApproveFlag`        | Integer  |  |
+
 
 ## Delete
- Entry point to the API method - Deletes a Copyright. Deletes a username/group combination, i.e. removes an entity from the TM_GROUP_ACCOUNT table. If no Group code is passed, then all GroupAccounts for the user are deleted
+Deletes a username/group combination. 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 
 **Method:** `PXstat.Security.GroupAccount_API.Delete`
@@ -92,14 +87,9 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag. Entr
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `GccCode`    | String  | | |
-| `CcnUsername`| String  | | |
+| `GccCode`    | String  | |Group Code |
+| `CcnUsername`| String  | |AD username |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `CcnUsernameDeleter`    | String | |
-| `CcnUsernameDeletedUser`| String | |
-| `GrpCode`               | String | |
 
