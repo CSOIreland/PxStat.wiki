@@ -1,19 +1,19 @@
-## Read
-Entry point to the API method - Reads Copyright. Return the list of entities that have been found.
+## Search
+Searches for Releases based on a Search term.
 
 **Authentication:** `Anonymous` 
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Read`
+**Method:** `PxStat.System.Navigation.Copyright_API.Keyword_API.Search`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | null | A code to describe the copyright owner of the statistical data |
+|`SearchTerm` | String| | The words that are subject of the search |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Release` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
