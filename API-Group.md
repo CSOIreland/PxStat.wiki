@@ -57,30 +57,24 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 ## Create
 Creates a new Group. Requires a valid Group Code, Group Name and Group Contact .User must be either an Administrator or a Power User. 
 
-**Authentication:** `` 
+**Authentication:**  `Windows`
 
-**Privilege :** `` 
+**Privilege :** `Admin` `Power User`
 
-**Method:** ``
+**Method:** `PxStat.Security.Group_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`GrpCode`|String  |  |Unique code for the Group |
+|`GrpName`|String  |  |Group Name  |
+|`GrpContactName` |String  |null |Contact name for the Group  |
+|`GrpContactPhone` |String  |null  |Phone number of Group contact  |
+|`GrpContactEmail` |STring  |null  |Email address of Group contact  |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
 
 
 ## Update
