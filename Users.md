@@ -16,4 +16,5 @@ The 'Update User' pop up window will appear allowing a person to update a Users 
 ## Delete User : 
 A 'Delete' button on screen allows a person to delete users from the database. To do this you must be registered as a Power User or an Administrator. Administrators can delete anyone to the database but Power Users can only delete Power Users or Moderators. 
 <br/>
+
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated.
