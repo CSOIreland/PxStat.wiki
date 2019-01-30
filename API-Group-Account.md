@@ -1,5 +1,5 @@
 ## Read
-Reads Group Account.Both the GroupID and CcnUsername parameters are optional
+Reads Group Account. Both the GroupID and CcnUsername parameters are optional
 If no parameters are sent, all data is returned.If just the GroupId parameter is sent then all user/group combinations for that group are returned. If just the CcnUsername parameter is sent then all user/group combinations for that user are returned. If both parameters are sent, then the user/group combination for that user and group are returned, if it exists. 
 
 **Authentication:** `Windows` 
