@@ -30,10 +30,7 @@ Reads one or more alerts but only if they are in the past
 
 **Privilege :** `All` 
 
-
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
-
-**Parameters:**
 
 **Parameters:**
 
@@ -98,18 +95,13 @@ Updates an Alert
 
 **Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|``     |   |   |
-|``     |   |   |
-|``     |   |   |
 
 ## Delete
-
+Deletes an Alert
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
 
@@ -117,9 +109,9 @@ Updates an Alert
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  |  |  |
+|`LrtCode`| Integer  | The Alert code  |
 
-**Return:** Message.
+**Return:** `success` or  `error`
 
 
 
