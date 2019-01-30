@@ -1,6 +1,6 @@
 ## Read
-Reads a Privilege entity. Read Privileges. Null @PrvCode input parameter will result in all privileges being returned. 
--- Otherwise it returns the privilege corresponding to the @PrvCode
+Read Privileges. If not PrvCode input parameter is supplied, it will result in all privileges being returned. 
+Otherwise it returns the privilege corresponding to the PrvCode parameter
 
 **Authentication:** `Windows` 
 
@@ -12,12 +12,14 @@ Reads a Privilege entity. Read Privileges. Null @PrvCode input parameter will re
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `PrvCode` | Integer |  | |
+| `PrvCode` | String|  |Privilege Code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Privilege` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PrvCode` | Integer  |  |
+|`PrvCode` | String|Privilege Code|
+|`PrvValue`| String|Privilege name|
+
 
 
