@@ -1,12 +1,12 @@
 # Configuration - Copyrights
 
 ## Copyright Details: 
-Copyright details are displayed on screen. An 'Add Copyright' button on screen allows a person to add a copyright to the database.  
-<br/>
+Copyright details are displayed on screen. 
+
+An 'Add Copyright' button on screen allows a person to add a copyright to the database.  
 
 An edit icon next to the copyright code allows a person to update copyright details in the database. 
 
-<br/>
 A delete button allows a person to delete a copyright from the database. 
 
 **To use any of these options you must be registered as a Power User or an Administrator.**
