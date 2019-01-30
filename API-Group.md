@@ -71,60 +71,51 @@ Creates a new Group. Requires a valid Group Code, Group Name and Group Contact .
 |`GrpName`|String  |  |Group Name  |
 |`GrpContactName` |String  |null |Contact name for the Group  |
 |`GrpContactPhone` |String  |null  |Phone number of Group contact  |
-|`GrpContactEmail` |STring  |null  |Email address of Group contact  |
+|`GrpContactEmail` |String  |null  |Email address of Group contact  |
 
 **Return:** `success` or  `error` 
 
 
 
 ## Update
-Updates an existing Group entry.Requires a valid Group Code, Group Name and Group Contact. Group code must correspond to an existing Group. User must be either an Administrator or a Power User.
+Updates an existing Group entry. To allow for changes to the GrpCode, two parameters are passed in, i.e. the old GrpCode and the new GrpCode. If the GrpCode is to be unchanged, then both of these parameters should hold the same value.
 
 
-**Authentication:** `` 
+**Authentication:**  `Windows`
 
-**Privilege :** `` 
+**Privilege :** `Admin` `Power User`
 
-**Method:** ``
+**Method:** `PxStat.Security.Group_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`GrpCodeOld`|String  |  |Existing code for the Group |
+|`GrpCodeNew`|String  |  |New code for the Group |
+|`GrpName`|String  |  |Group Name  |
+|`GrpContactName` |String  |null |Contact name for the Group  |
+|`GrpContactPhone` |String  |null  |Phone number of Group contact  |
+|`GrpContactEmail` |String  |null  |Email address of Group contact  |
 
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+**Return:** `success` or  `error` 
 
 ## Delete
  Deletes an existing Group entry (Soft Delete). Requires a valid Group Code. Group code must correspond to an existing Group.User must be either an Administrator or a Power User. If the Group Code is used by any user then the Delete will be refused.
 
-**Authentication:** `` 
+**Authentication:**  `Windows`
 
-**Privilege :** `` 
+**Privilege :** `Admin` `Power User`
 
-**Method:** ``
+**Method:** `PxStat.Security.Group_API.Delete`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+|`GrpCode`|String  |  |Unique code for the Group |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
 
 
