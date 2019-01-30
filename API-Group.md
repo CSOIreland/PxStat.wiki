@@ -1,28 +1,27 @@
 ## Read
-Reads the groups for which the user has access. A CcnUsername is taken as a parameter.
-If no CcnUsername is supplied then the assumption is the request is for the current user, i.e. the user prinicipal.
+Reads the user Groups. If no GrpCode parameter is supplied then all Groups will be returned. If a GrpCode is supplied then only that Group will be returned
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin`, `Power User`,`Moderator` 
 
-**Method:** ``
+**Method:** `PxStat.Security.Group_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `GrpCode`| String |  | Optional   |
+| `GrpCode`| String |  | Code to identify the Group|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`GrpCode`         |  |  |  |
-|`GrpName`         |  |  |  |
-|`GrpContactName`  |  |  |  |
-|`GrpContactPhone` |  |  |  |
-|`GrpContactEmail` |  |  |  |
+|`GrpCode`         | String |Code to identify the Group  |  
+|`GrpName`         | String |Name of the Group  |  
+|`GrpContactName`  | String |First and last name of the Group Contact  |  
+|`GrpContactPhone` | String |Group Contact Phone number  |  
+|`GrpContactEmail` | String |Group Contact email address  |  
 
 
 ## Create
