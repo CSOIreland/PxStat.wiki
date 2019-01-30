@@ -1,5 +1,6 @@
 ## Read
-Entry point to the API method - Reads trace entries
+Reads trace entries. Type of access constants are defined in the API Constants file. You may get a list of current values by using the ReadType API (see below)
+The StartDate and EndDate parameters should use the Sortable Date format, i.e. "yyyy-MM-ddTHH:mm:ss"
 
 **Authentication:** `Windows` 
 
@@ -11,11 +12,11 @@ Entry point to the API method - Reads trace entries
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`StartDate`          | DateTime  |  | |
-|`EndDate`            | DateTime  |  | |
-|`AuthenticationType` | DateTime  |  | |
+|`StartDate`          | DateTime  |  |Start of Date/Time range for this read.|
+|`EndDate`            | DateTime  |  |End of Date/Time range for this read|
+|`AuthenticationType` | DateTime  |  |Type of access|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Trace` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -24,7 +25,7 @@ Entry point to the API method - Reads trace entries
 |`AuthenticationType` | DateTime  |  | 
 
 ## ReadType
-Entry point to the API method - Gets a list of the different Trace criteria. No parameters are passed hence no validation takes place
+Gets a list of the different Trace criteria. 
 
 **Authentication:** `Windows` 
 
