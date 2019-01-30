@@ -13,18 +13,18 @@ Reads product keywords
 | :--- | :--- | :--- | :--- | 
 |`Sbjcode`  | Integer | 0 or empty | Subject Code|
 |`PrcCode`  | Integer | 0 or empty | Product Code |
-|`KprCode`  | Integer | 0 or empty | KeywordProduct Code |
+|`KprCode`  | Integer | 0 or empty | KeywordProduct code|
 
 
 **Return:** `Array` [ `KeywordProduct` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KprCode` | Integer  | KeywordProduct Code |
-|`KprValue` | String| KeywordProduct Value |
+|`KprCode` | Integer  | KeywordProduct code|
+|`KprValue` | String| KeywordProduct value|
 |`KprMandatoryFlag` | Boolean| Denotes if this is a Mandatory Keyword |
-|`SbjCode` | Integer  | Subject Code |
-|`SbjValue` | String| Subject Value |
+|`SbjCode` | Integer  | Subject code|
+|`SbjValue` | String| Subject value|
 
 
 ## Create
@@ -32,7 +32,7 @@ Creates a non-mandatory product keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser`   
+**Privilege :** `Admin` `PowerUser`   
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Create`
 
@@ -40,25 +40,20 @@ Creates a non-mandatory product keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KprValue` | String  |  | |
-|`PrcCode`  | Integer |  | |
+|`KprValue` | String  |  | KeywordProduct code|
+|`PrcCode`  | Integer |  | Product code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`KprValue`         | String  |  |
-|`PrcCode`          | Integer |  |
-|`KprMandatoryFlag` | Bit     |  |
 
 
 
 ## Update
-Updates a product keyword. Update and retrieve the number of updated rows.
+Updates a product keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser`  
+**Privilege :** `Admin` `PowerUser`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Update`
 
@@ -66,26 +61,20 @@ Updates a product keyword. Update and retrieve the number of updated rows.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KprValue` | String |  |  |
-|`KprCode`  | Integer |  |  |
+|`KprValue` | String |  | KeywordProduct value|
+|`KprCode`  | Integer |  | KeywordProduct code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`PrcCode`  | Integer |  |
-|`SbjCode`  | Integer |  |
-|`PrcValue` | String  |  |
-|`userName` | String |  |
 
 
 
 ## Delete
- Deletes a product keyword. Deletes record(s) from the TD_Product table.
+ Deletes a product keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser`  
+**Privilege :** `Admin` `PowerUser`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Delete`
 
@@ -93,13 +82,10 @@ Updates a product keyword. Update and retrieve the number of updated rows.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KprCode`| Integer | | |
+| `KprCode`| Integer | | KeywordProduct code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `PrcCode` | String | |
-| `userName`| String | |
+
 
 
