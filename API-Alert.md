@@ -3,7 +3,7 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser`  
+**Privilege :** `Admin` `PowerUser`  
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.Read`
 
@@ -28,7 +28,7 @@ Reads one or more alerts but only if they are in the past
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator` 
+**Privilege :** `All` 
 
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
@@ -46,7 +46,7 @@ Reads one or more alerts but only if they are in the past
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`LrtCode`| Integer  | The Alert code  |
-|`LrtDatetime`| DateTime  | The Time and Date of the Alert|
+|`LrtDatetime`| DateTime  | Issue Date/Time of Alert|
 |`LrtMessage`| String| The Alert message |
 |`LrtTitle`| String| Alert title  |
 |`LrtWarningFlag`| Boolean| Indicates if this Alert relates to a Warning  |
@@ -59,7 +59,7 @@ Reads one or more alerts but only if they are in the past
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.Create`
 
@@ -67,27 +67,20 @@ Reads one or more alerts but only if they are in the past
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``   |  |  |   |
-|``   |  |  |   |
-|``   |  |  |   |
+|`LrtTitle` | String |  | Alert title  |
+|`LrtMessage` | String |  | The Alert message  |
+|`LrtDateTime` | DateTime |  | Issue Date/Time of Alert  |
+|`LrtWarningFlag` | Boolean |  | Indicates if this Alert relates to a Warning  |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|``   |  |   |
-|``   |  |   |
-|``   |  |   |
-
+**Return:** `success` or `error`
 
 
 ## Update
-
-
+Updates an Alert
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
 
@@ -95,14 +88,15 @@ Reads one or more alerts but only if they are in the past
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |   |  |   |
-|`` |   |  |  |
-|``   |   |  |  |
-|``     |   |  |   |
+|`LrtCode`| Integer  | The Alert code  |
+|`LrtTitle` | String |  | Alert title  |
+|`LrtMessage` | String |  | The Alert message  |
+|`LrtDateTime` | DateTime |  | Issue Date/Time of Alert  |
+|`LrtWarningFlag` | Boolean |  | Indicates if this Alert relates to a Warning  |
 
 
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or  `error` 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
