@@ -29,7 +29,7 @@ If no parameters are sent, all data is returned. If just the GccCode parameter i
 
 
 ## Create
-Create the GroupAccount - and retrieve the newly created Id. First we must check if the GroupAccount exists already (we can't have duplicates). Power users or Administrators may not be group members. Entry point to the API method - Creates a Group Membership.
+Create the GroupAccount, i.e. creates a Group Membership.
 
 **Authentication:** `Windows` 
 
@@ -41,20 +41,13 @@ Create the GroupAccount - and retrieve the newly created Id. First we must check
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GccCode`            | String  |  | |
-|`CcnUsername`        | String  |  | |
-|`GccApproveFlag`     | BIT |  | |
+|`GccCode`            | String  |  |Group Code |
+|`CcnUsername`        | String  |  |AD username |
+|`GccApproveFlag`     | Boolean|  |Indicates whether or not the user is a Release Approver for this Group |
 
 
+**Return:** `success` or   `error`
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CcnUsernameAdder`     | String  |  |
-|`CcnUsernameAddedUser` | String  |  |
-|`GrpCode`              | String  |  |
-|`GrpApproveFlag `      | BIT     |  |
 
 
 ## Update
