@@ -1,5 +1,5 @@
 ## Read
-Reads one or more Alerts, including alerts set in the future.
+Reads one or more Alerts, including alerts set in the future. If the LrtCode parameter is passed in, then only that Alert will be returned. Otherwise, all Alerts are returned.
 
 **Authentication:** `Windows` 
 
@@ -11,13 +11,17 @@ Reads one or more Alerts, including alerts set in the future.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtCode` | Integer |  |  |
+|`LrtCode` | Integer | 0  or empty| The Alert code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Alert` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`LrtCode`  | Integer  |   |
+|`LrtCode`| Integer  | The Alert code  |
+|`LrtDatetime`| DateTime  | The Time and Date of the Alert|
+|`LrtMessage`| String| The Alert message |
+|`LrtTitle`| String| Alert title  |
+|`LrtWarningFlag`| Boolean| Indicates if this Alert relates to a Warning  |
 
 ## ReadLive
 Reads one or more alerts but only if they are in the past
@@ -26,25 +30,26 @@ Reads one or more alerts but only if they are in the past
 
 **Privilege :** `PowerUser` or `Moderator` 
 
-```diff
-- ????? - Should this be the same as read??????? is this active???
-```
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
 
 **Parameters:**
 
+**Parameters:**
+
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  |  |
+|`LrtCode` | Integer | 0  or empty| The Alert code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Alert` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|``   |   |   |
-|``   |   |   |
-|``   |   |   |
+|`LrtCode`| Integer  | The Alert code  |
+|`LrtDatetime`| DateTime  | The Time and Date of the Alert|
+|`LrtMessage`| String| The Alert message |
+|`LrtTitle`| String| Alert title  |
+|`LrtWarningFlag`| Boolean| Indicates if this Alert relates to a Warning  |
 
 
 
