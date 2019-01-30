@@ -1,13 +1,15 @@
 # Configuration - Copyrights
 
 ## Copyright Details: 
-Copyright details are displayed on screen. An 'Add Copyright' button on screen allows a person to add a copyright to the database. To do this you must be registered as a Power User or an Administrator. 
+Copyright details are displayed on screen. An 'Add Copyright' button on screen allows a person to add a copyright to the database.  
 <br/>
 
-An edit icon next to the copyright code allows a person to update copyright details in the database. To do this you must be registered as a Power User or an Administrator. 
+An edit icon next to the copyright code allows a person to update copyright details in the database. 
 
 <br/>
-A delete button allows a person to delete a copyright from the database. o do this you must be registered as a Power User or an Administrator.
+A delete button allows a person to delete a copyright from the database. 
+
+**To use any of these options you must be registered as a Power User or an Administrator.**
  
 ## Add  Copyright: 
 The 'Add Copyright' pop up window will appear allowing a person to add a User. All fields must be filled before a copyright can be added. Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
