@@ -5,7 +5,7 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Admin` `PowerUser` `Moderator`
 
 **Method:** `PxStat.Security.Trace_API.Read`
 
@@ -29,12 +29,13 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 |`TrcUserAgent` |String|User Agent string from the HTTP request object| 
 |`TrcDateTime` |String|Date/Time of API Request | 
 
+
 ## ReadType
-Gets a list of the different Trace criteria. 
+Gets a list of the different Trace types. 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Admin` `PowerUser` `Moderator`
 
 **Method:** `PxStat.Security.Trace_API.ReadType`
 
@@ -42,13 +43,13 @@ Gets a list of the different Trace criteria.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``  |   |  | |
+No Parameters defined
 
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |   |  |
-|`` |   |  |
+|`AuthenticationType` |String   |The defined authentication type  |
+
 
