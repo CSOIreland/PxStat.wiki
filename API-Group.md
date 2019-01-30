@@ -13,7 +13,7 @@ Reads the user Groups. If no GrpCode parameter is supplied then all Groups will 
 | :--- | :--- | :--- | :--- | 
 | `GrpCode`| String |  | Code to identify the Group|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Group` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -22,6 +22,36 @@ Reads the user Groups. If no GrpCode parameter is supplied then all Groups will 
 |`GrpContactName`  | String |First and last name of the Group Contact  |  
 |`GrpContactPhone` | String |Group Contact Phone number  |  
 |`GrpContactEmail` | String |Group Contact email address  |  
+|`GrpUserCount` | Int|Number of users in the Group  |
+|`GrpReleaseCount` | Int|Number of Releases assigned to the Group  |
+
+
+## ReadAccess
+Reads the user Groups to which a user has access. If no CcnUsername is supplied then it is assumed that the request is for the current user. If the user is a Power User or Admin, all groups are returned. Otherwise only the groups to which the user has been assigned are returned.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin`, `Power User`,`Moderator` 
+
+**Method:** `PxStat.Security.Group_API.Read`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `CcnUsername`| String |  | AD username|
+
+**Return:** `Array` [ `Group` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`GrpCode`         | String |Code to identify the Group  |  
+|`GrpName`         | String |Name of the Group  |  
+|`GrpContactName`  | String |First and last name of the Group Contact  |  
+|`GrpContactPhone` | String |Group Contact Phone number  |  
+|`GrpContactEmail` | String |Group Contact email address  |  
+|`GrpUserCount` | Int|Number of users in the Group  |
+|`GrpReleaseCount` | Int|Number of Releases assigned to the Group  | 
 
 
 ## Create
