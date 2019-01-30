@@ -12,10 +12,14 @@ A delete button allows a person to delete a subject from the database.
 **To use any of these options you must be registered as a Power User or an Administrator.**
 
 ## Add  Subject: 
-The 'Add Subject' pop up window will appear allowing a person to add a Subject. Mandatory fields are marked with a red asterix. Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
+The 'Add Subject' pop up window will appear allowing a person to add a Subject. Mandatory fields are marked with a red asterix. 
+
+Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
 ## Update Subject :  
- The 'Update Subject' pop up window will appear allowing a person to update a subject. Mandatory fields are marked with a red asterix. Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
+ The 'Update Subject' pop up window will appear allowing a person to update a subject. Mandatory fields are marked with a red asterix. 
+
+Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
 ## Delete Subject : 
 A 'Delete' button on screen allows a person to delete a subject from the database. 
