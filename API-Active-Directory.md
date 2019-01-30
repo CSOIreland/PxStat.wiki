@@ -3,7 +3,7 @@ Reads Active Directory. Returns the entire Active Directory list if no CcnUserna
 
 **Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Administrator` `Power User` `Moderator` 
 
 **Method:** `PxStat.Security.ActiveDirectory_API.Read`
 
@@ -17,8 +17,9 @@ Reads Active Directory. Returns the entire Active Directory list if no CcnUserna
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|CcnUsername |String  | AD username |
+|CcnName|String   |First and last name of user |
+|CcnEmail |String  | User's email address |
 
 
 
