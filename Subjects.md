@@ -23,7 +23,7 @@ Clicking the 'Update' button should successfully update the database and a Succe
 
 ## Delete Subject : 
 A 'Delete' button on screen allows a person to delete a subject from the database. 
-<br/>
+
 **A subject with a product/s associated with it cannot be deleted.** 
 
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated.
