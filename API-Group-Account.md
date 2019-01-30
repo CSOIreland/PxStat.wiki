@@ -12,8 +12,8 @@ If no parameters are sent, all data is returned. If just the GccCode parameter i
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GccCode`     | String  |  |Group Code |
-|`CcnUsername` | String  |  |AD username |
+|`GccCode`     | String  |null|Group Code |
+|`CcnUsername` | String  |null|AD username |
 
 **Return:** `Array` [ `GroupAccount` ]
 
