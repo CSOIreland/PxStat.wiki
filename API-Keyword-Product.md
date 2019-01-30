@@ -11,18 +11,21 @@ Reads product keywords
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`Sbjcode`  | Integer |  | |
-|`PrcCode`  | Integer |  | |
-|`KprCode`  | Integer |  | |
+|`Sbjcode`  | Integer | 0 or empty | Subject Code|
+|`PrcCode`  | Integer | 0 or empty | Product Code |
+|`KprCode`  | Integer | 0 or empty | KeywordProduct Code |
 
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `KeywordProduct` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`Sbjcode` | Integer  |  |
-|`PrcCode` | Integer  |  |
-|`KprCode` | Integer  |  |
+|`KprCode` | Integer  | KeywordProduct Code |
+|`KprValue` | String| KeywordProduct Value |
+|`KprMandatoryFlag` | Boolean| Denotes if this is a Mandatory Keyword |
+|`SbjCode` | Integer  | Subject Code |
+|`SbjValue` | String| Subject Value |
+
 
 ## Create
 Creates a non-mandatory product keyword 
