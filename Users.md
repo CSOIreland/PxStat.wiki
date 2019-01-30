@@ -1,6 +1,7 @@
 # Manage Users
 
-## User Details: User details are displayed on screen. 
+## User Details: 
+User details are displayed on screen. 
 
 ## Add  User: 
 An 'Add User' button on screen allows a person to add users to the database. To do this you must be registered as a Power User or an Administrator. Administrators can add anyone to the database but Power Users can only add Power Users or Moderators. 
