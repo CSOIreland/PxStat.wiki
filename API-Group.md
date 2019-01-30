@@ -55,7 +55,7 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 
 
 ## Create
-Creates a new Group. Requires a valid Group Code, Group Name and Group Contact .User must be either an Administrator or a Power User. 
+Creates a new Group. 
 
 **Authentication:**  `Windows`
 
@@ -101,7 +101,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 **Return:** `success` or  `error` 
 
 ## Delete
- Deletes an existing Group entry (Soft Delete). Requires a valid Group Code. Group code must correspond to an existing Group.User must be either an Administrator or a Power User. If the Group Code is used by any user then the Delete will be refused.
+ Deletes an existing Group entry. 
 
 **Authentication:**  `Windows`
 
