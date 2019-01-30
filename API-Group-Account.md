@@ -1,6 +1,6 @@
 ## Read
 Reads Group Account. Both the GroupID and CcnUsername parameters are optional
-If no parameters are sent, all data is returned.If just the GroupId parameter is sent then all user/group combinations for that group are returned. If just the CcnUsername parameter is sent then all user/group combinations for that user are returned. If both parameters are sent, then the user/group combination for that user and group are returned, if it exists. 
+If no parameters are sent, all data is returned. If just the GccCode parameter is sent then all user/group combinations for that group are returned. If just the CcnUsername parameter is sent then all user/group combinations for that user are returned. If both parameters are sent, then the user/group combination for that user and group are returned, if it exists. 
 
 **Authentication:** `Windows` 
 
@@ -25,6 +25,7 @@ If no parameters are sent, all data is returned.If just the GroupId parameter is
 |`GccApproverFlag` |Boolean|Indicates whether or not the user is a Release Approver for this Group  |
 |`CcnEmail` | String  |User account email |
 |`CcnName` | String  | Name of account holder |
+
 
 
 ## Create
