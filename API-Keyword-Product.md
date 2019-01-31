@@ -1,5 +1,5 @@
 ## Read
-Reads product keywords
+Reads product keywords. If all parameters are sent then all KeywordProducts are returned. Otherwise the set will be restricted to KeywordProducts that correspond to the parameter combination.
 
 **Authentication:** `Windows` 
 
