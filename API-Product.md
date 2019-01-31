@@ -27,7 +27,7 @@ If LngIsoCode is supplied then the API will return a translation of the product 
 |`PrcReleaseCount` | Integer  | Count of live Releases featuring this Product | 
 
 ## Create
-Inserts a new record into the TD_Product table 
+Creates a new Product
 
 **Authentication:** `Windows` 
 
@@ -41,7 +41,6 @@ Inserts a new record into the TD_Product table
 | :--- | :--- | :--- | :--- | 
 |`PrcValue`  | String |  | Product name |
 |`SbjCode`   | Integer |  | Subject code of the Product|
-|`LngIsoCode`   | String| null | Default Language ISO of the Product|
 
 **Return:** `success` or `error`
 
