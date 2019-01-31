@@ -1,5 +1,5 @@
 ## Read
-Reads a subject keyword
+Reads a subject keyword. If no parameters are sent then all KeywordSubjects will be returned. If only KsbCode is sent then that KeywordSubject will be returned. If only SbjCode is sent then all KeywordSubjects for that SbjCode will be returned.
 
 **Authentication:** `Windows` 
 
@@ -11,15 +11,20 @@ Reads a subject keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjCode` | Integer |  | |
+|`KsbCode` | Integer | 0 or empty | KeywordSubject code|
+|`SbjCode` | Integer | 0 or empty | Subject code|
 
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `KeywordSubject` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KsbCode` | Integer  |  |
-|`SbjCode` | Integer  |  |
+|`KsbCode` | Integer  | KeywordSubject code |
+|`KsbValue` | String| KeywrodSubject value |
+|`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
+|`SbjCode` | Integer  | Subject code |
+|`SbjValue` | String| Subject value |
+
 
 ## Create
  Creates a non-mandatory Subject Keyword.Inserts a new record into the TD_Keyword_Subject table
