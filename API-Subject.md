@@ -24,11 +24,11 @@ If the LngIsoCode parameter is supplied then the API will return the Subject nam
 |`PrcCount` | Int | Count of Products attached to this Subject |
 
 ## Create
-Inserts a new record into the TD_Subject table 
+Creates a new Subject 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Subject_API.Create`
 
