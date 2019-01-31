@@ -1,9 +1,10 @@
 ## Read
-Reads record(s) from the TD_Product table
+Reads Products. If neither SbjCode nor PrcCode are supplied then all Products will be returned. If either or both of these parameters are supplied then the products corresponding to these codes will be returned.
+If LngIsoCode is supplied then the API will return a translation of the product and subject names if they exist. If there is no translation available then the API will return product and subject names in the default language.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Product_API.Read`
 
@@ -11,15 +12,19 @@ Reads record(s) from the TD_Product table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjCode` | Integer  |  | |
-|`PrcCode` | Integer  |  | |
+|`SbjCode`| Integer | 0 or empty |Subject code |
+|`PrcCode`| Integer | 0 or empty |Product code |
+|`LngIsoCode`| String| null |ISO Language code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Product` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`SbjCode` | Integer  |  | 
-|`PrcCode` | Integer  |  | 
+|`PrcCode` | Integer  | Product code | 
+|`PrcValue` | Integer  | Product name | 
+|`SbjCode` | Integer  | Subject code | 
+|`SbjValue` | Integer  | Subject name | 
+|`PrcReleaseCount` | Integer  | Count of live Releases featuring this Product | 
 
 ## Create
 Inserts a new record into the TD_Product table 
