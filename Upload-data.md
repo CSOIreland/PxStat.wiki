@@ -12,8 +12,4 @@ If the file is invalid an Error pop up window will appear with an error message.
 ## Upload :  
 Once validated the user can click on the 'Upload' button. This will upload the file to the database and a success message will appear. 
 
-
-
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Upload9.png)
-
-    
+   
