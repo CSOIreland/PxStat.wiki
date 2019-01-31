@@ -1,5 +1,5 @@
 ## Read
-Reads a Keyword Release. 
+Reads a Keyword Release. If no parameters are sent then all KeywordReleases will be returned. If only the KrlValue is sent then that KeywordRelease will be returned. If only the RlsCode is sent then all KeywordReleases for that RlsCode will be returned.
 
 **Authentication:** `Windows` 
 
