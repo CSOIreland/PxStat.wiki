@@ -81,7 +81,7 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `PrcCode`| Integer | | |
+| `PrcCode`| Integer | | Product Code |
 
 **Privilege :** `Admin` `PowerUser`
 
