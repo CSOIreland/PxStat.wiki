@@ -31,7 +31,7 @@ Inserts a new record into the TD_Product table
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Product_API.Create`
 
@@ -45,20 +45,15 @@ Inserts a new record into the TD_Product table
 
 **Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`PSbjCodercValue` | String  |  |
-|`SbjCode`         | Integer |  |
-|`userName`        | String  |  |
 
 
 ## Update
-Updates record(s) from the TD_Product table
+Updates a Product. If LngIsoCode is supplied and if this Language is different from the current Product Language then it is assumed that we are adding or updating a translation of the Product name to the alternative Language. If LngIsoCode is not supplied then any update of Product name will be in the Product's default Language.
 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Product_API.Update`
 
@@ -66,27 +61,19 @@ Updates record(s) from the TD_Product table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`PrcCode`  | Integer |  |  |
-|`SbjCode`  | Integer |  |  |
-|`PrcValue` | String |  |  |
+|`PrcCode`  | Integer |  | Product code |
+|`SbjCode`  | Integer |  | Subject code |
+|`PrcValue` | String |  | Product name |
+|`LngIsoCode` | String | null | Language of the Product name |
 
-
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`PrcCode` | Integer   |  |
-|`SbjCode` | Integer   |  |
-|`PrcValue`| String    |  |
-|`userName`| String    |  |
+**Return:** `success` or `error`
 
 ## Delete
- Deletes record(s) from the TD_Product table
+ Deletes a Product
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Product_API.Delete`
 
@@ -96,11 +83,5 @@ Updates record(s) from the TD_Product table
 | :--- | :--- | :--- | :--- | 
 | `PrcCode`| Integer | | |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `PrcCode`| String | |
-| `userName`| String | |
-
+**Privilege :** `Admin` `PowerUser`
 
