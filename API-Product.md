@@ -21,9 +21,9 @@ If LngIsoCode is supplied then the API will return a translation of the product 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PrcCode` | Integer  | Product code | 
-|`PrcValue` | Integer  | Product name | 
+|`PrcValue` | String| Product name | 
 |`SbjCode` | Integer  | Subject code | 
-|`SbjValue` | Integer  | Subject name | 
+|`SbjValue` | String| Subject name | 
 |`PrcReleaseCount` | Integer  | Count of live Releases featuring this Product | 
 
 ## Create
