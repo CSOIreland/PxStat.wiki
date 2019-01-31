@@ -40,7 +40,6 @@ Creates a non-mandatory Release Keyword
 | :--- | :--- | :--- | :--- | 
 |`RlsCode`   | Integer |  | Release code  |
 |`KrlValue`  | String  |  | KeywordRelease value |
-|`KrlMandatoryFlag`  | Boolean |  | Indicates if it is a Mandatory Keyword |
 
 **Return:** `success` or  `error` 
 
