@@ -27,11 +27,11 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 
 ## Create
- Creates a non-mandatory Subject Keyword.Inserts a new record into the TD_Keyword_Subject table
+ Creates a non-mandatory Subject Keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Keyword_Subject_API.Create`
 
@@ -39,17 +39,10 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbValue` | String |  |  |
-|`SbjCode`  | String |  |  |
+|`KsbValue` | String |  | KeywordSubject value |
+|`SbjCode`  | Integer|  | Subject code |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`KsbValue` | String  |  |
-|`SbjCode`  | Integer |  |
-|`KsbMandatoryFlag` | Bit |  |
-
+**Return:** `success ` or `error`
 
 
 ## Update
