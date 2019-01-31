@@ -24,7 +24,7 @@ If the LngIsoCode parameter is supplied then the API will return the Subject nam
 |`PrcCount` | Int | Count of Products attached to this Subject |
 
 ## Create
-Creates a new Subject 
+Creates a new Subject. 
 
 **Authentication:** `Windows` 
 
@@ -36,15 +36,9 @@ Creates a new Subject
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjValue` |  |  |  |
+|`SbjValue` |String  |  | Subject name |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`SbjValue` | String |  |
-|`userName` | String  |  |
-
+**Return:** `success` or `error` 
 
 
 ## Update
