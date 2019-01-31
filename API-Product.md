@@ -41,7 +41,7 @@ Inserts a new record into the TD_Product table
 | :--- | :--- | :--- | :--- | 
 |`PrcValue`  | String |  | Product name |
 |`SbjCode`   | Integer |  | Subject code of the Product|
-|`LngIsoCode`   | String|  | Default Language ISO of the Product|
+|`LngIsoCode`   | String| null | Default Language ISO of the Product|
 
 **Return:** `success` or `error`
 
