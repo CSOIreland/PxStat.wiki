@@ -38,18 +38,11 @@ Creates a non-mandatory Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode`   | Integer |  |   |
-|`KrlValue`  | String  |  |   |
+|`RlsCode`   | Integer |  | Release code  |
+|`KrlValue`  | String  |  | KeywordRelease value |
+|`KrlMandatoryFlag`  | Boolean |  | Indicates if it is a Mandatory Keyword |
 
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`KrlValue`  | String |   |
-|`KrlMandatoryFlag` | Bit |   |
-|`RlsCode`  | Integer |   |
-
+**Return:** `success` or  `error` 
 
 
 ## Update
@@ -58,7 +51,7 @@ Updates a Release Keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Keyword_Release_API.Update`
 
@@ -66,17 +59,10 @@ Updates a Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KrlCode`  | Integer  |  |  |
-|`KrlValue` | String  |  |  |
+|`KrlCode`  | Integer  |  | KeywordRelease code |
+|`KrlValue` | String  |  | KeywordRelease value |
 
-
-
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`KrlValue` | String  |  |
+**Return:** `success` or  `error` 
 
 
 ## Delete
@@ -84,7 +70,7 @@ Deletes a Release Keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Keyword_Release_API.Delete`
 
@@ -92,14 +78,9 @@ Deletes a Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KrlCode`| Integer |  |   |
+| `KrlCode`| Integer |  | KeywordRelease code  |
 
-**Return:** 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`RlsCode`           | Integer  |  |
-|`KrlMandatoryFlag`  | Bit  |  |
-|`KrlCode`           | String  |  |
+**Return:** `success` or  `error` 
 
 
 
