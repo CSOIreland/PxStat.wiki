@@ -24,6 +24,7 @@
       * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
       * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
       * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
+      * [Navigation](https://github.com/PC-Axis/PxStat/wiki/Navigation) 
    
     * Settings
       * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
