@@ -42,11 +42,11 @@ Creates a new Subject.
 
 
 ## Update
-Updates record(s) from the TD_Subject table
+Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin`,`PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Subject_API.Update`
 
@@ -54,25 +54,19 @@ Updates record(s) from the TD_Subject table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjCode`  | Integer   |  |  |
-|`SbjValue` | String    |  |  |
+|`SbjCode`  | Integer   |  | Subject code |
+|`SbjValue` | String    |  | Subject value |
+|`LngIsoCode` | String    | null | ISO Language code |
 
+**Return:** `success` or `error` 
 
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`SbjCode`  | Integer  |  |
-|`SbjValue` | String   |  |
-|`userName` | String   |  |
 
 ## Delete
-Deletes record(s) from the TD_Subject table
+Deletes a Subject
 
-**Authentication:** `Windows` 
+**Authentication:**  `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Navigation.Subject_API.Delete`
 
@@ -80,13 +74,7 @@ Deletes record(s) from the TD_Subject table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `SbjCode`| Integer |  |  |
+| `SbjCode`| Integer |  | Subject code |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `SbjCode`| Integer | |
-| `userName`| String | |
-
+**Return:** `success` or `error` 
 
