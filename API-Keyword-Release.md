@@ -1,9 +1,9 @@
 ## Read
-Reads a Keyword Release. Optional parameters are KrlCode and RlsCode
+Reads a Keyword Release. 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`  
+**Privilege :** `Admin` `PowerUser` `Moderator`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Release_API.Read`
 
@@ -11,14 +11,17 @@ Reads a Keyword Release. Optional parameters are KrlCode and RlsCode
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode`  | Integer |  |  |
-|`KrlValue` | String  |  |  |
+|`RlsCode`  | Integer | 0 or empty | Release code |
+|`KrlValue` | String  | null | KeywordRelease value  |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `KeyWordRelease` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KrlCode`  | Integer  |   |
+|`KrlCode`  | Integer  | KeywordRelease code  |
+|`KrlValue`  | String| KeywordRelease value  |
+|`KrlMandatoryFlag`  | Boolean| Indicates if it is a Mandatory Keyword  |
+|`RlsCode`  | Integer  | Release Code  |
 
 
 ## Create
