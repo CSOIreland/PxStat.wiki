@@ -39,10 +39,11 @@ Inserts a new record into the TD_Product table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`PrcValue`  | String |  | |
-|`SbjCode`   | Integer |  | |
+|`PrcValue`  | String |  | Product name |
+|`SbjCode`   | Integer |  | Subject code of the Product|
+|`LngIsoCode`   | String|  | Default Language ISO of the Product|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
