@@ -1,4 +1,4 @@
-# UPload Data
+# Upload Data
 
 ## Details: 
 
