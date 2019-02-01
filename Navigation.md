@@ -82,8 +82,10 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`period` |Array[String] |List of periods  |
 
 **Classification** <p>
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`MtrCode`  |String |Matrix code  |
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode` |String |null |ISO Language code |
+
 
 
