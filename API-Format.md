@@ -1,5 +1,5 @@
 ## Read
-Reads a Format entry
+Reads a Format entry. If no parameters are sent then all Formats will be returned. Otherwise the API will return the Formats corresponding to the parameter(s) that are sent.
 
 **Authentication:** `Anonymous` 
 
@@ -11,7 +11,7 @@ Reads a Format entry
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`FrmType`    | String | PX   | File type of PX|
+|`FrmType`    | String | null| File type of PX|
 |`FrmVersion` | String | null | The version of the PX file e.g. '2013'|
 
 **Return:** `Array` [ `Copyright` ]
