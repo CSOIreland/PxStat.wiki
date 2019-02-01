@@ -1,9 +1,9 @@
 ## Read
-Entry point to the API method - Reads a Reason. Return the list of entities that have been found.
+Reads a Reason. If no parameters are passed then all Reasons will be returned. If the RsnCode is passed then only that Reason will be returned. If the RlsCode is returned then all Reasons for that Release will be returned.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator` 
+**Privilege :** `Admin` `PowerUser` or `Moderator` 
 
 **Method:** `PxStat.System.Settings.Reason_API.Read`
 
@@ -11,10 +11,10 @@ Entry point to the API method - Reads a Reason. Return the list of entities that
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RsnCode` | String | null | optional varchar(32)|
-  RlsCode?
+|`RsnCode` | String | null | Reason code|
+|`RlsCode` | Int| 0 or empty| Release code|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Reason` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -23,12 +23,12 @@ Entry point to the API method - Reads a Reason. Return the list of entities that
 |`RsnValueInternal` | String  | An external description of the reason for a release  |
 
 ## Create
-Entry point to the API method -  Creates a Reason
+Creates a Reason
  
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Admin` `PowerUser` `Moderator`
 
 **Method:** `PxStat.System.Settings.Reason_API..Create`
 
@@ -36,55 +36,43 @@ Entry point to the API method -  Creates a Reason
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RsnCode`          | String | None | A code for the reason for a release  |
-|`RsnValueExternal` | String | None | An internal description of the reason for a release  |
-|`RsnValueInternal` | String | None | An internal description of the reason for a release |
+|`RsnCode`          | String | | A code for the reason for a release  |
+|`RsnValueExternal` | String | | An internal description of the reason for a release  |
+|`RsnValueInternal` | String | | An internal description of the reason for a release |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`RsnCode`            | String | A code for the reason for a release   |
-|`RsnValueInternal`   | String | An internal description of the reason for a release  |
-|`RsnValueExternal`   | String | An internal description of the reason for a release  |
 
 
 
 ## Update
-Entry point to the API method - Updates an existing copyright
+Updates a Reason
 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Admin` `PowerUser` `Moderator`
 
-**Method:** `PxStat.System.Settings.Reason_API..Update`
+**Method:** `PxStat.System.Settings.Reason_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RsnCode`            | String  | None | A code for the reason for a release   |
-|`RsnValueExternal`   | String  | None | An internal description of the reason for a release  |
-|`RsnValueInternal`   | String  | None | An internal description of the reason for a release  |
+|`RsnCode`            | String  |  | A code for the reason for a release   |
+|`RsnValueExternal`   | String  |  | An internal description of the reason for a release  |
+|`RsnValueInternal`   | String  |  | An internal description of the reason for a release  |
 
 
+**Return:** `success` or `error`
 
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`RsnCode`            | String  | A code for the reason for a release  |
-|`RsnValueInternal`   | String  | An internal description of the reason for a release  |
-|`RsnValueExternal`   | String  | An internal description of the reason for a release  |
 
 ## Delete
- Entry point to the API method - Deletes a Reason
+Deletes a Reason
 
 **Authentication:** `Windows:** 
 
-**Privilege:** `PowerUser` or `Moderator`
+**Privilege:** `Admin` `PowerUser` `Moderator`
 
 **Method:** `PxStat.System.Settings.Reason_API..Delete`
 
@@ -92,11 +80,10 @@ Entry point to the API method - Updates an existing copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RsnCode`            | String  | A code for the reason for a release  |
-|`RsnValueInternal`   | String  | An internal description of the reason for a release  |
-|`RsnValueExternal`   | String  | An internal description of the reason for a release  |
+|`RsnCode` | String |  | A code for the Reason for a Release|
 
-**Return:** Message.
+
+**Return:** `success` or `error`
 
 
 
