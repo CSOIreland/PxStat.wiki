@@ -53,12 +53,12 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 |`UserGroups` | Array of Group| Groups to which the user belongs |
 
 
-UserGroups:
+_UserGroups_
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`GccCode` |string  |Group code  |
-|`GccName` | string | Group name |
+|`GrpCode` |string  |Group code  |
+|`GrpName` | string | Group name |
 |`GccApproveFlag` | bool| true if the user is a Group Approver |
 
 ## ReadCurrentAccess
