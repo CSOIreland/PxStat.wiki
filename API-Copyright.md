@@ -1,9 +1,9 @@
 ## Read
-Entry point to the API method - Reads Copyright. Return the list of entities that have been found.
+Reads Copyright.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
 **Method:** `PxStat.System.Settings.Copyright_API.Read`
 
@@ -11,7 +11,7 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | null | A code to describe the copyright owner of the statistical data |
+|`CprCode` | Integer | 0 or empty| A code to describe the copyright owner of the statistical data |
 
 **Return:** `Array` [ `Object` ]
 
@@ -22,12 +22,12 @@ Entry point to the API method - Reads Copyright. Return the list of entities tha
 |`CprUrl`   | String  | The url address of the copyright entity |
 
 ## Create
-Entry point to the API method - Creates a new Copyright
+Creates a new Copyright
  
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright_API.Create`
 
@@ -39,23 +39,17 @@ Entry point to the API method - Creates a new Copyright
 |`CprValue` | String | None | The name of the copyright entity  |
 |`CprUrl`   | String | None | The url address of the copyright entity |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CprCode`  | String | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String | The name of the copyright entity  |
-|`CprUrl`   | String | The url address of the copyright entity  |
+**Return:** `success` or `error`
 
 
 
 ## Update
-Entry point to the API method - Updates an existing copyright
+Updates an existing copyright
 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Copyright_API.Update`
 
@@ -70,20 +64,15 @@ Entry point to the API method - Updates an existing copyright
 
 
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CprCodeNew` | String  | A code to describe the copyright owner of the statistical data  |
-|`CprValue`   | String  | The name of the copyright entity  |
-|`CprUrl`     | String  | The url address of the copyright entity  |
 
 ## Delete
- Entry point to the API method - Deletes a Copyright
+Deletes a Copyright
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Admin` `PowerUser`  
 
 **Method:** `PxStat.System.Settings.Copyright_API.Delete`
 
@@ -93,8 +82,7 @@ Entry point to the API method - Updates an existing copyright
 | :--- | :--- | :--- | :--- | 
 | `CprCode`| String |  | A code to describe the copyright owner of the statistical data  |
 
-**Return:** Message.
-
+**Return:** `success` or `error`
 
 
 
