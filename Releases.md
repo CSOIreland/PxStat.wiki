@@ -26,17 +26,18 @@ The release code is displayed here.
 
 Release information is displayed. 
 
-  ###Set Product
+###Set Product
 
-  ###Compare Releases
+###Compare Releases
 
-  ###View data
+###View data
 
 ## Source : 
 
-  ###Download Source
+###Download Source
   
   Clicking on the 'Download Source' button will download a px file for the release.
+
 ## Properties : 
 
 ## Reasons : 
