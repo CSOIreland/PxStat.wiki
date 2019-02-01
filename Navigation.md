@@ -85,7 +85,8 @@ _classification_ <p>
 
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
-|`` | | |  |
+|`ClsCode` |String |Classification code |
+|`ClsValue` |String |Classification value |
 
 
 
