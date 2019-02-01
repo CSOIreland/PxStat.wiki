@@ -1,5 +1,5 @@
 ## Read
-
+Reads the list of Request entities
 
 **Authentication:** `Windows` 
 
