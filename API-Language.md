@@ -18,7 +18,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 | `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+| `LngIsoName `| String  |ISO language name  |
 
 ## Create
  The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
