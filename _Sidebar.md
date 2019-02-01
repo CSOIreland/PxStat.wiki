@@ -54,9 +54,10 @@
 <br/>
 <details><summary>User Guide</summary>
 <p> 
+   
+   * [Data](https://github.com/PC-Axis/PXStat/wiki/Data)
 
-
-   * [Upload Data](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
+   * [Upload](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
 
    * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
