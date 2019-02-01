@@ -25,7 +25,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Power User` 
+**Privilege :** `Admin` `Power User` 
 
 **Method:** `PxStat.System.Settings.Language_API.Create`
 
@@ -33,14 +33,11 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| `LngIsoName `| String  |ISO language name|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
 
 
 ## Update
@@ -48,7 +45,7 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Power User` 
+**Privilege :** `Admin` `Power User`  
 
 **Method:** `PxStat.System.Settings.Language_API.Update`
 
@@ -57,20 +54,16 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| `LngIsoName `| String  |ISO language name |
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
+**Return:** `success` or `error`
 
 ## Delete
  This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Power User` 
+**Privilege :** `Admin` `Power User` 
 
 **Method:** `PxStat.System.Settings.Language_API.Delete.`
 
@@ -80,11 +73,4 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `LngIsoCode `| String | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-| `LngIsoName `| String  |ISO language name [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) |
-
-
+**Return:** `success` or `error`
