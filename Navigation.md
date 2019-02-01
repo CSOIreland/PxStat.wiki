@@ -81,11 +81,11 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`FrqValue` |String |Frequency value  |
 |`period` |Array[String] |List of periods  |
 
-_Classification_ <p>
+_classification_ <p>
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`LngIsoCode` |String |null |ISO Language code |
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`` | | |  |
 
 
 
