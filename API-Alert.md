@@ -20,8 +20,6 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 |`LrtCode`| Integer  | The Alert code  |
 |`LrtDatetime`| DateTime  | The Time and Date of the Alert|
 |`LrtMessage`| String| The Alert message |
-|`LrtTitle`| String| Alert title  |
-|`LrtWarningFlag`| Boolean| Indicates if this Alert relates to a Warning  |
 
 ## ReadLive
 Reads one or more alerts but only if they are in the past
@@ -45,8 +43,6 @@ Reads one or more alerts but only if they are in the past
 |`LrtCode`| Integer  | The Alert code  |
 |`LrtDatetime`| DateTime  | Issue Date/Time of Alert|
 |`LrtMessage`| String| The Alert message |
-|`LrtTitle`| String| Alert title  |
-|`LrtWarningFlag`| Boolean| Indicates if this Alert relates to a Warning  |
 
 
 
@@ -64,10 +60,8 @@ Reads one or more alerts but only if they are in the past
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtTitle` | String |  | Alert title  |
 |`LrtMessage` | String |  | The Alert message  |
 |`LrtDateTime` | DateTime |  | Issue Date/Time of Alert  |
-|`LrtWarningFlag` | Boolean |  | Indicates if this Alert relates to a Warning  |
 
 **Return:** `success` or `error`
 
@@ -86,10 +80,8 @@ Updates an Alert
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`LrtCode`| Integer  | The Alert code  |
-|`LrtTitle` | String |  | Alert title  |
 |`LrtMessage` | String |  | The Alert message  |
 |`LrtDateTime` | DateTime |  | Issue Date/Time of Alert  |
-|`LrtWarningFlag` | Boolean |  | Indicates if this Alert relates to a Warning  |
 
 
 
