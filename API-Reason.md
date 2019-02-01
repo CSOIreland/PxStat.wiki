@@ -3,7 +3,7 @@ Reads a Reason. If no parameters are passed then all Reasons will be returned. I
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` or `Moderator` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
 **Method:** `PxStat.System.Settings.Reason_API.Read`
 
