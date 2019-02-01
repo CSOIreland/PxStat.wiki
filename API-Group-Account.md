@@ -1,6 +1,6 @@
 ## Read
 Reads Group Account. Both the GroupID and CcnUsername parameters are optional
-If no parameters are sent, all data is returned. If just the GccCode parameter is sent then all user/group combinations for that group are returned. If just the CcnUsername parameter is sent then all user/group combinations for that user are returned. If both parameters are sent, then the user/group combination for that user and group are returned, if it exists. 
+If no parameters are sent, all data is returned. If just the GrpCode parameter is sent then all user/group combinations for that group are returned. If just the CcnUsername parameter is sent then all user/group combinations for that user are returned. If both parameters are sent, then the user/group combination for that user and group are returned, if it exists. 
 
 **Authentication:** `Windows` 
 
@@ -12,7 +12,7 @@ If no parameters are sent, all data is returned. If just the GccCode parameter i
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GccCode`     | String  |null|Group Code |
+|`GrpCode`     | String  |null|Group Code |
 |`CcnUsername` | String  |null|AD username |
 
 **Return:** `Array` [ `GroupAccount` ]
@@ -20,8 +20,8 @@ If no parameters are sent, all data is returned. If just the GccCode parameter i
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`CcnUsername` | String  |AD username |
-|`GccCode` | String  |Group Code |
-|`GccName` | String  |Name of the Group  |
+|`GrpCode` | String  |Group Code |
+|`GrpName` | String  |Name of the Group  |
 |`GccApproverFlag` |Boolean|Indicates whether or not the user is a Release Approver for this Group  |
 |`CcnEmail` | String  |User account email |
 |`CcnName` | String  | Name of account holder |
@@ -41,7 +41,7 @@ Create the GroupAccount, i.e. creates a Group Membership.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GccCode`            | String  |  |Group Code |
+|`GrpCode`            | String  |  |Group Code |
 |`CcnUsername`        | String  |  |AD username |
 |`GccApproveFlag`     | Boolean|  |Indicates whether or not the user is a Release Approver for this Group |
 
@@ -63,7 +63,7 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GccCode`         | String  |  |Group Code |
+|`GrpCode`         | String  |  |Group Code |
 |`CcnUsername`     | String  |  |AD username  |
 |`GccApproveFlag`  | Bit     |  | Indicates whether or not the user is a Release Approver for this Group |
 
@@ -87,7 +87,7 @@ Deletes a username/group combination.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `GccCode`    | String  | |Group Code |
+| `GrpCode`    | String  | |Group Code |
 | `CcnUsername`| String  | |AD username |
 
 **Return:** `success` or `error`
