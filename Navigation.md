@@ -58,14 +58,25 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|``  | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
-|`` | |  |
+|`MtrCode`  |String |  |
+|`MtrTitle` |String |  |
+|`MtrOfficialFlag` |Boolean |  |
+|`SbjCode` |Int |  |
+|`SbjValue` |String|  |
+|`PrcCode` |Int |  |
+|`PrcValue` |String |  |
+|`RlsLiveDatetimeFrom` |DateTime |  |
+|`RlsEmergencyFlag` |Boolean |  |
+|`RlsReservationFlag` |Boolean |  |
+|`RlsArchiveFlag` |Boolean |  |
+|`RlsAnalyticalFlag` |Boolean |  |
+|`CprCode` |String |  |
+|`CprValue` |String |  |
+|`LngIsoCode` |String |  |
+|`LngIsoName` |String |  |
+|`classification` |Array[Classification] |  |
+|`FrqCode` |String |  |
+|`FrqValue` |String |  |
+|`period` |Array[String] |  |
+
 
