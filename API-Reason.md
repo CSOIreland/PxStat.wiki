@@ -70,7 +70,7 @@ Updates a Reason
 ## Delete
 Deletes a Reason
 
-**Authentication:** `Windows:** 
+**Authentication:** `Windows`
 
 **Privilege:** `Admin` `PowerUser` `Moderator`
 
