@@ -58,25 +58,25 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`MtrCode`  |String |  |
-|`MtrTitle` |String |  |
-|`MtrOfficialFlag` |Boolean |  |
-|`SbjCode` |Int |  |
-|`SbjValue` |String|  |
-|`PrcCode` |Int |  |
-|`PrcValue` |String |  |
-|`RlsLiveDatetimeFrom` |DateTime |  |
-|`RlsEmergencyFlag` |Boolean |  |
-|`RlsReservationFlag` |Boolean |  |
-|`RlsArchiveFlag` |Boolean |  |
-|`RlsAnalyticalFlag` |Boolean |  |
-|`CprCode` |String |  |
-|`CprValue` |String |  |
-|`LngIsoCode` |String |  |
-|`LngIsoName` |String |  |
-|`classification` |Array[Classification] |  |
-|`FrqCode` |String |  |
-|`FrqValue` |String |  |
-|`period` |Array[String] |  |
+|`MtrCode`  |String |Matrix code  |
+|`MtrTitle` |String |Matrix title  |
+|`MtrOfficialFlag` |Boolean |Official Flag indicator  |
+|`SbjCode` |Int |Subject code  |
+|`SbjValue` |String|Subject name  |
+|`PrcCode` |Int |Product code  |
+|`PrcValue` |String |Product value  |
+|`RlsLiveDatetimeFrom` |DateTime |Start date of Release  |
+|`RlsEmergencyFlag` |Boolean |Emergency flag indicator  |
+|`RlsReservationFlag` |Boolean |Reservation flag indicator  |
+|`RlsArchiveFlag` |Boolean |Archive flag indicator  |
+|`RlsAnalyticalFlag` |Boolean |Analytical flag indicator  |
+|`CprCode` |String |Copyright code  |
+|`CprValue` |String |Copyright value  |
+|`LngIsoCode` |String |ISO Language code of the returned Matrix  |
+|`LngIsoName` |String |Language Name of the returned Matrix  |
+|`classification` |Array[Classification] |Array of Classifications  |
+|`FrqCode` |String |Frequency code  |
+|`FrqValue` |String |Frequency value  |
+|`period` |Array[String] |List of periods  |
 
 
