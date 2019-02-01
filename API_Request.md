@@ -1,21 +1,18 @@
 ## Read
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.Workflow.Request_API.Read`
 
 **Parameters:**
+None
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| |  |  | |
-
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Request` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|RqsCode | String | Request code |
+|RqsValue | String | Request value |
