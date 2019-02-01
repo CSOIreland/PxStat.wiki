@@ -53,7 +53,7 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 | `LngIsoName `| String |  |ISO language name |
 
 **Return:** `success` or `error`
@@ -71,6 +71,6 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `LngIsoCode `| String | null | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+| `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
 **Return:** `success` or `error`
