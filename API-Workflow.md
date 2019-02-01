@@ -1,11 +1,11 @@
 ## Read
 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
-**Method:** ``
+**Method:** `PxStat.Workflow.Workflow_API.Read`
 
 **Parameters:**
 
@@ -20,7 +20,7 @@
 | |  |  |
 | |   | |
 
-## Create
+## ReadAll
  
 
 **Authentication:** `` 
@@ -45,7 +45,7 @@
 |`` |  |  |
 
 
-## Update
+## ReadAwaitingResponse
 
 
 **Authentication:** `` 
@@ -94,4 +94,69 @@
 | ``| String | |
 | ``| String | |
 
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
 
