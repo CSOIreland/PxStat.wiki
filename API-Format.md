@@ -1,9 +1,9 @@
 ## Read
-Entry point to the API method - Reads a Format entry
+Reads a Format entry
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Privilege :** `Admin` `PowerUser` 
 
 **Method:** `PxStat.System.Settings.Format_API.Read`
 
@@ -14,7 +14,7 @@ Entry point to the API method - Reads a Format entry
 |`FrmType`    | String | PX   | File type of PX|
 |`FrmVersion` | String | null | The version of the PX file e.g. '2013'|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Copyright` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
