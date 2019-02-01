@@ -81,7 +81,7 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`FrqValue` |String |Frequency value  |
 |`period` |Array[String] |List of periods  |
 
-**Classification** <p>
+_Classification_ <p>
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
