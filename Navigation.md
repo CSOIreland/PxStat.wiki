@@ -30,6 +30,7 @@ Reads a summary of Subjects and Products for navigation purposes. If the LngIsoC
 
 
 ## Search
+
 **Authentication:** `Windows` 
 
 **Privilege :** `All` 
@@ -37,17 +38,34 @@ Reads a summary of Subjects and Products for navigation purposes. If the LngIsoC
 **Method:** `PxStat.System.Navigation.Subject_API.Read`
 
 **Parameters:**
+Note - The Boolean parameters can be considered to be nullable. A null value does not equate to "false", rather it indicates that this parameter will not form part of the search.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` | | | |
-|`` | | | |
+|`LngIsoCode` |String |null |ISO Language code |
+|`MtrCode` |String |null |Matrix code|
+|`MtrOfficialFlag` |Boolean |null |Official Flag indicator |
+|`SbjCode` |Int |0 |Subject code |
+|`PrcCode` |Int |0 |Product code |
+|`CprCode` |String |null |Copyright code |
+|`RlsEmergencyFlag` |Boolean |null |Emergency Flag indicator |
+|`RlsReservationFlag` |Boolean |null |Reservation Flag indicator |
+|`RlsArchiveFlag` |Boolean |null |Archive Flag indicator |
+|`RlsAnalyticalFlag` |Boolean |null |Analytical Flag indicator |
+|`Search` |String |null |Search term  |
 
-**Return:** `Array` [ `` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |``  | |  |
+|`` | |  |
+|`` | |  |
+|`` | |  |
+|`` | |  |
+|`` | |  |
+|`` | |  |
+|`` | |  |
 |`` | |  |
 |`` | |  |
 
