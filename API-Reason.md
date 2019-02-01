@@ -74,7 +74,7 @@ Deletes a Reason
 
 **Privilege:** `Admin` `PowerUser` `Moderator`
 
-**Method:** `PxStat.System.Settings.Reason_API..Delete`
+**Method:** `PxStat.System.Settings.Reason_API.Delete`
 
 **Parameters:**
 
