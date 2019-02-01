@@ -21,7 +21,8 @@ Reads a summary of Subjects and Products for navigation purposes. If the LngIsoC
 |`SbjValue` |String|Subject name  |
 |`product` |Array [Product] | A list of Products associated with this Subject |
 
-_product_<p>
+_product_ <p>
+
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PrcCode`  |Int |Product code  |
