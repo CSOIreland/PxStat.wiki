@@ -1,5 +1,5 @@
 ## Read
-
+Gets details of a Workflow Request and corresponding Response and Publish. The WrqCurrentFlagOnly parameter is used to indicate whether or not we only want to read the current Workflow Request. 
 
 **Authentication:** `Windows` 
 
@@ -12,8 +12,9 @@
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release code |
+|WrqCurrentFlagOnly|Boolean|true |Flag to indicate if we only want to view current Workflow Requests|
 
-**Return:** `Workflow` 
+**Return:** `Array` `Workflow` 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
