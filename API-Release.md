@@ -1,5 +1,5 @@
 ## Read
-Reads a Release.
+Reads a Release. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
 
@@ -17,7 +17,7 @@ Reads a Release.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`MtrCode` |String  | Matrix code associated with this Release |
+|`MtrCode` |String  | Code of the Matrix associated with this Release |
 |`RlsCode` | Int  | Release code |
 |`RlsVersion` | Int | Release Version |
 |`RlsRevision` | Int  |Release Revision |
@@ -39,29 +39,38 @@ Reads a Release.
 |`PrcCode` |String |Code to identify the Product of this Release |
 |`PrcValue` | String  |Name of the Product of this Release |
 
-## Create
- 
+## ReadList
+ Returns the list of releases for a given matrix code. The view is restricted based on User Group membership.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `PowerUser` or `Moderator`
 
-**Method:** ``
+**Method:** `Pxstat.Data.Release_API.ReadList`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`` |  |  | |
+|`MtrCode` | String |  | Code of the Matrix associated with this Release|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Release` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+|`MtrCode` |String  | Code of the Matrix associated with this Release |
+|`RlsCode` | Int  | Release code |
+|`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
+|`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
+|`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
+|`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
+|`RlsLiveDatetimeTo` |Datetime | End of Release period  |
+|`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
+|`RlsRevision` | Int  |Release Revision |
+|`RlsVersion` | Int | Release Version |
+|`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
+|`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
+|`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 
 
 ## Update
