@@ -73,32 +73,50 @@ Reads a Release. The view is restricted based on User Group membership.
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 
 
-## Update
+## ReadListByProduct
+Reads a list of Releases that are associated with a given Product
 
+**Authentication:** `Windows` 
 
-**Authentication:** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `Pxstat.Data.Release_API.Read.ReadListByProduct`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+|`PrcCode`| Int |  | Code to identify the Product  |
 
 
-**Return:** `Array` [ `Object` ]
+
+**Return:** `Array` [ `Release` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+|`MtrCode`|String  |Code of the Matrix associated with this Release |
+|`RlsCode`|Int  | Release code|
+|`RlsRevision`|Int  |Release Revision |
+|`RlsVersion`|Int |Release Version  |
+
+
+## DeleteWip
+ Deletes a Release - only if it is Work in Progress (WIP)
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser`
+
+**Method:** `Pxstat.Data.Release_API.Read.DeleteWip`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `RlsCode`|Int  | |Release code |
+
+**Return:** `success` or  `error`
+
 
 ## Delete
  Entry point to the API method - Deletes a Copyright
@@ -121,5 +139,28 @@ Reads a Release. The view is restricted based on User Group membership.
 | :--- | :--- |  :--- | 
 | ``| String | |
 | ``| String | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
 
 
