@@ -1,18 +1,25 @@
 
 
 ## Create
- 
+Creates a Workflow Request 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.Workflow.WorkflowRequest_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+| |  |  | |
+| |  |  | |
+| |  |  | |
+| |  |  | |
+| |  |  | |
+| |  |  | |
+| |  |  | |
 | |  |  | |
 
 **Return:** `Array` [ `Object` ]
