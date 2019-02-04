@@ -17,11 +17,11 @@ Reads a Release.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`MtrCode` |String  |  |
-|`RlsCode` | Int  | |
-|`RlsVersion` | Int |  |
-|`RlsRevision` | Int  | |
-|`RlsLiveFlag` | Boolean |  |
+|`MtrCode` |String  | Matrix code associated with this Release |
+|`RlsCode` | Int  | Release code |
+|`RlsVersion` | Int | Release Version |
+|`RlsRevision` | Int  |Release Revision |
+|`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 |`RlsLiveDatetimeTo` |Datetime | End of Release period  |
 |`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
