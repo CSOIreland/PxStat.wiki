@@ -44,7 +44,7 @@ Gets details of a Workflow Request and corresponding Response and Publish. The W
 |PblCcnName | String | First and last name of the user that created the Workflow Publish|
 
 ## ReadAwaitingPublish
- 
+Reads a list of Workflows that are in a state of Awaiting Publish 
 
 **Authentication:** `Windows` 
 
@@ -70,75 +70,91 @@ None
 
 
 ## ReadAwaitingResponse
+Reads a list of Workflows that are in a state of Awaiting Response
 
+**Authentication:** `Windows` 
 
-**Authentication:** `` 
+**Privilege :** `Admin` `PowerUser`
 
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingResponse`
 
 **Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-
+None
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+|`RlsCode` | Int | Release code |
+|`MtrCode` | String | Matrix code |
+|`GrpCode` | String | Code of the Group to which the Release is assigned |
+|`GrpName` | String | Name of the Group to which the Release is assigned |
+|`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|`RqsValue` | String | Description of the Workflow Request type |
+|`CmmRequestValue` | String | Comment for the Workflow Request |
+|`CmmResponseValue` | String |Comment for the Workflow Response  |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `` 
+## WorkInProgress
+Reads a list of Workflows that are in a state of Work In Progress
 
-**Privilege :** `` 
+**Authentication:** `Windows` 
 
-**Method:** ``
+**Privilege :** `Admin` `PowerUser`
+
+**Method:** `PxStat.Workflow.Workflow_API.WorkInProgress`
 
 **Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
+None
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+|`RlsCode` | Int | Release code |
+|`MtrCode` | String | Matrix code |
+|`GrpCode` | String | Code of the Group to which the Release is assigned |
+|`GrpName` | String | Name of the Group to which the Release is assigned |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## ReadHistory
+Reads a Workflow History
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
-**Method:** ``
+**Method:** `PxStat.Workflow.Workflow_API.ReadHistory`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `RlsCode`| Int | |Release code |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+| `RlsCode`| Int| |
+|`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|`RqsValue` | String | Description of the Workflow Request type |
+| `WrqCmmValue`| String | Comment for the Workflow Request |
+| `WrqDateTime`| Datetime|Time and Date of scheduled release |
+| `WrqEmergencyFlag`| Boolean|Emergency flag indicator |
+| `WrqReservationFlag`| Boolean|Reservation flag indicator |
+| `WrqAlertFlag`| Boolean|Alert flag indicator |
+| `WrqDtgCreateCcnUsername`| String | AD username of the account that created the Workflow Request|
+| `WrqDtgCreateDateTime`| Datetime|Time and Date of Workflow Request creation |
+| `RspCode`| String | Workflow Response code, e.g. one of "APPROVED","REJECTED"|
+| `RspValue`| String | Description of Workflow Response|
+| `WrsCmmValue`| String |Comment for Workflow Response |
+| `WrsDtgCreateCcnUsername`| String |AD username of the account that created the Workflow Response|
+| `WrsDtgCreateDateTime`| Datetime|Time and Date of Workflow Response creation |
+| `PblCode`| String |Workflow Publish code, e.g. one of "APPROVED","REJECTED" |
+| `PblValue`| String |Description of the Workflow Publish |
+| `PblCmmValue`| String |Comment for Workflow Publish|
+| `PblDtgCreateCcnUsername`| String |AD username of the account that created the Workflow |
+| `PblDtgCreateDateTime`| Datetime| Time and Date of Workflow Publish creation|
 
 ## Delete
  Entry point to the API method - Deletes a Copyright
