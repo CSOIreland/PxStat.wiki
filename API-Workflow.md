@@ -42,29 +42,30 @@
 |RspCcnName | String | First and last name of the user that created the Workflow Response|
 |PblCcnName | String | First and last name of the user that created the Workflow Publish|
 
-## ReadAll
+## ReadAwaitingPublish
  
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser`
 
-**Method:** ``
+**Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingPublish`
 
 **Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| |  |  | |
+None
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+|`RlsCode` | Int | Release code |
+|`MtrCode` | String | Matrix code |
+|`GrpCode` | String | Code of the Group to which the Release is assigned |
+|`GrpName` | String | Name of the Group to which the Release is assigned |
+|`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|`RqsValue` | String | Description of the Workflow Request type |
+|`CmmRequestValue` | String | Comment for the Workflow Request |
+|`CmmResponseValue` | String |Comment for the Workflow Response  |
 
 
 ## ReadAwaitingResponse
