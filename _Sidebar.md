@@ -5,6 +5,7 @@
   * Data
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
     * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
+    * [ReasonRelease](https://github.com/PC-Axis/PxStat/wiki/ReasonRelease)
   * Security
     * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
     * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
