@@ -38,19 +38,21 @@ Creates a Workflow Publish.
      - If no LivePrevious is found then return an error.
      - If the request release is any other status, output an error.
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
+**Method:** `PxStat.Workflow.WorkflowPublish_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|RlsCode | Int |  | Release code|
+|PblCode | String |  | Publish code|
+|CmmValue | String |  | Comment for Publish|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
