@@ -1,97 +1,20 @@
-## Read
-
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| |  |  | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
 
 ## Create
- 
+Creates a Workflow Response 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin`  `PowerUser`
 
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| |  |  | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-
-
-## Update
-
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `PxStat.Workflow.WorkflowResponse_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+| CmmValue|String  |  |Comment for the Workflow Response |
+|RspCode |String  |  |Response code |
+|RlsCode | Int |  |Release code |
 
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
-
-## Delete
- Entry point to the API method - Deletes a Copyright
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
-
+**Return:** `success` or `error` 
 
