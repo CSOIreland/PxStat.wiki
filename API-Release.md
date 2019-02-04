@@ -17,27 +17,27 @@ Reads a Release.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |  |  |
-|`` |   | |
-|`` |   | |
+|`MtrCode` |String  |  |
+|`RlsCode` | Int  | |
+|`RlsVersion` | Int |  |
+|`RlsRevision` | Int  | |
+|`RlsLiveFlag` | Boolean |  |
+|`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
+|`RlsLiveDatetimeTo` |Datetime | End of Release period  |
+|`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
+|`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
+|`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
+|`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
+|`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
+|`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
+|`GrpCode` | String | Group code of Group to which this Release is assigned|
+|`GrpName` | String | Group name of Group to which this Release is assigned |
+|`CmmCode` | Int| Code to identify the Comment associated with this Release |
+|`CmmValue` | String | The Comment associated with this Release |
+|`SbjCode` | String |Code to identify the Subject of this Release |
+|`SbjValue` |String  |Name of the Subject of this Release  |
+|`PrcCode` |String |Code to identify the Product of this Release |
+|`PrcValue` | String  |Name of the Product of this Release |
 
 ## Create
  
