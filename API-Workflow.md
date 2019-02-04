@@ -11,14 +11,36 @@
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|RlsCode |Int  |0 or empty  |Release code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Workflow` 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| |  |  |
-| |   | |
+|RlsCode | Int | Release code  |
+|WrqDatetime | Datetime | Time and Date of scheduled release |
+|WrqEmergencyFlag | Boolean | Emergency flag indicator |
+|WrqReservationFlag | Boolean | Reservation flag indicator |
+|WrqArchiveFlag | Boolean | Archive flag indicator |
+|WrqAlertFlag | Boolean | Alert flag indicator |
+|RqsCode | String | Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|RqsValue | String | Description of the Workflow Request type  |
+|RqsCmmValue | String | Comment for the Workflow Request  |
+|RqsCcnCreateUsername | String | AD username of the account that created the Workflow Request |
+|RqsDtgCreateDatetime | Datetime | Time and Date of Workflow Request creation |
+|RspCode | String | Workflow Response code, e.g. one of "APPROVED","REJECTED" |
+|RspValue | String | Description of Workflow Response |
+|RspCmmValue | String | Comment for Workflow Response |
+|RspCcnCreateUsername | String | AD username of the account the created the Workflow Response |
+|RspDtgCreateDatetime | Datetime | Time and Date of Workflow Response creation |
+|PblCode | String |  Workflow Publish code, e.g. one of "APPROVED","REJECTED" |
+|PblValue | String | Description of the Workflow Publish |
+|PblCmmValue | String | Comment for the Workflow Publish |
+|PblCcnCreateUsername | String | AD username of the account the created the Workflow Publish |
+|PblDtgCreateDatetime | Datetime | Time and Date of Workflow Publish creation |
+|RqsCcnName | String | First and last name of the user that created the Workflow Request |
+|RspCcnName | String | First and last name of the user that created the Workflow Response|
+|PblCcnName | String | First and last name of the user that created the Workflow Publish|
 
 ## ReadAll
  
