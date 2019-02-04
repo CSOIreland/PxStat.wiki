@@ -118,6 +118,69 @@ Reads a list of Releases that are associated with a given Product
 **Return:** `success` or  `error`
 
 
+## UpdateAnalyticalFlag
+Updates the value of the Release Analytical flag
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser`
+
+**Method:** `Pxstat.Data.Release_API.Read.UpdateAnalyticalFlag`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `RlsCode`| Int | |Release code |
+| `RlsAnalyticalFlag`| Boolean | |Flag to indicate Analytical |
+
+**Return:** `success` or  `error`
+
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
 ## Delete
  Entry point to the API method - Deletes a Copyright
 
