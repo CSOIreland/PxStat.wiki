@@ -1,5 +1,5 @@
 ## Read
-Returns the complete information for a given release based on profile.
+Reads a Release.
 
 **Authentication:** `Windows` 
 
@@ -11,13 +11,32 @@ Returns the complete information for a given release based on profile.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  | |
+|`RlsCode` | Integer  |  |Release code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Release` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
+|`` |  |  |
+|`` |   | |
 |`` |   | |
 
 ## Create
