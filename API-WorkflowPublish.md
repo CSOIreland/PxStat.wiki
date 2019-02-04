@@ -17,8 +17,7 @@ Creates a Workflow Publish.
      
      Request type FLAG
      - Release must either be LiveNow or LiveNext
-     - The create action updates the Emergency flag, Reservation flag, Archive flag and Alert 
-flag values of the release to the corresponding values of the Workflow Request
+     - The create action updates the Emergency flag, Reservation flag, Archive flag and Alert flag values of the release to the corresponding values of the Workflow Request
      
      Request type DELETE (not to be confused with Rollback - see below)
      - Release must either be LiveNow or LiveNext or WIP
