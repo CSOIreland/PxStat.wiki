@@ -13,44 +13,32 @@ Creates a Workflow Request
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
-| |  |  | |
-| |  |  | |
-| |  |  | |
-| |  |  | |
-| |  |  | |
-| |  |  | |
-| |  |  | |
+|RqsCode |String|  | Request code|
+|CmmValue |String  |  | Request comment|
+|WrqDatetime |DateTime  |  | Requested Datetime of Release|
+|RlsCode |Int  |  | Release code|
+|WrqEmergencyFlag |Boolean  |  |Flag to indicate Emergency Release |
+|WrqReservationFlag | Boolean   |  |Flag to indicate Reservation |
+|WrqArchiveFlag |Boolean    |  |Flag to indicate Archive |
+|WrqAlertFlag | Boolean   |  | Flag to indicate Alert|
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+
 
 ## Delete
- 
+Deletes a Workflow Request. This may only be done if the WorkflowRequest is in the AwaitingResponse status. 
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser`
 
-**Method:** ``
+**Method:** `PxStat.Workflow.WorkflowRequest_API.Delete`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| |  |  | |
+|RlsCode |Int  |  | Release code|
 
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
+**Return:** `success` `error`
