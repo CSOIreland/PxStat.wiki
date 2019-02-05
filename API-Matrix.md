@@ -20,44 +20,44 @@ Returns the Matrix for a given release code and language
 | :--- | :--- |  :--- | 
 |`MtrCode`|String | Matrix Identifier |
 |`MtrTitle`     | String| Matrix Title |
-|`MtrNote`     | |  |
-|`MtrOfficialFlag`     | |  |
-|`MtrInput`     | |  |
-|`CcnUsernameCreate`     | |  |
-|`DtgCreateDatetime`     | |  |
-|`CcnUsernameUpdate`     | |  |
-|`DtgUpdateDatetime`     | |  |
-|`RlsCode`     | |  |
-|`RlsVersion`     | |  |
-|`RlsRevision`     | |  |
-|`RlsLiveFlag`     | |  |
-|`RlsLiveDatetimeFrom`     | |  |
-|`RlsLiveDatetimeTo`     | |  |
-|`RlsDependencyFlag`     | |  |
-|`RlsEmergencyFlag`     | |  |
-|`RlsReservationFlag`     | |  |
-|`RlsArchiveFlag`     | |  |
-|`RlsAnalyticalFlag`     | |  |
-|`RlsAlertFlag`     | |  |
-|`LngIsoCode`     | |  |
-|`LngIsoName`     | |  |
-|`CprValue`     | |  |
-|`CprCode`     | |  |
-|`FrqValue`     | |  |
-|`FrqCode`     | |  |
-|`FrmType`     | |  |
-|`FrmVersion`     | |  |
-|`GrpCode`     | |  |
-|`GrpName`     | |  |
-|`GrpContactName`     | |  |
-|`GrpContactPhone`     | |  |
-|`GrpContactEmail`     | |  |
-|`CmmCode`     | |  |
-|`CmmValue`     | |  |
-|`SbjCode`     | |  |
-|`SbjValue`     | |  |
-|`PrcCode`     | |  |
-|`PrcValue`     | |  |
+|`MtrNote`     |String | Matrix Note |
+|`MtrOfficialFlag`     |Boolean | Matrix Official Flag |
+|`MtrInput`     | | Matrix data content |
+|`CcnUsernameCreate`     |String | AD username that created the Matrix |
+|`DtgCreateDatetime`     |DateTime | Date and time of Matrix creation |
+|`CcnUsernameUpdate`     |String |AD username that most recently updated the Matrix|
+|`DtgUpdateDatetime`     |DateTime | Date and time of the most recent Matrix update |
+|`RlsCode`     |Int |Release code  |
+|`RlsVersion`     |Int |Release version  |
+|`RlsRevision`     |Int |Release revision  |
+|`RlsLiveFlag`     |Boolean |Live flag indicator  |
+|`RlsLiveDatetimeFrom`     | DateTime|Start date and time of Release  |
+|`RlsLiveDatetimeTo`     |DateTime | End date and time of Release |
+|`RlsDependencyFlag`     |Boolean | Dependency Flag indicator  |
+|`RlsEmergencyFlag`     |Boolean |Emergency Flag indicator  |
+|`RlsReservationFlag`     |Boolean |Reservation Flag indicator  |
+|`RlsArchiveFlag`     |Boolean |Archive Flag indicator  |
+|`RlsAnalyticalFlag`     |Boolean |Analytical Flag indicator  |
+|`RlsAlertFlag`     | Boolean|Alert Flag indicator  |
+|`LngIsoCode`     | String|ISO Language code of Matrix  |
+|`LngIsoName`     | String|Name of the Language of the Matrix  |
+|`CprValue`     | String|Copyright value  |
+|`CprCode`     |String |Copyright code  |
+|`FrqValue`     |String |Frequency value  |
+|`FrqCode`     |String |Frequency code  |
+|`FrmType`     |String |Format type  |
+|`FrmVersion`     |String |Format version  |
+|`GrpCode`     |String |Group code  |
+|`GrpName`     |String |Group name |
+|`GrpContactName`     |String | Group contact name |
+|`GrpContactPhone`     |String | Group contact phone number |
+|`GrpContactEmail`     |String | Group contact email |
+|`CmmCode`     |Int | Comment code |
+|`CmmValue`     |String | Comment value |
+|`SbjCode`     | Int|Subject code  |
+|`SbjValue`     | String|Subject value  |
+|`PrcCode`     |Int  |Product code |
+|`PrcValue`     | String|Product value  |
 
 
 ## ReadCodeList
