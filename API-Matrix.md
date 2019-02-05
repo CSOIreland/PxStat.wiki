@@ -18,8 +18,8 @@ Returns the Matrix for a given release code and language
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`MtrCode`| |  |
-|`MtrTitle`     | |  |
+|`MtrCode`|String | Matrix Identifier |
+|`MtrTitle`     | String| Matrix Title |
 |`MtrNote`     | |  |
 |`MtrOfficialFlag`     | |  |
 |`MtrInput`     | |  |
