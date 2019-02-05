@@ -80,7 +80,7 @@ Reads a list of Releases that are associated with a given Product
 
 **Privilege :** `Admin` `PowerUser` 
 
-**Method:** `Pxstat.Data.Release_API.Read.ReadListByProduct`
+**Method:** `Pxstat.Data.Release_API.ReadListByProduct`
 
 **Parameters:**
 
@@ -107,7 +107,7 @@ Reads a list of Releases that are associated with a given Product
 
 **Privilege :** `Admin` `PowerUser`
 
-**Method:** `Pxstat.Data.Release_API.Read.DeleteWip`
+**Method:** `Pxstat.Data.Release_API.DeleteWip`
 
 **Parameters:**
 
@@ -125,7 +125,7 @@ Updates the value of the Release Analytical flag
 
 **Privilege :** `Admin` `PowerUser`
 
-**Method:** `Pxstat.Data.Release_API.Read.UpdateAnalyticalFlag`
+**Method:** `Pxstat.Data.Release_API.UpdateAnalyticalFlag`
 
 **Parameters:**
 
@@ -137,93 +137,80 @@ Updates the value of the Release Analytical flag
 **Return:** `success` or  `error`
 
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## UpdateDependencyFlag
+Updates the value of the Dependency Flag
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
-
-## Delete
- Entry point to the API method - Deletes a Copyright
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `Pxstat.Data.Release_API.UpdateDependencyFlag`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `RlsCode`|Int  | |Release code |
+| `RlsDependencyFlag`|Boolean  | |RlsDependencyFlag |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## UpdateProduct
+Updates the Product associated with the Release
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
+**Method:** `Pxstat.Data.Release_API.UpdateProduct`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `RlsCode`| Int | | Release code|
+| `PrcCode`|Int  | |Product code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success`  `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## UpdateComment
+Updates the Comment of a Release
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
+**Method:** `Pxstat.Data.Release_API.UpdateComment`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `RlsCode`|Int  | |Release code |
+| `CmmValue`|String  | |Comment string |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+
+## DeleteComment
+Deletes a Release Comment
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser` 
+
+**Method:** `Pxstat.Data.Release_API.DeleteComment`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `RlsCode`| Int | |Release code |
+
+**Return:** `success` or `error`
+
 
 
 
