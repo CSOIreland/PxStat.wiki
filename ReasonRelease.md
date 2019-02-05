@@ -24,68 +24,60 @@ Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleas
 | `RsnValueInternal`| String |Value of Internal Reason |
 | `CmmValue`| String |Comment value |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## Create
+Creates a ReasonRelease
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` 
 
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
-
-## Delete
- Entry point to the API method - Deletes a Copyright
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
+**Method:** `PxStat.Data.ReasonRelease_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `RlsCode`|Int  | |Release code |
+| `RsnCode`|String | |Reason code |
+| `CmmValue`| String | |Comment value |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## Update
+Updates a ReasonRelease
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
-**Method:** ``
+**Method:** `PxStat.Data.ReasonRelease_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| `RlsCode`|Int  | |Release code |
+| `RsnCode`|String | |Reason code |
+| `CmmValue`| String | |Comment value |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+## Delete
+ Deletes a ReasonRelease
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser` `Moderator` 
+
+**Method:** `PxStat.Data.ReasonRelease_API.Delete`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `RlsCode`|Int  | |Release code |
+| `RsnCode`|String | |Reason code |
+
+**Return:** `success` or   `error`
+
