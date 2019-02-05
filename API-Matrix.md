@@ -70,72 +70,64 @@ Returns the list of matrices base on the user profile
 **Method:** `PxStat.Data.Matrix_API.ReadCodeList`
 
 **Parameters:**
+None
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`` |  |  | |
-
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `MtrCode` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |   | |
+|`MtrCode` | String | Matrix Code |
 
 
 
 
-## Create
+
+## Read Dataset
  
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| |  |  | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-|`` |  |  |
-
-
-## Update
-
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
+PxStat.Data.Matrix_API.ReadDataset
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|``|  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
-|`` |  |  |  |
+| matrix| String |  | Matrix Code|
+| release| Int |  |Release ID |
+| language| String |  |ISO Language code |
+|format | String |  | Data Format|
+| role| Role|  | Role|
+|dimension | Dimension  |  | Dimensions for read|
+
+**Return:** `Dataset`
 
 
-**Return:** `Array` [ `Object` ]
+## ReadMetadata
+Reads the Matrix metadata
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`` |  |  |
-|``|   | |
+**Authentication:** `Windows` 
+
+**Privilege :** `All` 
+
+PxStat.Data.Matrix_API.ReadMetadata
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| matrix| String |  | Matrix Code|
+| release| Int |  |Release ID |
+| language| String |  |ISO Language code |
+|format | String |  | Data Format|
+| role| Role|  | Role|
+|dimension | Dimension  |  | Dimensions for read|
+
+
+**Return:** Metadata
+
 
 ## Delete
  Entry point to the API method - Deletes a Copyright
