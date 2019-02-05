@@ -30,8 +30,8 @@ Reads a Release. The view is restricted based on User Group membership.
 |`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
 |`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
 |`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
-|`GrpCode` | String | Group code of Group to which this Release is assigned|
-|`GrpName` | String | Group name of Group to which this Release is assigned |
+|`GrpCode` | String | Code of Group to which this Release is assigned|
+|`GrpName` | String |Name of Group to which this Release is assigned |
 |`CmmCode` | Int| Code to identify the Comment associated with this Release |
 |`CmmValue` | String | The Comment associated with this Release |
 |`SbjCode` | String |Code to identify the Subject of this Release |
