@@ -18,9 +18,47 @@ Returns the Matrix for a given release code and language
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`RlsCode`     | Integer |  |
-|`LngIsoCode`  | String  |  |
-|`CcnUsername` | String  |  |
+|`MtrCode`| |  |
+|`MtrTitle`     | |  |
+|`MtrNote`     | |  |
+|`MtrOfficialFlag`     | |  |
+|`MtrInput`     | |  |
+|`CcnUsernameCreate`     | |  |
+|`DtgCreateDatetime`     | |  |
+|`CcnUsernameUpdate`     | |  |
+|`DtgUpdateDatetime`     | |  |
+|`RlsCode`     | |  |
+|`RlsVersion`     | |  |
+|`RlsRevision`     | |  |
+|`RlsLiveFlag`     | |  |
+|`RlsLiveDatetimeFrom`     | |  |
+|`RlsLiveDatetimeTo`     | |  |
+|`RlsDependencyFlag`     | |  |
+|`RlsEmergencyFlag`     | |  |
+|`RlsReservationFlag`     | |  |
+|`RlsArchiveFlag`     | |  |
+|`RlsAnalyticalFlag`     | |  |
+|`RlsAlertFlag`     | |  |
+|`LngIsoCode`     | |  |
+|`LngIsoName`     | |  |
+|`CprValue`     | |  |
+|`CprCode`     | |  |
+|`FrqValue`     | |  |
+|`FrqCode`     | |  |
+|`FrmType`     | |  |
+|`FrmVersion`     | |  |
+|`GrpCode`     | |  |
+|`GrpName`     | |  |
+|`GrpContactName`     | |  |
+|`GrpContactPhone`     | |  |
+|`GrpContactEmail`     | |  |
+|`CmmCode`     | |  |
+|`CmmValue`     | |  |
+|`SbjCode`     | |  |
+|`SbjValue`     | |  |
+|`PrcCode`     | |  |
+|`PrcValue`     | |  |
+
 
 ## ReadCodeList
 Returns the list of matrices base on the user profile
