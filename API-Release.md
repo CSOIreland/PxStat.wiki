@@ -172,7 +172,7 @@ Updates the Product associated with the Release
 | `RlsCode`| Int | | Release code|
 | `PrcCode`|Int  | |Product code |
 
-**Return:** `success`  `error`
+**Return:** `success` or `error`
 
 
 ## UpdateComment
