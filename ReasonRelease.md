@@ -23,3 +23,69 @@ Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleas
 | `RsnValueExternal`| String |Value of External Reason |
 | `RsnValueInternal`| String |Value of Internal Reason |
 | `CmmValue`| String |Comment value |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
+
+## Delete
+ Entry point to the API method - Deletes a Copyright
+
+**Authentication:** `` 
+
+**Privilege :** `` 
+
+**Method:** ``
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| ``|  | | |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| ``| String | |
+| ``| String | |
