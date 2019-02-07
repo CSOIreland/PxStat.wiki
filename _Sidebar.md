@@ -83,7 +83,7 @@
       * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases) 
 
   * Developer
-      * [Custom Attributes](https://github.com/PC-Axis/PXStat/wiki/Developer)
+      * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
 
 
 </p>
