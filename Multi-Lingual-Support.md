@@ -17,3 +17,7 @@ A .px file contains a definition for language. Provided the language has already
 ### Products
 Products are managed via PxStat.System.Navigation.Product_API. When a Product is created, it is defined in the default language. However alternative language versions can be created via the Update method. Once the alternatives are created, it is possible to specify which language version we want in the Read action. If a version exists in the requested language, this will be returned, if it doesn't exist then the default language version will be returned.
 
+### Subjects
+Subjects are managed via PxStat.System.Navigation.Subject_API. Similarly to Products, Subjects are initially defined in the default language but alternative language versions can be created via the Update method. Once the alternatives are created, it is possible to specify which language version we want in the Read action. If a version exists in the requested language, this will be returned, if it doesn't exist then the default language version will be returned.
+
+### Keyword Search
