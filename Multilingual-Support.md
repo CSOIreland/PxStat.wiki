@@ -39,14 +39,25 @@ General rules for Keywords:
 * PxStat.System.Navigation.Keyword_BSO_Extract is used as a Factory to return the required Extractor to the application. Therefore it must be amended to accept the new Extractor as per the example below. In this example the new Extractor is called PxStat.System.Navigation.Keyword_BSO_Extract_xx. New code is shown in **bold**.
 
 switch (lngIsoCode)
+
             {
+
                 case "en":
+
                     return new Keyword_BSO_Extract_en(lngIsoCode);
+
                 case "ga":
+
                     return new Keyword_BSO_Extract_ga(lngIsoCode);
+
                 **case "xx":**
+
                     **return new Keyword_BSO_Extract_xx(lngIsoCode);**
+
                 default:
+
                     Log.Instance.Warn("Default Keyword extractor chosen for LngIsocode:" + lngIsoCode);
+
                     return new Keyword_BSO_ExtractGeneric(lngIsoCode);
+
             }
