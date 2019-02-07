@@ -9,14 +9,14 @@ Note the following:
 * Response.data holds the API output and returns it to the API class.
 
 
-
+`
 namespace PxStat.System.Settings
 {
     internal class Language_BSO_Read : BaseTemplate_Read<Language_DTO_Read, Language_VLD_Read>
     {
         internal Language_BSO_Read(JSONRPC_API request) : base(request, new Language_VLD_Read())
         {
-        }
+        }`
 
         override protected bool HasPrivilege()
         {
