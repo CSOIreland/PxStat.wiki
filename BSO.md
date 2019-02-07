@@ -4,6 +4,8 @@ A BSO is a Business System Object. This object usually concerns itself with the 
 ## BSO Example 
 
 
+    internal class Language_BSO_Read : BaseTemplate_Read<Language_DTO_Read, Language_VLD_Read>
+    {
         internal Language_BSO_Read(JSONRPC_API request) : base(request, new Language_VLD_Read())
         {
         }
@@ -33,4 +35,3 @@ A BSO is a Business System Object. This object usually concerns itself with the 
             return true;
         }
     }
-
