@@ -69,7 +69,7 @@ switch (lngIsoCode)
 The developer will create the Extractor to match the rules and strategies of the Language in question. However the following properties and functions must be implemented:
 
 **Properties**:
-string LngIsoCode 
+string LngIsoCode, 
 CultureInfo cultureInfo 
 
 **Methods**:
@@ -78,7 +78,7 @@ It may be useful to keep lists of ignored words, e.g. (articles, prepositions, c
 
 **bool IsDoNotAmend(string word**) - Checks if a word is not to be transformed 
 
-**List<string> ExtractSplitSingular(string readString)** - Extract the singular nominative case (assuming a noun) of each word in a string. When implementing this try to ensure that no word is repeated. For a non-inflected language, e.g. English it suffices to return singulars where the noun is plural. For more highly inflected languages, e.g. Gaeilge, it will be necessary to return the nominative singular from the inflected form.
+**List<string> ExtractSplitSingular(string readString)** - Extract the singular nominative case (assuming a noun) of each word in a string. When implementing this try to ensure that no word is repeated. For a non-inflected language, e.g. English it suffices to return singulars where the noun is plural. For more highly inflected languages, e.g. Irish, Polish, it will be necessary to return the nominative singular from the inflected form.
 
 **List<string> ExtractSplit(string readString)** - Extract the words without transforming them
 
