@@ -1,5 +1,5 @@
 ### Summary
-The available API classes generally call BSO classes in order to Create, Read,Update, Delete and other functions. Because most of the BSO classes share a great deal of functionality, it is useful to confine these common functions to base classes and allow the individual BSO classes to inherit them. The BaseTemplate class is defined as a Generic in order for it to use a variety of DTO and Validator objects, and the inheriting classes use similar generics in order to pass the DTO and Validator objects.
+The available API classes generally call BSO classes in order to Create, Read,Update, Delete and other functions. Because most of the BSO classes share a great deal of functionality, it is useful to confine these common functions to base classes and allow the individual BSO classes to inherit them. The BaseTemplate class is defined as a Generic in order for it to use a variety of DTO and Validator objects, and the inheriting classes use similar generics in order to inject the DTO and Validator objects.
 
 ### BaseTemplate
 All of the other BaseTemplate classes inherit this class. 
