@@ -3,6 +3,7 @@ PxStat may be extended to cater for languages other than English but may also be
 * Versions of the same Matrix in other languages
 * Product and Subject names in multiple language versions
 * Efficient searching using multiple language search terms
+* Navigation terms in multiple language versions
 
 ### Prerequisites
 Languages are managed via PxStat.System.Settings.Language_API. All languages used in the application must be defined in the database. Note the following:
@@ -11,3 +12,8 @@ Languages are managed via PxStat.System.Settings.Language_API. All languages use
 * A PxStat implementation must define a default language. This is defined in Static.Config under APP_DEFAULT_LANGUAGE.
 
 ### Matrix
+A .px file contains a definition for language. Provided the language has already been set up in the system, the uploaded matrix will contain a language attribute. It is therefore possible to upload multiple language versions of the same .px file.
+
+### Products
+Products are managed via PxStat.System.Navigation.Product_API. When a Product is created, it is defined in the default language. However alternative language versions can be created via the Update method. Once the alternatives are created, it is possible to specify which language version we want in the Read action. If a version exists in the requested language, this will be returned, if it doesn't exist then the default language version will be returned.
+
