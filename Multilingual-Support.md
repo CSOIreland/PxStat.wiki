@@ -39,7 +39,7 @@ General rules for Keywords:
 * Assert the default Language using the APP_DEFAULT_LANGUAGE configuration item
 * If the system is to be extended to include non-default languages, update the Product and Subject entities to contain versions of Product and Subject name in the other language.
 * Create a PxStat.System.Navigation.Keyword_BSO_Extract_xx (where xx is the ISO code) class for the new language. This must implement PxStat.System.Navigation.IKeywordExtractor. Depending on grammar complexity, it may be necessary to include rule parsers, dictionaries etc. in this class.
-* PxStat.System.Navigation.Keyword_BSO_Extract is used as a Factory to return the required Extractor to the application. Therefore it must be amended to accept the new Extractor as per the example below. In this example the new Extractor is called PxStat.System.Navigation.Keyword_BSO_Extract_xx and there are two existing Extractors already in the system (plus the default extractor)
+* PxStat.System.Navigation.Keyword_BSO_Extract is used as a Factory to return the required Extractor to the application. Therefore it must be amended to accept the new Extractor as per the example below. In this example the new Extractor is called PxStat.System.Navigation.Keyword_BSO_Extract_xx and there are two existing Extractors already in the system (plus the default extractor). It is assumed that you have already created PxStat.System.Navigation.Keyword_BSO_Extract_xx.
 
 switch (lngIsoCode)
 
@@ -64,3 +64,22 @@ switch (lngIsoCode)
                     return new Keyword_BSO_ExtractGeneric(lngIsoCode);
 
             }
+
+### Creating the Extractor
+The developer will create the Extractor to match the rules and strategies of the Language in question. However the following properties and functions must be implemented:
+
+Properties:
+string LngIsoCode 
+CultureInfo cultureInfo 
+
+Methods:
+bool IsExcluded(string word) - Checks if a word is to be excluded from any process.
+It may be useful to keep lists of ignored words, e.g. (articles, prepositions, conjunctions etc)
+
+bool IsDoNotAmend(string word) - Checks if a word is not to be transformed 
+
+List<string> ExtractSplitSingular(string readString) - Extract the singular nominative case (assuming a noun) of each word in a string. When implementing this try to ensure that no word is repeated. For a non-inflected language, e.g. English it suffices to return singulars where the noun is plural. For more highly inflected languages, e.g. Gaeilge, it will be necessary to return the nominative singular from the inflected form.
+
+List<string> ExtractSplit(string readString) - Extract the words without transforming them
+
+string Sanitize(string words) - Remove unwanted characters
