@@ -21,3 +21,11 @@ Products are managed via PxStat.System.Navigation.Product_API. When a Product is
 Subjects are managed via PxStat.System.Navigation.Subject_API. Similarly to Products, Subjects are initially defined in the default language but alternative language versions can be created via the Update method. Once the alternatives are created, it is possible to specify which language version we want in the Read action. If a version exists in the requested language, this will be returned, if it doesn't exist then the default language version will be returned.
 
 ### Keyword Search
+The PxStat.System.Navigation.Navigation_API.Search method enables the user to search for Releases using a combination of Keyword search and specific entities related to Releases. 
+For Keyword search to work, once either a Release, a Subject or a Product are created/amended we create a set of keywords in order to enable fast search and matching. 
+
+General rules for Keywords:
+* Keywords should be the simplest version of a word possible. 
+* Keywords can be transformed in order create a simple version. Search terms should then undergo exactly the same process in order to match them with the keywords.
+* When searching for Releases we need to state our language preference. 
+* Different languages will require very different transformation processes. The complexity of this transformation will depend on the grammar rules of the language, most especially the degree to which nouns are inflected. Therefore, to enable efficient keyword searching, it will be necessary to develop a specific Keyword Extractor for each language. Any new extractor _must_ implement the PxStat.System.Navigation.IKeywordExtractor interface.
