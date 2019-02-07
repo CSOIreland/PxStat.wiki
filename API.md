@@ -2,7 +2,7 @@
 The API classes contain the API methods, each of which is an entry point to the application for API clients. Typically the methods will call one of the BSO classes that inherit the BaseTemplate classes. 
 
 ## Example
-    public class Comment_API // **********This API may need to be retired*******
+    public class Comment_API 
     {
         public static dynamic Create(JSONRPC_API requestApi)
         {
