@@ -35,7 +35,7 @@ General rules for Keywords:
 * Define the Language using the Language_API
 * Assert the default Language using the APP_DEFAULT_LANGUAGE configuration item
 * If the system is to be extended to include non-default languages, update the Product and Subject entities to contain versions of Product and Subject name in the other language.
-* Create a PxStat.System.Navigation.Keyword_BSO_Extract_xx (where xx is the ISO code) class for the language. This must implement PxStat.System.Navigation.IKeywordExtractor. Depending on grammar complexity, it may be necessary to include rule parsers, dictionaries etc.
+* Create a PxStat.System.Navigation.Keyword_BSO_Extract_xx (where xx is the ISO code) class for the new language. This must implement PxStat.System.Navigation.IKeywordExtractor. Depending on grammar complexity, it may be necessary to include rule parsers, dictionaries etc. in this class.
 * PxStat.System.Navigation.Keyword_BSO_Extract is used as a Factory to return the required Extractor to the application. Therefore it must be amended to accept the new Extractor as per the example below. In this example the new Extractor is called PxStat.System.Navigation.Keyword_BSO_Extract_xx and there are two existing Extractors already in the system (plus the default extractor)
 
 switch (lngIsoCode)
