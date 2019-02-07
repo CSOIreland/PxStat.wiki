@@ -85,6 +85,7 @@
   * Developer
       * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
       * [Multilingual Support](https://github.com/PC-Axis/PxStat/wiki/Multilingual-Support)
+      * [Base Templates](https://github.com/PC-Axis/PxStat/wiki/Base-Templates)
 
 
 </p>
