@@ -1,3 +1,36 @@
 ## Summary
-A BSO is a Business System Object. This object usually concerns itself with the details of the Business rules. If a BSO is called by an API, it is usually required to inherit one of the BaseTemplate classes.
+A BSO is a Business System Object. This object usually concerns itself with the details of the Business rules. If a BSO is called by an API, it is usually required to inherit one of the BaseTemplate classes. 
+
+## BSO Example 
+
+
+        internal Language_BSO_Read(JSONRPC_API request) : base(request, new Language_VLD_Read())
+        {
+        }
+
+        override protected bool HasPrivilege()
+        {
+            return true;
+        }
+
+        protected override bool Execute()
+        {
+            //Validation of parameters and user have been successful. We may now proceed to read from the database
+            var adoLanguage = new Language_ADO(Ado);
+
+            //Languages are returned as an ADO result
+            ADO_readerOutput result = adoLanguage.Read(DTO);
+
+            if (!result.hasData)
+            {
+
+                return false;
+            }
+
+
+            Response.data = result.data;
+
+            return true;
+        }
+    }
 
