@@ -3,7 +3,10 @@ DTOs are used as a simple Data Transfer Object in order to hold an object corres
 The constructor is used in order to populate the DTO properties with the Request parameters.
 
 ## Example of a DTO
-internal class Language_DTO_Create
+
+
+
+    internal class Language_DTO_Create
     {
         [LowerCase]
         public string LngIsoCode { get; set; }
@@ -17,5 +20,6 @@ internal class Language_DTO_Create
                 this.LngIsoName = parameters.LngIsoName;
         }
     }
+
 In this case, the DTO has two properties and the constructor is used to populate the properties from the parameters. Also note that the  LngIsoCode property takes the [LowerCase] custom attribute.
 
