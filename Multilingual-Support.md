@@ -29,3 +29,24 @@ General rules for Keywords:
 * Keywords can be transformed in order create a simple version. Search terms should then undergo exactly the same process in order to match them with the keywords.
 * When searching for Releases we need to state our language preference. 
 * Different languages will require very different transformation processes. The complexity of this transformation will depend on the grammar rules of the language, most especially the degree to which nouns are inflected. Therefore, to enable efficient keyword searching, it will be necessary to develop a specific Keyword Extractor for each language. Any new extractor _must_ implement the PxStat.System.Navigation.IKeywordExtractor interface.
+* If a Keyword extractor is not defined, then PxStat will use a default version. However the default version treats every version of the search word as a new keyword and thus leads to much less efficient searching.
+
+### Required steps for extending PxStat to accommodate another language
+* Define the Language using the Language_API
+* Assert the default Language using the APP_DEFAULT_LANGUAGE configuration item
+* If the system is to be extended to include non-default languages, update the Product and Subject entities to contain versions of Product and Subject name in the other language.
+* Create a PxStat.System.Navigation.Keyword_BSO_Extract_xx (where xx is the ISO code) class for the language. This must implement PxStat.System.Navigation.IKeywordExtractor. Depending on grammar complexity, it may be necessary to include rule parsers, dictionaries etc.
+* PxStat.System.Navigation.Keyword_BSO_Extract is used as a Factory to return the required Extractor to the application. Therefore it must be amended to accept the new Extractor as per the example below. In this example the new Extractor is called PxStat.System.Navigation.Keyword_BSO_Extract_xx. New code is shown in **bold**.
+
+switch (lngIsoCode)
+            {
+                case "en":
+                    return new Keyword_BSO_Extract_en(lngIsoCode);
+                case "ga":
+                    return new Keyword_BSO_Extract_ga(lngIsoCode);
+                **case "xx":**
+                    **return new Keyword_BSO_Extract_xx(lngIsoCode);**
+                default:
+                    Log.Instance.Warn("Default Keyword extractor chosen for LngIsocode:" + lngIsoCode);
+                    return new Keyword_BSO_ExtractGeneric(lngIsoCode);
+            }
