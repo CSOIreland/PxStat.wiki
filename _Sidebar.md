@@ -84,7 +84,7 @@
 
   * Developer
       * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
-      * [Multi-Lingual Support](https://github.com/PC-Axis/PxStat/wiki/Multilingual-Support)
+      * [Multilingual Support](https://github.com/PC-Axis/PxStat/wiki/Multilingual-Support)
 
 
 </p>
