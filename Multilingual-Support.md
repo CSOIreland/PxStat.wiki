@@ -20,6 +20,9 @@ Products are managed via PxStat.System.Navigation.Product_API. When a Product is
 ### Subjects
 Subjects are managed via PxStat.System.Navigation.Subject_API. Similarly to Products, Subjects are initially defined in the default language but alternative language versions can be created via the Update method. Once the alternatives are created, it is possible to specify which language version we want in the Read action. If a version exists in the requested language, this will be returned, if it doesn't exist then the default language version will be returned.
 
+### Navigation
+The PxStat.System.Navigation.Navigation_API.Read method returns a set of Navigation data. If a LngIsoCode of a specific Language is passed then the returned Subject and Product names will be in that language where they are defined - otherwise these are returned in the default language.
+
 ### Keyword Search
 The PxStat.System.Navigation.Navigation_API.Search method enables the user to search for Releases using a combination of Keyword search and specific entities related to Releases. 
 For Keyword search to work, once either a Release, a Subject or a Product are created/amended we create a set of keywords in order to enable fast search and matching. 
