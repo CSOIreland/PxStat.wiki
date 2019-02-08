@@ -10,26 +10,7 @@ Required Application parameters:
 * API_MEMCACHED_MAX_VALIDITY - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000). Note that this cannot be set higher than 2592000.
 * API_MEMCACHED_SALSA - Salsa code to isolate the cache records form other applications or environments 
 
-## Memcached configuration in web.config
-`
-<configSections>
-    <sectionGroup name="enyim.com">
-      <section name="memcached" type="Enyim.Caching.Configuration.MemcachedClientSection, Enyim.Caching" />
-    </sectionGroup>
-    <section name="appStatic" type="System.Configuration.NameValueSectionHandler" />
-  </configSections>
-
- <enyim.com>
-    <memcached protocol="Binary">
-      <servers>
-        <!-- N.B. Make sure you use the same ordering of nodes in every configuration you have -->
-        <add address="[ip address]" port="[port]" />
-      </servers>
-      <socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
-    </memcached>
-  </enyim.com>`
-
-
+The address and port values must be set in the Memcached config section.
 
 ## API caching
 Two custom attributes have been created to ensure that selected APIs will always have specific caching behaviour:
