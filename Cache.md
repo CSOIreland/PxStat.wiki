@@ -1,1 +1,12 @@
-test
+## Summary
+PxStat uses Memcached as a caching system. See https://memcached.org/ for details.
+
+Memcached methods are built into the API class. Please refer to API documentation for full details
+
+## Configuration
+The Memcached configuration is held in Web.config. The cache is usually held on a separate server.
+
+## API caching
+Two custom attributes have been created to ensure that selected APIs will always have specific caching behaviour:
+* CacheRead - This means that the API will always try to read a cache before going to the database. If no cached data is found then the database is read and a cache is created from the result. The property CAS_REPOSITORY must be set to a specific identifying value when asserting this attribute. This attribute is applied only to Read APIs.
+* CacheFlush - This means that the API will always flush the cache after successful completion. The property CAS_REPOSITORY must be set to a specific identifying value when asserting this attribute. This attribute is applied only to Create, Update and Delete APIs.
