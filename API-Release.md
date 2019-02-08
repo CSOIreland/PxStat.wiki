@@ -13,7 +13,7 @@ Reads a Release. The view is restricted based on User Group membership.
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release code |
 
-**Return:** `Array` [ `Release` ]
+**Return:**  `Release` 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -54,7 +54,7 @@ Reads the Previous live Release to the supplied Release code. The view is restri
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release code |
 
-**Return:** `Array` [ `Release` ]
+**Return:**  `Release` 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
