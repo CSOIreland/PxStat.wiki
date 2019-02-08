@@ -11,6 +11,7 @@ Required Application parameters:
 * API_MEMCACHED_SALSA - Salsa code to isolate the cache records form other applications or environments 
 
 ## Memcached configuration in web.config
+`
 <configSections>
     <sectionGroup name="enyim.com">
       <section name="memcached" type="Enyim.Caching.Configuration.MemcachedClientSection, Enyim.Caching" />
@@ -26,7 +27,7 @@ Required Application parameters:
       </servers>
       <socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
     </memcached>
-  </enyim.com>
+  </enyim.com>`
 
 
 
