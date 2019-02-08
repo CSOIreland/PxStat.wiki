@@ -92,6 +92,7 @@
       * [API](https://github.com/PC-Axis/PxStat/wiki/API)
       * [Validation](https://github.com/PC-Axis/PxStat/wiki/Validation)
       * [Sanitization and Cleansing](https://github.com/PC-Axis/PxStat/wiki/Sanitization-and-Cleansing)
+      * [Cache](https://github.com/PC-Axis/PxStat/wiki/Cache)
 </p>
  </details>
 
