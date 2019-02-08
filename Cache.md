@@ -3,12 +3,30 @@ PxStat uses Memcached as a caching system. See https://memcached.org/ for detail
 
 Memcached methods are built into the API class. Please refer to API documentation for full details
 
-## Configuration
+## App Configuration
 The Memcached configuration is held in Web.config. The cache is usually held on a separate server.
 Required Application parameters:
 * API_MEMCACHED_ENABLED - Switch on [TRUE] or off [FALSE] the MemCacheD 
 * API_MEMCACHED_MAX_VALIDITY - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000). Note that this cannot be set higher than 2592000.
 * API_MEMCACHED_SALSA - Salsa code to isolate the cache records form other applications or environments 
+
+## Memcached configuration in web.config
+<configSections>
+    <sectionGroup name="enyim.com">
+      <section name="memcached" type="Enyim.Caching.Configuration.MemcachedClientSection, Enyim.Caching" />
+    </sectionGroup>
+    <section name="appStatic" type="System.Configuration.NameValueSectionHandler" />
+  </configSections>
+
+ <enyim.com>
+    <memcached protocol="Binary">
+      <servers>
+        <!-- N.B. Make sure you use the same ordering of nodes in every configuration you have -->
+        <add address="[ip address]" port="[port]" />
+      </servers>
+      <socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
+    </memcached>
+  </enyim.com>
 
 
 
