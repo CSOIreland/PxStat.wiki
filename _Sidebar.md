@@ -94,6 +94,7 @@
       * [Sanitization and Cleansing](https://github.com/PC-Axis/PxStat/wiki/Sanitization-and-Cleansing)
       * [Cache](https://github.com/PC-Axis/PxStat/wiki/Cache)
       * [Error handling and Logging](https://github.com/PC-Axis/PxStat/wiki/Error-handling-and-Logging)
+      * [Security](https://github.com/PC-Axis/PxStat/wiki/Security)
 </p>
  </details>
 
