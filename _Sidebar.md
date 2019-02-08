@@ -90,6 +90,8 @@
       * [BSO](https://github.com/PC-Axis/PxStat/wiki/BSO)
       * [ADO](https://github.com/PC-Axis/PxStat/wiki/ADO)
       * [API](https://github.com/PC-Axis/PxStat/wiki/API)
+      * [Validation](https://github.com/PC-Axis/PxStat/wiki/Validatin)
+      * [Sanitization and Cleansing](https://github.com/PC-Axis/PxStat/wiki/Sanitization-and-Cleansing)
 </p>
  </details>
 
