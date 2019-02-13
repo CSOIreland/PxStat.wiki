@@ -24,7 +24,7 @@ The release code is displayed here.
 
 ## Release Information : 
 
-Release information is displayed. 
+The Release information section displays Release details. This Matrix code, associated Subject, associated Product, Group name, Version and revision details, Status, Live from and to dates, and analytical and dependency details are shown here. 
 
 ### Set Product
 
