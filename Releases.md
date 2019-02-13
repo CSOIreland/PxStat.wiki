@@ -34,13 +34,19 @@ The Release information section displays Release details. This Matrix code, asso
 
 ## Source : 
 
+The Source section displays Language, Title, Upload date, Uploaded by, Frequency, Copyrights, Official Statistics, and Footnote details. 
+
 ### Download Source
   
   Clicking on the 'Download Source' button will download a px file for the release.
 
 ## Properties : 
 
+The Properties section provides details on whether there is an Alert for the release, if it is under reservation, an emergency release or if it is Archived or not.
+
 ## Reasons : 
+
+
 
 ## Comments : 
 
