@@ -50,6 +50,13 @@ The Properties section provides details on whether there is an Alert for the rel
 
 ## Comments : 
 
+The Comments section allows you to add or delete a comment
+
+## Add    :  
+## Delete :
+
 ## Workflow Request : 
 
 ## Workflow History : 
+
+The Workflow History section displays details or the Releases workflow history. 
