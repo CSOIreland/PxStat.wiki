@@ -24,7 +24,7 @@ The call is as follows:<p>
     	"LngIsoCode":"ga"
     	},
     "id": "2"
-}``
+}`
 <p>
 
 In this case the fully qualified method is PxStat.System.Settings.Language_API.Read and there is one parameter, i.e. "LngIsoCode":"ga"
