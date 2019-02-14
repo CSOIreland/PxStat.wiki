@@ -31,10 +31,10 @@ For our example, the call is as follows:<p>
 }```
 
 
-In this case the fully qualified method is `PxStat.System.Settings.Language_API.Read` and there is one parameter, i.e. `"LngIsoCode":"ga"`. The "id" is a value used by the client in order to ensure that requests can be linked to responses. It may be any value that the client user chooses.
+In this case the fully qualified method is PxStat.System.Settings.Language_API.Read and there is one parameter, i.e. "LngIsoCode":"ga". The "id" is a value used by the client in order to ensure that requests can be linked to responses. It may be any value that the client user chooses.
 
 If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
-`{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}`
+{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}
 
 You may wish to view this in a more conventional way in Postman. In order to do this, select JSON from the text drop down list. This will render the result with a more visually appealing structure.
