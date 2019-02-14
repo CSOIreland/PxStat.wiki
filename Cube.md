@@ -15,31 +15,31 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 **Return:** JSON-stat structure. Please refer to JSON-stat documentation. An example is shown below:
 
-{<p>
-    "jsonrpc": "2.0",<p>
-    "data": {<p>
-        "class": "collection",<p>
-        "link": {<p>
-            "item": [<p>
-                {<p>
-                    "class": "dataset",<p>
-                    "extension": {<p>
-                        "copyright": {<p>
-                            "label": "Central Statistics Office, Ireland",<p>
-                            "href": "https://www.cso.ie/en/inde.html"<p>
-                        },<p>
-                        "language": "ga"<p>
+{
+    "jsonrpc": "2.0",
+    "data": {
+        "class": "collection",
+        "link": {
+            "item": [
+                {
+                    "class": "dataset",
+                    "extension": {
+                        "copyright": {
+                            "label": "Central Statistics Office, Ireland",
+                            "href": "https://www.cso.ie/en/inde.html"
+                        },
+                        "language": "ga"
                     },
-                    "href": "https://data.cso.ie/data/SIA50",<p>
-                    "label": "Tréithe Déimeagrafacha Daoine Aonair (%)",<p>
-                    "updated": "2019-02-13T14:02:00.000Z"<p>
-                }<p>
-            ]<p>
-        },<p>
-        "version": "2.0"<p>
-    },<p>
-    "id": "2"<p>
-}<p>
+                    "href": "https://data.cso.ie/data/SIA50",
+                    "label": "Tréithe Déimeagrafacha Daoine Aonair (%)",
+                    "updated": "2019-02-13T14:02:00.000Z"
+                }
+            ]
+        },
+        "version": "2.0"
+    },
+    "id": "2"
+}
 
 
 
