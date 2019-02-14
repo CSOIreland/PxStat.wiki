@@ -16,7 +16,7 @@ If you are using Postman, set the following items for the request:
 ### Example
 For this example, we are attempting to read a Language. For this we must tell the application that we're attempting to execute the Read method of the Language_API and we must send the required parameters.
 
-The call is as follows:<p>
+For our example, the call is as follows:<p>
 `{
     "jsonrpc": "2.0",
     "method" : "PxStat.System.Settings.Language_API.Read",
@@ -33,4 +33,4 @@ If the call is successful, the system will return the data as per the following 
 
 `{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}`
 
-You may wish to view this in a more conventional way in Postman. In order to do this, select JSON from the text drop down list. This will render the result in a more friendly structure.
+You may wish to view this in a more conventional way in Postman. In order to do this, select JSON from the text drop down list. This will render the result with a more visually appealing structure.
