@@ -29,17 +29,7 @@ The call is as follows:
 In this case the fully qualified method is PxStat.System.Settings.Language_API.Read and there is one parameter, i.e. "LngIsoCode":"ga"
 
 If the call is successful, the system will return the data as per the following example. Use the Body tab in the Results data to view this:
-{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}
 
-You may wish to view this in a more conventional way. In order to do this, select JSON from the text drop down list. This will render the result in a more friendly structure, e.g.
-`
-{
-    "jsonrpc": "2.0",
-    "data": [
-        {
-            "LngIsoCode": "ga",
-            "LngIsoName": "Irish"
-        }
-    ],
-    "id": "2"
-}`
+`{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}`
+
+You may wish to view this in a more conventional way. In order to do this, select JSON from the text drop down list. This will render the result in a more friendly structure.
