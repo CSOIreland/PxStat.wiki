@@ -29,7 +29,7 @@ For our example, the call is as follows:<p>
     	},
     "id": "2"
 }```
-<p>
+
 
 In this case the fully qualified method is `PxStat.System.Settings.Language_API.Read` and there is one parameter, i.e. `"LngIsoCode":"ga"`. The "id" is a value used by the client in order to ensure that requests can be linked to responses. It may be any value that the client user chooses.
 
