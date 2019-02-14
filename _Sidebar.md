@@ -4,6 +4,7 @@
 * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
 * [Calling the API - example](https://github.com/PC-Axis/PxStat/wiki/Calling-an-API)
   * Data
+    * [Cube](https://github.com/PC-Axis/PxStat/wiki/Cube)
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
     * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
     * [ReasonRelease](https://github.com/PC-Axis/PxStat/wiki/ReasonRelease)
