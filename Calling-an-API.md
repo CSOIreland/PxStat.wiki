@@ -27,7 +27,7 @@ The call is as follows:<p>
 }`
 <p>
 
-In this case the fully qualified method is PxStat.System.Settings.Language_API.Read and there is one parameter, i.e. "LngIsoCode":"ga"
+In this case the fully qualified method is `PxStat.System.Settings.Language_API.Read` and there is one parameter, i.e. `"LngIsoCode":"ga"`
 
 If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
