@@ -20,14 +20,15 @@ You may also make a Json-Rpc call via a browser (this will, de facto, be a GET r
 For this example, we are attempting to read a Language. For this we must tell the application that we're attempting to execute the Read method of the Language_API and we must send the required parameters.
 
 For our example, the call is as follows:<p>
-`{
+```json
+{
     "jsonrpc": "2.0",
     "method" : "PxStat.System.Settings.Language_API.Read",
     "params" : {
     	"LngIsoCode":"ga"
     	},
     "id": "2"
-}`
+}```
 <p>
 
 In this case the fully qualified method is `PxStat.System.Settings.Language_API.Read` and there is one parameter, i.e. `"LngIsoCode":"ga"`. The "id" is a value used by the client in order to ensure that requests can be linked to responses. It may be any value that the client user chooses.
