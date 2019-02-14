@@ -3,7 +3,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `All`
 
 **Method:** `PxStat.Data.Cube_API.ReadCollection`
 
@@ -41,5 +41,25 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
     "id": "2"
 }
 ```
+
+## ReadDataset
+ Reads a dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+
+**Authentication:** `Windows` 
+
+**Privilege :** `PowerUser` or `Moderator`
+
+**Method:** `PxStat.Data.Cube_API.ReadCollection`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|matrix | matrix | | Matrix code|
+|release||||
+|language||||
+|format||||
+|role||||
+|dimension||||
 
 
