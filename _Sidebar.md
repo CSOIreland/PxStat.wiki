@@ -1,6 +1,6 @@
  <details><summary>API</summary>
 <p>
-
+* [Calling the API -example](https://github.com/PC-Axis/PxStat/wiki/Calling-an-API)
 * [API Documentation](https://github.com/PC-Axis/PXStat/wiki/Home)
   * Data
     * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
