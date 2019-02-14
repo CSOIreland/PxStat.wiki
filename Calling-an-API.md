@@ -16,15 +16,16 @@ If you are using Postman, set the following items for the request:
 ### Example
 For this example, we are attempting to read a Language. For this we must tell the application that we're attempting to execute the Read method of the Language_API and we must send the required parameters.
 
-The call is as follows:
-{
+The call is as follows:<p>
+`{
     "jsonrpc": "2.0",
     "method" : "PxStat.System.Settings.Language_API.Read",
     "params" : {
     	"LngIsoCode":"ga"
     	},
     "id": "2"
-}
+}``
+<p>
 
 In this case the fully qualified method is PxStat.System.Settings.Language_API.Read and there is one parameter, i.e. "LngIsoCode":"ga"
 
