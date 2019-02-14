@@ -14,7 +14,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 |`language` | String  | null or empty |ISO Language code |
 
 **Return:** JSON-stat structure. Please refer to JSON-stat documentation. An example is shown below:
-
+```json
 {
     "jsonrpc": "2.0",
     "data": {
@@ -40,6 +40,6 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
     },
     "id": "2"
 }
-
+```
 
 
