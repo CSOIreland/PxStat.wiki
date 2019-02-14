@@ -12,6 +12,9 @@ If you are using Postman, set the following items for the request:
 * Under the "Advanced" option, enter the domain in the domain field and do not include it in your username
 * In the Body tab, enable the "Raw" radio button and change the text type to JSON(application/json)
 * Compose the JSON call in the text window and press Send
+
+You may also make a Json-Rpc call via a browser (this will, de facto, be a GET request). Type the following into the url window of the browser:
+http://[your url]/api.jsonrpc/?data={"jsonrpc": "2.0", "method" : "PxStat.System.Settings.Language_API.Read", "params" : { "LngIsoCode":"ga" }, "id": "1" }
  
 ### Example
 For this example, we are attempting to read a Language. For this we must tell the application that we're attempting to execute the Read method of the Language_API and we must send the required parameters.
