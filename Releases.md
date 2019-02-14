@@ -8,7 +8,7 @@ Release details are displayed on screen.
 
 ## Work in Progress :  
 
-A list of releases being worked on is displayed.
+A list of releases being worked on is displayed. Clicking on the matrix code will you to update the Release information.
 
 ## Awaiting Approval : 
 
@@ -27,6 +27,8 @@ The release code is displayed here.
 The Release information section displays Release details. This Matrix code, associated Subject, associated Product, Group name, Version and revision details, Status, Live from and to dates, and analytical and dependency details are shown here. 
 
 ### Set Product
+
+The Set product pop up window allows you to associate a subject and a product with a release. 
 
 ### Compare Releases
 
