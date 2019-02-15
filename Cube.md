@@ -48,9 +48,9 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Admin` `PowerUser` `Moderator`
 
-**Method:** `PxStat.Data.Cube_API.ReadCollection`
+**Method:** `PxStat.Data.Cube_API.ReadDataset`
 
 **Parameters:**
 
@@ -58,11 +58,13 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
 |release|Int|null|Release number|
-|language|String||LngIsoCode e.g. "en"|
-|format|String||`json-stat` or `px` or `csv`|
+|language|String|`en*`|LngIsoCode e.g. "en"|
+|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|Boolean|true|set to false if queried from a browser|
+
+*These defaults may vary depending on API configuration
 
 An example call is shown:
 ```json
@@ -94,3 +96,17 @@ An example call is shown:
 
 **Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
 
+## ReadMetadata
+ Reads the metadata for a dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+
+**Authentication:** `Windows` 
+
+**Privilege :** `All`
+
+**Method:** `PxStat.Data.Cube_API.Metadata`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|matrix | String| | Matrix code|
