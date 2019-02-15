@@ -87,8 +87,7 @@ An example call is shown:
 }
     	,
     "id": "2"
-} ```
-
+}```
 
 
 **Return:** Statistical data in the chosen format (depends on the format chosen in the API call). Please refer to JSON-stat documentation for the JSON-stat example. 
