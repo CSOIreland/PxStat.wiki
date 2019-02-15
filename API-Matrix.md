@@ -129,26 +129,45 @@ PxStat.Data.Matrix_API.ReadMetadata
 **Return:** Metadata
 
 
-## Delete
- Entry point to the API method - Deletes a Copyright
+## Validate
+Validates a .px file
 
-**Authentication:** `` 
+**Authentication:** `Windows` 
 
-**Privilege :** `` 
+**Privilege :** `Admin` `PowerUser` `Moderator` 
 
-**Method:** ``
+**Method:** `PxStat.Data.Matrix_API.Validate`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  | | |
+| FileName|String  | |The px filename |
+| MtrInput|String  | |The contents of the px file |
+|GrpCode |String  | |The Group code |
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success` or `error`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
+
+## Create
+Creates a matrix from the contents of a .px file
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser` `Moderator` 
+
+**Method:** **Method:** `PxStat.Data.Matrix_API.Create`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| FileName|String  | |The px filename |
+| MtrInput|String  | |The contents of the px file |
+|GrpCode |String  | |The Group code |
+
+**Return:** `success` or `error`
+
+
 
 
