@@ -62,7 +62,6 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
-|m2m|Boolean|true|set to false if queried from a browser|
 
 *These defaults may vary depending on API configuration
 
@@ -117,6 +116,7 @@ An example call is shown:
 
 *This default may vary depending on API configuration
 
+**Return:** Metadata in JSON-stat format. 
 
 ## ReadPreDataset
  Reads a dataset based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
@@ -131,5 +131,35 @@ An example call is shown:
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |release|Int|null|Release code|
+|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|language|String|`en*`|LngIsoCode e.g. "en"|
+|role|JSON-stat role|null|See JSON-stat documentation|
+|dimension|JSON-stat dimension|null| See JSON-stat documentation|
+
+*These defaults may vary depending on API configuration
+
+**Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
+
+## ReadPreMetadata
+ Reads the metadata for a dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser` `Moderator`
+
+**Method:** `PxStat.Data.Cube_API.ReadPreMetadata`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|matrix | String| | Matrix code|
+|release|Int|null|Release number|
+|language|String|`en*`|LngIsoCode e.g. "en"|
+|role|JSON-stat role|null|See JSON-stat documentation|
+|dimension|JSON-stat dimension|null| See JSON-stat documentation|
+
+*This default may vary depending on API configuration
+
+**Return:** Metadata in the JSON-stat format.
