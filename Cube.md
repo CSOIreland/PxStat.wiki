@@ -57,7 +57,7 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
-|release|Int|null|Release number|
+|release|Int|null|Release code|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
@@ -103,7 +103,7 @@ An example call is shown:
 
 **Privilege :** `All`
 
-**Method:** `PxStat.Data.Cube_API.Metadata`
+**Method:** `PxStat.Data.Cube_API.ReadMetadata`
 
 **Parameters:**
 
@@ -112,10 +112,24 @@ An example call is shown:
 |matrix | String| | Matrix code|
 |release|Int|null|Release number|
 |language|String|`en*`|LngIsoCode e.g. "en"|
-|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
-|m2m|Boolean|true|set to false if queried from a browser|
 
-*These defaults may vary depending on API configuration
+*This default may vary depending on API configuration
 
+
+## ReadPreDataset
+ Reads a dataset based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Admin` `PowerUser` `Moderator`
+
+**Method:** `PxStat.Data.Cube_API.ReadPreDataset`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|release|Int|null|Release code|
