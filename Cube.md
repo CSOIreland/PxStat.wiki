@@ -110,3 +110,12 @@ An example call is shown:
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
+|release|Int|null|Release number|
+|language|String|`en*`|LngIsoCode e.g. "en"|
+|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|role|JSON-stat role|null|See JSON-stat documentation|
+|dimension|JSON-stat dimension|null| See JSON-stat documentation|
+|m2m|Boolean|true|set to false if queried from a browser|
+
+*These defaults may vary depending on API configuration
+
