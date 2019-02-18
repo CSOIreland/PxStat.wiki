@@ -1,5 +1,5 @@
 ## Summary
-PxStat uses Memcached as a caching system. See https://memcached.org/ for details.
+PxStat uses Memcached as a caching system. See https://memcached.org/ for details. You can find a Memcached tutorial at https://www.tutorialspoint.com/memcached/index.htm.
 
 Memcached methods are built into the API class. Please refer to API documentation for full details
 
