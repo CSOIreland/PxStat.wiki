@@ -44,7 +44,7 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 ```
 
 ## ReadDataset
- Reads a dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+ Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Windows` 
 
@@ -96,7 +96,7 @@ An example call is shown:
 **Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
 
 ## ReadMetadata
- Reads the metadata for a dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+ Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Windows` 
 
@@ -119,7 +119,7 @@ An example call is shown:
 **Return:** Metadata in JSON-stat format. 
 
 ## ReadPreDataset
- Reads a dataset based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+ Reads a non live dataset based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Windows` 
 
@@ -142,7 +142,7 @@ An example call is shown:
 **Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
 
 ## ReadPreMetadata
- Reads the metadata for a dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+ Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Windows` 
 
