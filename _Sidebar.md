@@ -87,7 +87,7 @@
   
 </p>
  </details>
-
+<br/>
 <details><summary>Developers</summary>
 <p>
 
