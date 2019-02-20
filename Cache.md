@@ -14,7 +14,7 @@ The address and port values must be set in the Memcached config section.
 
 ## API caching
 Two custom attributes have been created to ensure that selected APIs will always have specific caching behaviour:
-* CacheRead - This means that the API will always try to read a cache before going to the database. If no cached data is found then the database is read and a cache is created from the result. The property CAS_REPOSITORY must be set to a specific identifying value when asserting this attribute. This attribute is applied only to Read APIs. You may also apply an optional domain value. This is typically a property of the DTO and if it is asserted it will be set to the value of that property. 
+* CacheRead - This means that the API will always try to read a cache before going to the database. If no cached data is found then the database is read and a cache is created from the result. The property CAS_REPOSITORY must be set to a specific identifying value when asserting this attribute. This attribute is applied only to Read APIs. You may also apply an optional domain value. This is typically a property of the DTO and if it is asserted it will be set to the value of that property. <p>
 Example attributes:
 - [CacheRead(CAS_REPOSITORY = "C_CAS_NAVIGATION_READ")]
 - [CacheRead(CAS_REPOSITORY = "C_CAS_DATA_CUBE_READ", DOMAIN = "matrix")]<p>
