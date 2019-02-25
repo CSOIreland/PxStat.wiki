@@ -11,7 +11,15 @@ You can sort the results in order of Relevance, Oldest First or Newest First.
 
 
 ## Select Matrix  :  
-When you select your table from the list you will get the selection card to allow you to selection the time pints and variables you require.
+When you select your table from the list you will get the selection card to allow you to selection the cells you require.
 
-##  :
+## Download Results : 
+
+You get options to download your selection in a JSON-stat, PX or CSV file format.
+
+## Download Full Dataset : 
+
+## Contact : 
+
+Contact details are displayed here.
 
