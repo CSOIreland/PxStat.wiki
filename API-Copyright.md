@@ -20,7 +20,7 @@ Reads Copyright.
 |`CprCode`  | String  | A code to describe the copyright owner of the statistical data  |
 |`CprValue` | String  | The name of the copyright entity  |
 |`CprUrl`   | String  | The url address of the copyright entity |
-|`RlsCode`   | Int| The number of Releases using this Copyright |
+|`RlsCount`   | Int| The number of Releases using this Copyright |
 
 ## Create
 Creates a new Copyright
