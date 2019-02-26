@@ -1,10 +1,10 @@
 # General Navigation
 
-## Search Bar: 
+### Search Bar: 
 
-## Show Entries : 
+### Show Entries : 
 
-## Pagination :  
+### Pagination :  
 
 
 
