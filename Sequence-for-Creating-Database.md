@@ -16,7 +16,7 @@ Name the Database and add an owner:
 
 Click ok to continue once you have selected the database owner: 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database3.png)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/NewDatabase2.PNG)
 
 </p>
 </details>
