@@ -47,12 +47,14 @@
 </p>
 </details>
 <br/>
-<details><summary>Installation Guide</summary>
+<details><summary></summary>
 <p> 
-  
+  * Installation Guide
+
     * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
     * [Creating SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
+
 </p>
  </details>
 <br/>
