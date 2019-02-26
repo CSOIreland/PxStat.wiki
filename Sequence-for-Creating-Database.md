@@ -9,7 +9,7 @@ Create a new database:
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Database.png)
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Groups.PNG)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Group2.PNG)
      
       
 Name the Database and add an owner: 
