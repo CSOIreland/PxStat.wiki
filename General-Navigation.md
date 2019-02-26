@@ -1,14 +1,16 @@
 # General Navigation
 
 ### Search Bar:
-
+The search bar allows you to find search the relevant pages main columns to find matches.
  
-
 ### Show Entries :
+The Show entries option allows you to select 10, 25, 50 or all entries for display on the page.
 
- 
+### Sort Columns : 
+Columns with a sort tab can be sorted in ascending or descending order.
 
-### Pagination :  
+### Pagination : 
+If multiple pages exist for a Navigation menu item you can you previous, next and page number tabs to find the selection you require. 
 
 
 
