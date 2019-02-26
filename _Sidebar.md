@@ -59,7 +59,7 @@
 <details><summary>User Guide</summary>
 <p> 
    
-   * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General Navigation)
+   * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
 
    * [Data](https://github.com/PC-Axis/PXStat/wiki/Data)
 
