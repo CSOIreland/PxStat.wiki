@@ -12,7 +12,7 @@ Create a new database:
       
 Name the Database and add an owner: 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/NewDatabase1.png)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/NewDatabase1.PNG)
 
 Click ok to continue once you have selected the database owner: 
 
