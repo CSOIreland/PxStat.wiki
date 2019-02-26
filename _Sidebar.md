@@ -49,8 +49,8 @@
 <br/>
 <details><summary>Installation Guide</summary>
 <p> 
-(https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
-  * 
+
+  * Steps to installing PXStat
 
     * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
