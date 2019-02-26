@@ -47,9 +47,10 @@
 </p>
 </details>
 <br/>
-<details><summary></summary>
+<details><summary>Installation Guide</summary>
 <p> 
-  * Installation Guide
+(https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
+  * 
 
     * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
 
