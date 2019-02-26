@@ -57,11 +57,11 @@
 
     * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
 
-    * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
+    * [Web Server(s)](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Web-Servers)
 
-    
+    * [Client Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
 
-   
+    * [Server Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
 
 </p>
  </details>
