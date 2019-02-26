@@ -53,6 +53,8 @@
   * Creating Database
 
     * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
+
+    * [Creating SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 </p>
  </details>
 <br/>
