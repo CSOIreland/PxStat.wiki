@@ -51,9 +51,15 @@
 
   * Steps to installing PXStat
 
-    * [Creating Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
+    * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 
-    * [Creating SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
+    * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
+
+    * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
+
+    
+
+   
 
 </p>
  </details>
