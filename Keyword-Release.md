@@ -21,7 +21,17 @@ The 'Release Keywords' are displayed.
 
 Clicking on the button will bring up the 'Add Release Keyword' window. 
 
-Here you can add a keyword to the Release. These keywords can be deleted or edited afterwards.
+Here you can add a keyword to the Release. These keywords can be deleted or updated afterwards.
+
+## Update Release Keyword
+
+The 'Update Release Keyword' window allows you to change the text of your keyword.
+
+## Delete Release Keyword
+
+Clicking on the 'Delete' button allows you to delete a keyword. 
+
+You will be prompted to confirm your action before deletion. A success message will be displayed.
 
 ## View Data
 This will display a pop up where you can view the data associated with the release.
