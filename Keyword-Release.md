@@ -8,9 +8,12 @@ Clicking the dropdown button will display a list of current subjects to select f
 You can also type into the search bar to find a subject.
 
 ## Subject Keywords : 
-The 'Subject Keywords' are displayed. **Mandatory keywords may not be edited or deleted.**
+The 'Subject Keywords' are displayed. 
+
+**Mandatory keywords may not be edited or deleted.**
 
 ##Add Subject Keyword
+
 Clicking on the button will bring up the 'Add Subject Keyword' window. 
 
 Here you can add a keyword to the subject. These keywords can be deleted or edited afterwards.
