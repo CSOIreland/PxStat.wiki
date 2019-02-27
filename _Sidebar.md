@@ -93,9 +93,9 @@
       * [Reasons](https://github.com/PC-Axis/PXStat/wiki/Reasons) 
 
    * Keywords
-      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
-      * [Products](https://github.com/PC-Axis/PXStat/wiki/Products)
-      * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases) 
+      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
+      * [Products](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Product)
+      * [Releases](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Release) 
 
   
 </p>
