@@ -124,7 +124,7 @@ We have successfully completed the configuration. Now, it’s time to apply the 
  
 **6.** Change datamodel.sql to point to new database (eg. Pxstat.live). Do a global replace to change the pxstat.model database name to the new name.
 
-**7.** Run datamodel.sql (This will create `Tables`, `Users`, `Database Roles`).
+**7.** Run datamodel.sql. This will create `Tables`, `Users`, `Database Roles`.
 
 **8.** Run powershell script with DB owner credentials. This will load `Stored Procedures`, `Types`  and `Views`.
 
