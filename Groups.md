@@ -33,24 +33,4 @@ A group cannot be deleted if it has `Users` associated with it.
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. 
 
 
-## Add Member : 
-An 'Add Member' button on screen allows a person to add a member to a group in the database.
-<br/>
-Mandatory fields are marked with a red asterix and must be filled before a Group member can be added. 
-
-A confirmation pop up window will appear asking an authorised person to confirm the addition. 
-
-
-
-## Member Group Update: 
-
-A 'Member Group Update' pop up window allows a person to update groups in the database. 
-
-Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
-
-## Delete Member: 
-
-A 'Delete' button allows a person to delete a member from a group in the database. 
-
-A confirmation pop up window will appear asking an authorised person to confirm the deletion.
 
