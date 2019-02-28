@@ -1,15 +1,9 @@
 # Manage Products
 
 ## Product Details: 
-Product details are displayed on screen. 
+You must select a Subject first in order to view the product details.
 
-An 'Add Product' button on screen allows a person to add a Product to the database.  
-
-An edit icon next to the Product allows a person to update Product details in the database. 
-
-A delete button allows a person to delete a Product from the database. 
-
-**To use any of these options you must be registered as a Power User or an Administrator.**
+**To use any of the following options you must be registered as a Power User or an Administrator.**
 
 ## Add  Product: 
 The 'Add Product' pop up window will appear allowing a person to add a Product. Mandatory fields are marked with a red asterix. 
