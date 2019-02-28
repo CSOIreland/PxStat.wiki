@@ -8,31 +8,47 @@ Group details are displayed on screen. If you select the Update group option Gro
 ## Add  Group: 
 An 'Add Group' button on screen allows a person to add groups to the database. 
 <br/>    
- The 'Add Group' pop up window will appear allowing a person to add a Group.  Mandatory fields are marked with a red asterix and must be filled before a Group can be added. Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
+ The 'Add Group' pop up window will appear allowing a person to add a Group.  
+
+Mandatory fields are marked with a red asterix and must be filled before a Group can be added. 
+
+Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
 ## Update Group :  
 An edit icon next to the Group code allows a person to update group details. 
-<br/>  
-The 'Update Group' drop down menu will appear allowing a person to update a Group. A User must be on the Active Directory in order to be updated. Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
+  
+The 'Update Group' drop down menu will appear allowing a person to update a Group. 
+
+A User must be on the Active Directory in order to be updated. 
+
+Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
 ## Delete Group : 
 A 'Delete' button on screen allows a person to delete groups from the database. 
-<br/>
-A group cannot be deleted if it has members
-A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated.
+
+A group cannot be deleted if it has `Users` associated with it. 
+
+A confirmation pop up window will appear asking an authorised person to confirm the deletion. 
+
 
 ## Add Member : 
 An 'Add Member' button on screen allows a person to add a member to a group in the database.
 <br/>
-Mandatory fields are marked with a red asterix and must be filled before a Group member can be added. A confirmation pop up window will appear asking an authorised person to confirm the addition. The database should be updated.
+Mandatory fields are marked with a red asterix and must be filled before a Group member can be added. 
+
+A confirmation pop up window will appear asking an authorised person to confirm the addition. 
+
 
 
 ## Member Group Update: 
+
 A 'Member Group Update' pop up window allows a person to update groups in the database. 
-<br/>
+
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
 ## Delete Member: 
+
 A 'Delete' button allows a person to delete a member from a group in the database. 
-<br/>
-A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated. 
+
+A confirmation pop up window will appear asking an authorised person to confirm the deletion.
+
