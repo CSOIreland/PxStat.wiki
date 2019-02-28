@@ -2,5 +2,8 @@
 
 ## To install...
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/NewDatabase.PNG)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL.PNG)
+
+
+      
       
