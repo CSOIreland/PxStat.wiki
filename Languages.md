@@ -1,10 +1,12 @@
 # Configuration - Languages
 
 ## Language Details: 
-Language details are displayed on screen. An 'Add Language' button on screen allows a person to add a language to the database. 
+Language details are displayed on screen. 
+
+An 'Add Language' button on screen allows a person to add a language to the database. 
 
 Languages must conform to the ISO 639-1 series of international standards for language codes.
-<br/>
+
 An edit icon next to the Username allows a person to update users access to the database. 
 
 **To do this you must be registered as a Power User or an Administrator.**
