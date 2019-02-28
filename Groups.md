@@ -1,7 +1,9 @@
 # Manage Groups
 
 ## Group Details: 
-Group details are displayed on screen. If you select the Update group option Group member details will also be displayed.
+Group details are displayed on screen. 
+
+If you select the Update group option Group member details will also be displayed.
 
 **To do this you must be registered as a Power User or an Administrator.** 
 
