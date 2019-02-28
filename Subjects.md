@@ -9,6 +9,8 @@ An edit icon next to the Subject allows a person to update subject details in th
 
 A delete button allows a person to delete a subject from the database. 
 
+A link icon in the 'No. Products' column allows you to link to the relevant Products page.
+
 **To use any of these options you must be registered as a Power User or an Administrator.**
 
 ## Add : 
