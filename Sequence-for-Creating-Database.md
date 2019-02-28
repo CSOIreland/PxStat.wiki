@@ -126,7 +126,7 @@ We have successfully completed the configuration. Now, it’s time to apply the 
 
 **7.** Run datamodel.sql (This will create `Tables`, `Users`, `Database Roles`).
 
-**8.** Run powershell script with DB owner credentials (This will load `Stored Procedures`, `Types`  and `Views`.
+**8.** Run powershell script with DB owner credentials. This will load `Stored Procedures`, `Types`  and `Views`.
 
 
 
