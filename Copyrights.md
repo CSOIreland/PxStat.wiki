@@ -26,7 +26,7 @@ Mandatory fields are marked with a red asterix.
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
 ## Delete Copyright : 
-A 'Delete' button on screen allows a person to delete a copyright from the database. T
+A 'Delete' button on screen allows a person to delete a copyright from the database. 
 <br/>
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. 
 
