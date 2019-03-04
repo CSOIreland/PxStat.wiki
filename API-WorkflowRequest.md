@@ -5,7 +5,7 @@ Creates a Workflow Request
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Workflow.WorkflowRequest_API.Create`
 
@@ -31,7 +31,7 @@ Deletes a Workflow Request. This may only be done if the WorkflowRequest is in t
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.Workflow.WorkflowRequest_API.Delete`
 
