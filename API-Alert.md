@@ -3,7 +3,7 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`  
+**Privilege :** `Administrator` , `PowerUser`  
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.Read`
 
