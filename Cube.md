@@ -48,7 +48,7 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.Cube_API.ReadDataset`
 
@@ -100,7 +100,7 @@ An example call is shown:
 
 **Authentication:** `Windows` 
 
-**Privilege :** `All`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.Cube_API.ReadMetadata`
 
@@ -123,7 +123,7 @@ An example call is shown:
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.Cube_API.ReadPreDataset`
 
@@ -146,7 +146,7 @@ An example call is shown:
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.Cube_API.ReadPreMetadata`
 
