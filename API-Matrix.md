@@ -3,7 +3,7 @@ Returns the Matrix for a given release code and language
 
 **Authentication:** `Windows` 
 
-**Privilege :**  `Moderator` , `PowerUser` 
+**Privilege :**  `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.Matrix_API.Read`
 
@@ -65,7 +65,7 @@ Returns the list of matrices base on the user profile
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.Matrix_API.ReadCodeList`
 
@@ -87,7 +87,7 @@ None
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 PxStat.Data.Matrix_API.ReadDataset
 
@@ -110,7 +110,7 @@ Reads the Matrix metadata
 
 **Authentication:** `Windows` 
 
-**Privilege :** `All` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 PxStat.Data.Matrix_API.ReadMetadata
 
@@ -134,7 +134,7 @@ Validates a .px file
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Data.Matrix_API.Validate`
 
@@ -154,7 +154,7 @@ Creates a matrix from the contents of a .px file
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** **Method:** `PxStat.Data.Matrix_API.Create`
 
