@@ -5,7 +5,7 @@ If not, then details for all users will be returned.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Account_API.Read`
 
