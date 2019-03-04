@@ -95,7 +95,7 @@ None
 |`CmmResponseValue` | String |Comment for the Workflow Response  |
 
 
-## WorkInProgress
+## ReadWorkInProgress
 Reads a list of Workflows that are in a state of Work In Progress
 
 **Authentication:** `Windows` 
