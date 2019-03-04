@@ -5,7 +5,7 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User`
 
 **Method:** `PxStat.Security.Trace_API.Read`
 
