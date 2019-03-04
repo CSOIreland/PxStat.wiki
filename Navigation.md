@@ -3,7 +3,7 @@ Reads a summary of Subjects and Products for navigation purposes. If the LngIsoC
 
 **Authentication:** `Windows` 
 
-**Privilege :** `All` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Navigation_API.Read`
 
@@ -36,7 +36,7 @@ The LngIsoCode parameter tells the API which language is used to return the data
 
 **Authentication:** `Windows` 
 
-**Privilege :** `All` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Subject_API.Read`
 
