@@ -3,7 +3,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `None` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Language_API.Read`
 
@@ -26,7 +26,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `Power User` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Language_API.Create`
 
@@ -46,7 +46,7 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `Power User`  
+**Privilege :** `Administrator` , `Power User`   
 
 **Method:** `PxStat.System.Settings.Language_API.Update`
 
@@ -64,7 +64,7 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `Power User` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Language_API.Delete.`
 
