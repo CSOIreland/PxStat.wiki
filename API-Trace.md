@@ -35,7 +35,7 @@ Gets a list of the different Trace types.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Trace_API.ReadType`
 
