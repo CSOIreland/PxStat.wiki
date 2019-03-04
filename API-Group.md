@@ -3,7 +3,7 @@ Reads the user Groups. If no GrpCode parameter is supplied then all Groups will 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin`, `Power User`,`Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Group_API.Read`
 
