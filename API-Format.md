@@ -3,7 +3,7 @@ Reads a Format entry. If no parameters are sent then all Formats will be returne
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Format_API.Read`
 
