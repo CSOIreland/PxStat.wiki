@@ -30,7 +30,7 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Account_API.ReadCurrent`
 
@@ -66,7 +66,7 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Security.Account_API.ReadCurrentAccess`
 
@@ -89,7 +89,7 @@ Creates an Account
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.Security.Account_API.Create`
 
@@ -109,7 +109,7 @@ Updates an Account
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Security.Account_API.Update`
 
@@ -127,7 +127,7 @@ Deletes an Account
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Security.Account_API.Delete`
 
@@ -144,7 +144,7 @@ Tests if a user is an administrator.  If no CcnUsername is passed then the api w
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Account_API.ReadIsAdministrator`
 
@@ -162,7 +162,7 @@ Tests if a user is a Moderator.  If no CcnUsername is passed then the api will t
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Security.Account_API.ReadIsModerator`
 
@@ -180,7 +180,7 @@ Tests if a user is a power user. If no CcnUsername is passed then the api will t
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User`   
 
 **Method:** `PxStat.Security.Account_API.ReadIsPowerUser`
 
@@ -199,7 +199,7 @@ Tests if a user is registered on the system. If no CcnUsername is passed then th
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Security.Account_API.ReadIsRegistered`
 
@@ -217,7 +217,7 @@ Tests if a user is in Active Directory. If no CcnUsername is passed then the api
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Security.Account_API.ReadIsInAD`
 
@@ -235,7 +235,7 @@ Tests if a user is a Release Approver by they type of group membership and the g
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator`  
+**Privilege :** `Administrator` , `Moderator` , `Power User`   
 
 **Method:** `PxStat.Security.Account_API.ReadIsApprover`
 
