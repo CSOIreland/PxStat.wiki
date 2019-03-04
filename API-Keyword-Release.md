@@ -30,7 +30,7 @@ Creates a non-mandatory Release Keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Create`
 
@@ -50,7 +50,7 @@ Updates a Release Keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Release_API.Update`
 
@@ -69,7 +69,7 @@ Deletes a Release Keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Release_API.Delete`
 
