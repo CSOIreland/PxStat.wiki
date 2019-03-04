@@ -29,7 +29,7 @@ Creates a ReasonRelease
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Data.ReasonRelease_API.Create`
 
@@ -49,7 +49,7 @@ Updates a ReasonRelease
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Data.ReasonRelease_API.Update`
 
@@ -68,7 +68,7 @@ Updates a ReasonRelease
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.ReasonRelease_API.Delete`
 
