@@ -39,7 +39,7 @@ Creates a Workflow Publish.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Workflow.WorkflowPublish_API.Create`
 
