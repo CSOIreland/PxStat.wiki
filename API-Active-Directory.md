@@ -3,7 +3,7 @@ Reads Active Directory. Returns the entire Active Directory list if no CcnUserna
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` `Power User` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Security.ActiveDirectory_API.Read`
 
