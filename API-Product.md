@@ -4,7 +4,7 @@ If LngIsoCode is supplied then the API will return a translation of the product 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Product_API.Read`
 
@@ -31,7 +31,7 @@ Creates a new Product
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Product_API.Create`
 
@@ -52,7 +52,7 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Product_API.Update`
 
@@ -72,7 +72,7 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Product_API.Delete`
 
@@ -82,5 +82,5 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 | :--- | :--- | :--- | :--- | 
 | `PrcCode`| Integer | | Product Code |
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator` , `Power User` 
 
