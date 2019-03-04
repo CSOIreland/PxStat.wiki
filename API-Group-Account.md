@@ -4,7 +4,7 @@ If no parameters are sent, all data is returned. If just the GrpCode parameter i
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PXstat.Security.GroupAccount_API.Read`
 
@@ -33,7 +33,7 @@ Create the GroupAccount, i.e. creates a Group Membership.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PXstat.Security.GroupAccount_API.Create`
 
@@ -55,7 +55,7 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PXstat.Security.GroupAccount_API.Update`
 
@@ -78,7 +78,7 @@ Deletes a username/group combination.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User` 
 
 
 **Method:** `PXstat.Security.GroupAccount_API.Delete`
