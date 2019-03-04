@@ -20,7 +20,6 @@
   * System
     * Navigation
       * [Alert](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
-      * [Keyword](https://github.com/PC-Axis/PXStat/wiki/API-Keyword)
       * [Keyword  Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Product)
       * [Keyword  Release](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Release)
       * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
