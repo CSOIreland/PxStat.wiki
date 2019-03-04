@@ -3,7 +3,7 @@ Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleas
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.ReasonRelease_API.Read`
 
