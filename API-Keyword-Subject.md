@@ -31,7 +31,7 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Subject_API.Create`
 
@@ -50,7 +50,7 @@ Updates a subject keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Subject_API.Update`
 
@@ -70,7 +70,7 @@ Deletes a subject keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Subject_API.Delete`
 
