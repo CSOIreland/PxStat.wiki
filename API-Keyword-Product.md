@@ -3,7 +3,7 @@ Reads product keywords. If all parameters are sent then all KeywordProducts are 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser`  
+**Privilege :** `Administrator` , `Power User`   
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Read`
 
@@ -32,7 +32,7 @@ Creates a non-mandatory product keyword
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`   
+**Privilege :** `Administrator` , `Power User`    
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Create`
 
@@ -53,7 +53,7 @@ Updates a product keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`  
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Update`
 
@@ -74,7 +74,7 @@ Updates a product keyword.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`  
+**Privilege :** `Administrator` , `Power User`   
 
 **Method:** `PxStat.System.Navigation.Keyword_Product_API.Delete`
 
