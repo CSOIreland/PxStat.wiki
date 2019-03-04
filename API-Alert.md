@@ -26,7 +26,7 @@ Reads one or more alerts but only if they are in the past
 
 **Authentication:** `Windows` 
 
-**Privilege :** `All` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
 
@@ -52,7 +52,7 @@ Reads one or more alerts but only if they are in the past
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.System.Navigation.Alert.Alert_API.Create`
 
@@ -71,7 +71,7 @@ Updates an Alert
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator`  , `Power User`  
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
 
@@ -93,7 +93,7 @@ Deletes an Alert
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
 
