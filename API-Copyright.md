@@ -3,7 +3,7 @@ Reads Copyright.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` `PowerUser` `Moderator` 
 
 **Method:** `PxStat.System.Settings.Copyright_API.Read`
 
@@ -11,7 +11,7 @@ Reads Copyright.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode` | Integer | 0 or empty| A code to describe the copyright owner of the statistical data |
+|`CprCode` | String | 0 or empty| A code to describe the copyright owner of the statistical data |
 
 **Return:** `Array` [ `Object` ]
 
