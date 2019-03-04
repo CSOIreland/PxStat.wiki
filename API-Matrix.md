@@ -3,7 +3,7 @@ Returns the Matrix for a given release code and language
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :**  `Moderator` `PowerUser` 
 
 **Method:** `PxStat.Data.Matrix_API.Read`
 
