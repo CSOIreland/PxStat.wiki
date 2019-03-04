@@ -3,7 +3,7 @@ Reads the list of Request entities
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `PowerUser` 
 
 **Method:** `PxStat.Workflow.Request_API.Read`
 
