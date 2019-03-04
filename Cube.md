@@ -3,7 +3,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `All`
+**Privilege :** `Administrator` `Moderator` `Power User` 
 
 **Method:** `PxStat.Data.Cube_API.ReadCollection`
 
