@@ -31,7 +31,7 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin`, `Power User`,`Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Group_API.Read`
 
@@ -59,7 +59,7 @@ Creates a new Group.
 
 **Authentication:**  `Windows`
 
-**Privilege :** `Admin` `Power User`
+**Privilege :** `Administrator`  , `Power User` 
 
 **Method:** `PxStat.Security.Group_API.Create`
 
@@ -83,7 +83,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 
 **Authentication:**  `Windows`
 
-**Privilege :** `Admin` `Power User`
+**Privilege :** `Administrator`  , `Power User` 
 
 **Method:** `PxStat.Security.Group_API.Update`
 
@@ -105,7 +105,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 
 **Authentication:**  `Windows`
 
-**Privilege :** `Admin` `Power User`
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.Security.Group_API.Delete`
 
