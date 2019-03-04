@@ -3,7 +3,7 @@ Reads a Release. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Moderator` , `PowerUser` 
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `Pxstat.Data.Release_API.Read`
 
@@ -44,7 +44,7 @@ Reads the Previous live Release to the supplied Release code. The view is restri
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `Pxstat.Data.Release_API.ReadPrevious`
 
@@ -87,7 +87,7 @@ Reads the Previous live Release to the supplied Release code. The view is restri
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `Pxstat.Data.Release_API.ReadList`
 
@@ -121,7 +121,7 @@ Reads a list of Releases that are associated with a given Product
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`
 
 **Method:** `Pxstat.Data.Release_API.ReadListByProduct`
 
@@ -148,7 +148,7 @@ Reads a list of Releases that are associated with a given Product
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator`  , `Power User`
 
 **Method:** `Pxstat.Data.Release_API.DeleteWip`
 
@@ -166,7 +166,7 @@ Updates the value of the Release Analytical flag
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator` , `Power User`
 
 **Method:** `Pxstat.Data.Release_API.UpdateAnalyticalFlag`
 
@@ -185,7 +185,7 @@ Updates the value of the Dependency Flag
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`
 
 **Method:** `Pxstat.Data.Release_API.UpdateDependencyFlag`
 
@@ -204,7 +204,7 @@ Updates the Product associated with the Release
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`
 
 **Method:** `Pxstat.Data.Release_API.UpdateProduct`
 
@@ -223,7 +223,7 @@ Updates the Comment of a Release
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :**`Administrator` , `Power User` 
 
 **Method:** `Pxstat.Data.Release_API.UpdateComment`
 
@@ -242,7 +242,7 @@ Deletes a Release Comment
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`
 
 **Method:** `Pxstat.Data.Release_API.DeleteComment`
 
