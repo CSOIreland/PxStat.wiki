@@ -3,7 +3,7 @@ Gets details of a Workflow Request and corresponding Response and Publish. The W
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.Workflow.Workflow_API.Read`
 
@@ -48,7 +48,7 @@ Reads a list of Workflows that are in a state of Awaiting Publish
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator` , `PowerUser`
 
 **Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingPublish`
 
@@ -74,7 +74,7 @@ Reads a list of Workflows that are in a state of Awaiting Response
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator` , `PowerUser`
 
 **Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingResponse`
 
@@ -100,7 +100,7 @@ Reads a list of Workflows that are in a state of Work In Progress
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`
+**Privilege :** `Administrator` , `PowerUser`
 
 **Method:** `PxStat.Workflow.Workflow_API.WorkInProgress`
 
@@ -121,7 +121,7 @@ Reads a Workflow History
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.Workflow.Workflow_API.ReadHistory`
 
@@ -178,25 +178,5 @@ Reads a Workflow History
 | ``| String | |
 | ``| String | |
 
-## Delete
- Entry point to the API method - Deletes a Copyright
 
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
 
