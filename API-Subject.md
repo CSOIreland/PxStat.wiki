@@ -4,7 +4,7 @@ If the LngIsoCode parameter is supplied then the API will return the Subject nam
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Subject_API.Read`
 
@@ -28,7 +28,7 @@ Creates a new Subject.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Subject_API.Create`
 
@@ -46,7 +46,7 @@ Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin`,`PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Subject_API.Update`
 
@@ -66,7 +66,7 @@ Deletes a Subject
 
 **Authentication:**  `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Navigation.Subject_API.Delete`
 
