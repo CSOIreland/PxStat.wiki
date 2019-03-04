@@ -3,7 +3,7 @@ Reads a Reason. If no parameters are passed then all Reasons will be returned. I
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Reason_API.Read`
 
@@ -28,7 +28,7 @@ Creates a Reason
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.System.Settings.Reason_API..Create`
 
@@ -51,7 +51,7 @@ Updates a Reason
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` `Moderator`
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.System.Settings.Reason_API.Update`
 
@@ -72,7 +72,7 @@ Deletes a Reason
 
 **Authentication:** `Windows`
 
-**Privilege:** `Admin` `PowerUser` `Moderator`
+**Privilege:** `Administrator` , `Moderator` , `Power User` 
 
 **Method:** `PxStat.System.Settings.Reason_API.Delete`
 
