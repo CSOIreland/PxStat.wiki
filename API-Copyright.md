@@ -3,7 +3,7 @@ Reads Copyright.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` `PowerUser` `Moderator` 
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Copyright_API.Read`
 
@@ -28,7 +28,7 @@ Creates a new Copyright
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Copyright_API.Create`
 
@@ -50,7 +50,7 @@ Updates an existing copyright
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser` 
+**Privilege :** `Administrator` , `Power User`  
 
 **Method:** `PxStat.System.Settings.Copyright_API.Update`
 
@@ -73,7 +73,7 @@ Deletes a Copyright
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin` `PowerUser`  
+**Privilege :** `Administrator` , `Power User`   
 
 **Method:** `PxStat.System.Settings.Copyright_API.Delete`
 
