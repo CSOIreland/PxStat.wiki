@@ -3,7 +3,7 @@ Reads a Release. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Moderator`,`PowerUser` 
+**Privilege :** `Moderator` , `PowerUser` 
 
 **Method:** `Pxstat.Data.Release_API.Read`
 
