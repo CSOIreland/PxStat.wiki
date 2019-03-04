@@ -6,7 +6,7 @@ Read a summary of analytics
 
 **Authentication:** `Windows` 
 
-**Privilege :** `PowerUser` or `Moderator` 
+**Privilege :** `Moderator` , `Power User` 
 
 **Method:** `PxStat.Security.Analytic_API.Read`
 
