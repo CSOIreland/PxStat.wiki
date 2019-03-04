@@ -4,7 +4,7 @@ Creates a Workflow Response
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Admin`  `PowerUser`
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.Workflow.WorkflowResponse_API.Create`
 
