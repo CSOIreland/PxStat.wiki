@@ -82,5 +82,5 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 | :--- | :--- | :--- | :--- | 
 | `PrcCode`| Integer | | Product Code |
 
-**Privilege :** `Administrator` , `Power User` 
+
 
