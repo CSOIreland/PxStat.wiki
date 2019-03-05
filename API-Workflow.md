@@ -1,5 +1,5 @@
 ## Read
-Gets details of a Workflow Request and corresponding Response and Publish. The WrqCurrentFlagOnly parameter is used to indicate whether or not we only want to read the current Workflow Request. 
+Gets details of a Workflow Request and corresponding Response and Signoff. The WrqCurrentFlagOnly parameter is used to indicate whether or not we only want to read the current Workflow Request. 
 
 **Authentication:** `Windows` 
 
@@ -41,7 +41,7 @@ Gets details of a Workflow Request and corresponding Response and Publish. The W
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 |RqsCcnName | String | First and last name of the user that created the Workflow Request |
 |RspCcnName | String | First and last name of the user that created the Workflow Response|
-|PblCcnName | String | First and last name of the user that created the Workflow Publish|
+|PblCcnName | String | First and last name of the user that created the Workflow Signoff|
 
 ## ReadAwaitingSignoff
 Reads a list of Workflows that are in a state of Awaiting Signoff
