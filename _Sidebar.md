@@ -37,7 +37,7 @@
       * [Comment](https://github.com/PC-Axis/PXStat/wiki/API-Comment)
       * [Request](https://github.com/PC-Axis/PXStat/wiki/API_Request)
       * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
-      * [WorkflowPublish](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowPublish)
+      * [WorkflowSignoff](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowPublish)
       * [WorkflowRequest](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
       * [WorkflowResponse](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
