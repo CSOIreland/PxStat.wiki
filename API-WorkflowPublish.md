@@ -1,9 +1,9 @@
 
 
 ## Create
-Creates a Workflow Publish.
+Creates a Workflow Signoff.
 
-   Rules for Workflow Publish:
+   Rules for Workflow Signoff:
      
      The actions will depend on (a) the Request type and (b) the current status of the Release
      
@@ -41,15 +41,15 @@ Creates a Workflow Publish.
 
 **Privilege :** `Administrator` , `Power User`  
 
-**Method:** `PxStat.Workflow.WorkflowPublish_API.Create`
+**Method:** `PxStat.Workflow.WorkflowSignoff_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode | Int |  | Release code|
-|PblCode | String |  | Publish code|
-|CmmValue | String |  | Comment for Publish|
+|SgnCode | String |  | Signoff code|
+|CmmValue | String |  | Comment for Signoff|
 
 **Return:** `success` or `error`
 
