@@ -47,5 +47,8 @@ Creates a Workflow Signoff.
 
 
 **Return:** `success` or `error`
-
-
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|RlsCode | Int |  | Release code|
+|SgnCode | String |  | Signoff code|
+|CmmValue | String |  | Comment for Signoff |
