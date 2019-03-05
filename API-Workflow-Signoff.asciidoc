@@ -45,12 +45,6 @@ Creates a Workflow Signoff.
 
 **Parameters:**
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|RlsCode | Int |  | Release code|
-|SgnCode | String |  | Signoff code|
-|CmmValue | String |  | Comment for Signoff|
-
 
 **Return:** `success` or `error`
 
