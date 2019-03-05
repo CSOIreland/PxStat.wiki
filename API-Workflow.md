@@ -34,23 +34,23 @@ Gets details of a Workflow Request and corresponding Response and Publish. The W
 |RspCmmValue | String | Comment for Workflow Response |
 |RspCcnCreateUsername | String | AD username of the account the created the Workflow Response |
 |RspDtgCreateDatetime | Datetime | Time and Date of Workflow Response creation |
-|PblCode | String |  Workflow Publish code, e.g. one of "APPROVED","REJECTED" |
-|PblValue | String | Description of the Workflow Publish |
-|PblCmmValue | String | Comment for the Workflow Publish |
-|PblCcnCreateUsername | String | AD username of the account the created the Workflow Publish |
-|PblDtgCreateDatetime | Datetime | Time and Date of Workflow Publish creation |
+|SgnCode | String |  Workflow Signoff code, e.g. one of "APPROVED","REJECTED" |
+|SgnValue | String | Description of the Workflow Signoff|
+|SgnCmmValue | String | Comment for the Workflow Signoff|
+|SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
+|SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 |RqsCcnName | String | First and last name of the user that created the Workflow Request |
 |RspCcnName | String | First and last name of the user that created the Workflow Response|
 |PblCcnName | String | First and last name of the user that created the Workflow Publish|
 
-## ReadAwaitingPublish
-Reads a list of Workflows that are in a state of Awaiting Publish 
+## ReadAwaitingSignoff
+Reads a list of Workflows that are in a state of Awaiting Signoff
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `PowerUser`
 
-**Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingPublish`
+**Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingSignoff`
 
 **Parameters:**
 None
@@ -150,11 +150,11 @@ Reads a Workflow History
 | `WrsCmmValue`| String |Comment for Workflow Response |
 | `WrsDtgCreateCcnUsername`| String |AD username of the account that created the Workflow Response|
 | `WrsDtgCreateDateTime`| Datetime|Time and Date of Workflow Response creation |
-| `PblCode`| String |Workflow Publish code, e.g. one of "APPROVED","REJECTED" |
-| `PblValue`| String |Description of the Workflow Publish |
-| `PblCmmValue`| String |Comment for Workflow Publish|
-| `PblDtgCreateCcnUsername`| String |AD username of the account that created the Workflow |
-| `PblDtgCreateDateTime`| Datetime| Time and Date of Workflow Publish creation|
+| `SgnCode`| String |Workflow Signoff code, e.g. one of "APPROVED","REJECTED" |
+| `SgnValue`| String |Description of the Workflow Signoff|
+| `SgnCmmValue`| String |Comment for Workflow Signoff|
+| `SgnDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
+| `SgnDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
 
 ## Delete
  Entry point to the API method - Deletes a Copyright
