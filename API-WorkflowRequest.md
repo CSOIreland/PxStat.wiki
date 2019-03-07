@@ -15,12 +15,12 @@ Creates a Workflow Request
 | :--- | :--- | :--- | :--- | 
 |RqsCode |String|  | Request code|
 |CmmValue |String  |  | Request comment|
-|WrqDatetime |DateTime  |  | Requested Datetime of Release|
+|WrqDatetime |DateTime  | null for FLAG,ROLLBACK,DELETE | Requested Datetime of Release|
 |RlsCode |Int  |  | Release code|
-|WrqEmergencyFlag |Boolean  |  |Flag to indicate Emergency Release |
-|WrqReservationFlag | Boolean   |  |Flag to indicate Reservation |
-|WrqArchiveFlag |Boolean    |  |Flag to indicate Archive |
-|WrqAlertFlag | Boolean   |  | Flag to indicate Alert|
+|WrqEmergencyFlag |Boolean  | null for FLAG,ROLLBACK,DELETE |Flag to indicate Emergency Release |
+|WrqReservationFlag | Boolean   | null for ROLLBACK,DELETE |Flag to indicate Reservation |
+|WrqArchiveFlag |Boolean    | null for ROLLBACK,DELETE |Flag to indicate Archive |
+|WrqAlertFlag | Boolean   | null ROLLBACK,DELETE | Flag to indicate Alert|
 
 **Return:** `success` `error`
 
