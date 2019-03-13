@@ -84,6 +84,7 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`Score` |Int |Relevance score for keyword searches* |
 <p>
 *Higher score indicates more relevance. A score of zero is returned for entity searches. It is expected that entity search results take precedence over keyword searches.
+<p>
 _classification_ <p>
 
 | Name | Type | Description  |
