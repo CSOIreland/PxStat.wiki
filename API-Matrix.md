@@ -98,12 +98,12 @@ PxStat.Data.Matrix_API.ReadDataset
 | matrix| String |  | Matrix Code|
 | release| Int |  |Release ID |
 | language| String |  |ISO Language code |
-|format | String |  | Data Format|
+|format | String |  | Data Format*|
 | role| Role|  | Role|
 |dimension | Dimension  |  | Dimensions for read|
-
+*Valid values: "px","csv","json-stat"
 **Return:** `Dataset`
-
+Note - The format of the returned database depends on the Dataset "format" parameter supplied.
 
 ## ReadMetadata
 Reads the Matrix metadata
