@@ -101,8 +101,11 @@ PxStat.Data.Matrix_API.ReadDataset
 |format | String |  | Data Format*|
 | role| Role|  | Role|
 |dimension | Dimension  |  | Dimensions for read|
-*Valid values: "px","csv","json-stat"
+
 **Return:** `Dataset`
+
+*Valid values: "px","csv","json-stat"
+
 Note - The format of the returned database depends on the Dataset "format" parameter supplied.
 
 ## ReadMetadata
