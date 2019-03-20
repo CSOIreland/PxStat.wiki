@@ -106,7 +106,7 @@ PxStat.Data.Matrix_API.ReadDataset
 
 *Valid values: "px","csv","json-stat"
 
-Note - The format of the returned database depends on the Dataset "format" parameter supplied.
+Note - The format of the returned dataset depends on the Dataset "format" parameter supplied.
 
 ## ReadMetadata
 Reads the Matrix metadata
