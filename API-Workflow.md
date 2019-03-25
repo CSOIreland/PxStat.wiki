@@ -143,6 +143,7 @@ Reads a Workflow History
 | `WrqEmergencyFlag`| Boolean|Emergency flag indicator |
 | `WrqReservationFlag`| Boolean|Reservation flag indicator |
 | `WrqAlertFlag`| Boolean|Alert flag indicator |
+| `WrqArchiveFlag`| Boolean|Archive flag indicator |
 | `WrqDtgCreateCcnUsername`| String | AD username of the account that created the Workflow Request|
 | `WrqDtgCreateDateTime`| Datetime|Time and Date of Workflow Request creation |
 | `RspCode`| String | Workflow Response code, e.g. one of "APPROVED","REJECTED"|
