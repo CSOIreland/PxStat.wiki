@@ -39,9 +39,6 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 |SgnCmmValue | String | Comment for the Workflow Signoff|
 |SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
-|RqsCcnName | String | First and last name of the user that created the Workflow Request |
-|RspCcnName | String | First and last name of the user that created the Workflow Response|
-|PblCcnName | String | First and last name of the user that created the Workflow Signoff|
 
 ## ReadAwaitingSignoff
 Reads a list of Workflows that are in a state of Awaiting Signoff
