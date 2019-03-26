@@ -143,24 +143,6 @@ Reads a list of Releases that are associated with a given Product
 |`RlsVersion`|Int |Release Version  |
 
 
-## DeleteWip
- Deletes a Release - only if it is Work in Progress (WIP)
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator`  , `Power User`
-
-**Method:** `Pxstat.Data.Release_API.DeleteWip`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release code |
-
-**Return:** `success` or  `error`
-
-
 ## UpdateAnalyticalFlag
 Updates the value of the Release Analytical flag
 
