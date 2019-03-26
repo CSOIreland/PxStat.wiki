@@ -14,6 +14,8 @@ Creates a Workflow Signoff.
 	 release to the corresponding values of the Workflow Request 
      - If there is a previous release for that Matrix Code, it sets the DatetimeTo to the 
 	 WorkflowRequest Datetime
+     - There must be a live Product associated with the Release before it can be published
+
      
      Request type FLAG
      - Release must either be LiveNow or LiveNext
