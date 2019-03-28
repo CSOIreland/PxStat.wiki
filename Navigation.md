@@ -73,7 +73,7 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`RlsReservationFlag` |Boolean |Reservation flag indicator  |
 |`RlsArchiveFlag` |Boolean |Archive flag indicator  |
 |`RlsAnalyticalFlag` |Boolean |Analytical flag indicator  |
-|`RlsDependencyFlag` |Boolean |Archive flag indicator  |
+|`RlsDependencyFlag` |Boolean |Dependency flag indicator  |
 |`CprCode` |String |Copyright code  |
 |`CprValue` |String |Copyright value  |
 |`LngIsoCode` |String |ISO Language code of the returned Matrix  |
