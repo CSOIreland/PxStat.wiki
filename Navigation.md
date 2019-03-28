@@ -73,6 +73,7 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`RlsReservationFlag` |Boolean |Reservation flag indicator  |
 |`RlsArchiveFlag` |Boolean |Archive flag indicator  |
 |`RlsAnalyticalFlag` |Boolean |Analytical flag indicator  |
+|`RlsDependencyFlag` |Boolean |Archive flag indicator  |
 |`CprCode` |String |Copyright code  |
 |`CprValue` |String |Copyright value  |
 |`LngIsoCode` |String |ISO Language code of the returned Matrix  |
@@ -92,6 +93,8 @@ _classification_ <p>
 | :--- | :--- | :--- | 
 |`ClsCode` |String |Classification code |
 |`ClsValue` |String |Classification value |
+|`ClsGeoFlag` |String |Geo Flag - Indicates this is geographic data|
+|`ClsGeoUrl` |String |Geo Url - The url of the Geo resource |
 
 
 
