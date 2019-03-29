@@ -43,6 +43,7 @@
       * [WorkflowResponse](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
   
    * PxBuild
+      *[PxFileBuild](https://github.com/PC-Axis/PXStat/wiki/PxFileBuild)
 
 </p>
 </details>
