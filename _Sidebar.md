@@ -42,7 +42,7 @@
       * [WorkflowRequest](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
       * [WorkflowResponse](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
   
-   *PxBuild
+   * PxBuild
 
 </p>
 </details>
