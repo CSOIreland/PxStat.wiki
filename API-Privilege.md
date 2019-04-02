@@ -4,7 +4,7 @@ Otherwise it returns the privilege corresponding to the PrvCode parameter
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.Security.Privilege_API.Read`
 
