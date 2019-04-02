@@ -28,7 +28,7 @@ Creates a Reason
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.System.Settings.Reason_API..Create`
 
@@ -51,7 +51,7 @@ Updates a Reason
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.System.Settings.Reason_API.Update`
 
@@ -72,7 +72,7 @@ Deletes a Reason
 
 **Authentication:** `Windows`
 
-**Privilege:** `Administrator` , `Moderator` , `Power User` 
+**Privilege:** `Administrator` , `Power User` 
 
 **Method:** `PxStat.System.Settings.Reason_API.Delete`
 
