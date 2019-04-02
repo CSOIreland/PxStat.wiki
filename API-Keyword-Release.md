@@ -3,7 +3,7 @@ Reads a Keyword Release. If no parameters are sent then all KeywordReleases will
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `Administrator` , `Power User` 
 
 **Method:** `PxStat.System.Navigation.Keyword_Release_API.Read`
 
