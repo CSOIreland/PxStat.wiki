@@ -5,7 +5,7 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User`
+**Privilege :** `Administrator` , `Power User`
 
 **Method:** `PxStat.Security.Trace_API.Read`
 
@@ -35,7 +35,7 @@ Gets a list of the different Trace types.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `Administrator` ,  `Power User` 
 
 **Method:** `PxStat.Security.Trace_API.ReadType`
 
