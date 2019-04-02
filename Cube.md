@@ -1,9 +1,9 @@
 ## ReadCollection
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `N/A` 
 
 **Method:** `PxStat.Data.Cube_API.ReadCollection`
 
@@ -46,9 +46,9 @@ JSON-stat structure. Please refer to JSON-stat documentation. An example (contai
 ## ReadDataset
  Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `N/A` 
 
 **Method:** `PxStat.Data.Cube_API.ReadDataset`
 
@@ -98,9 +98,9 @@ An example call is shown:
 ## ReadMetadata
  Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `N/A` 
 
 **Method:** `PxStat.Data.Cube_API.ReadMetadata`
 
@@ -119,11 +119,11 @@ An example call is shown:
 **Return:** Metadata in JSON-stat format. 
 
 ## ReadPreDataset
- Reads a non live dataset based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+ Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `N/A` 
 
 **Method:** `PxStat.Data.Cube_API.ReadPreDataset`
 
