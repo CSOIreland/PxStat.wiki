@@ -1,9 +1,9 @@
 ## Read
 Reads a summary of Subjects and Products for navigation purposes. If the LngIsoCode parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
+**Privilege :** `N/A`  
 
 **Method:** `PxStat.System.Navigation.Navigation_API.Read`
 
@@ -34,9 +34,9 @@ _product_ <p>
 To use this API either the "Search" parameter or at least one of the other parameters (apart from LngIsoCode) must be sent.<p>
 The LngIsoCode parameter tells the API which language is used to return the data. If there is a version of a Matrix in that language then the returned data will be in that Language. 
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
+**Privilege :** `N/A`  
 
 **Method:** `PxStat.System.Navigation.Subject_API.Read`
 
