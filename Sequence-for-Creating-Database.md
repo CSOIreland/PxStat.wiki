@@ -26,7 +26,7 @@ Click ok to continue once you have selected the database owner:
 
 **2.** Create user **`pxstat`** with login.
 
-<details><summary>Create user **`pxstat`** with login</summary>
+<details><summary>Create user `pxstat` with login</summary>
 <p>
 
 Create a new User 
