@@ -40,11 +40,14 @@ Add user Pxstat and the DBO schema.
 <br/>
 
 
-**3.** Note : Add certificate to store on the Server first, if required?????????????????????????????????.
+**3.** Note : Add certificate to store on the Server first, if required.
 
 **4.** Manually create encryption keys on database as DB owner.
 
-<details><summary>Manually create encryption keys on database as DB owner. This should be done locally on the server. To add the encryption to the database you will need to be logged into sql server manager as Administrator. </summary>
+<details><summary>Manually create encryption keys on database as DB owner. This should be done locally on the server. To add the encryption to the database you will need to be logged into sql server manager as Administrator.
+
+The TD_DATA/TDT_VALUE, TD_MATRIX/MTR_INPUT and TT_COMPARE_DATA/CDT_TDT_VALUE columns all need to be encrypted.
+ </summary>
 <p>
 
 Use the Object Explorer to locate the database – 
