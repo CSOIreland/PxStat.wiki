@@ -46,11 +46,11 @@ Add user Pxstat and the DBO schema.
 
 <details><summary>Manually create encryption keys on database as DB owner. 
 
-
+<br/>
 This should be done locally on the server. To add the encryption to the database you will need to be logged into sql server manager as Administrator.
 
 
-
+<br/>
 The TD_DATA/TDT_VALUE, TD_MATRIX/MTR_INPUT and TT_COMPARE_DATA/CDT_TDT_VALUE columns all need to be encrypted.
  </summary>
 <p>
