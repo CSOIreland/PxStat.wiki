@@ -44,7 +44,7 @@ Add user Pxstat and the DBO schema.
 
 **4.** Manually create encryption keys on database as DB owner.
 
-<details><summary>Manually create encryption keys on database as DB owner.</summary>
+<details><summary>Manually create encryption keys on database as DB owner. This should be done locally on the server. To add the encryption to the database you will need to be logged into sql server manager as Administrator. </summary>
 <p>
 
 Use the Object Explorer to locate the database – 
