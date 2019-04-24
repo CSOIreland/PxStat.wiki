@@ -83,8 +83,7 @@ An example call is shown:
       "Statistic"
     ]
   },
-  "dimension": [],
-  "m2m": false
+  "dimension": []
 }
     	,
     "id": "2"
