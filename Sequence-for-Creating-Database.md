@@ -98,8 +98,11 @@ Enter the name of the column encryption key
 </details>
 <br/>
 
-**6.** Run datamodel.sql. This will create `Tables`, `Users`, `Database Roles`.
+**5.** Run datamodel.sql. This will create `Tables`, `Users`, `Database Roles`.
 
+**6.** Encrypt the columns in the Database
+
+<p>
 We have successfully completed the configuration. Now, it’s time to apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
 
 •	Browse the Columns tab 
@@ -127,14 +130,14 @@ We have successfully completed the configuration. Now, it’s time to apply the 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption9.png)
 
 •	Verify the summary of settings and click Finish
+</p>
 
 
-
-**5.** Download the Repository files for your system.
+**7.** Download the Repository files for your system.
  
 
 
-**7.** Run powershell script as Administrator with DB owner credentials. This will load `Stored Procedures`, `Types`  and `Views`.
+**8.** Run powershell script as Administrator with DB owner credentials. This will load `Stored Procedures`, `Types`  and `Views`.
 
 
 
