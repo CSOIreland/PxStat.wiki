@@ -101,7 +101,7 @@ Enter the name of the column encryption key
 **5.** Run datamodel.sql. This will create `Tables`, `Users`, `Database Roles`.
 
 **6.** Encrypt the columns in the Database
-<details><summary>Encrypt the columns in the Database as DB owner. 
+<details><summary>Encrypt the columns in the Database as DB owner.</summary>
 <p>
 We have successfully completed the configuration. Now, it’s time to apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
 
