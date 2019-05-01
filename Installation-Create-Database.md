@@ -11,7 +11,7 @@ Create a new database:
  
 [[/images/Installation-Create-Database/database.png]]
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/database.png)    
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/images/database.png)    
       
 Name the Database and add an owner: 
 
