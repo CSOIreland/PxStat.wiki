@@ -1,6 +1,6 @@
 
  
-![alt text](../../blob/master/wiki/Image/NewDatabase.PNG)
+![alt text](../../blob/master/Images/NewDatabase2.PNG)
 
 # **Sequence for creating database**.
 ---------------------------
