@@ -2,13 +2,17 @@
 ---------------------------
 **1.** Create new DB and owner user with login.
 
+Create an Admin User account in Security/Logins.
+
+[[/images/Installation-Create-Database/AdminUserLogin2.png]]
+
 <details><summary>Create new DB and owner user with login.</summary>
 <p>
 Create a new database:
  
 [[/images/Installation-Create-Database/database.png]]
 
-[[/images/Installation-Create-Database/AdminUserLogin2.png]]
+
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/images/AdminUserLogin2.PNG)    
       
