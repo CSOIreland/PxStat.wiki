@@ -8,7 +8,7 @@
 <br/>
 Create an Admin User account in Security/Logins.
 <br/>
-[[/images/Installation-Create-Database/AdminUserLogin2.png]]
+[[/images/Installation-Create-Database/adminuser.png]]
 
 
 Create a new database:
