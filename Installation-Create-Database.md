@@ -35,7 +35,7 @@ Click ok to continue once you have selected the database owner.
 <p>
 
 Create a new User 
-[[/images/Installation-Create-Database/newuser.png]]
+[[/images/Installation-Create-Database/adduser.png]]
 
 
 Add user Pxstat and the DBO schema.
