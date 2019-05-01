@@ -109,29 +109,23 @@ We have successfully completed the configuration. Now, it’s time to apply the 
 
 •	Browse the Columns tab 
 
-•	Right-click the column and select Encrypt Column 
+•	Right-click the column and select Encrypt Column  We do this for the Data table TDT_VALUE column and 
+        the Matrix MTR_INPUT column.
 
-•	Select the Encryption Type: Select either of the available options, since Always Encrypted supports two types of encryption: Randomized and Deterministic 
+[[/images/Installation-Create-Database/encryptcolumn1.png]
 
-•	Use the drop-down, and select the Column Encryption Key, which is already tied with the Column Master Key 
+•	Tick the box next to the column you are encrypting. 
 
-•	Click Next
+•	Set the Encryption Type  to Deterministic from the options. 
 
+•	Use the drop-down, and select the relevant Column Encryption Key, which is already tied with the Column Master Key 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption6.png)
+•	Click Next and follow the on screen instructions to finish.
 
+[[/images/Installation-Create-Database/mtr_input.png]
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption7.png)
+[[/images/Installation-Create-Database/tdt_value.png]
 
-•	Click Next
-
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption8.png)
-
-•	Click default Proceed to finish radio button
-
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption9.png)
-
-•	Verify the summary of settings and click Finish
 </p>
 </details>
 <br/>
