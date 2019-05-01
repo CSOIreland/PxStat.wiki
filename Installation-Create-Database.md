@@ -67,6 +67,7 @@ Use the Object Explorer to locate the database –
 
 •	Select the Always Encrypted Keys option 
 
+[[/images/Installation-Create-Database/userdetails.png]]
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption1.png)
 
 •	Right-click and select New Column Master Key -  
