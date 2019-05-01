@@ -9,47 +9,47 @@
 
 **2.** Create Hard Link / Directory Junction
 
- [[/images/Installation-Client/servercert.png]]
+ [[/images/Installation-Server/servercert.png]]
 
 
 **3.** Copy compiled/publish server content 
 
-[[/images/Installation-Client/addwebsite.png]]
+[[/images/Installation-Server/addwebsite.png]]
 
 
 **4.** Add binding
 
-[[/images/Installation-Client/binding.png]]
+[[/images/Installation-Server/binding.png]]
 
 
 **5.** Convert Private and Public to Applications
 
-[[/images/Installation-Client/converttoapp.png]]
+[[/images/Installation-Server/converttoapp.png]]
 
 
 **6.** Logging
 
 
-[[/images/Installation-Client/logging.png]]
-[[/images/Installation-Client/logging2.png]]
+[[/images/Installation-Server/logging.png]]
+[[/images/Installation-Server/logging2.png]]
 
 **7.** Install IIS module for Windows Authentication
 
-[[/images/Installation-Client/installiismodule.png]]
+[[/images/Installation-Server/installiismodule.png]]
 
-[[/images/Installation-Client/installiismodule2.png]]
+[[/images/Installation-Server/installiismodule2.png]]
 
-[[/images/Installation-Client/installiismodule3.png]]
+[[/images/Installation-Server/installiismodule3.png]]
 
-[[/images/Installation-Client/installiismodule4.png]]
+[[/images/Installation-Server/installiismodule4.png]]
 
 **8.** Install, close and re-open IIS
 
-[[/images/Installation-Client/installiismodule5.png]]
+[[/images/Installation-Server/installiismodule5.png]]
 
-[[/images/Installation-Client/installiismodule6.png]]
+[[/images/Installation-Server/installiismodule6.png]]
 
-[[/images/Installation-Client/installiismodule7.png]]
+[[/images/Installation-Server/installiismodule7.png]]
 
 
 
