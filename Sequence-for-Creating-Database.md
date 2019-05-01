@@ -1,6 +1,6 @@
 
  
-![alt text](wiki/Sequence-for-Creating-Database/NewDatabase2.PNG)
+![alt text](NewDatabase2.PNG)
 
 # **Sequence for creating database**.
 ---------------------------
