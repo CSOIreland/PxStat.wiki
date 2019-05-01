@@ -5,7 +5,7 @@
 
 [[/images/Installation-Client/createiis.png]]
 
-[[/images/Installation-Client/createiis2.png]]
+[[/images/Installation-Client/createiiss2.png]]
 
 **2.** Go to IIS 
        Add SSL Certificate
@@ -30,12 +30,12 @@
 **6.** Add HTTPS binding
 
 
-[[/images/Installation-Client/defaultdoc.png.png]]
+[[/images/Installation-Client/defaultdocpng]]
 
 
 **7.** Check default documents
 
-[[/images/Installation-Client/userdetails.png]]
+[[/images/Installation-Client/defaultdoc.png]]
 
 **8.** Setup Logging
 
