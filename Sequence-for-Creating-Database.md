@@ -1,5 +1,6 @@
 
- 
+ [[/images/NewDatabase2.PNG|ALT TEXT]]
+
 ![alt text](NewDatabase2.PNG)
 
 # **Sequence for creating database**.
