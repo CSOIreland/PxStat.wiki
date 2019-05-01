@@ -20,9 +20,8 @@ Name the Database and add the Admin User as the owner:
 
 [[/images/Installation-Create-Database/newdatabase.png]]
 
-Click ok to continue once you have selected the database owner: 
+Click ok to continue once you have selected the database owner. 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/NewDatabase2.PNG)
 
 </p>
 </details>
