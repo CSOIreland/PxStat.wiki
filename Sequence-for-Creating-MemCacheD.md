@@ -2,26 +2,35 @@
 ---------------------------
 **1.** Download stable Windows Binaries for MemCacheD (https://github.com/nono303/memcached)
 
+Copy into a new folder according to the latest version number
 
 [[/images/Install-MemCacheD/memcachefolder.png]]
 
 
-Create a new database:
+Install NSSM
  
+https://nssm.cc/usage
 
+Copy into versioned folder
+
+[[/images/Install-MemCacheD/versionfolder.png]]
       
-Name the Database and add the Admin User as the owner: 
+
+Run NSSM
+
+[[/images/Install-MemCacheD/runnssm.png]]
+
+[[/images/Install-MemCacheD/runnssm2.png]]
+
+[[/images/Install-MemCacheD/runnssm3.png]]
+
+
+-m is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
+-I (uppercase i) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
 
 
 
-Click ok to continue once you have selected the database owner. 
-
-
-</p>
-</details>
-<br/>
-
-
+[[/images/Install-MemCacheD/runnssm4.png]]
 
 **2.** Create user **`pxstat`** with login.
 
