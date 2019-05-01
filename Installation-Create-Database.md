@@ -67,8 +67,8 @@ Use the Object Explorer to locate the database –
 
 •	Select the Always Encrypted Keys option 
 
-[[/images/Installation-Create-Database/userdetails.png]]
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption1.png)
+[[/images/Installation-Create-Database/encryption.png]]
+
 
 •	Right-click and select New Column Master Key -  
 
@@ -80,7 +80,7 @@ Use the Object Explorer to locate the database –
 
 The above steps create a self-signed certificate and load it into the store. 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption2.png)
+[[/images/Installation-Create-Database/masterkey.png]]
 
 Now, we need to distribute the certificate to all the client machines by using the Export and Import Certificates method. 
 
