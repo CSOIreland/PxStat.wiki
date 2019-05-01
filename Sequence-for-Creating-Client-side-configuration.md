@@ -30,7 +30,7 @@
 **6.** Add HTTPS binding
 
 
-[[/images/Installation-Client/defaultdocpng]]
+[[/images/Installation-Client/savebindings.png]]
 
 
 **7.** Check default documents
