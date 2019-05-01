@@ -3,7 +3,7 @@
 **1.** Download stable Windows Binaries for MemCacheD (https://github.com/nono303/memcached)
 
 
-[[/images/Installation-MemCacheD/memcachefolder.png]]
+[[/images/Install-MemCacheD/memcachefolder.png]]
 
 
 Create a new database:
