@@ -94,6 +94,7 @@ Enter the name of the column encryption key (We create one called CEK_MTR_INPUT 
 
 •	Verify the Always Encrypted Keys have been created. 
 
+[[/images/Installation-Create-Database/verify.png]]
 
 </p>
 </details>
