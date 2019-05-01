@@ -2,21 +2,19 @@
 ---------------------------
 **1.** Download stable Windows Binaries for MemCacheD (https://github.com/nono303/memcached)
 
-Copy into a new folder according to the latest version number
+**2.** Copy into a new folder according to the latest version number
 
 [[/images/Install-MemCacheD/memcachefolder.png]]
 
 
-Install NSSM
- 
-https://nssm.cc/usage
+**3.** Install NSSM - https://nssm.cc/usage
 
-Copy into versioned folder
+**4.** Copy into versioned folder
 
 [[/images/Install-MemCacheD/versionfolder.png]]
       
 
-Run NSSM
+**5.** Run NSSM
 
 [[/images/Install-MemCacheD/runnssm.png]]
 
@@ -32,7 +30,7 @@ Run NSSM
 
 [[/images/Install-MemCacheD/runnssm4.png]]
 
-**2.** Create user **`pxstat`** with login.
+
 
 
 
