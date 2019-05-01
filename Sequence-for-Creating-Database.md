@@ -1,3 +1,7 @@
+
+ 
+![alt text](../../blob/master/wiki/Image/NewDatabase.PNG)
+
 # **Sequence for creating database**.
 ---------------------------
 **1.** Create new DB and owner user with login.
