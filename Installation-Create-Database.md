@@ -8,6 +8,8 @@ Create a new database:
  
 [[/images/Installation-Create-Database/database.png]]
 
+[[/images/Installation-Create-Database/AdminUserLogin2.png]]
+
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/images/AdminUserLogin2.PNG)    
       
 Name the Database and add an owner: 
