@@ -1,5 +1,5 @@
 
- [[/images/Installation-Create-Database/NewDatabase2.PNG]]
+ [[/images/Installation-Create-Database/NewDatabase2.PNG
 
 # **Sequence for creating database**.
 ---------------------------
@@ -9,7 +9,7 @@
 <p>
 Create a new database:
  
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/wiki/Image/NewDatabase.PNG)
+[[/images/Installation-Create-Database/database.PNG]]
 
     
       
