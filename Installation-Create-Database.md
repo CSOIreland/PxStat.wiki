@@ -5,8 +5,9 @@
 
 <details><summary>Create new DB and owner user with login.</summary>
 <p>
+<br/>
 Create an Admin User account in Security/Logins.
-
+<br/>
 [[/images/Installation-Create-Database/AdminUserLogin2.png]]
 
 
@@ -14,13 +15,10 @@ Create a new database:
  
 [[/images/Installation-Create-Database/database.png]]
 
-
-
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/images/AdminUserLogin2.PNG)    
       
-Name the Database and add an owner: 
+Name the Database and add the Admin User as the owner: 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/NewDatabase1.PNG)
+[[/images/Installation-Create-Database/database.png]]
 
 Click ok to continue once you have selected the database owner: 
 
