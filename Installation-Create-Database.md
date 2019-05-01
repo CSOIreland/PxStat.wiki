@@ -1,8 +1,5 @@
 
- [[/images/NewDatabase2.PNG|ALT TEXT]]
-[link text](/images/NewDatabase2.PNG "ALT TEXT")
-![alt text](/images/NewDatabase2.PNG)
-![alt text](NewDatabase2.PNG)
+ [[/images/Installation-Create-Database/NewDatabase2.PNG]]
 
 # **Sequence for creating database**.
 ---------------------------
