@@ -63,14 +63,11 @@ The TD_DATA/TDT_VALUE, TD_MATRIX/MTR_INPUT and TT_COMPARE_DATA/CDT_TDT_VALUE col
 
 Use the Object Explorer to locate the database – 
  
-•	Go to the Security tab 
-
-•	Select the Always Encrypted Keys option 
-
-[[/images/Installation-Create-Database/encryption.png]]
-
+•	Go to the Security tab and select the Always Encrypted Keys option 
 
 •	Right-click and select New Column Master Key -  
+
+[[/images/Installation-Create-Database/encryption.png]]
 
 •	Enter the name of the Master Key 
 
