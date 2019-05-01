@@ -55,7 +55,7 @@
 
     * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 
-    * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Database)
+    * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
 
     * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
 
