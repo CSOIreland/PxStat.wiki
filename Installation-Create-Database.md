@@ -71,11 +71,10 @@ Use the Object Explorer to locate the database –
 
 •	Enter the name of the Master Key 
 
-•	Specify Key store, (Windows Certificates Store in this case) for the current user or local machine certificate store, or the Azure Key Vault and then select a certificate from the list. You can even one by clicking the Generate certificate option. 
+•	Specify Key store, (Windows Certificates Store in this case) for the local machine certificate store and then select your certificate from the list. 
 
 •	Click OK 
 
-The above steps create a self-signed certificate and load it into the store. 
 
 [[/images/Installation-Create-Database/masterkey.png]]
 
