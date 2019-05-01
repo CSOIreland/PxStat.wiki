@@ -82,15 +82,17 @@ Use the Object Explorer to locate the database –
 •	Now, select New Column Encryption Keys.
 
 
-Enter the name of the column encryption key 
+Enter the name of the column encryption key (We create one called CEK_MTR_INPUT and CEK_TDT_VALUE)
 
 •	Use the drop-down and select the Column Master Key 
 
 •	Click OK 
 
-•	Verify the Always Encrypted Keys 
+[[/images/Installation-Create-Database/enckey1.png]]
 
 [[/images/Installation-Create-Database/enckey1.png]]
+
+•	Verify the Always Encrypted Keys have been created. 
 
 
 </p>
