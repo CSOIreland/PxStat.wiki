@@ -18,7 +18,7 @@ Create a new database:
       
 Name the Database and add the Admin User as the owner: 
 
-[[/images/Installation-Create-Database/database.png]]
+[[/images/Installation-Create-Database/newdatabase.png]]
 
 Click ok to continue once you have selected the database owner: 
 
