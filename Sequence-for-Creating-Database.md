@@ -6,7 +6,7 @@
 <p>
 Create a new database:
  
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/NewDatabase.PNG)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/wiki/Image/NewDatabase.PNG)
 
     
       
