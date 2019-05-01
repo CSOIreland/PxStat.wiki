@@ -81,9 +81,6 @@ Use the Object Explorer to locate the database –
 
 •	Now, select New Column Encryption Keys.
 
-[[/images/Installation-Create-Database/masterkey.png]]
-
-
 
 Enter the name of the column encryption key 
 
@@ -93,7 +90,7 @@ Enter the name of the column encryption key
 
 •	Verify the Always Encrypted Keys 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption4.png)
+[[/images/Installation-Create-Database/enckey1.png]]
 
 
 </p>
