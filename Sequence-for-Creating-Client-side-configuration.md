@@ -50,7 +50,7 @@
 
 [[/images/Installation-Client/rule2.png]]
 
-[[/images/Installation-Client/rule1=3.png]]
+[[/images/Installation-Client/rule3.png]]
 
 [[/images/Installation-Client/rule4.png]]
 
