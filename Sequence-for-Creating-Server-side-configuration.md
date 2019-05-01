@@ -38,7 +38,7 @@
 [[/images/Installation-Server/installiismodule.png]]
 
 
-[[/images/Installation-Server/installissmodule2.png]]
+[[/images/Installation-Server/installiismodule2.png]]
 
 [[/images/Installation-Server/installiismodule3.png]]
 
