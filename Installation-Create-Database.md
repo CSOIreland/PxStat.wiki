@@ -76,15 +76,14 @@ Use the Object Explorer to locate the database –
 •	Click OK 
 
 
-[[/images/Installation-Create-Database/masterkey.png]]
+[[/images/Installation-Create-Database/encryptionkey.png]]
 
-Now, we need to distribute the certificate to all the client machines by using the Export and Import Certificates method. 
 
 •	Now, select New Column Encryption Keys.
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption3.png)
+[[/images/Installation-Create-Database/masterkey.png]]
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption4.png)
+
 
 Enter the name of the column encryption key 
 
@@ -94,7 +93,7 @@ Enter the name of the column encryption key
 
 •	Verify the Always Encrypted Keys 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption5.png)
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/Encryption4.png)
 
 
 </p>
