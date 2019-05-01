@@ -3,13 +3,13 @@
 **1.** Create IIS folders.
 
 
-[[/images/Installation-Server/hardlink.png]]
+[[/images/Installation-Server/createiis.png]]
 
 
 
 **2.** Create Hard Link / Directory Junction
 
- [[/images/Installation-Server/servercert.png]]
+ [[/images/Installation-Server/hardlink.png]]
 
 
 **3.** Copy compiled/publish server content 
