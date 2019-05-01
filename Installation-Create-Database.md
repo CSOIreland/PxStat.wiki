@@ -1,6 +1,3 @@
-
- [[/images/Installation-Create-Database/NewDatabase2.PNG]]
-
 # **Sequence for creating database**.
 ---------------------------
 **1.** Create new DB and owner user with login.
@@ -11,7 +8,7 @@ Create a new database:
  
 [[/images/Installation-Create-Database/database.png]]
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/images/AdminUserLogin.PNG)    
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/images/AdminUserLogin2.PNG)    
       
 Name the Database and add an owner: 
 
