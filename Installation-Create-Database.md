@@ -1,13 +1,11 @@
-# **Sequence for creating database**.
----------------------------
-**1.** Create new DB and owner user with login.
+## How to create a new SQL Server database with Microsoft SQL Server Management Studio.
+See the documentation for the [Minimum Requirements](Google.ie) for additional information.
+***
 
-
-<details><summary>Create new DB and owner user with login.</summary>
-<p>
-<br/>
-Create an Admin User account in Security/Logins.
-<br/>
+#### 1. Create new owner user with login.
+#### 2. Create an Sys Admin user account with SQL Server authentication
+i.e. `DB_SYS_ADMIN`
+<details>
 [[/images/Installation-Create-Database/adminuser.png]]
 
 
