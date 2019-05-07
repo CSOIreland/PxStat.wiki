@@ -1,142 +1,71 @@
-## How to create a new SQL Server database with Microsoft SQL Server Management Studio.
-See the documentation for the [Minimum Requirements](Google.ie) for additional information.
-***
+## Create a SysAdmin user (`DB_SYS_ADMIN`)
 
-#### 1. Create new owner user with login.
-#### 2. Create an Sys Admin user account with SQL Server authentication
-i.e. `DB_SYS_ADMIN`
-<details>
 [[/images/Installation-Create-Database/adminuser.png]]
 
+## Create a new database (`pxstat.test`)
 
-Create a new database:
- 
 [[/images/Installation-Create-Database/database.png]]
-
-      
-Name the Database and add the Admin User as the owner: 
 
 [[/images/Installation-Create-Database/newdatabase.png]]
 
-Click ok to continue once you have selected the database owner. 
+## Create an Application user (`PxStat`)
 
-
-</p>
-</details>
-<br/>
-
-
-
-**2.** Create user **`pxstat`** with login.
-
-<details><summary>Create user `pxstat` with login</summary>
-<p>
-
-Create a new User 
 [[/images/Installation-Create-Database/adduser.png]]
 
-
-Add user Pxstat and the DBO schema.
 [[/images/Installation-Create-Database/userdetails.png]]
 
-</p>
-</details>
-<br/>
+## Install the AlwaysEncrypted SSL Certificate on the Server
 
+Work in progress...
 
-**3.** Note : Add certificate to store on the Server first, if required.
+## Manually create Encryption Keys on the database as DB owner
 
-**4.** Manually create encryption keys on database as DB owner.
+**N.B.** This should be done locally on the server. To add the encryption to the database you will need to be logged into the Sql Server box and run **SSMS** (SQL server Management Studio) as an  **Administrator**.
 
-<details><summary>Manually create encryption keys on database as DB owner. 
-<br/>
-<br/>
-This should be done locally on the server. To add the encryption to the database you will need to be logged into sql server and run SSMS (Sequel server Management Studio) as an  Administrator.
+The `TD_DATA/TDT_VALUE` and `TD_MATRIX/MTR_INPUT` columns need to be encrypted.
 
-<br/>
-<br/>
-The TD_DATA/TDT_VALUE, TD_MATRIX/MTR_INPUT and TT_COMPARE_DATA/CDT_TDT_VALUE columns all need to be encrypted.
- </summary>
-<p>
-
-Use the Object Explorer to locate the database – 
- 
-•	Go to the Security tab and select the Always Encrypted Keys option 
-
-•	Right-click and select New Column Master Key -  
+Use the Object Explorer to locate the database:
+* Go to the Security tab and select the Always Encrypted Keys option 
+* Right-click and select New Column Master Key
 
 [[/images/Installation-Create-Database/encryption.png]]
 
-•	Enter the name of the Master Key 
-
-•	Specify Key store, (Windows Certificates Store in this case) for the local machine certificate store and then select your certificate from the list. 
-
-•	Click OK 
-
+* Enter the name of the Column Master Key (`CMK`)
+* Specify Key store, (Windows Certificates Store in this case) for the local machine certificate store and then select your AlwaysEncrypted SSL certificate from the list
 
 [[/images/Installation-Create-Database/encryptionkey.png]]
 
-
-•	Now, select New Column Encryption Keys.
-
-
-Enter the name of the column encryption key (We create one called CEK_MTR_INPUT and CEK_TDT_VALUE)
-
-•	Use the drop-down and select the Column Master Key 
-
-•	Click OK 
+* Select New Column Encryption Keys
+* Enter the name of the column encryption key (`CEK_MTR_INPUT`, `CEK_TDT_VALUE`)
+* Use the drop-down and select the Column Master Key (`CMK`)
 
 [[/images/Installation-Create-Database/enckey1.png]]
 
 [[/images/Installation-Create-Database/enckey1.png]]
 
-•	Verify the Always Encrypted Keys have been created. 
+* Verify the Always Encrypted Keys have been created
 
 [[/images/Installation-Create-Database/verify.png]]
 
-</p>
-</details>
-<br/>
+##  Run datamodel.sql in SSMS (SQL server Management Studio)
+This will create `Tables`, `Users` and `Database Roles` objects in the database.
 
-**5.** Run datamodel.sql. This will create `Tables`, `Users`, `Database Roles`.
+##  Encrypt the columns in the Database
+Encrypt the columns in the Database as DB owner.
 
-**6.** Encrypt the columns in the Database
-<details><summary>Encrypt the columns in the Database as DB owner.</summary>
-<p>
-We have successfully completed the configuration. Now, it’s time to apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
-
-•	Browse the Columns tab 
-
-•	Right-click the column and select Encrypt Column  We do this for the Data table TDT_VALUE column and 
-        the Matrix MTR_INPUT column.
+Apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
+* Browse the Columns tab 
+* Right-click the column and select Encrypt Column . Repeat for the `TD_DATA/TDT_VALUE` column and `TD_MATRIX/MTR_INPUT` column
 
 [[/images/Installation-Create-Database/encryptcolumn1.png]
 
-•	Tick the box next to the column you are encrypting. 
-
-•	Set the Encryption Type  to Deterministic from the options. 
-
-•	Use the drop-down, and select the relevant Column Encryption Key, which is already tied with the Column Master Key 
-
-•	Click Next and follow the on screen instructions to finish.
+* Tick the box next to the column you are encrypting. 
+* Set the Encryption Type to **Deterministic** from the options. 
+* Use the drop-down, and select the relevant Column Encryption Key, which is already tied with the Column Master Key 
 
 [[/images/Installation-Create-Database/mtr_input.png]
 
 [[/images/Installation-Create-Database/tdt_value.png]
 
-</p>
-</details>
-<br/>
-
-**7.** Download the Repository files for your system.
- 
-
-
-**8.** Run powershell script as Administrator with DB owner credentials. This will load `Stored Procedures`, `Types`  and `Views`.
-
-
-
-
-
-
-
+## Run powershell script db/Deploy.ps1 as Administrator with DB owner credentials. 
+This will create the `Stored Procedures`, `Types`  and `Views` object int he database.
