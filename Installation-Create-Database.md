@@ -8,7 +8,7 @@
 
 [[/images/Installation-Create-Database/newdatabase.png]]
 
-## Create an Application user (`PxStat`)
+## Create an Application user (`pxstat`)
 
 [[/images/Installation-Create-Database/adduser.png]]
 
