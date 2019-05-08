@@ -16,7 +16,7 @@
 
 ## Install the AlwaysEncrypted SSL Certificate on the Server
 
-[[Sequence-for-Creating-Certificate]]
+[[Installation-of-OpenSSL-Certificate]]
 
 ## Manually create Encryption Keys on the database as DB owner
 
