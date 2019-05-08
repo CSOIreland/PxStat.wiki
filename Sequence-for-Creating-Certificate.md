@@ -6,6 +6,8 @@
 ## Creating your OpenSSL Certificate.
 
 
+![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL0.PNG)
+
 
 ![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL.PNG)
 
