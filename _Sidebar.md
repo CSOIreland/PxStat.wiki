@@ -50,6 +50,7 @@
 <br/>
 <details><summary>Installation Guide</summary>
 
+   * [Installation Architecture](https://github.com/PC-Axis/PXStat/wiki/Installation-Architecture)
 
    * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 
