@@ -58,9 +58,9 @@
 
    * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
 
-   * [Client Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
+   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
 
-   * [Server Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
+   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
 
 
  </details>
