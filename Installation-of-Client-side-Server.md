@@ -1,4 +1,4 @@
-# **Sequence for Creating Client side configuration**.
+# **Installation of Client side Server**.
 ---------------------------
 ## Create IIS folders.
 
