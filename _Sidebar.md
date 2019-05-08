@@ -52,7 +52,7 @@
 
   * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Architecture)
 
-   * [Installation AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
+   * [Installation AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-OpenSSL-Certificate)
 
    * [Installation SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
 
