@@ -7,13 +7,14 @@
 
 [[/images/Installation-OpenSSL/link1.png]]
 
+### You can download a version for Windows 64 bit from the following link:
 (https://slproweb.com/products/Win32OpenSSL.html)
 
 [[/images/Installation-OpenSSL/link2.png]]
 
+### Follow the onscreen instructions to install the Win64OpenSSL_Light-1_1_0j.exe.
 (https://slproweb.com/download/Win64OpenSSL_Light-1_1_0j.exe)
 
-[[/images/Installation-OpenSSL/link3.png]]
 
 ### Open The OpenSSL command window.
 
