@@ -31,6 +31,9 @@ Use the Object Explorer to locate the database:
 [[/images/Installation-Create-Database/encryption.png]]
 
 * Enter the name of the Column Master Key (`CMK`)
+
+[[/images/Installation-Create-Database/masterkey.png]]
+
 * Specify Key store, (Windows Certificates Store in this case) for the local machine certificate store and then select your AlwaysEncrypted SSL certificate from the list
 
 [[/images/Installation-Create-Database/encryptionkey.png]]
