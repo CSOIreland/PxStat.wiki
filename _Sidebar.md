@@ -49,9 +49,7 @@
 </details>
 <br/>
 <details><summary>Installation Guide</summary>
-<p> 
 
- * Steps to Installing pxstat
 
     * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 
@@ -63,7 +61,7 @@
 
     * [Server Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
 
-</p>
+
  </details>
 <br/>
 <details><summary>User Guide</summary>
