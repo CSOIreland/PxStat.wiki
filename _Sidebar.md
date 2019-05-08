@@ -51,8 +51,6 @@
 <details><summary>Installation Guide</summary>
 <p> 
 
-  * Steps to installing PXStat
-
     * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 
     * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
