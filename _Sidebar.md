@@ -56,7 +56,7 @@
 
    * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
 
-   * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
+   * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Installation-of-MemCacheD)
 
    * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
 
