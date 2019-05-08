@@ -1,9 +1,6 @@
 # Installing OpenSSL and creating your Certificate.
 
-## To install...
 
-
-## Creating your OpenSSL Certificate.
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
