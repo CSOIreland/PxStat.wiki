@@ -1,48 +1,48 @@
 # **Sequence for Creating Client side configuration**.
 ---------------------------
-**1.** Create IIS folders.
+## Create IIS folders.
 
 
 [[/images/Installation-Client/createiis.png]]
 
 [[/images/Installation-Client/createiiss2.png]]
 
-**2.** Go to IIS 
+## Go to IIS 
        Add SSL Certificate
 
  [[/images/Installation-Client/servercert.png]]
 
-**3.** Import 
+## Import 
 
 [[/images/Installation-Client/importcert.png]]
 
 
-**4.** Create new Website. 
+## Create new Website. 
 
 [[/images/Installation-Client/addwebsite.png]]
 
 
-**5.** Go to the new website
+## Go to the new website
 
 [[/images/Installation-Client/addwebsite.png]]
 
 
-**6.** Add HTTPS binding
+## Add HTTPS binding
 
 
 [[/images/Installation-Client/savebindings.png]]
 
 
-**7.** Check default documents
+## Check default documents
 
 [[/images/Installation-Client/defaultdoc.png]]
 
-**8.** Setup Logging
+## Setup Logging
 
 [[/images/Installation-Client/logging.png]]
 
 
-**9.** Add HTTP to HTTPs rewrite rule (from web config)
+## Add HTTP to HTTPs rewrite rule (from web config)
 
 [[/images/Installation-Client/inboundrule.png]]
 
