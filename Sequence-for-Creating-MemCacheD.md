@@ -1,13 +1,13 @@
 # **Sequence for setting up MemCacheD**.
 ---------------------------
-## Download stable Windows Binaries for MemCacheD (https://github.com/nono303/memcached)
+## Download stable Windows Binaries for MemCacheD  - (https://github.com/nono303/memcached)
 
 ## Copy into a new folder according to the latest version number
 
 [[/images/Install-MemCacheD/memcachefolder.png]]
 
 
-## Install NSSM (`Non-Sucking Service Manager`) - https://nssm.cc/usage
+## Install NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/usage)
 
 ## Copy into versioned folder
 
