@@ -7,7 +7,7 @@
 [[/images/Install-MemCacheD/memcachefolder.png]]
 
 
-**3.** Install NSSM - https://nssm.cc/usage
+**3.** Install NSSM (`Non-Sucking Service Manager`) - https://nssm.cc/usage
 
 **4.** Copy into versioned folder
 
