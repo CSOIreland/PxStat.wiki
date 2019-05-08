@@ -1,39 +1,39 @@
 # **Installation of  Server side Server**
 ---------------------------
-## Create IIS folders.
+### Create IIS folders.
 
 [[/images/Installation-Server/createiis.png]]
 
 
 
-## Create Hard Link / Directory Junction 
+### Create Hard Link / Directory Junction 
 `mklink /j private server` `mklink /j public server`
  [[/images/Installation-Server/hardlink.png]]
 
 **N.B.**  You will need to be logged into the Command Prompt as an  **Administrator**.
 
-## Copy compiled/publish server content 
+### Copy compiled/publish server content 
 
 [[/images/Installation-Server/addwebsite.png]]
 
 
-## Add binding
+### Add binding
 
 [[/images/Installation-Server/binding.png]]
 
 
-## Convert Private and Public to Applications
+### Convert Private and Public to Applications
 
 [[/images/Installation-Server/converttoapp.png]]
 
 
-## Logging
+### Logging
 
 
 [[/images/Installation-Server/logging.png]]
 [[/images/Installation-Server/logging2.png]]
 
-## Install IIS module for Windows Authentication
+### Install IIS module for Windows Authentication
 
 [[/images/Installation-Server/installiismodule.png]]
 
@@ -44,7 +44,7 @@
 
 [[/images/Installation-Server/installiismodule4.png]]
 
-## Install, close and re-open IIS
+### Install, close and re-open IIS
 
 [[/images/Installation-Server/installiismodule5.png]]
 
