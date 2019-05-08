@@ -8,33 +8,41 @@
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
-
+## Enter the Country name at the command line Prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL2.png]]
 
+## Enter the State or Province name at the command line prompt.
 
+## Enter the Locality name at the command line prompt.
+
+## Enter the Organisation name at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL3.png]]
 
+## Enter the Common name at the command line prompt.
 
+## Enter the Email address at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL4.png]]
 
+## The AlwaysEncrypted.key and AlwaysEncrypted.pem are created in the OPenSSL-Win64\bin directory.
 
 [[/images/Installation-OpenSSL/OpenSSL5.png]]
 
-
+## Run the following command `pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL6.png]]
 
-
+## Enter the Export Password at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL7.png]]
 
+## Enter the Export Password at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL8.png]]
 
-
+## Verify the Export Password at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL9.png]]
 
