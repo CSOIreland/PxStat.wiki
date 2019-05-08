@@ -1,4 +1,4 @@
-# **Sequence for setting up MemCacheD**.
+# **Installing MemCacheD**.
 ---------------------------
 ## Download stable Windows Binaries for MemCacheD  - (https://github.com/nono303/memcached)
 
