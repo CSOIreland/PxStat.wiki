@@ -1,4 +1,4 @@
-# Installing OpenSSL and creating your Certificate.
+# Creating your Certificate using OpenSSL.
 
 ## Open The OpenSSL command window.
 
