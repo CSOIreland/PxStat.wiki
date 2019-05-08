@@ -51,15 +51,15 @@
 <details><summary>Installation Guide</summary>
 
 
-    * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
+   * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Certificate)
 
-    * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
+   * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
 
-    * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
+   * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-MemCacheD)
 
-    * [Client Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
+   * [Client Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
 
-    * [Server Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
+   * [Server Side Configuration](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
 
 
  </details>
