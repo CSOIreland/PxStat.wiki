@@ -26,7 +26,7 @@
 
 [[/images/Installation-OpenSSL/OpenSSL4.png]]
 
-## The AlwaysEncrypted.key and AlwaysEncrypted.pem are created in the OPenSSL-Win64\bin directory.
+## The AlwaysEncrypted.key and AlwaysEncrypted.pem are created in the OpenSSL-Win64\bin directory.
 
 [[/images/Installation-OpenSSL/OpenSSL5.png]]
 
@@ -38,11 +38,11 @@
 
 [[/images/Installation-OpenSSL/OpenSSL7.png]]
 
-## Enter the Export Password at the command line prompt.
+## Verify the Export Password at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL8.png]]
 
-## Verify the Export Password at the command line prompt.
+## The AlwaysEncrypted.pfx file is created in your OpenSSL-win64/bin directory.
 
 [[/images/Installation-OpenSSL/OpenSSL9.png]]
 
