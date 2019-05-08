@@ -24,7 +24,7 @@
 
 ## Go to the new website
 
-[[/images/Installation-Client/addwebsite.png]]
+[[/images/Installation-Client/newwebsite.png]]
 
 
 ## Add HTTPS binding
