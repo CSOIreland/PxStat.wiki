@@ -8,38 +8,38 @@
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL.PNG)
+[[/images/Installation-OpenSSL/OpenSSL.png]]
 
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL2.PNG)
+[[/images/Installation-OpenSSL/OpenSSL2.png]]
 
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL3.PNG)
+[[/images/Installation-OpenSSL/OpenSSL3.png]]
 
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL4.PNG)
+[[/images/Installation-OpenSSL/OpenSSL4.png]]
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL5.PNG)
-
-
-
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL6.PNG)
+[[/images/Installation-OpenSSL/OpenSSL5.png]]
 
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL7.PNG)
+[[/images/Installation-OpenSSL/OpenSSL6.png]]
 
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL8.PNG)
+[[/images/Installation-OpenSSL/OpenSSL7.png]]
+
+
+[[/images/Installation-OpenSSL/OpenSSL8.png]]
 
 
 
-![alt text](https://github.com/PC-Axis/PxStat/blob/master/Images/OpenSSL_Images/OpenSSL9.PNG)
+[[/images/Installation-OpenSSL/OpenSSL9.png]]
+
 
 
 
