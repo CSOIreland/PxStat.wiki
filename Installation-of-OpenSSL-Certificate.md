@@ -1,5 +1,9 @@
 # Creating your Certificate using OpenSSL.
 
+## Download OpenSSL 64 bit version.
+
+(https://www.openssl.org/source/)
+
 ## Open The OpenSSL command window.
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
