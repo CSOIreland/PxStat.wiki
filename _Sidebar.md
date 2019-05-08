@@ -54,13 +54,13 @@
 
    * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-OpenSSL-Certificate)
 
-   * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-Create-Database)
+   * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database)
 
    * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Installation-of-MemCacheD)
 
-   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Client-side-configuration)
+   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-side-Server)
 
-   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Sequence-for-Creating-Server-side-configuration)
+   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-side-Server)
 
 
  </details>
