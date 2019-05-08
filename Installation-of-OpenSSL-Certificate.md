@@ -2,7 +2,11 @@
 
 ## Download OpenSSL 64 bit version.
 
-(https://www.openssl.org/source/)
+(https://wiki.openssl.org/index.php/Binaries)
+
+(https://slproweb.com/products/Win32OpenSSL.html)
+
+(https://slproweb.com/download/Win64OpenSSL_Light-1_1_0j.exe)
 
 ## Open The OpenSSL command window.
 
