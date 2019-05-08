@@ -7,9 +7,7 @@
 
 
 
-## Create Hard Link / Directory Junction
-`mklink /j private server`
-'mklink /j public server'
+## Create Hard Link / Directory Junction `mklink /j private server` `mklink /j public server`
  [[/images/Installation-Server/hardlink.png]]
 
 **N.B.**  You will need to be logged into the Command Prompt as an  **Administrator**.
