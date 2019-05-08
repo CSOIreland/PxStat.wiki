@@ -1,33 +1,33 @@
 # **Installation of Client side Server**.
 ---------------------------
-## Create IIS folders.
+### Create IIS folders.
 
 
 [[/images/Installation-Client/createiis.png]]
 
 [[/images/Installation-Client/createiiss2.png]]
 
-## Go to IIS 
+### Go to IIS 
        Add SSL Certificate
 
  [[/images/Installation-Client/servercert.png]]
 
-## Import 
+### Import 
 
 [[/images/Installation-Client/importcert.png]]
 
 
-## Create new Website. 
+### Create new Website. 
 
 [[/images/Installation-Client/addwebsite.png]]
 
 
-## Go to the new website
+### Go to the new website
 
 [[/images/Installation-Client/newwebsite.png]]
 
 
-## Add HTTPS binding
+### Add HTTPS binding
 
 
 [[/images/Installation-Client/savebindings.png]]
@@ -37,12 +37,12 @@
 
 [[/images/Installation-Client/defaultdoc.png]]
 
-## Setup Logging
+### Setup Logging
 
 [[/images/Installation-Client/logging.png]]
 
 
-## Add HTTP to HTTPs rewrite rule (from web config)
+### Add HTTP to HTTPs rewrite rule (from web config)
 
 [[/images/Installation-Client/inboundrule.png]]
 
