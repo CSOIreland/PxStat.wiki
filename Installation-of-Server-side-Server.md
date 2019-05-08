@@ -1,4 +1,4 @@
-# **Installation of  Server side Server**.
+# **Installation of  Server side Server**
 ---------------------------
 ## Create IIS folders.
 
