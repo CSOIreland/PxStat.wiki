@@ -1,6 +1,6 @@
 # Creating your Certificate using OpenSSL.
 
-## Download OpenSSL 64 bit version.
+### Download OpenSSL 64 bit version.
 
 (https://wiki.openssl.org/index.php/Binaries)
 
@@ -8,49 +8,49 @@
 
 (https://slproweb.com/download/Win64OpenSSL_Light-1_1_0j.exe)
 
-## Open The OpenSSL command window.
+### Open The OpenSSL command window.
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
-## Run the following command `req -days 36500-x509 - sha56 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key - out AlwaysEncrypted.pem`
+### Run the following command `req -days 36500-x509 - sha56 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key - out AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
-## Enter the Country name at the command line Prompt.
+### Enter the Country name at the command line Prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL2.png]]
 
-## Enter the State or Province name at the command line prompt.
+### Enter the State or Province name at the command line prompt.
 
-## Enter the Locality name at the command line prompt.
+### Enter the Locality name at the command line prompt.
 
-## Enter the Organisation name at the command line prompt.
+### Enter the Organisation name at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL3.png]]
 
-## Enter the Common name at the command line prompt.
+### Enter the Common name at the command line prompt.
 
-## Enter the Email address at the command line prompt.
+### Enter the Email address at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL4.png]]
 
-## The AlwaysEncrypted.key and AlwaysEncrypted.pem are created in the OpenSSL-Win64\bin directory.
+### The AlwaysEncrypted.key and AlwaysEncrypted.pem are created in the OpenSSL-Win64\bin directory.
 
 [[/images/Installation-OpenSSL/OpenSSL5.png]]
 
-## Run the following command `pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
+### Run the following command `pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL6.png]]
 
-## Enter the Export Password at the command line prompt.
+### Enter the Export Password at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL7.png]]
 
-## Verify the Export Password at the command line prompt.
+### Verify the Export Password at the command line prompt.
 
 [[/images/Installation-OpenSSL/OpenSSL8.png]]
 
-## The AlwaysEncrypted.pfx file is created in your OpenSSL-win64/bin directory.
+### The AlwaysEncrypted.pfx file is created in your OpenSSL-win64/bin directory.
 
 [[/images/Installation-OpenSSL/OpenSSL9.png]]
 
