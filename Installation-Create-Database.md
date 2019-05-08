@@ -44,7 +44,7 @@ Use the Object Explorer to locate the database:
 
 [[/images/Installation-Create-Database/enckey1.png]]
 
-[[/images/Installation-Create-Database/enckey1.png]]
+[[/images/Installation-Create-Database/enckey2.png]]
 
 * Verify the Always Encrypted Keys have been created
 
