@@ -1,24 +1,24 @@
-## Create a SysAdmin user (`DB_SYS_ADMIN`)
+### Create a SysAdmin user (`DB_SYS_ADMIN`)
 
 [[/images/Installation-Create-Database/adminuser.png]]
 
-## Create a new database (`pxstat.test`)
+### Create a new database (`pxstat.test`)
 
 [[/images/Installation-Create-Database/database.png]]
 
 [[/images/Installation-Create-Database/newdatabase.png]]
 
-## Create an Application user (`pxstat`)
+### Create an Application user (`pxstat`)
 
 [[/images/Installation-Create-Database/adduser.png]]
 
 [[/images/Installation-Create-Database/userdetails.png]]
 
-## Install the AlwaysEncrypted SSL Certificate on the Server
+### Install the AlwaysEncrypted SSL Certificate on the Server
 
 [[Installation-of-OpenSSL-Certificate]]
 
-## Manually create Encryption Keys on the database as DB owner
+### Manually create Encryption Keys on the database as DB owner
 
 **N.B.** This should be done locally on the server. To add the encryption to the database you will need to be logged into the Sql Server box and run **SSMS** (SQL server Management Studio) as an  **Administrator**.
 
@@ -50,10 +50,10 @@ Use the Object Explorer to locate the database:
 
 [[/images/Installation-Create-Database/verify.png]]
 
-##  Run datamodel.sql in SSMS (SQL server Management Studio)
+###  Run datamodel.sql in SSMS (SQL server Management Studio)
 This will create `Tables`, `Users` and `Database Roles` objects in the database.
 
-##  Encrypt the columns in the Database
+###  Encrypt the columns in the Database
 Encrypt the columns in the Database as DB owner.
 
 Apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
@@ -70,5 +70,5 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 
 [[/images/Installation-Create-Database/tdt_value.png]]
 
-## Run powershell script db/Deploy.ps1 as Administrator with DB owner credentials. 
+### Run powershell script db/Deploy.ps1 as Administrator with DB owner credentials. 
 This will create the `Stored Procedures`, `Types`  and `Views` object int he database.
