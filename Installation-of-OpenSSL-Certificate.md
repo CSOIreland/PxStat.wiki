@@ -1,9 +1,10 @@
 # Installing OpenSSL and creating your Certificate.
 
-
+## Open The OpenSSL command window.
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
+## Run the following command `req -days 36500-x509 - sha56 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key - out AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
