@@ -23,9 +23,11 @@
 
 
 ## Convert Private and Public to Applications
-
+`mklink /j private server`
+'mklink /j public server'
 [[/images/Installation-Server/converttoapp.png]]
 
+**N.B.**  You will need to be logged into the Command Prompt as an  **Administrator**.
 
 ## Logging
 
