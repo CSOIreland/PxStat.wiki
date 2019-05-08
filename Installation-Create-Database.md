@@ -57,15 +57,15 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 * Browse the Columns tab 
 * Right-click the column and select Encrypt Column . Repeat for the `TD_DATA/TDT_VALUE` column and `TD_MATRIX/MTR_INPUT` column
 
-[[/images/Installation-Create-Database/encryptcolumn1.png]
+[[/images/Installation-Create-Database/encryptcolumn1.png]]
 
 * Tick the box next to the column you are encrypting. 
 * Set the Encryption Type to **Deterministic** from the options. 
 * Use the drop-down, and select the relevant Column Encryption Key, which is already tied with the Column Master Key 
 
-[[/images/Installation-Create-Database/mtr_input.png]
+[[/images/Installation-Create-Database/mtr_input.png]]
 
-[[/images/Installation-Create-Database/tdt_value.png]
+[[/images/Installation-Create-Database/tdt_value.png]]
 
 ## Run powershell script db/Deploy.ps1 as Administrator with DB owner credentials. 
 This will create the `Stored Procedures`, `Types`  and `Views` object int he database.
