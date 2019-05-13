@@ -1,5 +1,7 @@
 ### Create a local SysAdmin user (`DB_SYS_ADMIN`) with Sql Server Authenticiation.
 
+The items selected in blue are optional. 
+
 [[/images/Installation-Create-Database/adminuser.png]]
 
 ### Create a new database (`pxstat.test`)
