@@ -20,7 +20,7 @@
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
-### Run the following command `req -days 36500-x509 - sha56 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key - out AlwaysEncrypted.pem`
+### Run the following command `req -days 36500-x509 - sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
@@ -63,9 +63,17 @@
 [[/images/Installation-OpenSSL/OpenSSL9.png]]
 
 
+### Double click on the AlwaysEncrypted.pfx file on the server to install the certificate locally. 
 
+[[/images/Installation-OpenSSL/InstallCert.png]]
 
+[[/images/Installation-OpenSSL/InstallCert2.png]]
 
+[[/images/Installation-OpenSSL/InstallCert3.png]]
+
+[[/images/Installation-OpenSSL/InstallCert4.png]]
+
+[[/images/Installation-OpenSSL/InstallCert5.png]]
 
       
       
