@@ -1,4 +1,4 @@
-### Create a SysAdmin user (`DB_SYS_ADMIN`)
+### Create a local SysAdmin user (`DB_SYS_ADMIN`) with Sql Server Authenticiation.
 
 [[/images/Installation-Create-Database/adminuser.png]]
 
@@ -30,7 +30,7 @@ Use the Object Explorer to locate the database:
 
 [[/images/Installation-Create-Database/encryption.png]]
 
-* Enter the name of the Column Master Key (`CMK`)
+* Enter the name of the Column Master Key (`CMK`) - Set the Key Store to` Local Machine`
 
 [[/images/Installation-Create-Database/masterkey.png]]
 
