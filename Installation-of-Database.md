@@ -15,6 +15,12 @@ The items selected in blue are optional depending on your organisations password
 ### Create a user (`pxstat`) with SQL Server authentication.
 These are the credentials you will need to reference in the `Web.config` file of the Server Side application.
 
+###Create a Login with passwords for user `pxstat`
+
+[[/images/Installation-Create-Database/pxstat.png]]
+
+Add the user to the database `pxstat.test`
+
 [[/images/Installation-Create-Database/adduser.png]]
 
 [[/images/Installation-Create-Database/userdetails.png]]
