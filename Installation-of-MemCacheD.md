@@ -19,7 +19,7 @@
 [[/images/Install-MemCacheD/versionfolder.png]]
       
 
-### Install nssm from an Admin command prompt” as the .exe invites a double click.
+### Install nssm from an Admin command prompt” .
 
 [[/images/Install-MemCacheD/runnssm.png]]
 
