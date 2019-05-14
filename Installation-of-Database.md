@@ -1,6 +1,7 @@
 ### Create a local SysAdmin user (`DB_SYS_ADMIN`) with Sql Server Authenticiation.
 
-This 
+Installation requires a version of Sql server 2016 or above.
+The Version of Sql Server Mgt Studio we are currently using in v.17.4
 
 The items selected in blue are optional. 
 
