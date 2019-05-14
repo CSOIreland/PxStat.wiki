@@ -19,10 +19,11 @@ No "installation" of nssm is needed. Just place it somewhere on the system  and 
 
 ### Extract the Zip files into a versioned folder.
 
-### Open an Admin command prompt and Run nssm to install memcached” .
-` C:/nssm/2.24/win64/nssm install memcached-1.5.14`
-
 [[/images/Install-MemCacheD/runnssm.png]]
+
+
+### Open an Admin command prompt and Run nssm to install memcached.
+` C:/nssm/2.24/win64/nssm install memcached-1.5.14`
 
 ### Click on the Install service button to continue. 
 
