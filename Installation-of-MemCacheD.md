@@ -12,14 +12,17 @@
 [[/images/Install-MemCacheD/memcachefolder.png]]
 
 
-### Install NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/usage)
+### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/usage)
+No "installation" of nssm is needed. Just place it somewhere on the system  and run it.
 
-### Copy into versioned folder
+[[/images/Install-MemCacheD/downloadnssm.png]]
+
+### Extract the Zip files into a versioned folder.
 
 [[/images/Install-MemCacheD/versionfolder.png]]
       
 
-### Install nssm from an Admin command prompt” .
+### Open an Admin command prompt and Run nssm to install memcached” .
 
 [[/images/Install-MemCacheD/runnssm.png]]
 
