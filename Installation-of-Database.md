@@ -12,7 +12,8 @@ The items selected in blue are optional depending on your organisations password
 
 [[/images/Installation-Create-Database/newdatabase.png]]
 
-### Create an Application user (`pxstat`)
+### Create a user (`pxstat`) with SQL Server authentication.
+These are the credentials you will need to reference in the `Web.config` file of the Server Side application.
 
 [[/images/Installation-Create-Database/adduser.png]]
 
