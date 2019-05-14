@@ -22,7 +22,7 @@ No "installation" of **NSSM** is needed. Just place it somewhere on the system  
 [[/images/Install-MemCacheD/runnssm.png]]
 
 
-### Open an Admin command prompt and Run **NSSM** to install MemCacheD as a service.
+### Open an Admin command prompt and Run **NSSM** to install **MemCacheD** as a service.
 ` C:/nssm/2.24/win64/nssm install MemCacheD-1.5.14`
 
 ### Click on the Install service button to continue. 
