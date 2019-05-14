@@ -38,8 +38,7 @@ No "installation" of nssm is needed. Just place it somewhere on the system  and 
 
 
 
-
-
+### MemCacheD should now show up as available in your Local services.
 [[/images/Install-MemCacheD/runnssm4.png]]
 
 
