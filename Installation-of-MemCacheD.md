@@ -19,9 +19,6 @@ No "installation" of nssm is needed. Just place it somewhere on the system  and 
 
 ### Extract the Zip files into a versioned folder.
 
-[[/images/Install-MemCacheD/versionfolder.png]]
-      
-
 ### Open an Admin command prompt and Run nssm to install memcached” .
 ` C:/nssm/2.24/win64/nssm install memcached-1.5.14`
 
@@ -31,7 +28,7 @@ No "installation" of nssm is needed. Just place it somewhere on the system  and 
 
 [[/images/Install-MemCacheD/runnssm2.png]]
 
-### Add the following arguments and click INstall service again to continue.
+### Map to the folder you stored the memcached files to and add the following arguments and click Install service again to continue.
 
 -m is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
 -I (uppercase i) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
