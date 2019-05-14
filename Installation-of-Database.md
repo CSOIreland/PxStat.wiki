@@ -2,7 +2,7 @@
 
 The items selected in blue are optional. 
 
-[[/images/Installation-Create-Database/adminuser.png]]
+[[/images/Installation-Create-Database/adminuser2.png]]
 
 ### Create a new database (`pxstat.test`)
 
