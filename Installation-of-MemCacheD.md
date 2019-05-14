@@ -2,6 +2,11 @@
 ---------------------------
 ### Download stable Windows Binaries for MemCacheD  - (https://github.com/nono303/memcached)
 
+
+### Click on `Clone or download` and select the `Download ZIP` option.
+
+[[/images/Install-MemCacheD/download.png]]
+
 ### Copy into a new folder according to the latest version number
 
 [[/images/Install-MemCacheD/memcachefolder.png]]
