@@ -7,7 +7,7 @@
 
 [[/images/Install-MemCacheD/download.png]]
 
-### Copy into a new folder according to the latest version number
+### Create  a new folder according to the latest version number and extract the Zipped files to this folder.
 
 [[/images/Install-MemCacheD/memcachefolder.png]]
 
