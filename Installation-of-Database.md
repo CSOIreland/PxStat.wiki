@@ -6,7 +6,7 @@ The items selected in blue are optional depending on your organisations password
 
 [[/images/Installation-Create-Database/adminuser2.png]]
 
-### Create a new database (for example - `pxstat.test`)
+### Create a new database (`pxstat.test`)
 
 [[/images/Installation-Create-Database/database.png]]
 
