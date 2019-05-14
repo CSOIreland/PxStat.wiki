@@ -1,9 +1,9 @@
-### Create a local SysAdmin user (`DB_SYS_ADMIN`) with Sql Server Authenticiation.
+### Create a local SysAdmin user (`DB_SYS_ADMIN`) with SQL Server Authentication.
 
 
 The present documentation is based on  SQL Server 2016 (Standard Edition) and SQL Server Management Studio v.17.4
 
-The items selected in blue are optional. 
+The items selected in blue are optional depending on your organisations password policy. 
 
 [[/images/Installation-Create-Database/adminuser2.png]]
 
