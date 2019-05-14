@@ -75,11 +75,15 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 
 [[/images/Installation-Create-Database/tdt_value.png]]
 
-### Run powershell script db/Deploy.ps1 as Administrator with DB owner credentials. 
-This will create the `Stored Procedures`, `Types`  and `Views` object int the database.
+### Run **Windows PowerShell** script as Administrator. 
 
 [[/images/Installation-Create-Database/runadmin.png]]
 
+###Open the `db/Deploy.ps1` script in **Windows PowerShell** and execute it.
+This will create the `Stored Procedures`, `Types`  and `Views` objects in the database.
+
 [[/images/Installation-Create-Database/rundeploy.png]]
+
+
 
 
