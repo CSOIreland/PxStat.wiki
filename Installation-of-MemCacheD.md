@@ -1,6 +1,6 @@
 # **Installing MemCacheD**.
 ---------------------------
-### Download stable Windows Binaries for MemCacheD  - (https://github.com/nono303/memcached)
+### Download stable Windows Binaries for **MemCacheD**  - (https://github.com/nono303/memcached)
 
 
 ### Click on `Clone or download` and select the `Download ZIP` option.
@@ -13,7 +13,7 @@
 
 
 ### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/usage)
-No "installation" of nssm is needed. Just place it somewhere on the system  and run it.
+No "installation" of **NSSM** is needed. Just place it somewhere on the system  and run it.
 
 [[/images/Install-MemCacheD/downloadnssm.png]]
 
@@ -22,22 +22,21 @@ No "installation" of nssm is needed. Just place it somewhere on the system  and 
 [[/images/Install-MemCacheD/runnssm.png]]
 
 
-### Open an Admin command prompt and Run nssm to install memcached.
-` C:/nssm/2.24/win64/nssm install memcached-1.5.14`
+### Open an Admin command prompt and Run **NSSM** to install memcached.
+` C:/nssm/2.24/win64/nssm install MemCacheD-1.5.14`
 
 ### Click on the Install service button to continue. 
 
 [[/images/Install-MemCacheD/runnssm2.png]]
 
-### Map to the folder you stored the memcached files to and add the following arguments and click Install service again to continue.
+### Map to the folder you stored the **MemCacheD** files to and add the following arguments and click Install service again to continue.
  `-m 4096 -l 128M`
 
--m is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
--I (uppercase i) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
+`-m` is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
+
+`-I` (uppercase i) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
 
 [[/images/Install-MemCacheD/runnssm3.png]]
-
-
 
 
 ### MemCacheD should now show up as available in your Local services.
