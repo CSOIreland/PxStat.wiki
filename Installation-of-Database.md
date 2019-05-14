@@ -1,5 +1,7 @@
 ### Create a local SysAdmin user (`DB_SYS_ADMIN`) with Sql Server Authenticiation.
 
+This 
+
 The items selected in blue are optional. 
 
 [[/images/Installation-Create-Database/adminuser2.png]]
@@ -52,7 +54,7 @@ Use the Object Explorer to locate the database:
 
 [[/images/Installation-Create-Database/verify.png]]
 
-###  Run datamodel.sql in SSMS (SQL server Management Studio)
+###  Run datamodel.sql in SSMS (SQL server Management Studio) against the database as SYS_ADMIN_USER.
 This will create `Tables`, `Users` and `Database Roles` objects in the database.
 
 ###  Encrypt the columns in the Database
