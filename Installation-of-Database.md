@@ -4,7 +4,7 @@ The items selected in blue are optional.
 
 [[/images/Installation-Create-Database/adminuser2.png]]
 
-### Create a new database (`pxstat.test`)
+### Create a new database (for example - `pxstat.test`)
 
 [[/images/Installation-Create-Database/database.png]]
 
