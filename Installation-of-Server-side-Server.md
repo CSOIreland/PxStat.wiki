@@ -55,11 +55,11 @@
 
 [[/images/Installation-Server/installiismodule5.png]]
 
-### Click on `**OK**` to continue.
+### Click on `OK` to continue.
 
 [[/images/Installation-Server/installiismodule6.png]]
 
-### Click on `**OK**` to continue.
+### Click on `OK` to continue.
 
 [[/images/Installation-Server/installiismodule7.png]]
 
