@@ -6,7 +6,7 @@
 
 
 
-### Create Hard Link / Directory Junction 
+### Create a Hard Link / Directory Junction 
 `mklink /j private server` `mklink /j public server`
  [[/images/Installation-Server/hardlink.png]]
 
