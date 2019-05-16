@@ -35,12 +35,19 @@
 
 ### Install IIS module for Windows Authentication
 
+### Select `Add Roles and features`
+
 [[/images/Installation-Server/installiismodule.png]]
 
+### Click on Next to continue.
 
 [[/images/Installation-Server/installiismodule2.png]]
 
+### Click on Next to continue.
+
 [[/images/Installation-Server/installiismodule3.png]]
+
+### Select `**Windows Authentication**` within the security options
 
 [[/images/Installation-Server/installiismodule4.png]]
 
@@ -48,7 +55,11 @@
 
 [[/images/Installation-Server/installiismodule5.png]]
 
+### Click on `**OK**` to continue.
+
 [[/images/Installation-Server/installiismodule6.png]]
+
+### Click on `**OK**` to continue.
 
 [[/images/Installation-Server/installiismodule7.png]]
 
