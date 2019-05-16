@@ -47,7 +47,7 @@
 
 [[/images/Installation-Server/installiismodule3.png]]
 
-### Select `**Windows Authentication**` within the security options
+### Select `Windows Authentication` within the security options
 
 [[/images/Installation-Server/installiismodule4.png]]
 
