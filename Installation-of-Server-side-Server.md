@@ -62,7 +62,7 @@ To access IIS click on your Start menu and double click on `Server Manager`.
 
 [[/images/Installation-Server/installiismodule4.png]]
 
-### Install, close and re-open IIS
+### Install, close and open IIS
 
 [[/images/Installation-Server/installiismodule5.png]]
 
