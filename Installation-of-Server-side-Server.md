@@ -63,6 +63,15 @@ To access IIS click on your Start menu and double click on `Server Manager`.
 [[/images/Installation-Server/installiismodule4.png]]
 
 ### Install, close and open IIS
+Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the Server Manager dashboard.
+
+[[/images/Installation-Server/iis.png]]
+
+### Select the Authentication option for the private application.
+
+[[/images/Installation-Server/iis2.png]]
+
+### Enable Windows Authentication.
 
 [[/images/Installation-Server/installiismodule5.png]]
 
