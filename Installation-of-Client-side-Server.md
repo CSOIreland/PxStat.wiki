@@ -1,5 +1,9 @@
 # **Installation of Client side Server**.
 ---------------------------
+
+The present documentation is based on  **Microsoft Windows Server Version 6.2 (Build 9200)** and **Internet Information Services (Version 8.5.9600.16384)**
+ 
+
 ### Create folders to store your Client side files.
 
 
