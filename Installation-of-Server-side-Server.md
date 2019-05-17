@@ -63,5 +63,12 @@
 
 [[/images/Installation-Server/installiismodule7.png]]
 
+### Click on `Next` to  continue.
 
+[[/images/Installation-Server/installiismodule8.png]]
+
+
+### Click on Install to continue.
+
+[[/images/Installation-Server/installiismodule9.png]]
 
