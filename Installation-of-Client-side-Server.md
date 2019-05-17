@@ -17,7 +17,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
  [[/images/Installation-Client/servercert.png]]
 
-### Import 
+### Import your selected certificate. 
 
 [[/images/Installation-Client/importcert.png]]
 
