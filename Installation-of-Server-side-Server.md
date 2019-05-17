@@ -44,7 +44,7 @@ Implement this at the `PxStat WS` level.
 ### Install IIS module for Windows Authentication
 To access IIS click on your Start menu and double click on `Server Manager`.
 
-[[/images/Installation-Server/start2.png]]
+[[/images/Installation-Server/start.png]]
 
 ### Select `Add Roles and features`
 
