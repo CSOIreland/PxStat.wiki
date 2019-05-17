@@ -7,8 +7,13 @@
 
 [[/images/Installation-Client/createiiss2.png]]
 
-### Go to IIS 
-       Add SSL Certificate
+### Open IIS 
+
+Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the Server Manager dashboard.
+
+[[/images/Installation-Server/iis.png]]
+
+### Add your SSL Certificate
 
  [[/images/Installation-Client/servercert.png]]
 
