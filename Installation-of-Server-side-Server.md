@@ -1,6 +1,6 @@
 # **Installation of  Server side Server**
 ---------------------------
-### Create IIS folders.
+### Create a folder to store your Server side files.
 
 [[/images/Installation-Server/createiis.png]]
 
@@ -8,11 +8,18 @@
 
 ### Create a Hard Link / Directory Junction 
 `mklink /j private server` `mklink /j public server`
+
+**Hard Links.** A hard link is the file system representation of a file by which more than one path references a single file in the same volume. 
+
  [[/images/Installation-Server/hardlink.png]]
 
 **N.B.**  You will need to be logged into the Command Prompt as an  **Administrator**.
 
-### Copy compiled/publish server content 
+### Copy compiled/published server content 
+
+[[/images/Installation-Server/copy.png]]
+
+### Add the Website in IIS
 
 [[/images/Installation-Server/addwebsite.png]]
 
@@ -29,6 +36,7 @@
 
 ### Logging
 
+Implement this at the `PxStat WS` level.
 
 [[/images/Installation-Server/logging.png]]
 [[/images/Installation-Server/logging2.png]]
