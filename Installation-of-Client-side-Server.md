@@ -1,6 +1,6 @@
 # **Installation of Client side Server**.
 ---------------------------
-### Create IIS folders.
+### Create folders to store your Client side files.
 
 
 [[/images/Installation-Client/createiis.png]]
