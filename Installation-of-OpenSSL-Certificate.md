@@ -20,7 +20,7 @@
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
-### Run the following command `req -days 36500-x509 - sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
+### Run the following command `req -days 365 -x509 -sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
