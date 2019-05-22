@@ -52,7 +52,7 @@
 
 ### Copy the `AlwaysEncrypted.pfx` to your server and double click on the  file on the server to install the certificate locally. 
 
-### The Import Wizard will open. Select the option for `Local machine`.
+### The `Certificate Import Wizard` will open. Select the option for `Local machine`.
 
 [[/images/Installation-OpenSSL/InstallCert.png]]
 
