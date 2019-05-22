@@ -56,15 +56,15 @@
 
 [[/images/Installation-OpenSSL/InstallCert.png]]
 
-### Select the previously generated `AlwaysEncrypted.pfx` file to Import using the Browse button.
+### Select the previously generated `AlwaysEncrypted.pfx` file to import.
 
 [[/images/Installation-OpenSSL/InstallCert2.png]]
 
-### Enter the `Password` previously chosen during the generation process
+### Enter the `Password` previously chosen during the generation process.
 
 [[/images/Installation-OpenSSL/InstallCert3.png]]
 
-### Select the `Automatically select the certificate store based on type of certificate` option 
+### Select the `Automatically select the certificate store based on type of certificate` option.
 
 [[/images/Installation-OpenSSL/InstallCert4.png]]
 
