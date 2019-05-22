@@ -24,25 +24,17 @@
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
-### Enter the Country name at the command line Prompt.
-
-[[/images/Installation-OpenSSL/OpenSSL2.png]]
-
-### Enter the State or Province name at the command line prompt.
-
-### Enter the Locality name at the command line prompt.
-
-### Enter the Organisation name at the command line prompt.
-
-[[/images/Installation-OpenSSL/OpenSSL3.png]]
-
-### Enter the Common name at the command line prompt.
-
-### Enter the Email address at the command line prompt.
+### Enter the relevant information when prompted
+* Country Name
+* State of Province Name
+* Locality Name
+* Organization Name
+* Common Name
+* Email address
 
 [[/images/Installation-OpenSSL/OpenSSL4.png]]
 
-### The AlwaysEncrypted.key and AlwaysEncrypted.pem are created in the OpenSSL-Win64\bin directory.
+### The `AlwaysEncrypted.key` and `AlwaysEncrypted.pem` are created in the `OpenSSL-Win64\bin` directory.
 
 [[/images/Installation-OpenSSL/OpenSSL5.png]]
 
