@@ -42,26 +42,21 @@
 
 [[/images/Installation-OpenSSL/OpenSSL6.png]]
 
-### Enter the Export Password at the command line prompt.
-
-[[/images/Installation-OpenSSL/OpenSSL7.png]]
-
-### Verify the Export Password at the command line prompt.
+### Enter and Verify the Export Password when prompted
 
 [[/images/Installation-OpenSSL/OpenSSL8.png]]
 
-### The AlwaysEncrypted.pfx file is created in your OpenSSL-win64/bin directory.
+### The `AlwaysEncrypted.pfx` file is created in your `OpenSSL-win64/bin` directory.
 
 [[/images/Installation-OpenSSL/OpenSSL9.png]]
 
+### Copy the `AlwaysEncrypted.pfx` to your server and double click on the  file on the server to install the certificate locally. 
 
-### Copy the AlwaysEncrypted.pfx to your server and doubleclick on the  file on the server to install the certificate locally. 
-
-### The Import Wizard will open. Select the option for Local machine and click `Next` to proceed..
+### The Import Wizard will open. Select the option for Local machine and click **Next** to proceed.
 
 [[/images/Installation-OpenSSL/InstallCert.png]]
 
-### Select the file you wish to Import using the Browse button and click `Next` to proceed..
+### Select the file you wish to Import using the Browse button and click **Next** to proceed.
 
 [[/images/Installation-OpenSSL/InstallCert2.png]]
 
@@ -69,11 +64,11 @@
 
 [[/images/Installation-OpenSSL/InstallCert3.png]]
 
-### Select the `Automatically select the certificate store based on type of certificate` option  and click `Next` to proceed..
+### Select the "_Automatically select the certificate store based on type of certificate_" option  and click **Next** to proceed.
 
 [[/images/Installation-OpenSSL/InstallCert4.png]]
 
-### Click `Finish` to install your Certificate.
+### Click **Finish** to install your Certificate.
 
 [[/images/Installation-OpenSSL/InstallCert5.png]]
 
