@@ -20,7 +20,8 @@
 
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
-### Run the following command `req -days 365 -x509 -sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
+### Run the following command:
+`req -days 365 -x509 -sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
@@ -38,7 +39,8 @@
 
 [[/images/Installation-OpenSSL/OpenSSL5.png]]
 
-### Run the following command `pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
+### Run the following command:
+`pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL6.png]]
 
