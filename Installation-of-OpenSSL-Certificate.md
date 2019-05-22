@@ -12,7 +12,7 @@
 
 [[/images/Installation-OpenSSL/link2.png]]
 
-### Follow the onscreen instructions to install the Win64OpenSSL_Light-1_1_0j.exe.
+### Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe`.
 (https://slproweb.com/download/Win64OpenSSL_Light-1_1_0j.exe)
 
 
