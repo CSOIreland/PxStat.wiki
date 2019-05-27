@@ -3,36 +3,43 @@
 
 The present documentation is based on  **Microsoft Windows Server 2012 R2 Standard, Version 6.2 (Build 9200)** and **IIS 8.5 - Internet Information Services (Version 8.5.9600.16384)**
 
-### Create a folder to store your Server side files.
+### Create a `server` folder to store your Server side files.
 
 [[/images/Installation-Server/createiis.png]]
 
 
 
-### Create a Hard Link / Directory Junction 
-`mklink /j private server` `mklink /j public server`
+### Open Command Prompt and go to the `server `folder created above
+add screenshot
+
+
+### Run the following code to create the `public `and `private `Hard Links / Directory Junctions
+`mklink /j private server` 
+
+`mklink /j public server`
 
 **Hard Links.** A hard link is the file system representation of a file by which more than one path references a single file in the same volume. 
+**N.B.**  You will need to be logged into the Command Prompt as an  **Administrator**.
 
  [[/images/Installation-Server/hardlink.png]]
-
-**N.B.**  You will need to be logged into the Command Prompt as an  **Administrator**.
 
 ### Copy compiled/published server content 
 
 [[/images/Installation-Server/copy.png]]
+
+### Install SSL Certificate in IIS (Declan to include documentation)
 
 ### Add the Website in IIS
 
 [[/images/Installation-Server/addwebsite.png]]
 
 
-### Add binding
+### Add HTTPS binding
 
 [[/images/Installation-Server/binding.png]]
 
 
-### Convert Private and Public to Applications
+### Convert `private `and `public `folders to Applications
 
 [[/images/Installation-Server/converttoapp.png]]
 
@@ -42,6 +49,7 @@ The present documentation is based on  **Microsoft Windows Server 2012 R2 Standa
 Implement this at the `PxStat WS` level.
 
 [[/images/Installation-Server/logging.png]]
+
 [[/images/Installation-Server/logging2.png]]
 
 ### Install IIS module for Windows Authentication
@@ -86,6 +94,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 [[/images/Installation-Server/installiismodule7.png]]
 
+Replace next slides with the .NET Framework 4.7.2 installation and move the installation to the top
 ### Click on `Next` to  continue.
 
 [[/images/Installation-Server/installiismodule8.png]]
