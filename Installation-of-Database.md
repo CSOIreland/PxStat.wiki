@@ -29,7 +29,7 @@ These are the credentials you will need to reference in the `Web.config` file of
 
 [[Installation-of-OpenSSL-Certificate]]
 
-### Manually create Encryption Keys on the database as DB owner
+### Manually create Encryption Keys on the database as `SYS_ADMIN_USER`
 
 **N.B.** This should be done locally on the server. To add the encryption to the database you will need to be logged into the Sql Server box and run **SSMS** (SQL server Management Studio) as an  **Administrator**.
 
