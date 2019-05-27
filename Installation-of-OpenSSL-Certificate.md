@@ -30,7 +30,7 @@
 * State of Province Name
 * Locality Name
 * Organization Name
-* Common Name
+* Common Name (append `AlwaysEncrypted `for a quick and visual reference)
 * Email address
 
 [[/images/Installation-OpenSSL/OpenSSL4.png]]
