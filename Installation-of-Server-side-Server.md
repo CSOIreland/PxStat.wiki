@@ -98,6 +98,9 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 [[/images/Installation-Server/installiismodule7.png]]
 
 Replace next slides with the .NET Framework 4.7.2 installation and move the installation to the top
+Add installation of URL ReWrite
+https://www.iis.net/downloads/microsoft/url-rewrite
+
 ### Click on `Next` to  continue.
 
 [[/images/Installation-Server/installiismodule8.png]]
