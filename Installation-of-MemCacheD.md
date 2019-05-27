@@ -30,11 +30,11 @@ Append the latest version number (i.e. `1.5.14`) to the service name MemCacheD
 [[/images/Installation-MemCacheD/runnssm2.png]]
 
 ### Map to the folder you stored the **MemCacheD** files to and add the following arguments and click Install service again to continue.
- `-m 4096 -l 128M`
+ `-m 4096 -I 128M`
 
 `-m` is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
 
-`-I` (uppercase i) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
+`-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
 
 [[/images/Installation-MemCacheD/runnssm3.png]]
 
