@@ -65,7 +65,7 @@ Use the Object Explorer to locate the database:
 This will create `Tables`, `Users` and `Database Roles` objects in the database.
 
 ###  Encrypt the columns in the Database
-Encrypt the columns in the Database as DB owner.
+Encrypt the columns in the Database as `SYS_ADMIN_USER`.
 
 Apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
 * Browse the Columns tab 
