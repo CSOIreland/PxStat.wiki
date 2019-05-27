@@ -7,7 +7,7 @@
 
 [[/images/Installation-MemCacheD/download.png]]
 
-### Create  a new folder according to the latest version number and extract the Zipped files to this folder.
+### Create  a new folder and name it to the latest version number (i.e. `1.5.14`) and extract the Zipped files to this folder.
 
 [[/images/Installation-MemCacheD/memcachefolder.png]]
 
@@ -21,8 +21,8 @@ No "installation" of **NSSM** is needed. Just place it somewhere on the system  
 
 [[/images/Installation-MemCacheD/runnssm.png]]
 
-
 ### Open an Admin command prompt and Run **NSSM** to install **MemCacheD** as a service.
+Append the latest version number (i.e. `1.5.14`) to the service name MemCacheD
 ` C:/nssm/2.24/win64/nssm install MemCacheD-1.5.14`
 
 ### Click on the Install service button to continue. 
