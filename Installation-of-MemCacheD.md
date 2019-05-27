@@ -34,7 +34,7 @@ Append the latest version number (i.e. `1.5.14`) to the service name MemCacheD
 
 `-m` is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
 
-`-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
+`-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB, usually as much closer to the largest dataset in the DB (i.e. -I 128M)
 
 [[/images/Installation-MemCacheD/runnssm3.png]]
 
