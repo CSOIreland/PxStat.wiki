@@ -21,7 +21,7 @@
 [[/images/Installation-OpenSSL/OpenSSL0.png]]
 
 ### Run the following command:
-`req -config C:\OpenSSL-Win64\bin\openssl.cfg -days 365 -x509 -sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
+`req -config C:\OpenSSL-Win64\bin\openssl.cfg -days 36525 -x509 -sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
 
 [[/images/Installation-OpenSSL/OpenSSL.png]]
 
