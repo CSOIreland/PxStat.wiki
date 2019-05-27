@@ -86,6 +86,7 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 [[/images/Installation-Create-Database/runadmin.png]]
 
 ### Open the `Deploy.ps1` script in **Windows PowerShell** and execute it.
+**N.B.** User the `DB_SYS_ADMIN `as Username/Password when prompted.
 This will create the `Stored Procedures`, `Types`  and `Views` objects in the database.
 
 [[/images/Installation-Create-Database/rundeploy.png]]
