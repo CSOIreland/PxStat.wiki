@@ -5,21 +5,21 @@
 
 ### Click on `Clone or download` and select the `Download ZIP` option.
 
-[[/images/Install-MemCacheD/download.png]]
+[[/images/Installation-MemCacheD/download.png]]
 
 ### Create  a new folder according to the latest version number and extract the Zipped files to this folder.
 
-[[/images/Install-MemCacheD/memcachefolder.png]]
+[[/images/Installation-MemCacheD/memcachefolder.png]]
 
 
 ### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/usage)
 No "installation" of **NSSM** is needed. Just place it somewhere on the system  and run it.
 
-[[/images/Install-MemCacheD/downloadnssm.png]]
+[[/images/Installation-MemCacheD/downloadnssm.png]]
 
 ### Extract the Zip files into a versioned folder.
 
-[[/images/Install-MemCacheD/runnssm.png]]
+[[/images/Installation-MemCacheD/runnssm.png]]
 
 
 ### Open an Admin command prompt and Run **NSSM** to install **MemCacheD** as a service.
@@ -27,7 +27,7 @@ No "installation" of **NSSM** is needed. Just place it somewhere on the system  
 
 ### Click on the Install service button to continue. 
 
-[[/images/Install-MemCacheD/runnssm2.png]]
+[[/images/Installation-MemCacheD/runnssm2.png]]
 
 ### Map to the folder you stored the **MemCacheD** files to and add the following arguments and click Install service again to continue.
  `-m 4096 -l 128M`
@@ -36,11 +36,11 @@ No "installation" of **NSSM** is needed. Just place it somewhere on the system  
 
 `-I` (uppercase i) the max size of a single record to be cached with the post-fix M for MB (i.e. -I 128M)
 
-[[/images/Install-MemCacheD/runnssm3.png]]
+[[/images/Installation-MemCacheD/runnssm3.png]]
 
 
 ### MemCacheD should now show up as available in your Local services.
-[[/images/Install-MemCacheD/runnssm4.png]]
+[[/images/Installation-MemCacheD/runnssm4.png]]
 
 
 
