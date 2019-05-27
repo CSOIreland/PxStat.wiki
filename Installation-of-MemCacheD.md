@@ -12,7 +12,7 @@
 [[/images/Installation-MemCacheD/memcachefolder.png]]
 
 
-### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/usage)
+### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/download)
 No "installation" of **NSSM** is needed. Just place it somewhere on the system  and run it.
 
 [[/images/Installation-MemCacheD/downloadnssm.png]]
