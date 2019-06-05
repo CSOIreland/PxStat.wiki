@@ -52,6 +52,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 
 ### Add HTTP to HTTPs rewrite rule (from web config)
+TO REMOVE BECAUSE EMBEDDED DIN WEB.CONFIG
 
 [[/images/Installation-Client/inboundrule.png]]
 
