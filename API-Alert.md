@@ -11,7 +11,7 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtCode` | Integer | null| The Release Status code |
+|`LrtCode` | Integer | null| The Alert Code code |
 
 **Return:** `Array` [ `Object` ]
 
