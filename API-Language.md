@@ -37,7 +37,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 | `LngIsoCode `| String |  | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 | `LngIsoName `| String  |  |ISO language name|
 
-**Return:** `String` of value `success` 
+**Return:** String with value of `success` or error
 
 
 
@@ -57,7 +57,7 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 | `LngIsoName `| String |  |ISO language name |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 ## Delete
  This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
@@ -74,4 +74,4 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
