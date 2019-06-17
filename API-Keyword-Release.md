@@ -32,7 +32,7 @@ Creates a non-mandatory Release Keyword
 
 **Privilege :** `Administrator` , `Power User` 
 
-**Method:** `PxStat.System.Navigation.Keyword_Release.Keyword_Release_API.Create`
+**Method:** `PxStat.System.Navigation.Keyword_Release_API.Create`
 
 **Parameters:**
 
