@@ -81,13 +81,13 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`classification` |Array[Classification] |Array of Classifications  |
 |`FrqCode` |String |Frequency code  |
 |`FrqValue` |String |Frequency value  |
-|`period` |Array[String] |List of periods  |
+|`period` |Array[String PrdValue] |List of periods  |
 |`Score` |Int |Relevance score for keyword searches* |
 <p>
 *Higher score indicates more relevance. A score of zero is returned for entity searches. It is expected that entity search results take precedence over keyword searches.
 <p>
 
-_classification_ <p>
+Classification <p>
 
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
@@ -96,5 +96,9 @@ _classification_ <p>
 |`ClsGeoFlag` |String |Geo Flag - Indicates this is geographic data|
 |`ClsGeoUrl` |String |Geo Url - The url of the Geo resource |
 
+period <p>
 
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`PrdValue` |String | Product value |
 
