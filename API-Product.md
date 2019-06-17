@@ -16,14 +16,13 @@ If LngIsoCode is supplied then the API will return a translation of the product 
 |`PrcCode`| Integer | 0 or empty |Product code |
 |`LngIsoCode`| String| null |ISO Language code |
 
-**Return:** `Array` [ `Product` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PrcCode` | Integer  | Product code | 
 |`PrcValue` | String| Product name | 
 |`SbjCode` | Integer  | Subject code | 
-|`SbjValue` | String| Subject name | 
 |`PrcReleaseCount` | Integer  | Count of live Releases featuring this Product | 
 
 ## Create
@@ -42,7 +41,7 @@ Creates a new Product
 |`PrcValue`  | String |  | Product name |
 |`SbjCode`   | Integer |  | Subject code of the Product|
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
@@ -65,7 +64,7 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 |`PrcValue` | String |  | Product name |
 |`LngIsoCode` | String | null | Language of the Product name |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 ## Delete
  Deletes a Product
@@ -82,5 +81,5 @@ Updates a Product. If LngIsoCode is supplied and if this Language is different f
 | :--- | :--- | :--- | :--- | 
 | `PrcCode`| Integer | | Product Code |
 
-
+**Return:** String with value of `success` or error
 
