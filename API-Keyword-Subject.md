@@ -11,11 +11,11 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbCode` | Integer | 0 or empty | KeywordSubject code|
+|`KsbCode` | Integer |  | KeywordSubject code|
 |`SbjCode` | Integer | 0 or empty | Subject code|
 
 
-**Return:** `Array` [ `KeywordSubject` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -23,7 +23,6 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 |`KsbValue` | String| KeywrodSubject value |
 |`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
 |`SbjCode` | Integer  | Subject code |
-|`SbjValue` | String| Subject value |
 
 
 ## Create
@@ -42,7 +41,7 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 |`KsbValue` | String |  | KeywordSubject value |
 |`SbjCode`  | Integer|  | Subject code |
 
-**Return:** `success ` or `error`
+**Return:** String with value of `success` or error
 
 
 ## Update
@@ -61,7 +60,7 @@ Updates a subject keyword.
 |`KsbValue`| String  |  | KeywordSubject value |
 |`KsbCode` | Integer |  | Subject code |
 
-**Return:** `success ` or `error`
+**Return:** String with value of `success` or error
 
 
 
@@ -80,7 +79,7 @@ Deletes a subject keyword.
 | :--- | :--- | :--- | :--- | 
 | `KsbCode`| Integer | | KeywordSubject code|
 
-**Return:** `success ` or `error`
+**Return:** String with value of `success` or error
 
 
 
