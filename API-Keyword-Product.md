@@ -43,7 +43,7 @@ Creates a non-mandatory product keyword
 |`KprValue` | String  |  | KeywordProduct code|
 |`PrcCode`  | Integer |  | Product code |
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error
 
 
 
@@ -64,7 +64,7 @@ Updates a product keyword.
 |`KprValue` | String |  | KeywordProduct value|
 |`KprCode`  | Integer |  | KeywordProduct code |
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error 
 
 
 
@@ -84,7 +84,7 @@ Updates a product keyword.
 | :--- | :--- | :--- | :--- | 
 | `KprCode`| Integer | | KeywordProduct code |
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error
 
 
 
