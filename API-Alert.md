@@ -28,7 +28,7 @@ Reads one or more alerts but only if they are in the past
 
 **Privilege :** `Administrator` , `Moderator` , `Power User`  
 
-**Method:** `PxStat.System.Navigation.Alert.Alert_API.ReadLive`
+**Method:** `PxStat.System.Navigation.Alert_API.ReadLive`
 
 **Parameters:**
 
@@ -36,7 +36,7 @@ Reads one or more alerts but only if they are in the past
 | :--- | :--- | :--- | :--- | 
 |`LrtCode` | Integer | 0  or empty| The Alert code |
 
-**Return:** `Array` [ `Alert` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
