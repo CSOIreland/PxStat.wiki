@@ -14,7 +14,7 @@ Reads a Format entry. If no parameters are sent then all Formats will be returne
 |`FrmType`    | String | null| File type of PX|
 |`FrmVersion` | String | null | The version of the PX file e.g. '2013'|
 
-**Return:** `Array` [ `Copyright` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
