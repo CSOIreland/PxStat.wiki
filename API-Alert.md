@@ -54,14 +54,15 @@ Reads one or more alerts but only if they are in the past
 
 **Privilege :** `Administrator` , `Power User` 
 
-**Method:** `PxStat.System.Navigation.Alert.Alert_API.Create`
+**Method:** `PxStat.System.Navigation.Alert_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`LrtMessage` | String |  | The Alert message  |
-|`LrtDateTime` | DateTime |  | Issue Date/Time of Alert  |
+|`LrtDateTime` | DateTime (`YYYY-MM-DDTHH:mm:ss`) |  | Issue Date/Time of Alert 
+2018-12-31T00:00:00 |
 
 **Return:** `success` or `error`
 
