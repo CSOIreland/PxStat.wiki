@@ -63,7 +63,7 @@ Reads one or more alerts but only if they are in the past
 |`LrtMessage` | String |  | The Alert message  |
 |`LrtDateTime` | DateTime (`YYYY-MM-DDTHH:mm:ss`) |  | Issue Date/Time of Alert (2018-12-31T00:00:00) |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## Update
@@ -73,7 +73,7 @@ Updates an Alert
 
 **Privilege :** `Administrator`  , `Power User`  
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Update`
+**Method:** `PxStat.System.Navigation.Alert_API.Update`
 
 **Parameters:**
 
@@ -81,11 +81,11 @@ Updates an Alert
 | :--- | :--- | :--- | :--- | 
 |`LrtCode`| Integer  | The Alert code  |
 |`LrtMessage` | String |  | The Alert message  |
-|`LrtDateTime` | DateTime |  | Issue Date/Time of Alert  |
+|`LrtDateTime` | DateTime (`YYYY-MM-DDTHH:mm:ss`) |  | Issue Date/Time of Alert  |
 
 
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error
 
 
 ## Delete
@@ -95,7 +95,7 @@ Deletes an Alert
 
 **Privilege :** `Administrator` , `Power User`  
 
-**Method:** `PxStat.System.Settings.Copyright.Copyright_API.Delete`
+**Method:** `PxStat.System.Navigation.Alert_API.Delete`
 
 **Parameters:**
 
@@ -103,7 +103,7 @@ Deletes an Alert
 | :--- | :--- | :--- | :--- | 
 |`LrtCode`| Integer  | The Alert code  |
 
-**Return:** `success` or  `error`
+**Return:** String with value of `success` or error
 
 
 
