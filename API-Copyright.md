@@ -40,7 +40,7 @@ Creates a new Copyright
 |`CprValue` | String | None | The name of the copyright entity  |
 |`CprUrl`   | String | None | The url address of the copyright entity |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
@@ -65,7 +65,7 @@ Updates an existing copyright
 
 
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## Delete
@@ -83,7 +83,7 @@ Deletes a Copyright
 | :--- | :--- | :--- | :--- | 
 | `CprCode`| String |  | A code to describe the copyright owner of the statistical data  |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
