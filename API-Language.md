@@ -37,7 +37,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 | `LngIsoCode `| String |  | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 | `LngIsoName `| String  |  |ISO language name|
 
-**Return:** `success` or `error` 
+**Return:** `String` of value `success` 
 
 
 
