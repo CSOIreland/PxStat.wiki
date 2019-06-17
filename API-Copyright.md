@@ -36,9 +36,9 @@ Creates a new Copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode`  | String | None | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String | None | The name of the copyright entity  |
-|`CprUrl`   | String | None | The url address of the copyright entity |
+|`CprCode`  | String |  | A code to describe the copyright owner of the statistical data  |
+|`CprValue` | String |  | The name of the copyright entity  |
+|`CprUrl`   | String |  | The url address of the copyright entity |
 
 **Return:** String with value of `success` or error
 
