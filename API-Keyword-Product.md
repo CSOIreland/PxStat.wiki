@@ -11,7 +11,7 @@ Reads product keywords. If all parameters are sent then all KeywordProducts are 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`Sbjcode`  | Integer | 0 or empty | Subject Code|
+|`SbjCode`  | Integer | 0 or empty | Subject Code|
 |`PrcCode`  | Integer | 0 or empty | Product Code |
 |`KprCode`  | Integer | 0 or empty | KeywordProduct code|
 
@@ -24,7 +24,7 @@ Reads product keywords. If all parameters are sent then all KeywordProducts are 
 |`KprValue` | String| KeywordProduct value|
 |`KprMandatoryFlag` | Boolean| Denotes if this is a Mandatory Keyword |
 |`SbjCode` | Integer  | Subject code|
-|`SbjValue` | String| Subject value|
+|`PrcCode` | Integer| Product value|
 
 
 ## Create
