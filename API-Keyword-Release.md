@@ -12,9 +12,9 @@ Reads a Keyword Release. If no parameters are sent then all KeywordReleases will
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode`  | Integer | 0 or empty | Release code |
-|`KrlValue` | String  | null | KeywordRelease value  |
+|`KrlCode` | String  | null | KeywordRelease value  |
 
-**Return:** `Array` [ `KeyWordRelease` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -41,7 +41,7 @@ Creates a non-mandatory Release Keyword
 |`RlsCode`   | Integer |  | Release code  |
 |`KrlValue`  | String  |  | KeywordRelease value |
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error
 
 
 ## Update
@@ -61,7 +61,7 @@ Updates a Release Keyword
 |`KrlCode`  | Integer  |  | KeywordRelease code |
 |`KrlValue` | String  |  | KeywordRelease value |
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error
 
 
 ## Delete
@@ -79,7 +79,7 @@ Deletes a Release Keyword
 | :--- | :--- | :--- | :--- | 
 | `KrlCode`| Integer |  | KeywordRelease code  |
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error 
 
 
 
