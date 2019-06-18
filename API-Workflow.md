@@ -54,6 +54,7 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release code |
+|CcnUsername |Int  | String  |System User |
 
 **Return:** `Array` [ `Object` ]
 
