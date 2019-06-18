@@ -84,7 +84,7 @@ Reads a list of Workflows that are in a state of Awaiting Response
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release code |
-|CcnUsername |Int  | String  |System User |
+|CcnUsername |String   | System User |System User |
 
 **Return:** `Array` [ `Object` ]
 
@@ -114,7 +114,7 @@ Reads a list of Workflows that are in a state of Work In Progress
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release code |
-|CcnUsername |Int  | String  |System User |
+|CcnUsername |String  | System User |System User |
 
 **Return:** `Array` [ `Object` ]
 
