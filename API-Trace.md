@@ -16,6 +16,8 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 |`StartDate`          | DateTime  |  |Start of Date/Time range for this read.|
 |`EndDate`            | DateTime  |  |End of Date/Time range for this read|
 |`AuthenticationType` | DateTime  |  |Type of access|
+|`TrcUsername` | String|  |Trace User Name |
+|`TrcIp` | String|  |Trace Ip|
 
 **Return:** `Array` [ `Trace` ]
 
@@ -43,7 +45,7 @@ Gets a list of the different Trace types.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-No Parameters defined
+|No Parameters defined|
 
 
 **Return:** `Array` [ `Object` ]
