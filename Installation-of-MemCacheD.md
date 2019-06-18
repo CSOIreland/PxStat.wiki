@@ -2,13 +2,9 @@
 ---------------------------
 ### Download stable Windows Binaries for **MemCacheD**  (https://github.com/nono303/memcached)
 
-### Pick the latest stable version (i.e. `1.5.15`) 
-
-[[/images/Installation-MemCacheD/Download1.png]]
-
 ### Click on `Clone or download` and select the `Download ZIP` option.
 
-[[/images/Installation-MemCacheD/Download2.png]]
+[[/images/Installation-MemCacheD/Download1.png]]
 
 ### Create  a new folder and name it to the latest version number (i.e. `1.5.14`) and extract the Zipped files to this folder.
 
