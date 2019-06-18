@@ -101,7 +101,7 @@ Creates an Account
 |`CcnUsername` | String |  |AD Account username |
 |`PrvCode`     | String |  |Code for user privilege|
 
-**Return:** `success` or `error` 
+**Return:** String with value of `success` or error
 
 
 
@@ -121,7 +121,7 @@ Updates an Account
 |`CcnUsername` | String |  |AD Account username |
 |`PrvCode`     | String |  |Code for user privilege|
 
-**Return:** `success` or `error` 
+**Return:** String with value of `success` or error
 
 ## Delete
 Deletes an Account
@@ -138,7 +138,7 @@ Deletes an Account
 | :--- | :--- | :--- | :--- | 
 |`CcnUsername` | String |  |AD Account username |
 
-**Return:** `success` or `error` 
+**Return:** String with value of `success` or error
 
 ## ReadIsAdministrator
 Tests if a user is an administrator.  If no CcnUsername is passed then the api will test the current user.
