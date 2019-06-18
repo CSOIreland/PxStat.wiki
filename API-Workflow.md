@@ -97,7 +97,6 @@ Reads a list of Workflows that are in a state of Awaiting Response
 |`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
 |`RqsValue` | String | Description of the Workflow Request type |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
-|`CmmResponseValue` | String |Comment for the Workflow Response  |
 
 
 ## ReadWorkInProgress
