@@ -166,28 +166,3 @@ Reads a Workflow History
 | `SgnCmmValue`| String |Comment for Workflow Signoff|
 | `SgnDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
 | `SgnDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
-
-## Delete
- Entry point to the API method - Deletes a Copyright
-
-**Authentication:** `` 
-
-**Privilege :** `` 
-
-**Method:** ``
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| ``|  | | |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| ``| String | |
-| ``| String | |
-
-
-
