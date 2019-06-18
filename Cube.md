@@ -12,7 +12,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`language`  | String  | null or empty |ISO Language code  |
-|`dateFrom` | Date    | null or empty | Date from details |
+|`dateFrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
 
 **Return:** `json`
 The json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
