@@ -1,5 +1,5 @@
 ## Create
- Entry point to the API method - Creates Comment 
+ Entry point to the API method - Creates a Comment 
 
 **Authentication:** `Windows` 
 
@@ -17,7 +17,7 @@
 **Return:** String with value of `success` or error
 
 ## Update
- Entry point to the API method - UpdatesComment 
+ Entry point to the API method - Updates a Comment 
 
 **Authentication:** `Windows` 
 
