@@ -40,7 +40,7 @@ Creates a Reason
 |`RsnValueExternal` | String | | An internal description of the reason for a release  |
 |`RsnValueInternal` | String | | An internal description of the reason for a release |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
@@ -64,7 +64,7 @@ Updates a Reason
 |`RsnValueInternal`   | String  |  | An internal description of the reason for a release  |
 
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## Delete
@@ -83,7 +83,7 @@ Deletes a Reason
 |`RsnCode` | String |  | A code for the Reason for a Release|
 
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
