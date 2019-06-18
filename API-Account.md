@@ -51,7 +51,7 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 |`PrvValue` | string | Privilege description |
 |`CcnEmail` | string | Email of the account |
 |`CcnName` | string | First and last names of user  |
-|`UserGroups` | Array of Group| Groups to which the user belongs |
+|`UserGroups` | Array ['Group'] | Groups to which the user belongs |
 
 
 _UserGroups_
