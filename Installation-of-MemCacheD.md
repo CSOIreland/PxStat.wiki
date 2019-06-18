@@ -6,10 +6,9 @@
 
 [[/images/Installation-MemCacheD/Download1.png]]
 
-### Create  a new folder and name it to the latest version number (i.e. `1.5.14`) and extract the Zipped files to this folder.
+### Create  a new folder and name it to the latest stable version number (i.e. `1.5.15`) and extract the Zipped files to this folder.
 
 [[/images/Installation-MemCacheD/memcachefolder.png]]
-
 
 ### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/download)
 No "installation" of **NSSM** is needed. Just place it somewhere on the system  and run it.
