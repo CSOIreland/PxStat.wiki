@@ -18,18 +18,23 @@ Read a summary of analytics
 |`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                  |
 |`SbjCode`           |Integer  | 0       | Subject code - optional                         |
 |`PrcCode`           |Integer  | 0       | Product code - optional                         |
-|`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional    |
+|`NltMaskedIp`   |Boolean  | false   | To exclude internal access events - optional    |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`DateFrom`          | Date    | Start of the date range for Read                                  |
-|`DateTo`            |Date     | End of the date range for Read                                    |
-|`SbjCode`           |Integer  | Subject code - optional                                           |
-|`PrcCode`           |Integer  | Product code - optional                                           |
-|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
-
+|`PublishDate`          | Date    | Start of the date range for Read                                  |
+|`MtrCode`           |Integer  | Matrix code                                                        |
+|`MtrTitle`           |String| Matrix title|
+|`PrcCode`           |Integer  | Product code                                                        |
+|`PrcValue`           |String| Product value                                                        |
+|`SbjCode`           |Integer  | Subject code                                          |
+|`SbjValue`           |String| Subject value                                                        |
+|`NltBot`           |Integer  | counts                                          |
+|`NltM2m`           |Integer  | counts                                           |
+|`NltUser`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+|`Total`           |Integer  | counts                                                                                      |
 
 
 
