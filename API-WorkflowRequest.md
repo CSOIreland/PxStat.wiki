@@ -21,8 +21,9 @@ Creates a Workflow Request
 |WrqReservationFlag | Boolean   | null for ROLLBACK,DELETE |Flag to indicate Reservation |
 |WrqArchiveFlag |Boolean    | null for ROLLBACK,DELETE |Flag to indicate Archive |
 |WrqAlertFlag | Boolean   | null ROLLBACK,DELETE | Flag to indicate Alert|
+|CcnUsername |String  | System User  |System User |
 
-**Return:** `success` `error`
+**Return:** String with value of `success` or error
 
 
 
@@ -40,5 +41,6 @@ Deletes a Workflow Request. This may only be done if the WorkflowRequest is in t
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |  | Release code|
+|CcnUsername |String  | System User  |System User |
 
-**Return:** `success` `error`
+**Return:** String with value of `success` or error
