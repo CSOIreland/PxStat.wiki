@@ -63,7 +63,7 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag.
 | :--- | :--- | :--- | :--- | 
 |`GrpCode`         | String  |  |Group Code |
 |`CcnUsername`     | String  |  |AD username  |
-|`GccApproveFlag`  | Bit     |  | Indicates whether or not the user is a Release Approver for this Group |
+|`GccApproveFlag`  | Boolean|  | Indicates whether or not the user is a Release Approver for this Group |
 
 
 
