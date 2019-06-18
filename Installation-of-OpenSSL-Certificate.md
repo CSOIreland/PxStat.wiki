@@ -1,5 +1,11 @@
 # Creating your Certificate using OpenSSL.
 
+### Pre-requisite: install the `Visual C++ Redistributable Package `
+You can download the latest version from the official Microsoft site: 
+(https://support.microsoft.com/en-ie/help/2977003/the-latest-supported-visual-c-downloads)
+
+[[/images/Installation-OpenSSL/PreRequisite1.png]]
+
 ### Install `OpenSSL` for Windows
 Access the links to install OpenSSL binaries for Windows from the following site:
 (https://wiki.openssl.org/index.php/Binaries)
