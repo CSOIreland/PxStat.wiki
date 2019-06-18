@@ -18,7 +18,8 @@ Read a summary of analytics
 |`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                  |
 |`SbjCode`           |Integer  | 0       | Subject code - optional                         |
 |`PrcCode`           |Integer  | 0       | Product code - optional                         |
-|`NltMaskedIp`   |Boolean  | false   | To exclude internal access events - optional    |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
+|`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional       |
 
 **Return:** `Array` [ `Object` ]
 
@@ -53,7 +54,9 @@ Reads an analytic report based on Browser
 | :--- | :--- | :--- | :--- | 
 |`DateFrom`          |Date  ('YYYY-MM-DD')   |         | Start of the date range for Read                   |
 |`DateTo`            |Date  ('YYYY-MM-DD')   |         | End of the date range for Read                     |
-|`MtrCode`           |Integer  |         | Matrix code  - optional                            |
+|`SbjCode`           |Integer  | 0       | Subject code - optional                         |
+|`PrcCode`           |Integer  | 0       | Product code - optional                         |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional       |
 
 **Return:** `Array` [ `Object` ]
