@@ -41,19 +41,19 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 
 ### The `AlwaysEncrypted.key` and `AlwaysEncrypted.pem` are created in the `OpenSSL-Win64\bin` directory.
 
-[[/images/Installation-OpenSSL/OpenSSL5.png]]
+[[/images/Installation-OpenSSL/OpenSSL2.png]]
 
 ### Run the following command to export the certificate to the PFX format for Windows:
 `pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
 
-[[/images/Installation-OpenSSL/OpenSSL6.png]]
+[[/images/Installation-OpenSSL/OpenSSL3.png]]
 
 ### Enter and Verify the Export Password when prompted
 **N.B.** Store this Password in a safe place. You will need this Password to import the Certificate later on.
 
 ### The `AlwaysEncrypted.pfx` file is created in your `OpenSSL-win64/bin` directory.
 
-[[/images/Installation-OpenSSL/OpenSSL9.png]]
+[[/images/Installation-OpenSSL/OpenSSL4.png]]
 
 ### Copy the `AlwaysEncrypted.pfx` to your database server having the SQL Server instance and double click on the file install the certificate. 
 
