@@ -18,7 +18,7 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`LrtCode`| Integer  | The Alert code  |
-|`LrtDatetime`| DateTime  | The Time and Date of the Alert|
+|`LrtDatetime`| DateTime ('YYYY-MM-DDTHH:mm:ss') | The Time and Date of the Alert|
 |`LrtMessage`| String| The Alert message |
 
 ## ReadLive
@@ -41,7 +41,7 @@ Reads one or more alerts but only if they are in the past
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`LrtCode`| Integer  | The Alert code  |
-|`LrtDatetime`| DateTime  | Issue Date/Time of Alert|
+|`LrtDatetime`| DateTime ('YYYY-MM-DDTHH:mm:ss') | Issue Date/Time of Alert|
 |`LrtMessage`| String| The Alert message |
 
 
