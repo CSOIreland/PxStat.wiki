@@ -137,7 +137,8 @@ Reads a Workflow History
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`| Int | |Release code |
+|RlsCode |Int  |0 or empty  |Release code |
+|CcnUsername |String  | System User |System User |
 
 **Return:** `Array` [ `Object` ]
 
