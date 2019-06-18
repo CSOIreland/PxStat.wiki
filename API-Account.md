@@ -77,9 +77,6 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 | :--- | :--- | :--- | :--- | 
 |No Parameters are defined|
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
