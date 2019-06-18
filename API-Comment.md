@@ -23,7 +23,7 @@
 
 **Privilege :** `Administrator`, `Power User` 
 
-**Method:** `PxStat.Workflow.Comment.Create`
+**Method:** `PxStat.Workflow.Comment.Update`
 
 **Parameters:**
 
