@@ -40,47 +40,6 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 |SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 
-## Read All
-Gets details of a Workflow Request for live Re. 
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Power User`  
-
-**Method:** `PxStat.Workflow.Workflow_API.ReadAll`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|RlsCode |Int  |0 or empty  |Release code |
-|CcnUsername |Int  | String  |System User |
-
-**Return:** `Array` `Workflow` 
-TO check !!!!
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|RlsCode | Int | Release code  |
-|WrqDatetime | Datetime | Time and Date of scheduled release |
-|WrqEmergencyFlag | Boolean | Emergency flag indicator |
-|WrqReservationFlag | Boolean | Reservation flag indicator |
-|WrqArchiveFlag | Boolean | Archive flag indicator |
-|WrqAlertFlag | Boolean | Alert flag indicator |
-|RqsCode | String | Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
-|RqsValue | String | Description of the Workflow Request type  |
-|RqsCmmValue | String | Comment for the Workflow Request  |
-|RqsCcnCreateUsername | String | AD username of the account that created the Workflow Request |
-|RqsDtgCreateDatetime | Datetime | Time and Date of Workflow Request creation |
-|RspCode | String | Workflow Response code, e.g. one of "APPROVED","REJECTED" |
-|RspValue | String | Description of Workflow Response |
-|RspCmmValue | String | Comment for Workflow Response |
-|RspCcnCreateUsername | String | AD username of the account the created the Workflow Response |
-|RspDtgCreateDatetime | Datetime | Time and Date of Workflow Response creation |
-|SgnCode | String |  Workflow Signoff code, e.g. one of "APPROVED","REJECTED" |
-|SgnValue | String | Description of the Workflow Signoff|
-|SgnCmmValue | String | Comment for the Workflow Signoff|
-|SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
-|SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 
 ## ReadAwaitingSignoff
 Reads a list of Workflows that are in a state of Awaiting Signoff
