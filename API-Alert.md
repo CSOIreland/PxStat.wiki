@@ -61,7 +61,7 @@ Reads one or more alerts but only if they are in the past
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`LrtMessage` | String |  | The Alert message  |
-|`LrtDateTime` | DateTime (`YYYY-MM-DDTHH:mm:ss`)|  | Issue Date/Time of Alert (2018-12-31T00:00:00)|
+|`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert (2018-12-31T00:00:00)|
 
 **Return:** String with value of `success` or error
 
@@ -81,7 +81,7 @@ Updates an Alert
 | :--- | :--- | :--- | :--- | 
 |`LrtCode`| Integer  | The Alert code  |
 |`LrtMessage` | String |  | The Alert message  |
-|`LrtDateTime` | DateTime (`YYYY-MM-DDTHH:mm:ss`)|  | Issue Date/Time of Alert  |
+|`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert  |
 
 
 
