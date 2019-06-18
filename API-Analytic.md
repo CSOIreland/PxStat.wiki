@@ -87,8 +87,8 @@ Reads an analytic report based on Dates
 |`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
 |`MtrCode`           |Integer  |         | Matrix code - optional                         |
 |`LngIsoCode`           |Integer  |         | Matrix code - optional                         |
-|`SbjCode`           |Integer  |         | Matrix code - optional                         |
-|`PrcCode`           |Integer  |         | Matrix code - optional                         |
+|`SbjCode`           |Integer  |         | Subject code - optional                         |
+|`PrcCode`           |Integer  |         | Product code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
 **Return:** `Array` [ `Object` ]
@@ -116,7 +116,10 @@ Read an analytic report based on Operating System
 | :--- | :--- | :--- | :--- | 
 |`DateFrom`          |Date  ('YYYY-MM-DD')   |         | Start of the date range for Read               |
 |`DateTo`            |Date  ('YYYY-MM-DD')   |         | End of the date range for Read                 |
-|`MtrCode`           |Integer  |         | Matrix code - optional                         |
+|`SbjCode`           |Integer  |         | Subject code - optional                         |
+|`PrcCode`           |Integer  |         | Product code - optional                         |
+|`MtrCode`           |Integer  |     null    | Matrix code - optional                         |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
 **Return:** `Array` [ `Object` ]
@@ -144,6 +147,9 @@ Reads an analytic report based on Referrers
 | :--- | :--- | :--- | :--- | 
 |`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
 |`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
+|`SbjCode`           |Integer  |         | Subject code - optional                         |
+|`PrcCode`           |Integer  |         | Product code - optional                         |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`MtrCode`           |Integer  |         | Matrix code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
