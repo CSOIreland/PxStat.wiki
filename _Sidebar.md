@@ -35,7 +35,6 @@
       * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
 
    * Workflow
-      * [Comment](https://github.com/PC-Axis/PXStat/wiki/API-Comment)
       * [Request](https://github.com/PC-Axis/PXStat/wiki/API_Request)
       * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
       * [WorkflowSignoff](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
