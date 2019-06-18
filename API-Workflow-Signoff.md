@@ -52,7 +52,8 @@ Creates a Workflow Signoff.
 |RlsCode | Int |  | Release code|
 |SgnCode | String |  | Signoff code|
 |CmmValue | String |  | Comment for Signoff|
+|CcnUsername |Int  | String  |System User |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
