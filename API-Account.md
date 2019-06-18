@@ -14,6 +14,7 @@ If not, then details for all users will be returned.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`CcnUsername` | String | null | AD username |
+|`PrvCode` | String | null | AD PrvCode|
 
 **Return:** `Array` [ `Account` ]
 
