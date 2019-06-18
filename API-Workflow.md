@@ -80,7 +80,11 @@ Reads a list of Workflows that are in a state of Awaiting Response
 **Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingResponse`
 
 **Parameters:**
-None
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|RlsCode |Int  |0 or empty  |Release code |
+|CcnUsername |Int  | String  |System User |
 
 **Return:** `Array` [ `Object` ]
 
@@ -106,7 +110,11 @@ Reads a list of Workflows that are in a state of Work In Progress
 **Method:** `PxStat.Workflow.Workflow_API.WorkInProgress`
 
 **Parameters:**
-None
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|RlsCode |Int  |0 or empty  |Release code |
+|CcnUsername |Int  | String  |System User |
 
 **Return:** `Array` [ `Object` ]
 
