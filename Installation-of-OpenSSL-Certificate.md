@@ -1,18 +1,17 @@
 # Creating your Certificate using OpenSSL.
 
-### Download `OpenSSL 64 bit` version
-
-### You can access the links to install OpenSSL binaries for windows from the following site:
+### Install `OpenSSL` for Windows
+Access the links to install OpenSSL binaries for Windows from the following site:
 (https://wiki.openssl.org/index.php/Binaries)
 
 [[/images/Installation-OpenSSL/link1.png]]
 
-### You can download a version for Windows 64 bit from the following link:
+Download a version for Windows from the following link: 
 (https://slproweb.com/products/Win32OpenSSL.html)
 
 [[/images/Installation-OpenSSL/link2.png]]
 
-### Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe`.
+Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe`.
 (https://slproweb.com/download/Win64OpenSSL_Light-1_1_0j.exe)
 
 
