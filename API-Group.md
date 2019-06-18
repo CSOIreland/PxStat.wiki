@@ -71,7 +71,7 @@ Creates a new Group.
 |`GrpContactPhone` |String  |null  |Phone number of Group contact  |
 |`GrpContactEmail` |String  |null  |Email address of Group contact  |
 
-**Return:** `success` or  `error` 
+**Return:** **Return:** String with value of `success` or error
 
 
 
@@ -96,7 +96,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 |`GrpContactPhone` |String  |null  |Phone number of Group contact  |
 |`GrpContactEmail` |String  |null  |Email address of Group contact  |
 
-**Return:** `success` or  `error` 
+**Return:** **Return:** String with value of `success` or error 
 
 ## Delete
  Deletes an existing Group entry. 
@@ -113,7 +113,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 | :--- | :--- | :--- | :--- | 
 |`GrpCode`|String  |  |Unique code for the Group |
 
-**Return:** `success` or  `error` 
+**Return:** **Return:** String with value of `success` or error 
 
 
 
