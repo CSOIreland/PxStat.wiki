@@ -8,7 +8,9 @@ Reads the list of Request entities
 **Method:** `PxStat.Workflow.Request_API.Read`
 
 **Parameters:**
-None
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode` | Integer| null| The Release Code |
 
 **Return:** `Array` [ `Object` ]
 
@@ -16,4 +18,4 @@ None
 | :--- | :--- |  :--- | 
 |RqsCode | String | Request code |
 |RqsValue | String | Request value|
-|RlsCode | Intiger| Release code |
+|RlsCode | Integer| Release code |
