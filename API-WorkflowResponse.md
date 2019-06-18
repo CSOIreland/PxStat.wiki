@@ -15,6 +15,6 @@ Creates a Workflow Response
 | CmmValue|String  |  |Comment for the Workflow Response |
 |RspCode |String  |  |Response code |
 |RlsCode | Int |  |Release code |
+|CcnUsername |String  | System User  |System User |
 
-**Return:** `success` or `error` 
-
+**Return:** String with value of `success` or error
