@@ -50,7 +50,10 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 **Method:** `PxStat.Workflow.Workflow_API.ReadAwaitingSignoff`
 
 **Parameters:**
-None
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|RlsCode |Int  |0 or empty  |Release code |
 
 **Return:** `Array` [ `Object` ]
 
