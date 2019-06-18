@@ -17,28 +17,23 @@ No "installation" of **NSSM** is needed. Just place it somewhere on the system  
 
 ### Extract the Zip files into a versioned folder.
 
-[[/images/Installation-MemCacheD/runnssm.png]]
+[[/images/Installation-MemCacheD/runnssm1.png]]
 
 ### Open an Admin command prompt and Run **NSSM** to install **MemCacheD** as a service.
-Append the latest version number (i.e. `1.5.14`) to the service name MemCacheD
-` C:/nssm/2.24/win64/nssm install MemCacheD-1.5.14`
+Change eventually the version numbe rot the one you downloaded (i.e. `1.5.15`)
+` C:/nssm/2.24/win64/nssm install MemCacheD-1.5.15`
 
-### Click on the Install service button to continue. 
-
-[[/images/Installation-MemCacheD/runnssm2.png]]
-
-### Map to the folder you stored the **MemCacheD** files to and add the following arguments and click Install service again to continue.
+### Map to the folder you stored the **MemCacheD** files to and add the following arguments and click `Install service`..
  `-m 4096 -I 128M`
 
 `-m` is the amount of RAM in MB, usually as much closer to the size of the DB (i.e. -m 4096)
 
 `-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB, usually as much closer to the largest dataset in the DB (i.e. -I 128M)
 
+[[/images/Installation-MemCacheD/runnssm2.png]]
+
+### Start the MemCacheD-1.5.15 that should be available under your Local Services.
 [[/images/Installation-MemCacheD/runnssm3.png]]
-
-
-### MemCacheD should now show up as available in your Local services.
-[[/images/Installation-MemCacheD/runnssm4.png]]
 
 
 
