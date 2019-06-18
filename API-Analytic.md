@@ -14,8 +14,8 @@ Read a summary of analytics
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`DateFrom`          |Date     |         | Start of the date range for Read                |
-|`DateTo`            |Date     |         | End of the date range for Read                  |
+|`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read                |
+|`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                  |
 |`SbjCode`           |Integer  | 0       | Subject code - optional                         |
 |`PrcCode`           |Integer  | 0       | Product code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional    |
@@ -46,8 +46,8 @@ Reads an analytic report based on Browser
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`DateFrom`          |Date     |         | Start of the date range for Read                   |
-|`DateTo`            |Date     |         | End of the date range for Read                     |
+|`DateFrom`          |Date  ('YYYY-MM-DD')   |         | Start of the date range for Read                   |
+|`DateTo`            |Date  ('YYYY-MM-DD')   |         | End of the date range for Read                     |
 |`MtrCode`           |Integer  |         | Matrix code  - optional                            |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional       |
 
@@ -75,8 +75,8 @@ Reads an analytic report based on Dates
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`DateFrom`          |Date     |         | Start of the date range for Read               |
-|`DateTo`            |Date     |         | End of the date range for Read                 |
+|`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
+|`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
 |`MtrCode`           |Integer  |         | Matrix code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
@@ -103,8 +103,8 @@ Read an analytic report based on Operating System
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`DateFrom`          |Date     |         | Start of the date range for Read               |
-|`DateTo`            |Date     |         | End of the date range for Read                 |
+|`DateFrom`          |Date  ('YYYY-MM-DD')   |         | Start of the date range for Read               |
+|`DateTo`            |Date  ('YYYY-MM-DD')   |         | End of the date range for Read                 |
 |`MtrCode`           |Integer  |         | Matrix code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
@@ -131,8 +131,8 @@ Reads an analytic report based on Referrers
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`DateFrom`          |Date     |         | Start of the date range for Read               |
-|`DateTo`            |Date     |         | End of the date range for Read                 |
+|`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
+|`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
 |`MtrCode`           |Integer  |         | Matrix code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
