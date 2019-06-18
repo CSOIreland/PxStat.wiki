@@ -33,7 +33,7 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Security.Group_API.Read`
+**Method:** `PxStat.Security.Group_API.ReadAccess`
 
 **Parameters:**
 
@@ -50,8 +50,6 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 |`GrpContactName`  | String |First and last name of the Group Contact  |  
 |`GrpContactPhone` | String |Group Contact Phone number  |  
 |`GrpContactEmail` | String |Group Contact email address  |  
-|`GrpUserCount` | Int|Number of users in the Group  |
-|`GrpReleaseCount` | Int|Number of Releases assigned to the Group  | 
 
 
 ## Create
