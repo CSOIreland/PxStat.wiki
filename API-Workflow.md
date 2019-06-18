@@ -41,7 +41,7 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 
 ## Read All
-Gets details of a Workflow Request and corresponding Response and Signoff. The WrqCurrentFlagOnly parameter is used to indicate whether or not we only want to read the current Workflow Request. 
+Gets details of a Workflow Request for live Re. 
 
 **Authentication:** `Windows` 
 
