@@ -15,3 +15,5 @@ None
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |RqsCode | String | Request code |
+|RqsValue | String | Request value|
+|RlsCode | Intiger| Release code |
