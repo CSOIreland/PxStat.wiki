@@ -23,8 +23,6 @@ If no parameters are sent, all data is returned. If just the GrpCode parameter i
 |`GrpCode` | String  |Group Code |
 |`GrpName` | String  |Name of the Group  |
 |`GccApproverFlag` |Boolean|Indicates whether or not the user is a Release Approver for this Group  |
-|`CcnEmail` | String  |User account email |
-|`CcnName` | String  | Name of account holder |
 
 
 
@@ -46,7 +44,7 @@ Create the GroupAccount, i.e. creates a Group Membership.
 |`GccApproveFlag`     | Boolean|  |Indicates whether or not the user is a Release Approver for this Group |
 
 
-**Return:** `success` or   `error`
+**Return:** String with value of `success` or error
 
 
 
@@ -69,7 +67,7 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag.
 
 
 
-**Return:** `success` or  `error` 
+**Return:** String with value of `success` or error
 
 
 
@@ -90,6 +88,6 @@ Deletes a username/group combination.
 | `GrpCode`    | String  | |Group Code |
 | `CcnUsername`| String  | |AD username |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
