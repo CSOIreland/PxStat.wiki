@@ -30,7 +30,7 @@ Creates a Reason
 
 **Privilege :** `Administrator` , `Power User` 
 
-**Method:** `PxStat.System.Settings.Reason_API..Create`
+**Method:** `PxStat.System.Settings.Reason_API.Create`
 
 **Parameters:**
 
