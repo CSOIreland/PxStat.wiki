@@ -62,14 +62,14 @@ Reads an analytic report based on Browser
 
 
 
-## ReadDates
+## ReadTimeline
 Reads an analytic report based on Dates
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Power User`  
 
-**Method:** `PxStat.Security.Analytic_API.ReadDates`
+**Method:** `PxStat.Security.Analytic_API.ReadTimeline`
 
 **Parameters:**
 
@@ -78,6 +78,9 @@ Reads an analytic report based on Dates
 |`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
 |`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
 |`MtrCode`           |Integer  |         | Matrix code - optional                         |
+|`LngIsoCode`           |Integer  |         | Matrix code - optional                         |
+|`SbjCode`           |Integer  |         | Matrix code - optional                         |
+|`PrcCode`           |Integer  |         | Matrix code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
 
 **Return:** `Array` [ `Object` ]
