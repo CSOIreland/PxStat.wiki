@@ -10,9 +10,8 @@ Reads the list of Request entities
 **Parameters:**
 None
 
-**Return:** `Array` [ `Request` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |RqsCode | String | Request code |
-|RqsValue | String | Request value |
