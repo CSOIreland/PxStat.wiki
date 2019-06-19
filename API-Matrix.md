@@ -82,7 +82,35 @@ Returns the list of matrices base on the user profile
 |`MtrCode` | String | Matrix Code |
 
 
+## Read History
+ 
 
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
+
+PxStat.Data.Matrix_API.ReadHistory
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| DateFrom| Date ('YYYY-MM-DD') |  | Matrix Code|
+| DateTo| Date ('YYYY-MM-DD') |  |Release ID |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`RlsCode`     |Int |Release code  |
+|`RlsLiveDatetimeFrom`     | DateTime|Start date and time of Release  |
+|`RlsLiveDatetimeTo`     |DateTime | End date and time of Release |
+|`RlsVersion`     |Int |Release version  |
+|`RlsRevision`     |Int |Release revision  |
+|`GrpCode`     |String |Group code  |
+|`GrpName`     |String |Group name |
+|`CcnUsername`     |String | Username |
+|`CreateDateTime`     |DateTime | Date and time of creation |
 
 
 
