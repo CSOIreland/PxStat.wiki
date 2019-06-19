@@ -137,11 +137,11 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 |`MtrCode`  | String  | The Matrix Code |
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
 |`LngIsoCode`  | String  |`en*`| The Frequency Code |
-|`format`  | String  |`px*| The Frequency Code |
+|`format`  | String  |`px*`| The Frequency Code |
 
 *This default may vary depending on API configuration
 
-**Return:** PX-File
+**Return:** 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
