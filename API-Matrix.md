@@ -101,11 +101,10 @@ Validates a .px file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| FileName|String  | |The px filename |
-| MtrInput|String  | |The contents of the px file |
+| MtrInput|String  | |The contents of the px file (Base64) |
 |GrpCode |String  | |The Group code |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## Create
@@ -121,11 +120,11 @@ Creates a matrix from the contents of a .px file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| FileName|String  | |The px filename |
-| MtrInput|String  | |The contents of the px file |
+| MtrInput|String  | |The contents of the px file (Base64) |
 |GrpCode |String  | |The Group code |
+| Overwrite |Boolean| false |The Overwrite flag |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
