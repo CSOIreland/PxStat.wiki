@@ -46,7 +46,6 @@ Reads an individual Classification based on a ClassificationID
 |`ClsCode`         | String| Classification Code (note this is not a unique identifier)| 
 |`ClsValue`         |String | Classification Value (name)|  
 |`ClsGeoUrl`         |String |Geo Url of the Classification | 
-|`ClsID`         | Int|Classification Identifier | 
 |`VrbCode`         |String |Variable Code | 
 |`VrbValue`         | String|Variable Value | 
 |`MtrCode`         | String|Matrix Code | 
