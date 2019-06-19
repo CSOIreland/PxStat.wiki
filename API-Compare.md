@@ -45,3 +45,28 @@ Reads the Deletion to the supplied Release code.
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PreviousRlsCode` |String  | Code of the Previous Release Code |
+
+
+## Read Previous Release
+Reads the Deletion to the supplied Release code.
+
+**Authentication:** `N/A` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `Pxstat.Data.Compare_API.ReadPreviousRelease`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode` | Integer  |  |Release code |
+|language|String|`en*`|LngIsoCode e.g. "en"|
+
+*This default may vary depending on API configuration
+
+**Return:**  `Release` 
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`PreviousRlsCode` |String  | Code of the Previous Release Code |
