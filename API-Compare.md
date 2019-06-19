@@ -1,5 +1,5 @@
 ## Read Amendment
-Reads the Amendment to the supplied Release code.
+Reads data to the supplied Release code. Data include "Corrected flag" for each record.
 
 **Authentication:** `N/A` 
 
@@ -16,14 +16,14 @@ Reads the Amendment to the supplied Release code.
 
 *This default may vary depending on API configuration
 
-**Return:**  Return: Metadata in JSON-stat format.
+**Return:**  
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |Return: Metadata in JSON-stat format. |
 
 ## Read Addition
-Reads the Deletion to the supplied Release code.
+Reads data to the supplied Release code. Data include "Added flag" for each record.
 
 **Authentication:** `N/A` 
 
@@ -40,7 +40,7 @@ Reads the Deletion to the supplied Release code.
 
 *This default may vary depending on API configuration
 
-**Return:**  Return: Metadata in JSON-stat format.
+**Return:**  
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -50,7 +50,7 @@ Reads the Deletion to the supplied Release code.
 
 
 ## Read Deletion
-Reads the Deletion to the supplied Release code.
+Reads data to the supplied Release code. Data include "Deleted flag" for each record.
 
 **Authentication:** `N/A` 
 
@@ -67,7 +67,7 @@ Reads the Deletion to the supplied Release code.
 
 *This default may vary depending on API configuration
 
-**Return:**  `Release` 
+**Return:**  
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -75,7 +75,7 @@ Reads the Deletion to the supplied Release code.
 
 
 ## Read Previous Release
-Reads the Deletion to the supplied Release code.
+Reads the Previous Release Code to the supplied Release code.
 
 **Authentication:** `N/A` 
 
@@ -92,7 +92,7 @@ Reads the Deletion to the supplied Release code.
 
 *This default may vary depending on API configuration
 
-**Return:**  `Release` 
+**Return:**  
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
