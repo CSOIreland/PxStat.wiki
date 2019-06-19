@@ -121,21 +121,26 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 `","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
 
 
-## xxxx
+## ValidateHeader
 Creates a skeleton px file (no time values, no data) based on the supplied parameters
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Build.PxFileBuild_API.Create`
+**Method:** `PxStat.Build.PxFileBuild_API.ValidateHeader`
 
-**Parameters:**  Array ['JSON'] 
+**Parameters:**  
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+|`MtrCode`  | String  | The Frequency Code |
+|`MtrOfficialFlag`  | String  | The Frequency Code |
+|`LngIsoCode`  | String  | The Frequency Code |
+|`format`  | String  | The Frequency Code |
 
 **Return:** PX-File
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
+|String with value of `success` or error|
