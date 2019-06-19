@@ -123,7 +123,7 @@ Updates the value of the Release Analytical flag
 | `RlsCode`| Int | |Release code |
 | `RlsAnalyticalFlag`| Boolean | |Flag to indicate Analytical |
 
-**Return:** `success` or  `error`
+**Return:** String with value of `success` or error
 
 
 ## UpdateDependencyFlag
@@ -142,7 +142,7 @@ Updates the value of the Dependency Flag
 | `RlsCode`|Int  | |Release code |
 | `RlsDependencyFlag`|Boolean  | |RlsDependencyFlag |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## UpdateProduct
@@ -161,7 +161,7 @@ Updates the Product associated with the Release
 | `RlsCode`| Int | | Release code|
 | `PrcCode`|Int  | |Product code |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## UpdateComment
@@ -180,7 +180,7 @@ Updates the Comment of a Release
 | `RlsCode`|Int  | |Release code |
 | `CmmValue`|String  | |Comment string |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## DeleteComment
@@ -198,7 +198,7 @@ Deletes a Release Comment
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`| Int | |Release code |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 
