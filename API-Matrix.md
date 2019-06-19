@@ -85,54 +85,7 @@ Returns the list of matrices base on the user profile
 
 
 
-## Read Dataset
- 
 
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
-
-PxStat.Data.Matrix_API.ReadDataset
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| matrix| String |  | Matrix Code|
-| release| Int |  |Release ID |
-| language| String |  |ISO Language code |
-|format | String |  | Data Format*|
-| role| Role|  | Role|
-|dimension | Dimension  |  | Dimensions for read|
-
-**Return:** `Dataset`
-
-*Valid values: "px","csv","json-stat"
-
-Note - The format of the returned dataset depends on the Dataset "format" parameter supplied.
-
-## ReadMetadata
-Reads the Matrix metadata
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
-
-PxStat.Data.Matrix_API.ReadMetadata
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| matrix| String |  | Matrix Code|
-| release| Int |  |Release ID |
-| language| String |  |ISO Language code |
-|format | String |  | Data Format|
-| role| Role|  | Role|
-|dimension | Dimension  |  | Dimensions for read|
-
-
-**Return:** Metadata
 
 
 ## Validate
