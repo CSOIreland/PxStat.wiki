@@ -1,0 +1,26 @@
+## Read
+Reads Frequency.
+
+**Authentication:** `Anonymous` 
+
+**Privilege :** `Anonymous`  
+
+**Method:** `PxStat.System.Settings.Frequency_API.Read`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|None |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`FrqCode`  | String  | The Frequency Code |
+|`FrqValue` | String  | The Frequency Value  |
+
+
+
+
+
