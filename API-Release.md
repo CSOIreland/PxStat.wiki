@@ -43,46 +43,6 @@ Reads a Release. The view is restricted based on User Group membership.
 |`PrcCode` |String |Code to identify the Product of this Release |
 |`PrcValue` | String  |Name of the Product of this Release |
 
-## ReadPrevious
-Reads the Previous live Release to the supplied Release code. The view is restricted based on User Group membership.
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
-
-**Method:** `Pxstat.Data.Release_API.ReadPrevious`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  |Release code |
-
-**Return:**  `Release` 
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`MtrCode` |String  | Code of the Matrix associated with this Release |
-|`RlsCode` | Int  | Release code |
-|`RlsVersion` | Int | Release Version |
-|`RlsRevision` | Int  |Release Revision |
-|`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
-|`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
-|`RlsLiveDatetimeTo` |Datetime | End of Release period  |
-|`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
-|`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
-|`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
-|`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
-|`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
-|`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
-|`GrpCode` | String | Code of Group to which this Release is assigned|
-|`GrpName` | String |Name of Group to which this Release is assigned |
-|`CmmCode` | Int| Code to identify the Comment associated with this Release |
-|`CmmValue` | String | The Comment associated with this Release |
-|`SbjCode` | String |Code to identify the Subject of this Release |
-|`SbjValue` |String  |Name of the Subject of this Release  |
-|`PrcCode` |String |Code to identify the Product of this Release |
-|`PrcValue` | String  |Name of the Product of this Release |
 
 
 
