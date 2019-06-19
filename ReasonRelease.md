@@ -41,7 +41,7 @@ Creates a ReasonRelease
 | `RsnCode`|String | |Reason code |
 | `CmmValue`| String | |Comment value |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 
 ## Update
@@ -61,7 +61,7 @@ Updates a ReasonRelease
 | `RsnCode`|String | |Reason code |
 | `CmmValue`| String | |Comment value |
 
-**Return:** `success` or `error`
+**Return:** String with value of `success` or error
 
 ## Delete
  Deletes a ReasonRelease
@@ -79,5 +79,5 @@ Updates a ReasonRelease
 | `RlsCode`|Int  | |Release code |
 | `RsnCode`|String | |Reason code |
 
-**Return:** `success` or   `error`
+**Return:** String with value of `success` or error
 
