@@ -70,13 +70,15 @@ Returns the list of matrices base on the user profile
 **Method:** `PxStat.Data.Matrix_API.ReadCodeList`
 
 **Parameters:**
-None
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|None|
 
 **Return:** `Array` [ `MtrCode` ]
 
-| Name | Type |  Default | Description  |
-| :--- | :--- | :--- |  :--- | 
-|`MtrCode` | String || Matrix Code |
+| Name | Type |   Description  |
+| :--- | :--- |   :--- | 
+|`MtrCode` | String | Matrix Code |
 
 
 
