@@ -76,7 +76,6 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-```json
 `{"PxFile":"CHARSET="ANSI";`
 `AXIS-VERSION="2013";`
 `LANGUAGE="en";`
@@ -119,4 +118,3 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 `".." ".." ".." `
 `".." ".." "..";`
 `","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
-```
