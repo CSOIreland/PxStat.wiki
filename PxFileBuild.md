@@ -18,8 +18,8 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |``         |  |  |  
-
-`{`
+```json
+{`
     `"MtrCode": "DX13",`
     `"MtrOfficialFlag": true,`
     `"LngIsoCode": "en",`
@@ -77,3 +77,4 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
         `}`
     `]`
 `}`
+```
