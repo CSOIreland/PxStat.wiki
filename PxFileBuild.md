@@ -136,7 +136,7 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 | :--- | :--- | :--- | :--- | 
 |`MtrCode`  | String  | The Matrix Code |
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
-|`LngIsoCode`  | String  |`en*`| The Frequency Code |
+|`LngIsoCode`  | String  |`en*`| The LngIsoCode e.g. "en" |
 |`format`  | String  |`px*`| The Frequency Code |
 
 *This default may vary depending on API configuration
@@ -162,13 +162,13 @@ Validate Dimension for Matrix Properties
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`MtrTitle`  | String  | The Matrix Code |
-|`StatisticLabel`  | String  || The Matrix Official Flag Code |
-|`CprValue`  | String  |`en*`| The Frequency Code |
+|`MtrTitle`  | String  | The Title |
+|`StatisticLabel`  | String  || The Statistic Label |
+|`CprValue`  | String  |`en*`| The Copyright Value |
 |`FrqCode`  | String  |`px*`| The Frequency Code |
-|`FrqValue`  | String  |`px*`| The Frequency Code |
-|`MtrNote`  | String  |`px*`| The Frequency Code |
-|`LngIsoCode`  | String  |`en*`| The Frequency Code |
+|`FrqValue`  | String  |`px*`| The Frequency Value |
+|`MtrNote`  | String  |`px*`| The Matrix Note |
+|`LngIsoCode`  | String  |`en*`| The LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
 
