@@ -7,10 +7,11 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 
 **Method:** `PxStat.Build.PxFileBuild_API.Create`
 
-**Parameters:**  Array ['JSON'] (Array of JSON for each language)
+**Parameters:**  Array ['JSON'] 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+|Array of JSON for each language|
 ```json
 {
     "MtrCode": "DX13",
@@ -118,3 +119,23 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 `".." ".." ".." `
 `".." ".." "..";`
 `","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
+
+
+## xxxx
+Creates a skeleton px file (no time values, no data) based on the supplied parameters
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.Create`
+
+**Parameters:**  Array ['JSON'] 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+
+**Return:** PX-File
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
