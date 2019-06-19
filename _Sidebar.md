@@ -35,6 +35,7 @@
       * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
       * [Language](https://github.com/PC-Axis/PXStat/wiki/API-Language)
       * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
+      * [Frequency](https://github.com/PC-Axis/PXStat/wiki/API-Frequency)
 
    * Workflow
       * [Request](https://github.com/PC-Axis/PXStat/wiki/API_Request)
