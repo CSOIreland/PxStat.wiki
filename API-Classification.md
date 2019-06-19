@@ -37,7 +37,7 @@ Reads an individual Classification based on a ClassificationID
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `ClsID`|Int|  |Classification Identifier|
+| `ClsID`|Int| Null |Classification Identifier|
 
 **Return:** `Array` [ `Classification` ]
 
