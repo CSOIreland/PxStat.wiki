@@ -20,7 +20,7 @@ Reads data to the supplied Release code. Data include "Corrected flag" ("status"
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|Return: Metadata in JSON-stat format. |
+|Data in JSON-stat format. |
 
 ## Read Addition
 Reads data to the supplied Release code. Data include "Added flag" ("status") for each record.
@@ -44,7 +44,7 @@ Reads data to the supplied Release code. Data include "Added flag" ("status") fo
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|Return: Metadata in JSON-stat format. |
+|Data in JSON-stat format. |
 
 
 
@@ -71,7 +71,7 @@ Reads data to the supplied Release code. Data include "Deleted flag" ("status") 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|Return: Metadata in JSON-stat format.|
+|Data in JSON-stat format.|
 
 
 ## Read Previous Release
