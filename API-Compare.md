@@ -16,11 +16,11 @@ Reads the Amendment to the supplied Release code.
 
 *This default may vary depending on API configuration
 
-**Return:**  `Release` 
+**Return:**  Return: Metadata in JSON-stat format.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PreviousRlsCode` |String  | Code of the Previous Release Code |
+|Return: Metadata in JSON-stat format. |
 
 ## Read Addition
 Reads the Deletion to the supplied Release code.
@@ -40,7 +40,7 @@ Reads the Deletion to the supplied Release code.
 
 *This default may vary depending on API configuration
 
-**Return:**  `Release` 
+**Return:**  Return: Metadata in JSON-stat format.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
