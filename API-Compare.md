@@ -1,5 +1,5 @@
 ## Read Amendment
-Reads data to the supplied Release code. Data include "Corrected flag" for each record.
+Reads data to the supplied Release code. Data include "Corrected flag" ("status") for each record.
 
 **Authentication:** `N/A` 
 
@@ -23,7 +23,7 @@ Reads data to the supplied Release code. Data include "Corrected flag" for each 
 |Return: Metadata in JSON-stat format. |
 
 ## Read Addition
-Reads data to the supplied Release code. Data include "Added flag" for each record.
+Reads data to the supplied Release code. Data include "Added flag" ("status") for each record.
 
 **Authentication:** `N/A` 
 
@@ -44,13 +44,13 @@ Reads data to the supplied Release code. Data include "Added flag" for each reco
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PreviousRlsCode` |String  | Code of the Previous Release Code |
+|Return: Metadata in JSON-stat format. |
 
 
 
 
 ## Read Deletion
-Reads data to the supplied Release code. Data include "Deleted flag" for each record.
+Reads data to the supplied Release code. Data include "Deleted flag" ("status") for each record.
 
 **Authentication:** `N/A` 
 
@@ -71,7 +71,7 @@ Reads data to the supplied Release code. Data include "Deleted flag" for each re
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PreviousRlsCode` |String  | Code of the Previous Release Code |
+|Return: Metadata in JSON-stat format.|
 
 
 ## Read Previous Release
