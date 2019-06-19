@@ -7,7 +7,7 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 
 **Method:** `PxStat.Build.PxFileBuild_API.Create`
 
-**Parameters:**  Json
+**Parameters:**  Array ['JSON'] (Array of JSON for each language)
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
