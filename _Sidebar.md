@@ -8,7 +8,7 @@
     * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
     * [ReasonRelease](https://github.com/PC-Axis/PxStat/wiki/ReasonRelease)
     * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
-    * [Compare](https://github.com/PC-Axis/PxStat/wiki/Compare)
+    * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
 
   * Security
     * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
