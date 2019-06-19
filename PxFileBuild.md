@@ -162,12 +162,26 @@ Validate Dimension for Matrix Properties
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`MtrCode`  | String  | The Matrix Code |
-|`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
+|`MtrTitle`  | String  | The Matrix Code |
+|`StatisticLabel`  | String  || The Matrix Official Flag Code |
+|`CprValue`  | String  |`en*`| The Frequency Code |
+|`FrqCode`  | String  |`px*`| The Frequency Code |
+|`FrqValue`  | String  |`px*`| The Frequency Code |
+|`MtrNote`  | String  |`px*`| The Frequency Code |
 |`LngIsoCode`  | String  |`en*`| The Frequency Code |
-|`format`  | String  |`px*`| The Frequency Code |
+
+*This default may vary depending on API configuration
+
 ```json
-"CprValue":"Central Statistics Office, Ireland","FrqCode":"TLIST(A1)","FrqValue":"MatrixFrequencyValue","LngIsoCode":"en","MtrTitle":"MatrixTitle","MtrNote":"MatrixFrequencyNote","StatisticLabel":"MatrixLabel"}
+{
+    "CprValue": "Central Statistics Office, Ireland",
+    "FrqCode": "TLIST(A1)",
+    "FrqValue": "MatrixFrequencyValue",
+    "LngIsoCode": "en",
+    "MtrTitle": "MatrixTitle",
+    "MtrNote": "MatrixFrequencyNote",
+    "StatisticLabel": "MatrixLabel"
+}
 ```
 
 *This default may vary depending on API configuration
