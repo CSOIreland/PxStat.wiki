@@ -136,7 +136,7 @@ Validate Header of PX-file
 | :--- | :--- | :--- | :--- | 
 |`MtrCode`  | String  | The Matrix Code |
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
-|`LngIsoCode`  | String  |`en*`| The LngIsoCode e.g. "en" |
+|`LngIsoCode`  | String  |Array [`en*`] | The LngIsoCode e.g. "en" |
 |`format`  | String  |`px*`| The Frequency Code |
 
 *This default may vary depending on API configuration
