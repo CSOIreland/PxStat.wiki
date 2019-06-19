@@ -121,8 +121,8 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 `","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
 
 
-## ValidateHeader
-Creates a skeleton px file (no time values, no data) based on the supplied parameters
+## Validate Header
+Validate Header of PX-file
 
 **Authentication:** `Windows` 
 
