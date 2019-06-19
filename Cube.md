@@ -63,6 +63,7 @@ The json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
+|m2m|boolean|true|m2m |
 
 *These defaults may vary depending on API configuration
 
@@ -114,6 +115,7 @@ An example call is shown:
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
+|m2m|boolean|true|m2m |
 
 *This default may vary depending on API configuration
 
@@ -161,6 +163,7 @@ An example call is shown:
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
+|m2m|boolean|true|m2m |
 
 *This default may vary depending on API configuration
 
