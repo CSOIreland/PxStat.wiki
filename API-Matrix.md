@@ -95,8 +95,8 @@ PxStat.Data.Matrix_API.ReadHistory
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| DateFrom| Date ('YYYY-MM-DD') |  | Matrix Code|
-| DateTo| Date ('YYYY-MM-DD') |  |Release ID |
+| DateFrom| Date ('YYYY-MM-DD') |  | Date From|
+| DateTo| Date ('YYYY-MM-DD') |  |Date To |
 
 **Return:** `Array` [ `Object` ]
 
