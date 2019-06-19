@@ -110,6 +110,7 @@ An example call is shown:
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
 |release|Int|null|Release number|
+|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
@@ -155,6 +156,7 @@ An example call is shown:
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
+|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |release|Int|null|Release number|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
