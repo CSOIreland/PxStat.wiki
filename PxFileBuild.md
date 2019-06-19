@@ -146,3 +146,34 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
+
+
+
+## ValidateDimension
+Validate Dimension for Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.ValidateDimension`
+
+**Parameters:**  Array [Object] (for each Language)
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrCode`  | String  | The Matrix Code |
+|`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
+|`LngIsoCode`  | String  |`en*`| The Frequency Code |
+|`format`  | String  |`px*`| The Frequency Code |
+```json
+"CprValue":"Central Statistics Office, Ireland","FrqCode":"TLIST(A1)","FrqValue":"MatrixFrequencyValue","LngIsoCode":"en","MtrTitle":"MatrixTitle","MtrNote":"MatrixFrequencyNote","StatisticLabel":"MatrixLabel"}
+```
+
+*This default may vary depending on API configuration
+
+**Return:** 
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|String with value of `success` or error|
