@@ -77,46 +77,46 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 ```json
-{"PxFile":"CHARSET="ANSI";
-AXIS-VERSION="2013";
-LANGUAGE="en";
-CREATION-DATE="20190619 15:37";
-DECIMALS=0;
-MATRIX="DX13";
-SUBJECT-AREA="NONE";
-SUBJECT-CODE="";
-DESCRIPTION="MatrixTitle (ClassificationsDX13Value)";
-TITLE="MatrixTitle(ClassificationsDX13Value)";
-CONTENTS="MatrixTitle";
-UNITS="Number";
-UNITS="%";
-STUB="MatrixTitle","MatrixFrequencyValue";
-HEADING="ClassificationsDX13Value";
-CONTVARIABLE="MatrixTitle";
-VALUES("MatrixTitle")="Number of persons","Percentage of persons","Percentage of area";
-VALUES("MatrixFrequencyValue")="MatrixFrequencyValue";
-VALUES("ClassificationsDX13Value")="State","Dublin","Cork";
-TIMEVAL("MatrixFrequencyValue")=TLIST(A1),"..";
-CODES("ClassificationsDX13Value")="01","02","03";
-CODES("MatrixTitle")="0001","0002","0003";
-DOMAIN("ClassificationsDX13Value")="ClassificationsDX13Code";
-UNITS("Number of persons")="Number";
-UNITS("Percentage of persons")="%";
-UNITS("Percentage of area")="%";
-REFPERIOD("Number of persons")=" ";
-REFPERIOD("Percentage of persons")=" ";
-REFPERIOD("Percentage of area")=" ";
-BASEPERIOD("Number of persons")=" ";
-BASEPERIOD("Percentage of persons")=" ";
-BASEPERIOD("Percentage of area")=" ";
-SOURCE="Central Statistics Office, Ireland";
-NOTE="MatrixNote";
-PRECISION("MatrixTitle","Number of persons")=1;
-PRECISION("MatrixTitle","Percentage of persons")=6;
-PRECISION("MatrixTitle","Percentage of area")=4;
-DATA=
-".." ".." ".." 
-".." ".." ".." 
-".." ".." "..";
-","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}
+`{"PxFile":"CHARSET="ANSI";`
+`AXIS-VERSION="2013";`
+`LANGUAGE="en";`
+`CREATION-DATE="20190619 15:37";`
+`DECIMALS=0;`
+`MATRIX="DX13";`
+`SUBJECT-AREA="NONE";`
+`SUBJECT-CODE="";`
+`DESCRIPTION="MatrixTitle (ClassificationsDX13Value)";`
+`TITLE="MatrixTitle(ClassificationsDX13Value)";`
+`CONTENTS="MatrixTitle";`
+`UNITS="Number";`
+`UNITS="%";`
+`STUB="MatrixTitle","MatrixFrequencyValue";`
+`HEADING="ClassificationsDX13Value";`
+`CONTVARIABLE="MatrixTitle";`
+`VALUES("MatrixTitle")="Number of persons","Percentage of persons","Percentage of area";`
+`VALUES("MatrixFrequencyValue")="MatrixFrequencyValue";`
+`VALUES("ClassificationsDX13Value")="State","Dublin","Cork";`
+`TIMEVAL("MatrixFrequencyValue")=TLIST(A1),"..";`
+`CODES("ClassificationsDX13Value")="01","02","03";`
+`CODES("MatrixTitle")="0001","0002","0003";`
+`DOMAIN("ClassificationsDX13Value")="ClassificationsDX13Code";`
+`UNITS("Number of persons")="Number";`
+`UNITS("Percentage of persons")="%";`
+`UNITS("Percentage of area")="%";`
+`REFPERIOD("Number of persons")=" ";`
+`REFPERIOD("Percentage of persons")=" ";`
+`REFPERIOD("Percentage of area")=" ";`
+`BASEPERIOD("Number of persons")=" ";`
+`BASEPERIOD("Percentage of persons")=" ";`
+`BASEPERIOD("Percentage of area")=" ";`
+`SOURCE="Central Statistics Office, Ireland";`
+`NOTE="MatrixNote";`
+`PRECISION("MatrixTitle","Number of persons")=1;`
+`PRECISION("MatrixTitle","Percentage of persons")=6;`
+`PRECISION("MatrixTitle","Percentage of area")=4;`
+`DATA=`
+`".." ".." ".." `
+`".." ".." ".." `
+`".." ".." "..";`
+`","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
 ```
