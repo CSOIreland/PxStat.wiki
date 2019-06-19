@@ -1,7 +1,7 @@
 ## Read Amendment
 Reads the Previous live Release to the supplied Release code. The view is restricted based on User Group membership.
 
-**Authentication:** `Windows` 
+**Authentication:** `N/A` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
