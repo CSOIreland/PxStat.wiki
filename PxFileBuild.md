@@ -7,19 +7,12 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 
 **Method:** `PxStat.Build.PxFileBuild_API.Create`
 
-**Parameters:** Array (Json)
+**Parameters:**  Json
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| ``|  |  | |
-
-**Return:** `Array` [ `` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|``         |  |  |  
-```json
-{{
+| ```json
+{
     "MtrCode": "DX13",
     "MtrOfficialFlag": true,
     "LngIsoCode": "en",
@@ -77,4 +70,10 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
         }
     ]
 }
-```
+``` |
+
+**Return:** `Array` [ `Json` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|``         |  |  |  
