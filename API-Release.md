@@ -15,6 +15,8 @@ Reads a Release. The view is restricted based on User Group membership.
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |CcnUsername |String  | System User  |System User |
 
+*This default may vary depending on API configuration
+
 **Return:**  `Release` 
 
 | Name | Type |  Description  |
