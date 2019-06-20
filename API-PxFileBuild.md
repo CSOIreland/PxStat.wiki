@@ -1,4 +1,8 @@
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
 Creates a skeleton px file (no time values, no data) based on the supplied parameters
 
 **Authentication:** `Windows` 
@@ -13,7 +17,12 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 | :--- | :--- | :--- | :--- | 
 |Array of JSON for each language|
 
+
 **Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
 
 ```json
 {
@@ -75,8 +84,14 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
     ]
 }
 ```
+</details>
+
 
 **Return:** PX-File
+<details>
+<summary>
+Return: PX-File - Details
+</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -122,9 +137,21 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 `".." ".." ".." `
 `".." ".." "..";`
 `","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
+</details>
 
+</details>
+
+<hr>
 
 ## Validate Header
+<details>
+<summary>
+Validate Header- Details
+</summary>
+
+
+
+
 Validate Header of PX-file
 
 **Authentication:** `Windows` 
@@ -161,6 +188,9 @@ Validate Header of PX-file
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+</details>
+
+<hr>
 
 ## ValidateDimension
 Validate Dimension for Matrix Properties
@@ -205,6 +235,7 @@ Validate Dimension for Matrix Properties
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+<hr>
 
 ## ValidateStatistic
 Validate Statistic for Matrix Properties
@@ -258,6 +289,7 @@ Validate Statistic for Matrix Properties
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+<hr>
 
 ## Validate Classification
 Validate Classification for Matrix Properties
@@ -314,6 +346,7 @@ Validate Classification for Matrix Properties
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+<hr>
 
 ## Get Data Template CSV file
 Get Data Template CSV file for PX-File. Data template specific to PX-File Metadata required to attach/update statistic data to PX-File.
@@ -356,26 +389,3 @@ Get Data Template CSV file for PX-File. Data template specific to PX-File Metada
 `"MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE"`
 
 
-<details>
-<summary>
-<i>Like this? </i>
-<a href="http://www.ironspider.ca/format_text/fontstyles.htm">
-Useful Source</a>
-</summary>
-<p>It's because the details block is html5. If you want to modify it your best bet is using html5. </p>
-</details>
-
-
-## collapsible markdown?
-
-<details><summary>CLICK ME</summary>
-<p>
-
-#### yes, even hidden code blocks!
-
-```python
-print("hello world!")
-```
-
-</p>
-</details>
