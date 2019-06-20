@@ -315,8 +315,8 @@ Validate Classification for Matrix Properties
 |String with value of `success` or error|
 
 
-## Get Data Template
-Get Data Template for PX-File. Data template specific to PX-File Metadata required to attach/update statistic data to PX-File.
+## Get Data Template CSV file
+Get Data Template CSV file for PX-File. Data template specific to PX-File Metadata required to attach/update statistic data to PX-File.
 
 **Authentication:** `Windows` 
 
