@@ -149,9 +149,6 @@ Return: PX-File - Details
 Validate Header- Details
 </summary>
 
-
-
-
 Validate Header of PX-file
 
 **Authentication:** `Windows` 
@@ -172,6 +169,10 @@ Validate Header of PX-file
 *This default may vary depending on API configuration
 
 **Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
 
 ```json
 {
@@ -181,6 +182,7 @@ Validate Header of PX-file
     "format": "px"
 }
 ```
+</details>
 
 **Return:** 
 
@@ -192,7 +194,12 @@ Validate Header of PX-file
 
 <hr>
 
-## ValidateDimension
+## Validate Dimension
+<details>
+<summary>
+Validate Dimension- Details
+</summary>
+
 Validate Dimension for Matrix Properties
 
 **Authentication:** `Windows` 
@@ -216,6 +223,10 @@ Validate Dimension for Matrix Properties
 *This default may vary depending on API configuration
 
 **Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
 
 ```json
 {
@@ -228,6 +239,7 @@ Validate Dimension for Matrix Properties
     "StatisticLabel": "MatrixLabel"
 }
 ```
+</details>
 
 **Return:** 
 
@@ -235,9 +247,16 @@ Validate Dimension for Matrix Properties
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+</details>
+
 <hr>
 
-## ValidateStatistic
+## Validate Statistic
+<details>
+<summary>
+Validate Statistic- Details
+</summary>
+
 Validate Statistic for Matrix Properties
 
 **Authentication:** `Windows` 
@@ -256,6 +275,10 @@ Validate Statistic for Matrix Properties
 |`SttDecimal`  | String  || The Statistic Decimal|
 
 **Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
 
 ```json
 {
@@ -281,7 +304,7 @@ Validate Statistic for Matrix Properties
     ]
 }
 ```
-
+</details>
 
 **Return:** 
 
@@ -289,9 +312,16 @@ Validate Statistic for Matrix Properties
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+</details>
+
 <hr>
 
 ## Validate Classification
+<details>
+<summary>
+Validate Classification- Details
+</summary>
+
 Validate Classification for Matrix Properties
 
 **Authentication:** `Windows` 
@@ -316,6 +346,10 @@ Validate Classification for Matrix Properties
 
 
 **Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
 
 ```json
 {
@@ -338,7 +372,7 @@ Validate Classification for Matrix Properties
     ]
 }
 ```
-
+</details>
 
 **Return:** 
 
@@ -346,9 +380,16 @@ Validate Classification for Matrix Properties
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
 
+</details>
+
 <hr>
 
 ## Get Data Template CSV file
+<details>
+<summary>
+Get Data Template CSV file - Details
+</summary>
+
 Get Data Template CSV file for PX-File. Data template specific to PX-File Metadata required to attach/update statistic data to PX-File.
 
 **Authentication:** `Windows` 
@@ -365,12 +406,17 @@ Get Data Template CSV file for PX-File. Data template specific to PX-File Metada
 
 
 **Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
 
 ```json
 {
     "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkwNjE5IDE1OjM3IjsNCkRFQ0lNQUxTPTA7DQpNQVRSSVg9IkRYMTMiOw0KU1VCSkVDVC1BUkVBPSJOT05FIjsNClNVQkpFQ1QtQ09ERT0iIjsNCkRFU0NSSVBUSU9OPSJNYXRyaXhUaXRsZSAoQ2xhc3NpZmljYXRpb25zRFgxM1ZhbHVlKSI7DQpUSVRMRT0iTWF0cml4VGl0bGUoQ2xhc3NpZmljYXRpb25zRFgxM1ZhbHVlKSI7DQpDT05URU5UUz0iTWF0cml4VGl0bGUiOw0KVU5JVFM9Ik51bWJlciI7DQpVTklUUz0iJSI7DQpTVFVCPSJNYXRyaXhUaXRsZSIsIk1hdHJpeEZyZXF1ZW5jeVZhbHVlIjsNCkhFQURJTkc9IkNsYXNzaWZpY2F0aW9uc0RYMTNWYWx1ZSI7DQpDT05UVkFSSUFCTEU9Ik1hdHJpeFRpdGxlIjsNClZBTFVFUygiTWF0cml4VGl0bGUiKT0iTnVtYmVyIG9mIHBlcnNvbnMiLCJQZXJjZW50YWdlIG9mIHBlcnNvbnMiLCJQZXJjZW50YWdlIG9mIGFyZWEiOw0KVkFMVUVTKCJNYXRyaXhGcmVxdWVuY3lWYWx1ZSIpPSJNYXRyaXhGcmVxdWVuY3lWYWx1ZSI7DQpWQUxVRVMoIkNsYXNzaWZpY2F0aW9uc0RYMTNWYWx1ZSIpPSJTdGF0ZSIsIkR1YmxpbiIsIkNvcmsiOw0KVElNRVZBTCgiTWF0cml4RnJlcXVlbmN5VmFsdWUiKT1UTElTVChBMSksIi4uIjsNCkNPREVTKCJDbGFzc2lmaWNhdGlvbnNEWDEzVmFsdWUiKT0iMDEiLCIwMiIsIjAzIjsNCkNPREVTKCJNYXRyaXhUaXRsZSIpPSIwMDAxIiwiMDAwMiIsIjAwMDMiOw0KRE9NQUlOKCJDbGFzc2lmaWNhdGlvbnNEWDEzVmFsdWUiKT0iQ2xhc3NpZmljYXRpb25zRFgxM0NvZGUiOw0KVU5JVFMoIk51bWJlciBvZiBwZXJzb25zIik9Ik51bWJlciI7DQpVTklUUygiUGVyY2VudGFnZSBvZiBwZXJzb25zIik9IiUiOw0KVU5JVFMoIlBlcmNlbnRhZ2Ugb2YgYXJlYSIpPSIlIjsNClJFRlBFUklPRCgiTnVtYmVyIG9mIHBlcnNvbnMiKT0iICI7DQpSRUZQRVJJT0QoIlBlcmNlbnRhZ2Ugb2YgcGVyc29ucyIpPSIgIjsNClJFRlBFUklPRCgiUGVyY2VudGFnZSBvZiBhcmVhIik9IiAiOw0KQkFTRVBFUklPRCgiTnVtYmVyIG9mIHBlcnNvbnMiKT0iICI7DQpCQVNFUEVSSU9EKCJQZXJjZW50YWdlIG9mIHBlcnNvbnMiKT0iICI7DQpCQVNFUEVSSU9EKCJQZXJjZW50YWdlIG9mIGFyZWEiKT0iICI7DQpTT1VSQ0U9IkNlbnRyYWwgU3RhdGlzdGljcyBPZmZpY2UsIElyZWxhbmQiOw0KTk9URT0iTWF0cml4Tm90ZSI7DQpQUkVDSVNJT04oIk1hdHJpeFRpdGxlIiwiTnVtYmVyIG9mIHBlcnNvbnMiKT0xOw0KUFJFQ0lTSU9OKCJNYXRyaXhUaXRsZSIsIlBlcmNlbnRhZ2Ugb2YgcGVyc29ucyIpPTY7DQpQUkVDSVNJT04oIk1hdHJpeFRpdGxlIiwiUGVyY2VudGFnZSBvZiBhcmVhIik9NDsNCkRBVEE9DQoiLi4iICIuLiIgIi4uIiANCiIuLiIgIi4uIiAiLi4iIA0KIi4uIiAiLi4iICIuLiI7DQo="
 }
 ```
+</details>
 
 **Return:** CSV file (comma-separated)
 
@@ -384,8 +430,8 @@ Get Data Template CSV file for PX-File. Data template specific to PX-File Metada
 | ------------------ | ------------------ | ------------------ | ------------------ |
 | `MATRIXTITLE CODE` | `MATRIXFREQUENCYVALUE(TLIST(A1)) CODE` |  `CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE` | `VALUE` |
 
-**Example Return:**
+**Example Return:** CSV file content
 
 `"MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE"`
-
+</details>
 
