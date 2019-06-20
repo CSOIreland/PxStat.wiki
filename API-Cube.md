@@ -18,29 +18,42 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 The json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
 ```json
 {
-    "jsonrpc": "2.0",
-    "data": {
-        "class": "collection",
-        "link": {
-            "item": [
-                {
-                    "class": "dataset",
-                    "extension": {
-                        "copyright": {
-                            "label": "Central Statistics Office, Ireland",
-                            "href": "https://www.cso.ie/en/inde.html"
-                        },
-                        "language": "ga"
+    "class": "collection",
+    "link": {
+        "item": [
+            {
+                "class": "dataset",
+                "extension": {
+                    "copyright": {
+                        "label": "Central Statistics Office, Ireland",
+                        "href": "https://www.cso.ie"
                     },
-                    "href": "https://data.cso.ie/data/SIA50",
-                    "label": "Tréithe Déimeagrafacha Daoine Aonair (%)",
-                    "updated": "2019-02-13T14:02:00.000Z"
-                }
-            ]
-        },
-        "version": "2.0"
+                    "emergency": true,
+                    "language": "en",
+                    "matrix": "LRM14"
+                },
+                "href": "https://data.cso.ie/data/LRM14",
+                "label": "Live Register Activation Programmes (Number)",
+                "updated": "2019-06-18T14:54:35Z"
+            },
+            {
+                "class": "dataset",
+                "extension": {
+                    "copyright": {
+                        "label": "Central Statistics Office, Ireland",
+                        "href": "https://www.cso.ie"
+                    },
+                    "emergency": true,
+                    "language": "en",
+                    "matrix": "NQQ36"
+                },
+                "href": "https://data.cso.ie/data/NQQ36",
+                "label": "Gross Domestic Product and Gross National Product",
+                "updated": "2019-06-20T13:31:36Z"
+            }
+        ]
     },
-    "id": "2"
+    "version": "2.0"
 }
 ```
 
