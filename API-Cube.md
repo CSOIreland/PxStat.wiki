@@ -171,6 +171,7 @@ An example request call with the parameter: - Details
 <summary>
 An example request call with the parameter: - Details
 </summary>
+
 ```json
 {
     "jsonrpc": "2.0",
@@ -210,6 +211,7 @@ An example request call with the parameter: - Details
     "id": "2"
 }
 ```
+
 </details>
 
 **Return:** json-stat or px or csv
