@@ -1,4 +1,4 @@
-## ReadCollection
+## Read Collection
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
@@ -14,14 +14,16 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 |`language`  | String  | null or empty |ISO Language code  |
 |`dateFrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
 
-
 **Return:** `json`
+
+| Name | Type |  Description  |
+| :--- | :--- |  :---         | 
+|  The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below: |
 <details>
 <summary>
 Return: `json` - Details
 </summary>
 
-The json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
 
 ```json
 {
@@ -66,7 +68,7 @@ The json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 
 </details>
 
-## ReadDataset
+## Read Dataset
  Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
@@ -111,10 +113,14 @@ An example request call with the parameter: - Details
 ```
 </details>
 
+**Return:** json-stat or px or csv
 
-**Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| Statistical data in the chosen format (depends on the format chosen in the API call). |
 
-## ReadMetadata
+
+## Read Metadata
  Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
@@ -139,7 +145,7 @@ An example request call with the parameter: - Details
 
 **Return:** Metadata in JSON-stat format. 
 
-## ReadPreDataset
+## Read Pre Dataset
  Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
@@ -160,7 +166,57 @@ An example request call with the parameter: - Details
 
 *These defaults may vary depending on API configuration
 
-**Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
+**An example request call with the parameter:**
+<details>
+<summary>
+An example request call with the parameter: - Details
+</summary>
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.Data.Cube_API.ReadPreDataset",
+    "params": {
+        "release": "4",
+        "language": "en",
+        "format": "json-stat",
+        "role": {
+            "time": [
+                "TLIST(M1)"
+            ],
+            "metric": [
+                "Statistic"
+            ]
+        },
+        "dimension": [
+            {
+                "id": "TLIST(M1)",
+                "category": {
+                    "index": [
+                        "201403"
+                    ]
+                }
+            },
+            {
+                "id": "C03056V03691",
+                "category": {
+                    "index": [
+                        "03"
+                    ]
+                }
+            }
+        ],
+        "m2m": false
+    },
+    "id": "2"
+}
+```
+</details>
+
+**Return:** json-stat or px or csv
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| Statistical data in the chosen format (depends on the format chosen in the API call). |
 
 ## ReadPreMetadata
  Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
