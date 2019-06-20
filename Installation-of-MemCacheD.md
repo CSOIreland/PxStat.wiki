@@ -1,6 +1,6 @@
 # **Installing MemCacheD**.
 
-The present documentation is based on the compiled version of **MemCacheD (1.5.15) **for Windows 64bit and the **NSSM (2.24)** for Windows 64bit.
+The present documentation is based on the compiled version of **MemCacheD (1.5.15)** and the **NSSM (2.24)** both for Windows 64bit.
 
 ### Download stable Windows Binaries for **MemCacheD**  (https://github.com/nono303/memcached)
 
