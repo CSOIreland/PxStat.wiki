@@ -257,3 +257,58 @@ Validate Statistic for Matrix Properties
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |String with value of `success` or error|
+
+
+## Validate Classification
+Validate Classificationfor Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.ValidateClassification`
+
+**Parameters:**  [Object] (for each Language)
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`ClsCode`  | String  | |The Statistic Code|
+|`ClsValue`  | String  || The Statistic Value |
+|`ClsGeoUrl`  | String  || The Statistic Unit |
+|`Variable`  | Array [Object] || The Statistic Decimal|
+ {
+            "VrbCode": "01",
+            "VrbValue": "State"
+        },
+
+**Example Parameters:**
+
+```json
+{
+    "ClsCode": "ClassificationsCode",
+    "ClsValue": "ClassificationsValue",
+    "ClsGeoUrl": "",
+    "Variable": [
+        {
+            "VrbCode": "01",
+            "VrbValue": "State"
+        },
+        {
+            "VrbCode": "02",
+            "VrbValue": "Dublin"
+        },
+        {
+            "VrbCode": "03",
+            "VrbValue": "Cork"
+        }
+    ]
+}
+```
+
+
+**Return:** 
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|String with value of `success` or error|
+
