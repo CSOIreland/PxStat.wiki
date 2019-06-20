@@ -137,7 +137,7 @@ Validate Header of PX-file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`MtrCode`  | String  | The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
 |`LngIsoCode`  | String  |`en*` | The LngIsoCode e.g. "en" |
 |`format`  | String  |`px*`| The Frequency Code |
@@ -175,12 +175,12 @@ Validate Dimension for Matrix Properties
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`MtrTitle`  | String  | The Title |
+|`MtrTitle`  | String  | |The Title |
 |`StatisticLabel`  | String  || The Statistic Label |
-|`CprValue`  | String  |`en*`| The Copyright Value |
-|`FrqCode`  | String  |`px*`| The Frequency Code |
-|`FrqValue`  | String  |`px*`| The Frequency Value |
-|`MtrNote`  | String  |`px*`| The Matrix Note |
+|`CprValue`  | String  || The Copyright Value |
+|`FrqCode`  | String  || The Frequency Code |
+|`FrqValue`  | String  || The Frequency Value |
+|`MtrNote`  | String  || The Matrix Note |
 |`LngIsoCode`  | String  |`en*`| The LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
@@ -199,7 +199,59 @@ Validate Dimension for Matrix Properties
 }
 ```
 
-*This default may vary depending on API configuration
+**Return:** 
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|String with value of `success` or error|
+
+
+## ValidateStatistic
+Validate Statisticfor Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.ValidateStatistic`
+
+**Parameters:**  "Statistic" Array [Object] (for each Language)
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`SttCode`  | String  | |The Statistic Code|
+|`SttValue`  | String  || The Statistic Value |
+|`SttUnit`  | String  || The Statistic Unit |
+|`SttDecimal`  | String  || The Statistic Decimal|
+
+**Example Parameters:**
+
+```json
+{
+    "Statistic": [
+        {
+            "SttCode": "0001",
+            "SttValue": "Number of persons",
+            "SttUnit": "Number",
+            "SttDecimal": "1"
+        },
+        {
+            "SttCode": "0002",
+            "SttValue": "Percentage of persons",
+            "SttUnit": "%",
+            "SttDecimal": "6"
+        },
+        {
+            "SttCode": "0003",
+            "SttValue": "Percentage of area",
+            "SttUnit": "%",
+            "SttDecimal": "4"
+        }
+    ]
+}
+```
+
+
 
 **Return:** 
 
