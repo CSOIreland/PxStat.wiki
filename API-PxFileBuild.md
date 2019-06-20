@@ -324,7 +324,7 @@ Get Data Template for PX-File. Data template specific to PX-File Metadata requir
 
 **Method:** `PxStat.Build.PxFileBuild_API.getDataTemplate`
 
-**Parameters:**   PX-File encoded "Base64" format 
+**Parameters:**   PX-File encoded "Base64" format (DX13.20190619T150628.px)
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
