@@ -68,6 +68,8 @@ Return: `json` - Details
 
 </details>
 
+<hr>
+
 ## Read Dataset
  Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -119,6 +121,7 @@ An example request call with the parameter: - Details
 | :--- | :--- |  :--- | 
 | Statistical data in the chosen format (depends on the format chosen in the API call). |
 
+<hr>
 
 ## Read Metadata
  Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
@@ -144,6 +147,8 @@ An example request call with the parameter: - Details
 *This default may vary depending on API configuration
 
 **Return:** Metadata in JSON-stat format. 
+
+<hr>
 
 ## Read Pre Dataset
  Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
@@ -220,7 +225,9 @@ An example request call with the parameter: - Details
 | :--- | :--- |  :--- | 
 | Statistical data in the chosen format (depends on the format chosen in the API call). |
 
-## ReadPreMetadata
+<hr>
+
+## Read Pre Metadata
  Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Windows` 
