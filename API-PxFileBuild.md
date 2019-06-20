@@ -316,7 +316,7 @@ Validate Classification for Matrix Properties
 
 
 ## Get Data Template
-Get Data Template for PX-File
+Get Data Template for PX-File. Data template specific to PX-File Metadata required to attach/update statistic data to PX-File.
 
 **Authentication:** `Windows` 
 
@@ -343,18 +343,17 @@ Get Data Template for PX-File
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|CSV file (comma-separated)|
+|CSV file (comma-separated) - number of columns depends and values of PX-File Metadata|
 
-| Column | Column |  Column |  Column |
+**Example Return:** Excel view
+
+|          A         |           B        |           C        |           D        |
+| ------------------ | ------------------ | ------------------ | ------------------ |
 | `MATRIXTITLE CODE` | `MATRIXFREQUENCYVALUE(TLIST(A1)) CODE` |  `CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE` | `VALUE` |
-
-
-| MATRIXTITLE CODE |	MATRIXFREQUENCYVALUE(TLIST(A1)) CODE |	CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE	 | VALUE |
-
 
 **Example Return:**
 
-"MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE"
+`"MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE"`
 
 
 
