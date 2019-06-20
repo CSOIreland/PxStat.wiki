@@ -133,7 +133,7 @@ Validate Header of PX-file
 
 **Method:** `PxStat.Build.PxFileBuild_API.ValidateHeader`
 
-**Parameters:**  
+**Parameters:**  [Object]
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -171,7 +171,7 @@ Validate Dimension for Matrix Properties
 
 **Method:** `PxStat.Build.PxFileBuild_API.ValidateDimension`
 
-**Parameters:**  Array [Object] (for each Language)
+**Parameters:**  [Object]
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -207,7 +207,7 @@ Validate Dimension for Matrix Properties
 
 
 ## ValidateStatistic
-Validate Statisticfor Matrix Properties
+Validate Statistic for Matrix Properties
 
 **Authentication:** `Windows` 
 
@@ -250,7 +250,6 @@ Validate Statisticfor Matrix Properties
     ]
 }
 ```
-
 
 
 **Return:** 
