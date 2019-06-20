@@ -12,6 +12,9 @@ Creates a skeleton px file (no time values, no data) based on the supplied param
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |Array of JSON for each language|
+
+**Example Parameters:**
+
 ```json
 {
     "MtrCode": "DX13",
@@ -141,6 +144,8 @@ Validate Header of PX-file
 
 *This default may vary depending on API configuration
 
+**Example Parameters:**
+
 ```json
 {
     "MtrCode": "DX16",
@@ -179,6 +184,8 @@ Validate Dimension for Matrix Properties
 |`LngIsoCode`  | String  |`en*`| The LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
+
+**Example Parameters:**
 
 ```json
 {
