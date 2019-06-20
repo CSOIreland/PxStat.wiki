@@ -164,6 +164,26 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 
 *This default may vary depending on API configuration
 
+**An example request call with the parameter:**
+<details>
+<summary>
+An example request call with the parameter: - Details
+</summary>
+
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.Data.Cube_API.ReadDataset",
+    "params": {
+        "matrix": "LRM14",
+        "language": "en",
+        "m2m": false
+    },
+    "id": "2"
+}
+```
+</details>
+
 **Return:** Metadata in JSON-stat format. (json-stat or px or csv)
 
 | Name | Type |  Description  |
@@ -281,4 +301,29 @@ An example request call with the parameter: - Details
 
 *This default may vary depending on API configuration
 
-**Return:** Metadata in the JSON-stat format.
+**An example request call with the parameter:**
+<details>
+<summary>
+An example request call with the parameter: - Details
+</summary>
+
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.Data.Cube_API.ReadDataset",
+    "params": {
+        "release": "2",
+        "language": "en",
+        "m2m": false
+    },
+    "id": "2"
+}
+```
+</details>
+
+
+**Return:** Data set in the JSON-stat format.
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| Statistical data in the chosen format (depends on the format chosen in the API call). |
