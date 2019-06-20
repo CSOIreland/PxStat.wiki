@@ -260,7 +260,7 @@ Validate Statistic for Matrix Properties
 
 
 ## Validate Classification
-Validate Classificationfor Matrix Properties
+Validate Classification for Matrix Properties
 
 **Authentication:** `Windows` 
 
@@ -272,14 +272,16 @@ Validate Classificationfor Matrix Properties
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`ClsCode`  | String  | |The Statistic Code|
-|`ClsValue`  | String  || The Statistic Value |
-|`ClsGeoUrl`  | String  || The Statistic Unit |
-|`Variable`  | Array [Object] || The Statistic Decimal|
- {
-            "VrbCode": "01",
-            "VrbValue": "State"
-        },
+|`ClsCode`  | String  | |The Classification Code|
+|`ClsValue`  | String  || The Classification Value |
+|`ClsGeoUrl`  | String  || The Classification Geo Url|
+|`Variable`  | Array [Object] || The Classification Variable's list|
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`VrbCode`  | String  | |The Variable Code|
+|`VrbValue`  | String  || The Variable Value |
+
 
 **Example Parameters:**
 
