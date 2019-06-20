@@ -279,6 +279,13 @@ An example request call with the parameter: - Details
 <hr>
 
 ## Read Pre Metadata
+<details>
+<summary>
+Read Pre Metadata - Details
+</summary>
+
+
+
  Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Windows` 
@@ -327,3 +334,5 @@ An example request call with the parameter: - Details
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 | Statistical data in the chosen format (depends on the format chosen in the API call). |
+
+</details>
