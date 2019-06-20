@@ -1,4 +1,9 @@
 ## Read Collection
+<details>
+<summary>
+Read Collection - Details
+</summary>
+
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
@@ -67,11 +72,17 @@ Return: `json` - Details
 ```
 
 </details>
+</details>
 
 <hr>
 
 ## Read Dataset
- Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+<details>
+<summary>
+Read Dataset - Details
+</summary>
+
+Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
 
@@ -121,10 +132,17 @@ An example request call with the parameter: - Details
 | :--- | :--- |  :--- | 
 | Statistical data in the chosen format (depends on the format chosen in the API call). |
 
+</details>
+
 <hr>
 
 ## Read Metadata
- Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+<details>
+<summary>
+Read Metadata- Details
+</summary>
+
+Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
 
@@ -146,12 +164,23 @@ An example request call with the parameter: - Details
 
 *This default may vary depending on API configuration
 
-**Return:** Metadata in JSON-stat format. 
+**Return:** Metadata in JSON-stat format. (json-stat or px or csv)
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| Metadata in JSON-stat format. |
+
+</details>
 
 <hr>
 
 ## Read Pre Dataset
- Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+<details>
+<summary>
+Read Pre Dataset- Details
+</summary>
+
+Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
 **Authentication:** `Anonymous` 
 
@@ -224,6 +253,8 @@ An example request call with the parameter: - Details
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 | Statistical data in the chosen format (depends on the format chosen in the API call). |
+
+</details>
 
 <hr>
 
