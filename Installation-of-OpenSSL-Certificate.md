@@ -1,4 +1,4 @@
-# Creating your Always Encrypted certificate.
+# Creating your AlwaysEncrypted certificate.
 
 ### Install the `Visual C++ Redistributable Package` as a prerequisite.
 You can download the latest version from the official Microsoft site: 
