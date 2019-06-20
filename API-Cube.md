@@ -89,31 +89,27 @@ The json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 
 *These defaults may vary depending on API configuration
 
-An example call is shown:
+**An example request call with the parameter:**
+<details>
+<summary>
+An example request call with the parameter: - Details
+</summary>
+
+
 ```json
 {
     "jsonrpc": "2.0",
-    "method" : "PxStat.Data.Cube_API.ReadDataset",
-    "params" : {
-  "matrix": "LRM07",
-  "language": "en",
-  "release":"1",
-  "format": "json-stat",
-  "role": {
-    "time": [
-      "Month"
-    ],
-    "metric": [
-      "Statistic"
-    ]
-  },
-  "dimension": []
-}
-    	,
+    "method": "PxStat.Data.Cube_API.ReadDataset",
+    "params": {
+        "matrix": "LRM14",
+        "language": "en",
+        "format": "json-stat",
+        "m2m": false
+    },
     "id": "2"
 }
 ```
-
+</details>
 
 
 **Return:** Statistical data in the chosen format (depends on the format chosen in the API call). 
