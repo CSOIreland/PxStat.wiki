@@ -14,8 +14,15 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 |`language`  | String  | null or empty |ISO Language code  |
 |`dateFrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
 
+
 **Return:** `json`
+<details>
+<summary>
+Return: `json` - Details
+</summary>
+
 The json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
+
 ```json
 {
     "class": "collection",
@@ -56,6 +63,8 @@ The json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
     "version": "2.0"
 }
 ```
+
+</details>
 
 ## ReadDataset
  Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
