@@ -26,6 +26,8 @@ If not, then details for all users will be returned.
 |`CcnEmail` | string | Email of the account |
 |`CcnName` | string | First and last names of user  |
 
+<hr>
+
 ## ReadCurrent
 Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied then the user will be returned only if that parameter the user has that privilege. If a CcnUsername is supplied then details for that user will be returned.
 
@@ -62,6 +64,8 @@ _UserGroups_
 |`GrpName` | string | Group name |
 |`GccApproveFlag` | bool| true if the user is a Group Approver |
 
+<hr>
+
 ## ReadCurrentAccess
 Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
 
@@ -85,6 +89,8 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 |`PrvCode` | string | Code for user privilege |
 |`PrvValue` | string | Privilege description |
 
+<hr>
+
 ## Create
 Creates an Account 
 
@@ -103,7 +109,7 @@ Creates an Account
 
 **Return:** String with value of `success` or error
 
-
+<hr>
 
 ## Update
 Updates an Account
@@ -122,6 +128,8 @@ Updates an Account
 |`PrvCode`     | String |  |Code for user privilege|
 
 **Return:** String with value of `success` or error
+
+<hr>
 
 ## Delete
 Deletes an Account
@@ -157,6 +165,7 @@ Tests if a user is an administrator.  If no CcnUsername is passed then the api w
 
 **Return:** `true` or `false` 
 
+<hr>
 
 ## ReadIsModerator
 Tests if a user is a Moderator.  If no CcnUsername is passed then the api will test the current user.
@@ -175,6 +184,7 @@ Tests if a user is a Moderator.  If no CcnUsername is passed then the api will t
 
 **Return:** `true` or `false` 
 
+<hr>
 
 ## ReadIsPowerUser
 Tests if a user is a power user. If no CcnUsername is passed then the api will test the current user.
@@ -193,7 +203,7 @@ Tests if a user is a power user. If no CcnUsername is passed then the api will t
 
 **Return:** `true` or `false` 
 
-
+<hr>
 
 ## ReadIsRegistered
 Tests if a user is registered on the system. If no CcnUsername is passed then the api will test the current user.
@@ -212,6 +222,7 @@ Tests if a user is registered on the system. If no CcnUsername is passed then th
 
 **Return:** `true` or `false` 
 
+<hr>
 
 ## ReadIsInAD
 Tests if a user is in Active Directory. If no CcnUsername is passed then the api will test the current user.
@@ -230,6 +241,7 @@ Tests if a user is in Active Directory. If no CcnUsername is passed then the api
 
 **Return:** `true` or `false` 
 
+<hr>
 
 ## ReadIsApprover
 Tests if a user is a Release Approver by they type of group membership and the group assigned to the Release. If no CcnUsername is passed then the api will test the current user.
@@ -249,3 +261,4 @@ Tests if a user is a Release Approver by they type of group membership and the g
 
 **Return:** `true` or `false` 
 
+<hr>
