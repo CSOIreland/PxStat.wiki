@@ -24,6 +24,8 @@ Searches for Classifications based on a search string. The API searches for matc
 |`MtrCode`         | String|Matrix Code | 
 |`VrbCount`         | Int|Variable Count - number of variables associated with this Classification | 
 
+<hr>
+
 ## Read
 Reads an individual Classification based on a ClassificationID
 
@@ -51,3 +53,4 @@ Reads an individual Classification based on a ClassificationID
 |`MtrCode`         | String|Matrix Code | 
 |`VrbCount`         | Int|Variable Count - total number of variables associated with this Classification | 
 
+<hr>
