@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read  - Details
+</summary>
+
 Gets details of a Workflow Request and corresponding Response and Signoff. The WrqCurrentFlagOnly parameter is used to indicate whether or not we only want to read the current Workflow Request. 
 
 **Authentication:** `Windows` 
@@ -40,8 +45,16 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 |SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 
+</details>
 
-## ReadAwaitingSignoff
+<hr>
+
+## Read Awaiting Sign off
+<details>
+<summary>
+Read Awaiting Sign off - Details
+</summary>
+
 Reads a list of Workflows that are in a state of Awaiting Signoff
 
 **Authentication:** `Windows` 
@@ -70,8 +83,16 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 |`CmmResponseValue` | String |Comment for the Workflow Response  |
 
+</details>
 
-## ReadAwaitingResponse
+<hr>
+
+## Read Awaiting Response
+<details>
+<summary>
+Read Awaiting Response - Details
+</summary>
+
 Reads a list of Workflows that are in a state of Awaiting Response
 
 **Authentication:** `Windows` 
@@ -99,8 +120,16 @@ Reads a list of Workflows that are in a state of Awaiting Response
 |`RqsValue` | String | Description of the Workflow Request type |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 
+</details>
 
-## ReadWorkInProgress
+<hr>
+
+## Read Work In Progress
+<details>
+<summary>
+Read Work In Progress - Details
+</summary>
+
 Reads a list of Workflows that are in a state of Work In Progress
 
 **Authentication:** `Windows` 
@@ -125,7 +154,16 @@ Reads a list of Workflows that are in a state of Work In Progress
 |`GrpCode` | String | Code of the Group to which the Release is assigned |
 |`GrpName` | String | Name of the Group to which the Release is assigned |
 
-## ReadHistory
+</details>
+
+<hr>
+
+## Read History
+<details>
+<summary>
+Read History - Details
+</summary>
+
 Reads a Workflow History
 
 **Authentication:** `Windows` 
@@ -166,3 +204,7 @@ Reads a Workflow History
 | `SgnCmmValue`| String |Comment for Workflow Signoff|
 | `SgnDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
 | `SgnDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
+
+</details>
+
+<hr>
