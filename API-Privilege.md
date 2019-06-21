@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Read Privileges. If not PrvCode input parameter is supplied, it will result in all privileges being returned. 
 Otherwise it returns the privilege corresponding to the PrvCode parameter
 
@@ -21,5 +26,7 @@ Otherwise it returns the privilege corresponding to the PrvCode parameter
 |`PrvCode` | String|Privilege Code|
 |`PrvValue`| String|Privilege name|
 
+</details>
 
+<hr>
 
