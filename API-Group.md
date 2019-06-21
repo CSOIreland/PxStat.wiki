@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads the user Groups. If no GrpCode parameter is supplied then all Groups will be returned. If a GrpCode is supplied then only that Group will be returned
 
 **Authentication:** `Windows` 
@@ -25,8 +30,16 @@ Reads the user Groups. If no GrpCode parameter is supplied then all Groups will 
 |`GrpUserCount` | Int|Number of users in the Group  |
 |`GrpReleaseCount` | Int|Number of Releases assigned to the Group  |
 
+</details>
 
-## ReadAccess
+<hr>
+
+## Read Access
+<details>
+<summary>
+Read Access - Details
+</summary>
+
 Reads the user Groups to which a user has access. If no CcnUsername is supplied then it is assumed that the request is for the current user. If the user is a Power User or Admin, all groups are returned. Otherwise only the groups to which the user has been assigned are returned.
 
 **Authentication:** `Windows` 
@@ -51,8 +64,16 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 |`GrpContactPhone` | String |Group Contact Phone number  |  
 |`GrpContactEmail` | String |Group Contact email address  |  
 
+</details>
+
+<hr>
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a new Group. 
 
 **Authentication:**  `Windows`
@@ -73,11 +94,17 @@ Creates a new Group.
 
 **Return:** **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
 ## Update
-Updates an existing Group entry. To allow for changes to the GrpCode, two parameters are passed in, i.e. the old GrpCode and the new GrpCode. If the GrpCode is to be unchanged, then both of these parameters should hold the same value.
+<details>
+<summary>
+Update - Details
+</summary>
 
+Updates an existing Group entry. To allow for changes to the GrpCode, two parameters are passed in, i.e. the old GrpCode and the new GrpCode. If the GrpCode is to be unchanged, then both of these parameters should hold the same value.
 
 **Authentication:**  `Windows`
 
@@ -98,7 +125,16 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 
 **Return:** **Return:** String with value of `success` or error 
 
+</details>
+
+<hr>
+
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
  Deletes an existing Group entry. 
 
 **Authentication:**  `Windows`
@@ -115,5 +151,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 
 **Return:** **Return:** String with value of `success` or error 
 
+</details>
 
+<hr>
 
