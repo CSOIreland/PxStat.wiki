@@ -1,4 +1,9 @@
 ## Search
+<details>
+<summary>
+Search- Details
+</summary>
+
 Searches for Classifications based on a search string. The API searches for matches in the Classification Value, Classification Code and associated Variable Values.
 
 **Authentication:** `Windows` 
@@ -24,9 +29,16 @@ Searches for Classifications based on a search string. The API searches for matc
 |`MtrCode`         | String|Matrix Code | 
 |`VrbCount`         | Int|Variable Count - number of variables associated with this Classification | 
 
+</details>
+
 <hr>
 
 ## Read
+<details>
+<summary>
+Read- Details
+</summary>
+
 Reads an individual Classification based on a ClassificationID
 
 **Authentication:** `Windows` 
@@ -52,5 +64,7 @@ Reads an individual Classification based on a ClassificationID
 |`VrbValue`         | String|Variable Value | 
 |`MtrCode`         | String|Matrix Code | 
 |`VrbCount`         | Int|Variable Count - total number of variables associated with this Classification | 
+
+</details>
 
 <hr>
