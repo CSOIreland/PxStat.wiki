@@ -1,4 +1,10 @@
 ## Read
+<details>
+<summary>
+Read- Details
+</summary>
+
+
 Returns the Matrix for a given release code and language
 
 **Authentication:** `Windows` 
@@ -15,6 +21,10 @@ Returns the Matrix for a given release code and language
 |`RlsCode`    | Integer |  | |
 
 **Return:** `Array` [ `Object` ]
+<details>
+<summary>
+Return - Details
+</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -59,6 +69,11 @@ Returns the Matrix for a given release code and language
 |`PrcCode`     |Int  |Product code |
 |`PrcValue`     | String|Product value  |
 
+</details>
+
+</details>
+
+<hr>
 
 ## ReadCodeList
 Returns the list of matrices base on the user profile
@@ -81,6 +96,7 @@ Returns the list of matrices base on the user profile
 | :--- | :--- |   :--- | 
 |`MtrCode` | String | Matrix Code |
 
+<hr>
 
 ## Read History
  
@@ -112,9 +128,7 @@ PxStat.Data.Matrix_API.ReadHistory
 |`CcnUsername`     |String | Username |
 |`CreateDateTime`     |DateTime | Date and time of creation |
 
-
-
-
+<hr>
 
 ## Validate
 Validates a .px file
@@ -134,6 +148,7 @@ Validates a .px file
 
 **Return:** String with value of `success` or error
 
+<hr>
 
 ## Create
 Creates a matrix from the contents of a .px file
@@ -153,7 +168,3 @@ Creates a matrix from the contents of a .px file
 | Overwrite |Boolean| false |The Overwrite flag |
 
 **Return:** String with value of `success` or error
-
-
-
-
