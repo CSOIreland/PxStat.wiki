@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads a Keyword Release. If no parameters are sent then all KeywordReleases will be returned. If only the KrlValue is sent then that KeywordRelease will be returned. If only the RlsCode is sent then all KeywordReleases for that RlsCode will be returned.
 
 **Authentication:** `Windows` 
@@ -23,11 +28,18 @@ Reads a Keyword Release. If no parameters are sent then all KeywordReleases will
 |`KrlMandatoryFlag`  | Boolean| Indicates if it is a Mandatory Keyword  |
 |`RlsCode`  | Integer  | Release Code  |
 
+</details>
+
+<hr>
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a non-mandatory Release Keyword
  
-
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Power User` 
@@ -43,10 +55,17 @@ Creates a non-mandatory Release Keyword
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Update
-Updates a Release Keyword
+<details>
+<summary>
+Update - Details
+</summary>
 
+Updates a Release Keyword
 
 **Authentication:** `Windows` 
 
@@ -63,8 +82,16 @@ Updates a Release Keyword
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes a Release Keyword 
 
 **Authentication:** `Windows` 
@@ -81,5 +108,7 @@ Deletes a Release Keyword
 
 **Return:** String with value of `success` or error 
 
+</details>
 
+<hr>
 
