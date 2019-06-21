@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads Active Directory. Returns the entire Active Directory list if no CcnUsername parameter is supplied Otherwise return the AD entry for the specified user.
 
 **Authentication:** `Windows` 
@@ -21,5 +26,6 @@ Reads Active Directory. Returns the entire Active Directory list if no CcnUserna
 |CcnName|String   |First and last name of user |
 |CcnEmail |String  | User's email address |
 
+</details>
 
-
+<hr>
