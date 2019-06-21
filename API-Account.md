@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read- Details
+</summary>
+
 Reads Account - If a CcnUsername parameter is supplied then details for that user will be returned.
 
 If not, then details for all users will be returned.
@@ -26,9 +31,16 @@ If not, then details for all users will be returned.
 |`CcnEmail` | string | Email of the account |
 |`CcnName` | string | First and last names of user  |
 
+</details>
+
 <hr>
 
-## ReadCurrent
+## Read Current
+<details>
+<summary>
+Read Current - Details
+</summary>
+
 Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied then the user will be returned only if that parameter the user has that privilege. If a CcnUsername is supplied then details for that user will be returned.
 
 **Authentication:** `Windows` 
@@ -64,9 +76,16 @@ _UserGroups_
 |`GrpName` | string | Group name |
 |`GccApproveFlag` | bool| true if the user is a Group Approver |
 
+</details>
+
 <hr>
 
-## ReadCurrentAccess
+## Read Current Access
+<details>
+<summary>
+Read Current Access- Details
+</summary>
+
 Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
 
 **Authentication:** `Windows` 
@@ -89,9 +108,17 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 |`PrvCode` | string | Code for user privilege |
 |`PrvValue` | string | Privilege description |
 
+</details>
+
 <hr>
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
+
 Creates an Account 
 
 **Authentication:** `Windows` 
@@ -109,9 +136,16 @@ Creates an Account
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Update
+<details>
+<summary>
+Update - Details
+</summary>
+
 Updates an Account
 
 **Authentication:** `Windows` 
@@ -129,9 +163,16 @@ Updates an Account
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes an Account
 
 **Authentication:** `Windows` 
@@ -148,7 +189,16 @@ Deletes an Account
 
 **Return:** String with value of `success` or error
 
-## ReadIsAdministrator
+</details>
+
+<hr>
+
+## Read Is Administrator
+<details>
+<summary>
+Read Is Administrator - Details
+</summary>
+
 Tests if a user is an administrator.  If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
@@ -165,9 +215,16 @@ Tests if a user is an administrator.  If no CcnUsername is passed then the api w
 
 **Return:** `true` or `false` 
 
+</details>
+
 <hr>
 
-## ReadIsModerator
+## Read Is Moderator
+<details>
+<summary>
+Read Is Moderator - Details
+</summary>
+
 Tests if a user is a Moderator.  If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
@@ -184,9 +241,16 @@ Tests if a user is a Moderator.  If no CcnUsername is passed then the api will t
 
 **Return:** `true` or `false` 
 
+</details>
+
 <hr>
 
-## ReadIsPowerUser
+## Read Is Power User
+<details>
+<summary>
+Read Is Power User - Details
+</summary>
+
 Tests if a user is a power user. If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
@@ -203,9 +267,16 @@ Tests if a user is a power user. If no CcnUsername is passed then the api will t
 
 **Return:** `true` or `false` 
 
+</details>
+
 <hr>
 
-## ReadIsRegistered
+## Read Is Registered
+<details>
+<summary>
+Read Is Registered - Details
+</summary>
+
 Tests if a user is registered on the system. If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
@@ -222,9 +293,16 @@ Tests if a user is registered on the system. If no CcnUsername is passed then th
 
 **Return:** `true` or `false` 
 
+</details>
+
 <hr>
 
-## ReadIsInAD
+## Read Is In AD
+<details>
+<summary>
+Read Is In AD - Details
+</summary>
+
 Tests if a user is in Active Directory. If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
@@ -241,9 +319,16 @@ Tests if a user is in Active Directory. If no CcnUsername is passed then the api
 
 **Return:** `true` or `false` 
 
+</details>
+
 <hr>
 
-## ReadIsApprover
+## Read Is Approver
+<details>
+<summary>
+Read Is Approver - Details
+</summary>
+
 Tests if a user is a Release Approver by they type of group membership and the group assigned to the Release. If no CcnUsername is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
@@ -260,5 +345,7 @@ Tests if a user is a Release Approver by they type of group membership and the g
 |`CcnUsername` | String | null |AD Account username |
 
 **Return:** `true` or `false` 
+
+</details>
 
 <hr>
