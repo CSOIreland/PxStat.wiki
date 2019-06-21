@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read- Details
+</summary>
+
 Reads a Release. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
@@ -17,7 +22,11 @@ Reads a Release. The view is restricted based on User Group membership.
 
 *This default may vary depending on API configuration
 
-**Return:**  `Release` 
+**Return:**  `Release` Object
+<details>
+<summary>
+Return - Details
+</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -43,10 +52,19 @@ Reads a Release. The view is restricted based on User Group membership.
 |`PrcCode` |String |Code to identify the Product of this Release |
 |`PrcValue` | String  |Name of the Product of this Release |
 
+</details>
+
+</details>
+
 <hr>
 
 
 ## Read List
+<details>
+<summary>
+Read List- Details
+</summary>
+
  Returns the list of releases for a given matrix code. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
@@ -62,6 +80,10 @@ Reads a Release. The view is restricted based on User Group membership.
 |`MtrCode` | String |  | Code of the Matrix associated with this Release|
 
 **Return:** `Array` [ `Release` ]
+<details>
+<summary>
+Return - Details
+</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -78,6 +100,10 @@ Reads a Release. The view is restricted based on User Group membership.
 |`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
 |`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
+
+</details>
+
+</details>
 
 <hr>
 
