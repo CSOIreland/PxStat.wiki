@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read- Details
+</summary>
+
 Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleases corresponding to that RsnCode and the RlsCode are returned.
 
 **Authentication:** `Windows` 
@@ -24,8 +29,17 @@ Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleas
 | `RsnValueInternal`| String |Value of Internal Reason |
 | `CmmValue`| String |Comment value |
 
+</details>
+
+<hr>
+
 ## Create
-Creates a ReasonRelease
+<details>
+<summary>
+Create - Details
+</summary>
+
+Creates a Reason Release
 
 **Authentication:** `Windows` 
 
@@ -43,9 +57,17 @@ Creates a ReasonRelease
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Update
-Updates a ReasonRelease
+<details>
+<summary>
+Update- Details
+</summary>
+
+Updates a Reason Release
 
 **Authentication:** `Windows` 
 
@@ -63,8 +85,17 @@ Updates a ReasonRelease
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
+
 ## Delete
- Deletes a ReasonRelease
+<details>
+<summary>
+Delete- Details
+</summary>
+
+ Deletes a Reason Release
 
 **Authentication:** `Windows` 
 
@@ -81,3 +112,4 @@ Updates a ReasonRelease
 
 **Return:** String with value of `success` or error
 
+</details>
