@@ -47,6 +47,11 @@ Read a summary of analytics
 <hr>
 
 ## Read Browser
+<details>
+<summary>
+Read Browser - Details
+</summary>
+
 Reads an analytic report based on Browser
 
 **Authentication:** `Windows` 
@@ -75,9 +80,16 @@ Reads an analytic report based on Browser
 |`MtrCode`           |Integer  | Matrix code                                                        |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
+</details>
+
 <hr>
 
 ## Read Time Line
+<details>
+<summary>
+Read Time Line - Details
+</summary>
+
 Reads an analytic report based on Dates
 
 **Authentication:** `Windows` 
@@ -107,9 +119,16 @@ Reads an analytic report based on Dates
 |`MtrCode`           |Integer  | Matrix code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
+</details>
+
 <hr>
 
 ## Read Os
+<details>
+<summary>
+Read Os - Details
+</summary>
+
 Read an analytic report based on Operating System
 
 **Authentication:** `Windows` 
@@ -139,9 +158,16 @@ Read an analytic report based on Operating System
 |`MtrCode`           |Integer  | Matrix code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
+</details>
+
 <hr>
 
 ## Read Referrer
+<details>
+<summary>
+Read Referrer - Details
+</summary>
+
 Reads an analytic report based on Referrers
 
 **Authentication:** `Windows` 
@@ -170,6 +196,8 @@ Reads an analytic report based on Referrers
 |`DateTo`            |Date     | End of the date range for Read                                    |
 |`MtrCode`           |Integer  | Matrix code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+
+</details>
 
 <hr>
 
