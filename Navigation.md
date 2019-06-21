@@ -29,6 +29,7 @@ _product_ <p>
 |`PrcValue`  |String|Subject code  |
 |`PrcReleaseCount`  |Int |Count of live Releases associated with this Product  |
 
+<hr>
 
 ## Search
 To use this API either the "Search" parameter or at least one of the other parameters (apart from LngIsoCode) must be sent.<p>
@@ -102,3 +103,4 @@ Period <p>
 | :--- | :--- | :--- | 
 |`PrdValue` |String | Product value |
 
+<hr>
