@@ -1,6 +1,11 @@
 
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a Workflow Signoff.
 
    Rules for Workflow Signoff:
@@ -56,4 +61,6 @@ Creates a Workflow Signoff.
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
