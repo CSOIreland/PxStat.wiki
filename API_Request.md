@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+
+</details>
 Reads the list of Request entities
 
 **Authentication:** `Windows` 
@@ -20,3 +25,7 @@ Reads the list of Request entities
 |RqsCode | String | Request code |
 |RqsValue | String | Request value|
 |RlsCode | Integer| Release code |
+
+</summary>
+
+<hr>
