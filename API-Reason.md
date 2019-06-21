@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads a Reason. If no parameters are passed then all Reasons will be returned. If the RsnCode is passed then only that Reason will be returned. If the RlsCode is returned then all Reasons for that Release will be returned.
 
 **Authentication:** `Windows` 
@@ -22,9 +27,17 @@ Reads a Reason. If no parameters are passed then all Reasons will be returned. I
 |`RsnValueExternal` | String  | An internal description of the reason for a release |
 |`RsnValueInternal` | String  | An external description of the reason for a release  |
 
+</details>
+
+<hr>
+
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a Reason
- 
 
 **Authentication:** `Windows` 
 
@@ -42,12 +55,17 @@ Creates a Reason
 
 **Return:** String with value of `success` or error
 
+</details>
 
-
+<hr>
 
 ## Update
-Updates a Reason
+<details>
+<summary>
+Update - Details
+</summary>
 
+Updates a Reason
 
 **Authentication:** `Windows` 
 
@@ -63,11 +81,18 @@ Updates a Reason
 |`RsnValueExternal`   | String  |  | An internal description of the reason for a release  |
 |`RsnValueInternal`   | String  |  | An internal description of the reason for a release  |
 
-
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes a Reason
 
 **Authentication:** `Windows`
@@ -82,9 +107,10 @@ Deletes a Reason
 | :--- | :--- | :--- | :--- | 
 |`RsnCode` | String |  | A code for the Reason for a Release|
 
-
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
 
