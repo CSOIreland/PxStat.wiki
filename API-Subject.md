@@ -61,7 +61,7 @@ Creates a new Subject.
 ## Update
 <details>
 <summary>
-Create - Details
+Update - Details
 </summary>
 
 Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
