@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads one or more Alerts, including alerts set in the future. If the LrtCode parameter is passed in, then only that Alert will be returned. Otherwise, all Alerts are returned.
 
 **Authentication:** `Windows` 
@@ -21,7 +26,16 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 |`LrtDatetime`| DateTime  | The Time and Date of the Alert|
 |`LrtMessage`| String| The Alert message |
 
-## ReadLive
+</details>
+
+<hr>
+
+## Read Live
+<details>
+<summary>
+Read Live - Details
+</summary>
+
 Reads one or more alerts but only if they are in the past
 
 **Authentication:** `Windows` 
@@ -44,11 +58,15 @@ Reads one or more alerts but only if they are in the past
 |`LrtDatetime`| DateTime  | Issue Date/Time of Alert|
 |`LrtMessage`| String| The Alert message |
 
+</details>
 
+<hr>
 
 ## Create
-
- 
+<details>
+<summary>
+Create - Details
+</summary>
 
 **Authentication:** `Windows` 
 
@@ -65,8 +83,16 @@ Reads one or more alerts but only if they are in the past
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Update
+<details>
+<summary>
+Update- Details
+</summary>
+
 Updates an Alert
 
 **Authentication:** `Windows` 
@@ -83,12 +109,18 @@ Updates an Alert
 |`LrtMessage` | String |  | The Alert message  |
 |`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert  |
 
-
-
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes an Alert
 
 **Authentication:** `Windows` 
@@ -105,6 +137,9 @@ Deletes an Alert
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 
 
