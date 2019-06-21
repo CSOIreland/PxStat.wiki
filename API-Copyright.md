@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read  - Details
+</summary>
+
 Reads Copyright.
 
 **Authentication:** `Anonymous` 
@@ -22,10 +27,18 @@ Reads Copyright.
 |`CprUrl`   | String  | The url address of the copyright entity |
 |`RlsCount`   | Int| The number of Releases using this Copyright |
 
+</details>
+
+<hr>
+
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a new Copyright
  
-
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Power User`  
@@ -42,9 +55,16 @@ Creates a new Copyright
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
 ## Update
+<details>
+<summary>
+Update - Details
+</summary>
+
 Updates an existing copyright
 
 
@@ -63,12 +83,18 @@ Updates an existing copyright
 |`CprValue`   | String  |  | The name of the copyright entity |
 |`CprUrl`     | String  |  | The url address of the copyright entity  |
 
-
-
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes a Copyright
 
 **Authentication:** `Windows` 
@@ -85,5 +111,7 @@ Deletes a Copyright
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
