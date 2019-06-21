@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads a Subject. If the SbjCode parameter is supplied then the Subject corresponding to that code will be returned. Otherwise all Subjects are returned.<p>
 If the LngIsoCode parameter is supplied then the API will return the Subject name in that Language provided a translation exists. If no translation exists then the Subject name will be returned in the default Language of the Subject.
 
@@ -23,7 +28,16 @@ If the LngIsoCode parameter is supplied then the API will return the Subject nam
 |`SbjValue` | String  |  |
 |`PrcCount` | Int | Count of Products attached to this Subject |
 
+</details>
+
+<hr>
+
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a new Subject. 
 
 **Authentication:** `Windows` 
@@ -40,8 +54,16 @@ Creates a new Subject.
 
 **Return:** `success` or `error` 
 
+</details>
+
+<hr>
 
 ## Update
+<details>
+<summary>
+Create - Details
+</summary>
+
 Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
 
 **Authentication:** `Windows` 
@@ -60,8 +82,16 @@ Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is 
 
 **Return:** `success` or `error` 
 
+</details>
+
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes a Subject
 
 **Authentication:**  `Windows` 
@@ -78,3 +108,6 @@ Deletes a Subject
 
 **Return:** `success` or `error` 
 
+</details>
+
+<hr>
