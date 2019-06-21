@@ -1,6 +1,11 @@
 
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a Workflow Request 
 
 **Authentication:** `Windows` 
@@ -25,9 +30,16 @@ Creates a Workflow Request
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes a Workflow Request. This may only be done if the WorkflowRequest is in the AwaitingResponse status. 
 
 **Authentication:** `Windows` 
@@ -44,3 +56,7 @@ Deletes a Workflow Request. This may only be done if the WorkflowRequest is in t
 |CcnUsername |String  | System User  |System User |
 
 **Return:** String with value of `success` or error
+
+</details>
+
+<hr>
