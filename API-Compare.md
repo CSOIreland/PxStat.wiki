@@ -1,4 +1,9 @@
 ## Read Amendment
+<details>
+<summary>
+Read Amendment- Details
+</summary>
+
 Reads data to the supplied Release code. Data include "Corrected flag" ("status") for each record.
 
 **Authentication:** `N/A` 
@@ -22,7 +27,16 @@ Reads data to the supplied Release code. Data include "Corrected flag" ("status"
 | :--- | :--- |  :--- | 
 |Data in JSON-stat format. |
 
+</details>
+
+<hr>
+
 ## Read Addition
+<details>
+<summary>
+Read Addition- Details
+</summary>
+
 Reads data to the supplied Release code. Data include "Added flag" ("status") for each record.
 
 **Authentication:** `N/A` 
@@ -46,10 +60,16 @@ Reads data to the supplied Release code. Data include "Added flag" ("status") fo
 | :--- | :--- |  :--- | 
 |Data in JSON-stat format. |
 
+</details>
 
-
+<hr>
 
 ## Read Deletion
+<details>
+<summary>
+Read Deletion- Details
+</summary>
+
 Reads data to the supplied Release code. Data include "Deleted flag" ("status") for each record.
 
 **Authentication:** `N/A` 
@@ -73,8 +93,16 @@ Reads data to the supplied Release code. Data include "Deleted flag" ("status") 
 | :--- | :--- |  :--- | 
 |Data in JSON-stat format.|
 
+</details>
+
+<hr>
 
 ## Read Previous Release
+<details>
+<summary>
+Read Previous Release- Details
+</summary>
+
 Reads the Previous Release Code to the supplied Release code.
 
 **Authentication:** `N/A` 
@@ -97,3 +125,7 @@ Reads the Previous Release Code to the supplied Release code.
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PreviousRlsCode` |String  | Code of the Previous Release Code |
+
+</details>
+
+<hr>
