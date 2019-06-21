@@ -107,7 +107,12 @@ Return - Details
 
 <hr>
 
-## Read ListBy Product
+## Read List By Product
+<details>
+<summary>
+Read List By Product- Details
+</summary>
+
 Reads a list of Releases that are associated with a given Product
 
 **Authentication:** `Windows` 
@@ -133,9 +138,16 @@ Reads a list of Releases that are associated with a given Product
 |`RlsRevision`|Int  |Release Revision |
 |`RlsVersion`|Int |Release Version  |
 
+</details>
+
 <hr>
 
 ## Update Analytical Flag
+<details>
+<summary>
+Update Analytical Flag- Details
+</summary>
+
 Updates the value of the Release Analytical flag
 
 **Authentication:** `Windows` 
@@ -153,9 +165,16 @@ Updates the value of the Release Analytical flag
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Update Dependency Flag
+<details>
+<summary>
+Update Dependency Flag- Details
+</summary>
+
 Updates the value of the Dependency Flag
 
 **Authentication:** `Windows` 
@@ -173,9 +192,16 @@ Updates the value of the Dependency Flag
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Update Product
+<details>
+<summary>
+Update Product- Details
+</summary>
+
 Updates the Product associated with the Release
 
 **Authentication:** `Windows` 
@@ -193,9 +219,16 @@ Updates the Product associated with the Release
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Update Comment
+<details>
+<summary>
+Update Comment- Details
+</summary>
+
 Updates the Comment of a Release
 
 **Authentication:** `Windows` 
@@ -213,9 +246,16 @@ Updates the Comment of a Release
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Delete Comment
+<details>
+<summary>
+Delete Comment - Details
+</summary>
+
 Deletes a Release Comment
 
 **Authentication:** `Windows` 
@@ -231,7 +271,4 @@ Deletes a Release Comment
 | `RlsCode`| Int | |Release code |
 
 **Return:** String with value of `success` or error
-
-
-
-
+</details>
