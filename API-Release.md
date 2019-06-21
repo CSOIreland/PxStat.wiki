@@ -43,10 +43,10 @@ Reads a Release. The view is restricted based on User Group membership.
 |`PrcCode` |String |Code to identify the Product of this Release |
 |`PrcValue` | String  |Name of the Product of this Release |
 
+<hr>
 
 
-
-## ReadList
+## Read List
  Returns the list of releases for a given matrix code. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
@@ -79,8 +79,9 @@ Reads a Release. The view is restricted based on User Group membership.
 |`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 
+<hr>
 
-## ReadListByProduct
+## Read ListBy Product
 Reads a list of Releases that are associated with a given Product
 
 **Authentication:** `Windows` 
@@ -106,8 +107,9 @@ Reads a list of Releases that are associated with a given Product
 |`RlsRevision`|Int  |Release Revision |
 |`RlsVersion`|Int |Release Version  |
 
+<hr>
 
-## UpdateAnalyticalFlag
+## Update Analytical Flag
 Updates the value of the Release Analytical flag
 
 **Authentication:** `Windows` 
@@ -125,8 +127,9 @@ Updates the value of the Release Analytical flag
 
 **Return:** String with value of `success` or error
 
+<hr>
 
-## UpdateDependencyFlag
+## Update Dependency Flag
 Updates the value of the Dependency Flag
 
 **Authentication:** `Windows` 
@@ -144,8 +147,9 @@ Updates the value of the Dependency Flag
 
 **Return:** String with value of `success` or error
 
+<hr>
 
-## UpdateProduct
+## Update Product
 Updates the Product associated with the Release
 
 **Authentication:** `Windows` 
@@ -163,8 +167,9 @@ Updates the Product associated with the Release
 
 **Return:** String with value of `success` or error
 
+<hr>
 
-## UpdateComment
+## Update Comment
 Updates the Comment of a Release
 
 **Authentication:** `Windows` 
@@ -182,8 +187,9 @@ Updates the Comment of a Release
 
 **Return:** String with value of `success` or error
 
+<hr>
 
-## DeleteComment
+## Delete Comment
 Deletes a Release Comment
 
 **Authentication:** `Windows` 
