@@ -20,6 +20,11 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 |WrqCurrentFlagOnly|Boolean|true |Flag to indicate if we only want to view current Workflow Requests|
 
 **Return:** `Array` `Workflow` 
+<details>
+<summary>
+Return - Details
+</summary>
+
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -44,6 +49,8 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 |SgnCmmValue | String | Comment for the Workflow Signoff|
 |SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
+
+</details>
 
 </details>
 
@@ -180,6 +187,11 @@ Reads a Workflow History
 |CcnUsername |String  | System User |System User |
 
 **Return:** `Array` [ `Object` ]
+<details>
+<summary>
+Return - Details
+</summary>
+
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -204,6 +216,8 @@ Reads a Workflow History
 | `SgnCmmValue`| String |Comment for Workflow Signoff|
 | `SgnDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
 | `SgnDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
+
+</details>
 
 </details>
 
