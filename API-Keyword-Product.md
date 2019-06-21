@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads product keywords. If all parameters are sent then all KeywordProducts are returned. Otherwise the set will be restricted to KeywordProducts that correspond to the parameter combination.
 
 **Authentication:** `Windows` 
@@ -26,8 +31,16 @@ Reads product keywords. If all parameters are sent then all KeywordProducts are 
 |`SbjCode` | Integer  | Subject code|
 |`PrcCode` | Integer| Product value|
 
+</details>
+
+<hr>
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a non-mandatory product keyword 
 
 **Authentication:** `Windows` 
@@ -45,10 +58,16 @@ Creates a non-mandatory product keyword
 
 **Return:** String with value of `success` or error
 
+</details>
 
-
+<hr>
 
 ## Update
+<details>
+<summary>
+Update - Details
+</summary>
+
 Updates a product keyword.
 
 **Authentication:** `Windows` 
@@ -66,10 +85,16 @@ Updates a product keyword.
 
 **Return:** String with value of `success` or error 
 
+</details>
 
-
+<hr>
 
 ## Delete
+<details>
+<summary>
+Create - Details
+</summary>
+
  Deletes a product keyword.
 
 **Authentication:** `Windows` 
@@ -86,6 +111,8 @@ Updates a product keyword.
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
 
