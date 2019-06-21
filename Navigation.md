@@ -19,6 +19,10 @@ Reads a summary of Subjects and Products for navigation purposes. If the LngIsoC
 |`LngIsoCode`|String |null |ISO Language code |
 
 **Return:** `Array` [ `Object` ]
+<details>
+<summary>
+Return - Details
+</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -33,6 +37,8 @@ _product_ <p>
 |`PrcCode`  |Int |Product code  |
 |`PrcValue`  |String|Subject code  |
 |`PrcReleaseCount`  |Int |Count of live Releases associated with this Product  |
+
+</details>
 
 </details>
 
@@ -71,6 +77,11 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`Search` |String |null |Search term  |
 
 **Return:** `Array` [ `Object` ]
+<details>
+<summary>
+Return - Details
+</summary>
+
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -114,6 +125,8 @@ Period <p>
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
 |`PrdValue` |String | Product value |
+
+</details>
 
 </details>
 
