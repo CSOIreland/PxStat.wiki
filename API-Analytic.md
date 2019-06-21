@@ -2,6 +2,11 @@ API's to read analytics. All API's take a parameter of ExcludeInternal (true/fal
 
 
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Read a summary of analytics
 
 **Authentication:** `Windows` 
@@ -35,11 +40,13 @@ Read a summary of analytics
 |`NltBot`           |Integer  | counts                                          |
 |`NltM2m`           |Integer  | counts                                           |
 |`NltUser`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
-|`Total`           |Integer  | counts                                                                                      |
+|`Total`           |Integer  | counts                                                                             |
 
+</details>
 
+<hr>
 
-## ReadBrowser
+## Read Browser
 Reads an analytic report based on Browser
 
 **Authentication:** `Windows` 
@@ -68,9 +75,9 @@ Reads an analytic report based on Browser
 |`MtrCode`           |Integer  | Matrix code                                                        |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
+<hr>
 
-
-## ReadTimeline
+## Read Time Line
 Reads an analytic report based on Dates
 
 **Authentication:** `Windows` 
@@ -100,8 +107,9 @@ Reads an analytic report based on Dates
 |`MtrCode`           |Integer  | Matrix code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
+<hr>
 
-## ReadOs
+## Read Os
 Read an analytic report based on Operating System
 
 **Authentication:** `Windows` 
@@ -131,8 +139,9 @@ Read an analytic report based on Operating System
 |`MtrCode`           |Integer  | Matrix code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
+<hr>
 
-## ReadReferrer
+## Read Referrer
 Reads an analytic report based on Referrers
 
 **Authentication:** `Windows` 
@@ -162,7 +171,7 @@ Reads an analytic report based on Referrers
 |`MtrCode`           |Integer  | Matrix code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
-
+<hr>
 
 
 
