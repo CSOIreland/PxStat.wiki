@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read  - Details
+</summary>
+
 Reads a summary of Subjects and Products for navigation purposes. If the LngIsoCode parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
 
 **Authentication:** `Anonymous` 
@@ -29,9 +34,16 @@ _product_ <p>
 |`PrcValue`  |String|Subject code  |
 |`PrcReleaseCount`  |Int |Count of live Releases associated with this Product  |
 
+</details>
+
 <hr>
 
 ## Search
+<details>
+<summary>
+Search - Details
+</summary>
+
 To use this API either the "Search" parameter or at least one of the other parameters (apart from LngIsoCode) must be sent.<p>
 The LngIsoCode parameter tells the API which language is used to return the data. If there is a version of a Matrix in that language then the returned data will be in that Language. 
 
@@ -102,5 +114,7 @@ Period <p>
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
 |`PrdValue` |String | Product value |
+
+</details>
 
 <hr>
