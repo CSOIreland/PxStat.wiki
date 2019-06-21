@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads a subject keyword. If no parameters are sent then all KeywordSubjects will be returned. If only KsbCode is sent then that KeywordSubject will be returned. If only SbjCode is sent then all KeywordSubjects for that SbjCode will be returned.
 
 **Authentication:** `Windows` 
@@ -24,8 +29,16 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 |`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
 |`SbjCode` | Integer  | Subject code |
 
+</details>
+
+<hr>
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
  Creates a non-mandatory Subject Keyword.
 
 **Authentication:** `Windows` 
@@ -43,8 +56,16 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 **Return:** String with value of `success` or error
 
+</details>
+
+<hr>
 
 ## Update
+<details>
+<summary>
+Update - Details
+</summary>
+
 Updates a subject keyword.
 
 **Authentication:** `Windows` 
@@ -62,9 +83,16 @@ Updates a subject keyword.
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
 ## Delete
+<details>
+<summary>
+Delete - Details
+</summary>
+
 Deletes a subject keyword. 
 
 **Authentication:** `Windows` 
@@ -81,5 +109,7 @@ Deletes a subject keyword.
 
 **Return:** String with value of `success` or error
 
+</details>
 
+<hr>
 
