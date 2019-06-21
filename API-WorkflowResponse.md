@@ -1,5 +1,10 @@
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a Workflow Response 
 
 **Authentication:** `Windows` 
@@ -18,3 +23,6 @@ Creates a Workflow Response
 |CcnUsername |String  | System User  |System User |
 
 **Return:** String with value of `success` or error
+</details>
+
+<hr>
