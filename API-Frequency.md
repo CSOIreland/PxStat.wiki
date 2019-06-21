@@ -1,4 +1,9 @@
 ## Read
+<details>
+<summary>
+Read - Details
+</summary>
+
 Reads Frequency.
 
 **Authentication:** `Anonymous` 
@@ -20,7 +25,6 @@ Reads Frequency.
 |`FrqCode`  | String  | The Frequency Code |
 |`FrqValue` | String  | The Frequency Value  |
 
+</details>
 
-
-
-
+<hr>
