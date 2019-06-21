@@ -75,7 +75,12 @@ Return - Details
 
 <hr>
 
-## ReadCodeList
+## Read Code List
+<details>
+<summary>
+Read Code List - Details
+</summary>
+
 Returns the list of matrices base on the user profile
 
 **Authentication:** `Windows` 
@@ -96,10 +101,15 @@ Returns the list of matrices base on the user profile
 | :--- | :--- |   :--- | 
 |`MtrCode` | String | Matrix Code |
 
+</details>
+
 <hr>
 
 ## Read History
- 
+<details>
+<summary>
+Read History- Details
+</summary>
 
 **Authentication:** `Windows` 
 
@@ -128,9 +138,16 @@ PxStat.Data.Matrix_API.ReadHistory
 |`CcnUsername`     |String | Username |
 |`CreateDateTime`     |DateTime | Date and time of creation |
 
+</details>
+
 <hr>
 
 ## Validate
+<details>
+<summary>
+Validate- Details
+</summary>
+
 Validates a .px file
 
 **Authentication:** `Windows` 
@@ -148,9 +165,16 @@ Validates a .px file
 
 **Return:** String with value of `success` or error
 
+</details>
+
 <hr>
 
 ## Create
+<details>
+<summary>
+Create - Details
+</summary>
+
 Creates a matrix from the contents of a .px file
 
 **Authentication:** `Windows` 
@@ -168,3 +192,4 @@ Creates a matrix from the contents of a .px file
 | Overwrite |Boolean| false |The Overwrite flag |
 
 **Return:** String with value of `success` or error
+</details>
