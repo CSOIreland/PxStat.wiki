@@ -36,6 +36,7 @@ The nature of the Tiers can be based on either `physical `or `virtual ` Servers.
 # Configuration
 
 It is possible to configure the infrastructure to optimize performance, redundancy and cost based on requirements and budget: from the most simple Option (E) where all Software-Tiers are hosted on the same Hardware-Tier, to the most complex Option (A) where each Software-Tier has a dedicated Hardware-Tier. 
-The Option (B) probably offers a good compromise in terms of _value for money_ or performance, where the Server and Cache Tiers are sharing the same infrastructure to reduce the internal network traffic and speed-up the response time.
+
+The **Option (B)** probably offers a good compromise in terms of _value for money_ or performance, where the Server and Cache Tiers are sharing the same infrastructure to reduce the internal network traffic and speed-up the response time.
 
 Feel free to ask if you need advice to identify the best option for your architecture.
