@@ -1,5 +1,3 @@
-# Creating and installing the AlwaysEncrypted Certificate with OpenSSL.
-
 ### Install the `Visual C++ Redistributable Package` as a prerequisite.
 You can download the latest version from the official Microsoft site: 
 (https://support.microsoft.com/en-ie/help/2977003/the-latest-supported-visual-c-downloads)
