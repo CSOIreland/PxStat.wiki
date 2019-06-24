@@ -54,7 +54,7 @@
 
   * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Architecture)
 
-   * [AlwaysEncrypted SSL Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
+   * [AlwaysEncrypted Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
 
    * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-of-SQL-Server-Database)
 
