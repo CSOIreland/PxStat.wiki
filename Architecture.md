@@ -19,7 +19,7 @@ _If you look for running C# on Linux, then you can check out the [Mono-Project](
 
 ### Cache
 The Cache tier enable the server-side caching, to speed up Web-Service requests and lower the workload on the DB.
-The technology behind is **MemCacheD**
+The technology behind is **MemCacheD**, available for both Linux and Windows.
 
 ### DB
 The Database tier is based on **SQL Server 2016** (Standard Edition) or higher.
