@@ -12,9 +12,9 @@ The items selected in blue are optional depending on your organisations password
 
 [[/images/Installation-Create-Database/newdatabase.png]]
 
-### Install the AlwaysEncrypted SSL Certificate on the Server
+### Install the AlwaysEncrypted Certificate on the Server
 
-[[Installation-of-OpenSSL-Certificate]]
+[[Installation-of-AlwaysEncrypted-Certificate]]
 
 ### Run **Windows PowerShell** script as Administrator. 
 
