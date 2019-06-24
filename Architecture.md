@@ -15,6 +15,8 @@ The Client tier provides the user's interface based on the **Bootstrap 4** and *
 The Server tier powers the Web-Services (API) through the `public `(anonymous) and `private `(authenticated) interfaces.
 The  server-side language used is **C#** (.NET 4.7.2)
 
+_If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)_
+
 ### Cache
 The Cache tier enable the server-side caching, to speed up Web-Service requests and lower the workload on the DB.
 The technology behind is **MemCacheD**
@@ -22,6 +24,8 @@ The technology behind is **MemCacheD**
 ### DB
 The Database tier is based on **SQL Server 2016** (Standard Edition) or higher.
 This version (or higher) come shipped with the [Always Encrypted](https://docs.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-2016) feature to enable _Confidential Computing_.
+
+_If you look for running SQL Server on Linux, then you can check out the [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-2017)_
 
 # Infrastructure
 
