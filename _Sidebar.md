@@ -50,7 +50,7 @@
 </p>
 </details>
 <br/>
-<details><summary>Installation Guide</summary>
+<details><summary>Installation</summary>
 
   * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Architecture)
 
