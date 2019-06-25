@@ -93,15 +93,9 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
 
-*These defaults may vary depending on API configuration
+These defaults may vary depending on API configuration.
 
-**An example request call with the parameter:**
-<details>
-<summary>
-An example request call with the parameter: - Details
-</summary>
-
-
+An example request call with the parameter:
 ```json
 {
     "jsonrpc": "2.0",
@@ -115,7 +109,6 @@ An example request call with the parameter: - Details
     "id": "2"
 }
 ```
-</details>
 
 **Return:** json-stat or px or csv
 
