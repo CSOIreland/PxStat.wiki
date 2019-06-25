@@ -2,22 +2,17 @@
 <summary>Installation</summary>
 
   * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Architecture)
-
-   * [Client tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-tier)
-
-   * [Server tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-tier)
-
-   * [Cache tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Cache-tier)
-
-   * [DB tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database-tier)
-
-   * [AlwaysEncrypted Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
+  * [Client tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-tier)
+  * [Server tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-tier)
+  * [Cache tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Cache-tier)
+  * [DB tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database-tier)
+  * [AlwaysEncrypted Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
 
  </details>
  
- <details><summary>API</summary>
-
-* [Calling the API - example](https://github.com/PC-Axis/PxStat/wiki/Calling-an-API)
+ <details>
+ <summary>API</summary>
+ 
 * Data
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
@@ -25,7 +20,6 @@
   * [ReasonRelease](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
   * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
   * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
-
 * Security
   * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
   * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
@@ -34,8 +28,6 @@
   * [GroupAccount](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
   * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
   * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
-  
-
 * System
   * Navigation
     * [Alert](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
@@ -44,15 +36,13 @@
     * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
     * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
     * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
-    * [Navigation](https://github.com/PC-Axis/PxStat/wiki/Navigation) 
-  
+    * [Navigation](https://github.com/PC-Axis/PxStat/wiki/Navigation)   
   * Settings
     * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
     * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
     * [Language](https://github.com/PC-Axis/PXStat/wiki/API-Language)
     * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
     * [Frequency](https://github.com/PC-Axis/PXStat/wiki/API-Frequency)
-
   * Workflow
     * [Request](https://github.com/PC-Axis/PXStat/wiki/API_Request)
     * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
@@ -60,14 +50,17 @@
     * [WorkflowRequest](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
     * [WorkflowResponse](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
-  * PxBuild
-    * [PxFileBuild](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
+* PxBuild
+  * [PxFileBuild](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
 
 </details>
  
 <details>
 <summary>Developer</summary>
 
+  * Client tier
+      * [Making an API Request](https://github.com/PC-Axis/PxStat/wiki/Making-an-API--Request)
+      
   * Server tier
       * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
       * [Multilingual Support](https://github.com/PC-Axis/PxStat/wiki/Multilingual-Support)
@@ -87,11 +80,8 @@
 <summary>End-user</summary>
    
    * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
-
    * [Data](https://github.com/PC-Axis/PXStat/wiki/Data)
-
    * [Upload](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
-
    * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
    * Manage
