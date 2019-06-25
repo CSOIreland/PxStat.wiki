@@ -1,25 +1,25 @@
-# Tiers
+# Multi-Tier Architecture
 
-The system is based on a **4 Tiers** architecture:
-1. Client
-2. Server
-3. Cache
-4. DB
+The core-system is based on a Three-Tier architecture with an optional Tier for the Caching:
+1. **Client**
+2. **Server**
+3. **Cache** (optional)
+4. **DB**
 
 [[/images/Architecture/Tier01.png]]
 
 ### Client
-The Client tier provides the user's interface based on the **Bootstrap 4** and **JQuery 3** frameworks (`HTML5`/`Javascript`/`CSS`).
+The Client tier provides the user's interface based on the [Bootstrap 4](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)) and [JQuery 3.x](https://en.wikipedia.org/wiki/JQuery) frameworks (`HTML5`/`Javascript`/`CSS`).
 
 ### Server
-The Server tier powers the Web-Services (API) through the `public `(anonymous) and `private `(authenticated) interfaces.
-The  server-side language used is **C#** (.NET 4.7.2)
+The Server tier powers the Web-Services (API) through `public `(anonymous) and `private `(authenticated) interfaces.
+The coding language adopted is [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) (aka C Sharp / .NET 4.7.2)
 
 _If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)_
 
-### Cache
-The Cache tier enable the server-side caching, to speed up Web-Service requests and lower the workload on the DB.
-The technology behind is **MemCacheD**, available for both Linux and Windows.
+### Cache (optional)
+The Cache tier is optional and it enables the server-side caching, to speed up Web-Service requests against the Server tier, reduce the network traffic between the Server / DB tiers and scale down the workload on the DB tier.
+The technology behind is [MemCacheD](https://en.wikipedia.org/wiki/Memcached), available for both Linux and Windows.
 
 ### DB
 The Database tier is based on **SQL Server 2016** (Standard Edition) or higher.
@@ -29,7 +29,7 @@ _If you look for running SQL Server on Linux, then you can check out the [Instal
 
 # Infrastructure
 
-The nature of the Tiers can be based on either `physical `or `virtual ` Servers. They can also work in single-mode or as part of a Cluster/Load-Balancer for redundancy or scale-up performance:
+The nature of the Tiers can be based on either `physical `or `virtual ` Servers. They can also work in single-mode or as part of a [Cluster](https://en.wikipedia.org/wiki/Computer_cluster) or attached to a [Load-Balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing)) for redundancy and performance:
 
 * Single Server
 * Cluster of Servers
@@ -39,8 +39,10 @@ The nature of the Tiers can be based on either `physical `or `virtual ` Servers.
 
 # Configuration
 
-It is possible to configure the infrastructure to optimize performance, redundancy and cost based on requirements and budget: from the most simple Option (E) where all Software-Tiers are hosted on the same Hardware-Tier, to the most complex Option (A) where each Software-Tier has a dedicated Hardware-Tier. 
+It is possible to configure the infrastructure to optimize performance, redundancy and cost according to requirements and budget: from the most simple Option (E) where all tiers are hosted on the same infrastructure component, to the most complex Option (A) where each tier has a dedicated infrastructure component. 
 
-The **Option (B)** probably offers a good compromise in terms of _value for money_ or performance, where the Server and Cache Tiers are sharing the same infrastructure to reduce the internal network traffic and speed-up the response time.
+The **Option (B)** is probably the best solution performance-wise, where the Server and Cache tiers are sharing the same infrastructure to reduce the internal network traffic and speed up the the response time of the API calls.
 
-Feel free to ask if you need advice to identify the best option for your architecture.
+Feel free to ask if you need advice to identify the best configuration for your needs and budget.
+
+[[/images/Architecture/Tier03.png]]
