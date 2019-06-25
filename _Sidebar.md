@@ -54,16 +54,15 @@
 
   * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Architecture)
 
+   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-tier)
+
+   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-tier)
+
+   * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Cache-tier)
+
+   * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database-tier)
+
    * [AlwaysEncrypted Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
-
-   * [SQL Server Database](https://github.com/PC-Axis/PXStat/wiki/Installation-of-SQL-Server-Database)
-
-   * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Installation-of-MemCacheD)
-
-   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-Side-Server)
-
-   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-Side-Server)
-
 
  </details>
 <br/>
