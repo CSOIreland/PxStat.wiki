@@ -60,9 +60,9 @@
 
    * [MemCacheD](https://github.com/PC-Axis/PXStat/wiki/Installation-of-MemCacheD)
 
-   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-"Client-Side"-Server)
+   * [Client Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-Side-Server)
 
-   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-"Server-Side"-Server)
+   * [Server Side Server](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-Side-Server)
 
 
  </details>
