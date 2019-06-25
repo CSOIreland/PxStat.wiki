@@ -77,7 +77,7 @@
 </details>
  
 <details>
-<summary>End-user</summary>
+<summary>End-User-Guide</summary>
    
    * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
    * [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data)
