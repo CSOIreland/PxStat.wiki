@@ -43,6 +43,4 @@ It is possible to configure the infrastructure to optimize performance, redundan
 
 The **Option (B)** is probably the best solution performance-wise, where the Server and Cache tiers are sharing the same infrastructure to reduce the internal network traffic and speed up the the response time of the API calls.
 
-Feel free to ask if you need advice to identify the best configuration for your needs and budget.
-
 [[/images/Architecture/Tier03.png]]
