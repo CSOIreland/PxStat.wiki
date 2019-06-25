@@ -56,7 +56,7 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 |`CcnUsername` | String | null | AD username |
 |`PrvCode` | String |null  |Privilege Code |
 
-**Return:** `Array` [ `Account` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -65,10 +65,9 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 |`PrvValue` | string | Privilege description |
 |`CcnEmail` | string | Email of the account |
 |`CcnName` | string | First and last names of user  |
-|`UserGroups` | Array ['Group'] | Groups to which the user belongs |
+|`UserGroups` | Array [ Object] | Groups to which the user belongs |
 
-
-_UserGroups_
+`UserGroups`
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
