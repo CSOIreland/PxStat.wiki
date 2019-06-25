@@ -21,14 +21,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 **Return:** `json`
 
-| Name | Type |  Description  |
-| :--- | :--- |  :---         | 
-|  The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below: |
-<details>
-<summary>
-Return: `json` - Details
-</summary>
-
+The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
 
 ```json
 {
@@ -70,8 +63,6 @@ Return: `json` - Details
     "version": "2.0"
 }
 ```
-
-</details>
 </details>
 
 <hr>
