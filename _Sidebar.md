@@ -80,12 +80,12 @@
 <summary>End-user</summary>
    
    * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
-   * [Data](https://github.com/PC-Axis/PXStat/wiki/EndUser-Data)
-   * [Upload](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
+   * [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data)
+   * [Upload](https://github.com/PC-Axis/PXStat/wiki/EUG-Upload)
    * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
    * Manage
-      * [Users](https://github.com/PC-Axis/PXStat/wiki/Users)
+      * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users)
       * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
       * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
       * [Products](https://github.com/PC-Axis/PXStat/wiki/Products) 
