@@ -110,12 +110,7 @@ An example request call with the parameter:
 }
 ```
 
-**Return:** json-stat or px or csv
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| Statistical data in the chosen format (depends on the format chosen in the API call). |
-
+**Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
 </details>
 
 <hr>
