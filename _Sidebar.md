@@ -60,7 +60,7 @@
 
    * [Cache tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Cache-tier)
 
-   * [Database tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database-tier)
+   * [DB tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database-tier)
 
    * [AlwaysEncrypted Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
 
