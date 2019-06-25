@@ -80,7 +80,7 @@
 <summary>End-user</summary>
    
    * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
-   * [Data](https://github.com/PC-Axis/PXStat/wiki/Data)
+   * [Data](https://github.com/PC-Axis/PXStat/wiki/EndUser-Data)
    * [Upload](https://github.com/PC-Axis/PXStat/wiki/Upload-data)
    * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
 
