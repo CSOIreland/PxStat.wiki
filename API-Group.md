@@ -18,7 +18,7 @@ Reads the user Groups. If no GrpCode parameter is supplied then all Groups will 
 | :--- | :--- | :--- | :--- | 
 | `GrpCode`| String |  | Code to identify the Group|
 
-**Return:** `Array` [ `Group` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -54,7 +54,7 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 | :--- | :--- | :--- | :--- | 
 | `CcnUsername`| String |  | AD username|
 
-**Return:** `Array` [ `Group` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -92,7 +92,7 @@ Creates a new Group.
 |`GrpContactPhone` |String  |null  |Phone number of Group contact  |
 |`GrpContactEmail` |String  |null  |Email address of Group contact  |
 
-**Return:** **Return:** String with value of `success` or error
+**Return:** **Return:** String with value of `success`
 
 </details>
 
@@ -123,7 +123,7 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 |`GrpContactPhone` |String  |null  |Phone number of Group contact  |
 |`GrpContactEmail` |String  |null  |Email address of Group contact  |
 
-**Return:** **Return:** String with value of `success` or error 
+**Return:** **Return:** String with value of `success`
 
 </details>
 
@@ -149,9 +149,12 @@ Delete - Details
 | :--- | :--- | :--- | :--- | 
 |`GrpCode`|String  |  |Unique code for the Group |
 
-**Return:** **Return:** String with value of `success` or error 
+**Return:** **Return:** String with value of `success`
 
 </details>
 
 <hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
