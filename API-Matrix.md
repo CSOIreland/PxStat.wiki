@@ -197,5 +197,5 @@ Creates a matrix from the contents of a .px file
 <hr>
 
 <p align="right">
-<a href="#Read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
