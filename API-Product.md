@@ -82,7 +82,7 @@ Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Lan
 | :--- | :--- | :--- | :--- | 
 |`PrcCode`  | Integer |  | Product Code |
 |`SbjCode`  | Integer |  | Subject Code |
-|`PrcValue` | String |  | Product name |
+|`PrcValue` | String |  | Product Name |
 |`LngIsoCode` | String | null | Language of the Product name |
 
 **Return:** String with value of `success`
