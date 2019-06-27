@@ -22,7 +22,7 @@ Reads Active Directory. Returns the entire Active Directory list if no User Name
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|CcnUsername |String  | AD username |
+|CcnUsername |String  | AD User Name|
 |CcnName|String   |First and Last Name of User |
 |CcnEmail |String  | User's email address |
 
