@@ -4,8 +4,8 @@
 Read - Details
 </summary>
 
-Reads a Subject. If the SbjCode parameter is supplied then the Subject corresponding to that code will be returned. Otherwise all Subjects are returned.<p>
-If the LngIsoCode parameter is supplied then the API will return the Subject name in that Language provided a translation exists. If no translation exists then the Subject name will be returned in the default Language of the Subject.
+Reads a Subject. If the Subject Code `SbjCode` parameter is supplied then the Subject corresponding to that code will be returned. Otherwise all Subjects are returned.<p>
+If the ISO Language Code `LngIsoCode` parameter is supplied then the API will return the Subject name in that Language provided a translation exists. If no translation exists then the Subject name will be returned in the default Language of the Subject.
 
 **Authentication:** `Windows` 
 
@@ -17,10 +17,10 @@ If the LngIsoCode parameter is supplied then the API will return the Subject nam
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjCode` | Int| null | Subject code|
-|`LngIsoCode` | String | null | ISO Language code|
+|`SbjCode` | Int| null | Subject Code|
+|`LngIsoCode` | String | null | ISO Language Code|
 
-**Return:** `Array` [ `Subject` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -50,9 +50,9 @@ Creates a new Subject.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjValue` |String  |  | Subject name |
+|`SbjValue` |String  |  | Subject Name |
 
-**Return:** `success` or `error` 
+**Return:** String with value of `success`
 
 </details>
 
@@ -64,7 +64,7 @@ Creates a new Subject.
 Update - Details
 </summary>
 
-Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
+Updates a Subject. If the ISO Language Code `LngIsoCode` parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
 
 **Authentication:** `Windows` 
 
@@ -76,11 +76,11 @@ Updates a Subject. If the LngIsoCode parameter is supplied, and the Language is 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjCode`  | Integer   |  | Subject code |
-|`SbjValue` | String    |  | Subject value |
-|`LngIsoCode` | String    | null | ISO Language code |
+|`SbjCode`  | Integer   |  | Subject Code |
+|`SbjValue` | String    |  | Subject Value |
+|`LngIsoCode` | String    | null | ISO Language Code |
 
-**Return:** `success` or `error` 
+**Return:** String with value of `success` 
 
 </details>
 
@@ -104,10 +104,14 @@ Deletes a Subject
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `SbjCode`| Integer |  | Subject code |
+| `SbjCode`| Integer |  | Subject Code |
 
-**Return:** `success` or `error` 
+**Return:** String with value of `success` 
 
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
