@@ -113,3 +113,9 @@ Delete- Details
 **Return:** String with value of `success`
 
 </details>
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
