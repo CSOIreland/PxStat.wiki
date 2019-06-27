@@ -349,4 +349,6 @@ Tests if a user is a Release Approver by they type of group membership and the g
 
 <hr>
 
-[Top](#Read)
+<p align="right">
+<a href="#Read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
