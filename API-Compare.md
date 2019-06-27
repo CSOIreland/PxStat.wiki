@@ -21,11 +21,7 @@ Reads data to the supplied Release code. Data include "Corrected flag" ("status"
 
 *This default may vary depending on API configuration
 
-**Return:**  
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|Data in JSON-stat format. |
+**Return:** Data in `JSON-stat` format.
 
 </details>
 
@@ -54,11 +50,7 @@ Reads data to the supplied Release code. Data include "Added flag" ("status") fo
 
 *This default may vary depending on API configuration
 
-**Return:**  
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|Data in JSON-stat format. |
+**Return:**  Data in `JSON-stat` format.
 
 </details>
 
@@ -87,11 +79,7 @@ Reads data to the supplied Release code. Data include "Deleted flag" ("status") 
 
 *This default may vary depending on API configuration
 
-**Return:**  
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|Data in JSON-stat format.|
+**Return:**  Data in `JSON-stat` format.
 
 </details>
 
