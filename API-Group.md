@@ -89,8 +89,8 @@ Creates a new Group.
 |`GrpCode`|String  |  |Unique Code for the Group |
 |`GrpName`|String  |  |Group Name  |
 |`GrpContactName` |String  |null |Contact name for the Group  |
-|`GrpContactPhone` |String  |null  |Phone number of Group contact  |
-|`GrpContactEmail` |String  |null  |Email address of Group contact  |
+|`GrpContactPhone` |String  |null  |Phone number of Group Contact  |
+|`GrpContactEmail` |String  |null  |Email address of Group Contact  |
 
 **Return:** **Return:** String with value of `success`
 
@@ -120,8 +120,8 @@ Updates an existing Group entry. To allow for changes to the GrpCode, two parame
 |`GrpCodeNew`|String  |  |New code for the Group |
 |`GrpName`|String  |  |Group Name  |
 |`GrpContactName` |String  |null |Contact name for the Group  |
-|`GrpContactPhone` |String  |null  |Phone number of Group contact  |
-|`GrpContactEmail` |String  |null  |Email address of Group contact  |
+|`GrpContactPhone` |String  |null  |Phone number of Group Contact  |
+|`GrpContactEmail` |String  |null  |Email address of Group Contact  |
 
 **Return:** **Return:** String with value of `success`
 
