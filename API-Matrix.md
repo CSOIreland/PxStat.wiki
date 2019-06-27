@@ -23,7 +23,7 @@ Returns the Matrix for a given release code and language
 **Return:** `Array` [ `Object` ]
 <details>
 <summary>
-Return - Details
+`Object` - Details
 </summary>
 
 | Name | Type |  Description  |
@@ -163,7 +163,7 @@ Validates a .px file
 | MtrInput|String  | |The contents of the px file (Base64) |
 |GrpCode |String  | |The Group code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -191,5 +191,5 @@ Creates a matrix from the contents of a .px file
 |GrpCode |String  | |The Group code |
 | Overwrite |Boolean| false |The Overwrite flag |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 </details>
