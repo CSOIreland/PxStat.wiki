@@ -19,7 +19,7 @@ If not, then details for all users will be returned.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`CcnUsername` | String | null | AD User Name|
-|`PrvCode` | String | null | AD PrvCode|
+|`PrvCode` | String | null | AD Privilege Code|
 
 **Return:** `Array` [ `Object` ]
 
