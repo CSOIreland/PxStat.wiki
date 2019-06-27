@@ -81,7 +81,7 @@ Create - Details
 |`LrtMessage` | String |  | The Alert message  |
 |`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert (2018-12-31T00:00:00)|
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -109,7 +109,7 @@ Updates an Alert
 |`LrtMessage` | String |  | The Alert message  |
 |`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert  |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -135,11 +135,13 @@ Deletes an Alert
 | :--- | :--- | :--- | :--- | 
 |`LrtCode`| Integer  | The Alert code  |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
 
-
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 
