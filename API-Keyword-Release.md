@@ -53,7 +53,7 @@ Creates a non-mandatory Release Keyword
 |`RlsCode`   | Integer |  | Release code  |
 |`KrlValue`  | String  |  | KeywordRelease value |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -80,7 +80,7 @@ Updates a Release Keyword
 |`KrlCode`  | Integer  |  | KeywordRelease code |
 |`KrlValue` | String  |  | KeywordRelease value |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -106,9 +106,12 @@ Deletes a Release Keyword
 | :--- | :--- | :--- | :--- | 
 | `KrlCode`| Integer |  | KeywordRelease code  |
 
-**Return:** String with value of `success` or error 
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
