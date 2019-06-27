@@ -22,10 +22,10 @@ Reads a Release. The view is restricted based on User Group membership.
 
 *This default may vary depending on API configuration
 
-**Return:**  `Release` Object
+**Return:**  `Object`
 <details>
 <summary>
-Return - Details
+Object - Details
 </summary>
 
 | Name | Type |  Description  |
