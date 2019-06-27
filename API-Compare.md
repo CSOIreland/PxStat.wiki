@@ -4,7 +4,7 @@
 Read Amendment- Details
 </summary>
 
-Reads data to the supplied Release code. Data include "Corrected flag" ("status") for each record.
+Reads data to the supplied Release Code. Data include "Corrected flag" ("status") for each record.
 
 **Authentication:** `N/A` 
 
@@ -16,7 +16,7 @@ Reads data to the supplied Release code. Data include "Corrected flag" ("status"
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  |Release code |
+|`RlsCode` | Integer  |  |Release Code |
 |language|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
@@ -33,7 +33,7 @@ Reads data to the supplied Release code. Data include "Corrected flag" ("status"
 Read Addition- Details
 </summary>
 
-Reads data to the supplied Release code. Data include "Added flag" ("status") for each record.
+Reads data to the supplied Release Code. Data include "Added flag" ("status") for each record.
 
 **Authentication:** `N/A` 
 
@@ -45,7 +45,7 @@ Reads data to the supplied Release code. Data include "Added flag" ("status") fo
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  |Release code |
+|`RlsCode` | Integer  |  |Release Code |
 |language|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
@@ -62,7 +62,7 @@ Reads data to the supplied Release code. Data include "Added flag" ("status") fo
 Read Deletion- Details
 </summary>
 
-Reads data to the supplied Release code. Data include "Deleted flag" ("status") for each record.
+Reads data to the supplied Release Code. Data include "Deleted flag" ("status") for each record.
 
 **Authentication:** `N/A` 
 
@@ -74,7 +74,7 @@ Reads data to the supplied Release code. Data include "Deleted flag" ("status") 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  |Release code |
+|`RlsCode` | Integer  |  |Release Code |
 |language|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
@@ -103,7 +103,7 @@ Reads the Previous Release Code to the supplied Release code.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  |Release code |
+|`RlsCode` | Integer  |  |Release Code |
 |language|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
