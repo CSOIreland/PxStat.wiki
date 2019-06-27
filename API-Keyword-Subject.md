@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads a subject keyword. If no parameters are sent then all KeywordSubjects will be returned. If only KsbCode is sent then that KeywordSubject will be returned. If only SbjCode is sent then all KeywordSubjects for that SbjCode will be returned.
+Reads a subject keyword. If no parameters are sent then all Keyword Subjects will be returned. If only Keyword Subject Code `KsbCode` is sent then that Keyword Subject will be returned. If only Subject Code `SbjCode` is sent then all Keyword Subjects for that Subject Code `SbjCode` will be returned.
 
 **Authentication:** `Windows` 
 
@@ -16,18 +16,18 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbCode` | Integer |  | Keyword Subject code|
-|`SbjCode` | Integer | 0 or empty | Subject code|
+|`KsbCode` | Integer |  | Keyword Subject Code|
+|`SbjCode` | Integer | 0 or empty | Subject Code|
 
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KsbCode` | Integer  | Keyword Subject code |
-|`KsbValue` | String| Keywrod Subject value |
+|`KsbCode` | Integer  | Keyword Subject Code |
+|`KsbValue` | String| Keywrod Subject Value |
 |`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
-|`SbjCode` | Integer  | Subject code |
+|`SbjCode` | Integer  | Subject Code |
 
 </details>
 
@@ -51,8 +51,8 @@ Create - Details
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbValue` | String |  | Keyword Subject value |
-|`SbjCode`  | Integer|  | Subject code |
+|`KsbValue` | String |  | Keyword Subject Value |
+|`SbjCode`  | Integer|  | Subject Code |
 
 **Return:** String with value of `success`
 
@@ -78,8 +78,8 @@ Updates a subject keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbValue`| String  |  | Keyword Subject value |
-|`KsbCode` | Integer |  | Subject code |
+|`KsbValue`| String  |  | Keyword Subject Value |
+|`KsbCode` | Integer |  | Subject Code |
 
 **Return:** String with value of `success`
 
@@ -105,7 +105,7 @@ Deletes a subject keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KsbCode`| Integer | | Keyword Subject code|
+| `KsbCode`| Integer | | Keyword Subject Code|
 
 **Return:** String with value of `success`
 
