@@ -19,7 +19,7 @@ Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleas
 | `RlsCode`| Int | | Release code|
 | `RsnCode`| String | null|Reason code |
 
-**Return:** `Array` [ `ReasonRelease` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -55,7 +55,7 @@ Creates a Reason Release
 | `RsnCode`|String | |Reason code |
 | `CmmValue`| String | |Comment value |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -83,7 +83,7 @@ Updates a Reason Release
 | `RsnCode`|String | |Reason code |
 | `CmmValue`| String | |Comment value |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -110,6 +110,6 @@ Delete- Details
 | `RlsCode`|Int  | |Release code |
 | `RsnCode`|String | |Reason code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
