@@ -18,14 +18,14 @@ If not, then details for all users will be returned.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null | AD username |
+|`CcnUsername` | String | null | AD User Name|
 |`PrvCode` | String | null | AD PrvCode|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CcnUsername` |string  |AD Account username  |
+|`CcnUsername` |string  |AD Account User Name|
 |`PrvCode` | string | Code for user privilege |
 |`PrvValue` | string | Privilege description |
 |`CcnEmail` | string | Email of the account |
@@ -41,7 +41,7 @@ If not, then details for all users will be returned.
 Read Current - Details
 </summary>
 
-Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied then the user will be returned only if that parameter the user has that privilege. If a CcnUsername is supplied then details for that user will be returned.
+Reads the currently logged in user. If a Privilege Code `PrvCode `is supplied then the user will be returned only if that parameter the user has that privilege. If a User Name `CcnUsername `is supplied then details for that user will be returned.
 
 **Authentication:** `Windows` 
 
@@ -53,14 +53,14 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null | AD username |
+|`CcnUsername` | String | null | AD User Name|
 |`PrvCode` | String |null  |Privilege Code |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CcnUsername` |string  |AD Account username  |
+|`CcnUsername` |string  |AD Account User Name  |
 |`PrvCode` | string | Code for user privilege |
 |`PrvValue` | string | Privilege description |
 |`CcnEmail` | string | Email of the account |
@@ -71,8 +71,8 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`GrpCode` |string  |Group code  |
-|`GrpName` | string | Group name |
+|`GrpCode` |string  |Group Code  |
+|`GrpName` | string | Group Name |
 |`GccApproveFlag` | bool| true if the user is a Group Approver |
 
 </details>
@@ -85,7 +85,7 @@ Reads the currently logged in user. If a PrivilegeCode (PrvCode) is supplied the
 Read Current Access- Details
 </summary>
 
-Reads the currently logged in user similar to ReadCurrent but in this case it doesn't return group membership information
+Reads the currently logged in user similar to Read Current but in this case it doesn't return group membership information
 
 **Authentication:** `Windows` 
 
@@ -103,9 +103,9 @@ Reads the currently logged in user similar to ReadCurrent but in this case it do
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CcnUsername` |string  |AD Account username  |
-|`PrvCode` | string | Code for user privilege |
-|`PrvValue` | string | Privilege description |
+|`CcnUsername` |string  |AD Account User Name|
+|`PrvCode` | string | Code for User Privilege |
+|`PrvValue` | string | Privilege Description |
 
 </details>
 
@@ -130,8 +130,8 @@ Creates an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String |  |AD Account username |
-|`PrvCode`     | String |  |Code for user privilege|
+|`CcnUsername` | String |  |AD Account User Name|
+|`PrvCode`     | String |  |Code for User Privilege|
 
 **Return:** String with value of `success`
 
@@ -157,8 +157,8 @@ Updates an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String |  |AD Account username |
-|`PrvCode`     | String |  |Code for user privilege|
+|`CcnUsername` | String |  |AD Account User Name|
+|`PrvCode`     | String |  |Code for User Privilege|
 
 **Return:** String with value of `success`
 
@@ -184,7 +184,7 @@ Deletes an Account
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String |  |AD Account username |
+|`CcnUsername` | String |  |AD Account User Name|
 
 **Return:** String with value of `success`
 
@@ -210,7 +210,7 @@ Tests if a user is an administrator.  If no CcnUsername is passed then the api w
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null |AD Account username |
+|`CcnUsername` | String | null |AD Account User Name|
 
 **Return:** `true` or `false` 
 
@@ -224,7 +224,7 @@ Tests if a user is an administrator.  If no CcnUsername is passed then the api w
 Read Is Moderator - Details
 </summary>
 
-Tests if a user is a Moderator.  If no CcnUsername is passed then the api will test the current user.
+Tests if a user is a Moderator.  If no User Name `CcnUsername `is passed then the api will test the current User.
 
 **Authentication:** `Windows` 
 
@@ -236,7 +236,7 @@ Tests if a user is a Moderator.  If no CcnUsername is passed then the api will t
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null |AD Account username |
+|`CcnUsername` | String | null |AD Account User Name|
 
 **Return:** `true` or `false` 
 
@@ -250,7 +250,7 @@ Tests if a user is a Moderator.  If no CcnUsername is passed then the api will t
 Read Is Power User - Details
 </summary>
 
-Tests if a user is a power user. If no CcnUsername is passed then the api will test the current user.
+Tests if a user is a power user. If no User Name `CcnUsername `is passed then the api will test the current User.
 
 **Authentication:** `Windows` 
 
@@ -262,7 +262,7 @@ Tests if a user is a power user. If no CcnUsername is passed then the api will t
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null |AD Account username |
+|`CcnUsername` | String | null |AD Account User Name|
 
 **Return:** `true` or `false` 
 
@@ -276,7 +276,7 @@ Tests if a user is a power user. If no CcnUsername is passed then the api will t
 Read Is Registered - Details
 </summary>
 
-Tests if a user is registered on the system. If no CcnUsername is passed then the api will test the current user.
+Tests if a user is registered on the system. If no User Name `CcnUsername `is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
 
@@ -288,7 +288,7 @@ Tests if a user is registered on the system. If no CcnUsername is passed then th
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null |AD Account username |
+|`CcnUsername` | String | null |AD Account User Name |
 
 **Return:** `true` or `false` 
 
@@ -302,7 +302,7 @@ Tests if a user is registered on the system. If no CcnUsername is passed then th
 Read Is In AD - Details
 </summary>
 
-Tests if a user is in Active Directory. If no CcnUsername is passed then the api will test the current user.
+Tests if a user is in Active Directory. If no User Name `CcnUsername `is passed then the api will test the current user.
 
 **Authentication:** `Windows` 
 
@@ -314,7 +314,7 @@ Tests if a user is in Active Directory. If no CcnUsername is passed then the api
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null |AD Account username |
+|`CcnUsername` | String | null |AD Account User Name|
 
 **Return:** `true` or `false` 
 
@@ -341,7 +341,7 @@ Tests if a user is a Release Approver by they type of group membership and the g
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Int| |Release Code |
-|`CcnUsername` | String | null |AD Account username |
+|`CcnUsername` | String | null |AD Account User Name|
 
 **Return:** `true` or `false` 
 
