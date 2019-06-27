@@ -21,7 +21,7 @@ If not, then details for all users will be returned.
 |`CcnUsername` | String | null | AD username |
 |`PrvCode` | String | null | AD PrvCode|
 
-**Return:** `Array` [ `Account` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -133,7 +133,7 @@ Creates an Account
 |`CcnUsername` | String |  |AD Account username |
 |`PrvCode`     | String |  |Code for user privilege|
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -160,7 +160,7 @@ Updates an Account
 |`CcnUsername` | String |  |AD Account username |
 |`PrvCode`     | String |  |Code for user privilege|
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -186,7 +186,7 @@ Deletes an Account
 | :--- | :--- | :--- | :--- | 
 |`CcnUsername` | String |  |AD Account username |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
