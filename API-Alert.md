@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads one or more Alerts, including alerts set in the future. If the LrtCode parameter is passed in, then only that Alert will be returned. Otherwise, all Alerts are returned.
+Reads one or more Alerts, including alerts set in the future. If the Alert Code `LrtCode `parameter is passed in, then only that Alert will be returned. Otherwise, all Alerts are returned.
 
 **Authentication:** `Windows` 
 
@@ -16,7 +16,7 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtCode` | Integer | null| The Alert Code code |
+|`LrtCode` | Integer | null| The Alert Code |
 
 **Return:** `Array` [ `Object` ]
 
@@ -24,7 +24,7 @@ Reads one or more Alerts, including alerts set in the future. If the LrtCode par
 | :--- | :--- |  :--- | 
 |`LrtCode`| Integer  | The Alert code  |
 |`LrtDatetime`| DateTime  | The Time and Date of the Alert|
-|`LrtMessage`| String| The Alert message |
+|`LrtMessage`| String| The Alert Message |
 
 </details>
 
@@ -48,7 +48,7 @@ Reads one or more alerts but only if they are in the past
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtCode` | Integer | 0  or empty| The Alert code |
+|`LrtCode` | Integer | 0  or empty| The Alert Code |
 
 **Return:** `Array` [ `Object` ]
 
@@ -78,7 +78,7 @@ Create - Details
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtMessage` | String |  | The Alert message  |
+|`LrtMessage` | String |  | The Alert Message  |
 |`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert (2018-12-31T00:00:00)|
 
 **Return:** String with value of `success`
@@ -105,8 +105,8 @@ Updates an Alert
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtCode`| Integer  | The Alert code  |
-|`LrtMessage` | String |  | The Alert message  |
+|`LrtCode`| Integer  | The Alert Code  |
+|`LrtMessage` | String |  | The Alert Message  |
 |`LrtDateTime` | DateTime ('YYYY-MM-DDTHH:mm:ss')|  | Issue Date/Time of Alert  |
 
 **Return:** String with value of `success`
@@ -133,7 +133,7 @@ Deletes an Alert
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LrtCode`| Integer  | The Alert code  |
+|`LrtCode`| Integer  | The Alert Code  |
 
 **Return:** String with value of `success`
 
