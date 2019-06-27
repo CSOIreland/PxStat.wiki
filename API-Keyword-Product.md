@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads product keywords. If all parameters are sent then all KeywordProducts are returned. Otherwise the set will be restricted to KeywordProducts that correspond to the parameter combination.
+Reads product keywords. If all parameters are sent then all Keyword Products are returned. Otherwise the set will be restricted to Keyword Products that correspond to the parameter combination.
 
 **Authentication:** `Windows` 
 
@@ -18,18 +18,18 @@ Reads product keywords. If all parameters are sent then all KeywordProducts are 
 | :--- | :--- | :--- | :--- | 
 |`SbjCode`  | Integer | 0 or empty | Subject Code|
 |`PrcCode`  | Integer | 0 or empty | Product Code |
-|`KprCode`  | Integer | 0 or empty | KeywordProduct code|
+|`KprCode`  | Integer | 0 or empty | Keyword Product Code|
 
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KprCode` | Integer  | KeywordProduct code|
-|`KprValue` | String| KeywordProduct value|
+|`KprCode` | Integer  | Keyword Product Code|
+|`KprValue` | String| Keyword Product Value|
 |`KprMandatoryFlag` | Boolean| Denotes if this is a Mandatory Keyword |
-|`SbjCode` | Integer  | Subject code|
-|`PrcCode` | Integer| Product value|
+|`SbjCode` | Integer  | Subject Code|
+|`PrcCode` | Integer| Product Value|
 
 </details>
 
@@ -53,8 +53,8 @@ Creates a non-mandatory product keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KprValue` | String  |  | KeywordProduct code|
-|`PrcCode`  | Integer |  | Product code |
+|`KprValue` | String  |  | Keyword Product Code|
+|`PrcCode`  | Integer |  | Product Code |
 
 **Return:** String with value of `success`
 
@@ -80,8 +80,8 @@ Updates a product keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KprValue` | String |  | KeywordProduct value|
-|`KprCode`  | Integer |  | KeywordProduct code |
+|`KprValue` | String |  | KeywordProduct Value|
+|`KprCode`  | Integer |  | KeywordProduct Code |
 
 **Return:** String with value of `success`
 
@@ -107,7 +107,7 @@ Create - Details
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KprCode`| Integer | | KeywordProduct code |
+| `KprCode`| Integer | | Keyword Product Code |
 
 **Return:** String with value of `success`
 
