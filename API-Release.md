@@ -79,10 +79,10 @@ Read List- Details
 | :--- | :--- | :--- | :--- | 
 |`MtrCode` | String |  | Code of the Matrix associated with this Release|
 
-**Return:** `Array` [ `Release` ]
+**Return:** `Array` [ `Object` ]
 <details>
 <summary>
-Return - Details
+`Object` - Details
 </summary>
 
 | Name | Type |  Description  |
@@ -129,7 +129,7 @@ Reads a list of Releases that are associated with a given Product
 
 
 
-**Return:** `Array` [ `Release` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -190,7 +190,7 @@ Updates the value of the Dependency Flag
 | `RlsCode`|Int  | |Release code |
 | `RlsDependencyFlag`|Boolean  | |RlsDependencyFlag |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -244,7 +244,7 @@ Updates the Comment of a Release
 | `RlsCode`|Int  | |Release code |
 | `CmmValue`|String  | |Comment string |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -270,5 +270,5 @@ Deletes a Release Comment
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`| Int | |Release code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 </details>
