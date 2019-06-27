@@ -118,7 +118,7 @@ An example request call with the parameter:
 ## Read Metadata
 <details>
 <summary>
-Read Metadata- Details
+Read Metadata - Details
 </summary>
 
 Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
