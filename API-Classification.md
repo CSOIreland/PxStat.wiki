@@ -68,3 +68,7 @@ Reads an individual Classification based on a ClassificationID
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#search">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
