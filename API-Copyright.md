@@ -22,9 +22,9 @@ Reads Copyright.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`CprCode`  | String  | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String  | The name of the copyright entity  |
-|`CprUrl`   | String  | The url address of the copyright entity |
+|`CprCode`  | String  | A code to describe the Copyright owner of the statistical data  |
+|`CprValue` | String  | The name of the Copyright entity  |
+|`CprUrl`   | String  | The Url address of the Copyright entity |
 |`RlsCount`   | Int| The number of Releases using this Copyright |
 
 </details>
@@ -49,11 +49,11 @@ Creates a new Copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCode`  | String |  | A code to describe the copyright owner of the statistical data  |
-|`CprValue` | String |  | The name of the copyright entity  |
-|`CprUrl`   | String |  | The url address of the copyright entity |
+|`CprCode`  | String |  | A code to describe the Copyright owner of the statistical data  |
+|`CprValue` | String |  | The name of the Copyright entity  |
+|`CprUrl`   | String |  | The Url address of the Copyright entity |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -78,12 +78,12 @@ Updates an existing copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`CprCodeOld` | String  |  | The original code to describe the copyright owner of the statistical data  |
-|`CprCodeNew` | String  |  | The updated code to describe the copyright owner of the statistical data |
-|`CprValue`   | String  |  | The name of the copyright entity |
-|`CprUrl`     | String  |  | The url address of the copyright entity  |
+|`CprCodeOld` | String  |  | The original code to describe the Copyright owner of the statistical data  |
+|`CprCodeNew` | String  |  | The updated code to describe the Copyright owner of the statistical data |
+|`CprValue`   | String  |  | The name of the Copyright entity |
+|`CprUrl`     | String  |  | The Url address of the Copyright entity  |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -107,11 +107,14 @@ Deletes a Copyright
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `CprCode`| String |  | A code to describe the copyright owner of the statistical data  |
+| `CprCode`| String |  | A code to describe the Copyright owner of the statistical data  |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
