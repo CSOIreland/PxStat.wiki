@@ -21,7 +21,7 @@ Reads product keywords. If all parameters are sent then all KeywordProducts are 
 |`KprCode`  | Integer | 0 or empty | KeywordProduct code|
 
 
-**Return:** `Array` [ `KeywordProduct` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -56,7 +56,7 @@ Creates a non-mandatory product keyword
 |`KprValue` | String  |  | KeywordProduct code|
 |`PrcCode`  | Integer |  | Product code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -83,7 +83,7 @@ Updates a product keyword.
 |`KprValue` | String |  | KeywordProduct value|
 |`KprCode`  | Integer |  | KeywordProduct code |
 
-**Return:** String with value of `success` or error 
+**Return:** String with value of `success`
 
 </details>
 
@@ -109,10 +109,12 @@ Create - Details
 | :--- | :--- | :--- | :--- | 
 | `KprCode`| Integer | | KeywordProduct code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
 
-
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
