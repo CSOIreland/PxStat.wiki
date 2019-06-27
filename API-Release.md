@@ -25,7 +25,7 @@ Reads a Release. The view is restricted based on User Group membership.
 **Return:**  `Object`
 <details>
 <summary>
-Object - Details
+`Object`- Details
 </summary>
 
 | Name | Type |  Description  |
