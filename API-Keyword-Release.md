@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads a Keyword Release. If no parameters are sent then all Keyword Releases will be returned. If only the KrlValue is sent then that Keyword Release will be returned. If only the Release Code `RlsCode` is sent then all Keyword Releases for that `RlsCode` will be returned.
+Reads a Keyword Release. If no parameters are sent then all Keyword Releases will be returned. If only the Keyword Release Value `KrlValue` is sent then that Keyword Release will be returned. If only the Release Code `RlsCode` is sent then all Keyword Releases for that `RlsCode` will be returned.
 
 **Authentication:** `Windows` 
 
