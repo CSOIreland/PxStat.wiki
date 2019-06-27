@@ -16,7 +16,7 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbCode` | Integer |  | KeywordSubject code|
+|`KsbCode` | Integer |  | Keyword Subject code|
 |`SbjCode` | Integer | 0 or empty | Subject code|
 
 
@@ -24,8 +24,8 @@ Reads a subject keyword. If no parameters are sent then all KeywordSubjects will
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KsbCode` | Integer  | KeywordSubject code |
-|`KsbValue` | String| KeywrodSubject value |
+|`KsbCode` | Integer  | Keyword Subject code |
+|`KsbValue` | String| Keywrod Subject value |
 |`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
 |`SbjCode` | Integer  | Subject code |
 
@@ -51,10 +51,10 @@ Create - Details
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbValue` | String |  | KeywordSubject value |
+|`KsbValue` | String |  | Keyword Subject value |
 |`SbjCode`  | Integer|  | Subject code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -78,10 +78,10 @@ Updates a subject keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbValue`| String  |  | KeywordSubject value |
+|`KsbValue`| String  |  | Keyword Subject value |
 |`KsbCode` | Integer |  | Subject code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -105,11 +105,14 @@ Deletes a subject keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KsbCode`| Integer | | KeywordSubject code|
+| `KsbCode`| Integer | | Keyword Subject code|
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
