@@ -19,7 +19,7 @@ Otherwise it returns the privilege corresponding to the PrvCode parameter
 | :--- | :--- | :--- | :--- | 
 | `PrvCode` | String|  |Privilege Code |
 
-**Return:** `Array` [ `Privilege` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -30,3 +30,6 @@ Otherwise it returns the privilege corresponding to the PrvCode parameter
 
 <hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
