@@ -18,7 +18,7 @@ Searches for Classifications based on a search string. The API searches for matc
 | :--- | :--- | :--- | :--- | 
 | `Search`|String |  | The search string|
 
-**Return:** `Array` [ `Classification` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -53,7 +53,7 @@ Reads an individual Classification based on a ClassificationID
 | :--- | :--- | :--- | :--- | 
 | `ClsID`|Int| Null |Classification Identifier|
 
-**Return:** `Array` [ `Classification` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
