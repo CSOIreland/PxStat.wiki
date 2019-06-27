@@ -23,8 +23,8 @@ Reads a Keyword Release. If no parameters are sent then all KeywordReleases will
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KrlCode`  | Integer  | KeywordRelease code  |
-|`KrlValue`  | String| KeywordRelease value  |
+|`KrlCode`  | Integer  | Keyword Release code  |
+|`KrlValue`  | String| Keyword Release value  |
 |`KrlMandatoryFlag`  | Boolean| Indicates if it is a Mandatory Keyword  |
 |`RlsCode`  | Integer  | Release Code  |
 
