@@ -29,3 +29,7 @@ Reads Active Directory. Returns the entire Active Directory list if no CcnUserna
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
