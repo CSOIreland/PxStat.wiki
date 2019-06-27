@@ -25,7 +25,7 @@ Reads a Release. The view is restricted based on User Group membership.
 **Return:**  `Object`
 <details>
 <summary>
-`Object`- Details
+`Object` - Details
 </summary>
 
 | Name | Type |  Description  |
@@ -163,7 +163,7 @@ Updates the value of the Release Analytical flag
 | `RlsCode`| Int | |Release code |
 | `RlsAnalyticalFlag`| Boolean | |Flag to indicate Analytical |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -217,7 +217,7 @@ Updates the Product associated with the Release
 | `RlsCode`| Int | | Release code|
 | `PrcCode`|Int  | |Product code |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
