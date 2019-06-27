@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads the user Groups. If no GrpCode parameter is supplied then all Groups will be returned. If a GrpCode is supplied then only that Group will be returned
+Reads the user Groups. If no Group Code `GrpCode `parameter is supplied then all Groups will be returned. If a Group Code `GrpCode `is supplied then only that Group will be returned
 
 **Authentication:** `Windows` 
 
@@ -22,7 +22,7 @@ Reads the user Groups. If no GrpCode parameter is supplied then all Groups will 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`GrpCode`         | String |Code to identify the Group  |  
+|`GrpCode`         | String |Group Code to identify the Group  |  
 |`GrpName`         | String |Name of the Group  |  
 |`GrpContactName`  | String |First and last name of the Group Contact  |  
 |`GrpContactPhone` | String |Group Contact Phone number  |  
@@ -58,7 +58,7 @@ Reads the user Groups to which a user has access. If no CcnUsername is supplied 
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`GrpCode`         | String |Code to identify the Group  |  
+|`GrpCode`         | String |Group Code to identify the Group  |  
 |`GrpName`         | String |Name of the Group  |  
 |`GrpContactName`  | String |First and last name of the Group Contact  |  
 |`GrpContactPhone` | String |Group Contact Phone number  |  
@@ -86,7 +86,7 @@ Creates a new Group.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GrpCode`|String  |  |Unique code for the Group |
+|`GrpCode`|String  |  |Unique Code for the Group |
 |`GrpName`|String  |  |Group Name  |
 |`GrpContactName` |String  |null |Contact name for the Group  |
 |`GrpContactPhone` |String  |null  |Phone number of Group contact  |
@@ -147,7 +147,7 @@ Delete - Details
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GrpCode`|String  |  |Unique code for the Group |
+|`GrpCode`|String  |  |Unique Code for the Group |
 
 **Return:** **Return:** String with value of `success`
 
