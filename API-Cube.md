@@ -163,11 +163,7 @@ An example request call with the parameter: - Details
 ```
 </details>
 
-**Return:** Metadata in JSON-stat format. (json-stat or px or csv)
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| Metadata in JSON-stat format. |
+**Return:** Metadata in JSON-stat format. (`json-stat` or `px` or `csv`)
 
 </details>
 
@@ -247,11 +243,8 @@ An example request call with the parameter: - Details
 
 </details>
 
-**Return:** json-stat or px or csv
+**Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| Statistical data in the chosen format (depends on the format chosen in the API call). |
 
 </details>
 
@@ -307,11 +300,6 @@ An example request call with the parameter: - Details
 ```
 </details>
 
-
-**Return:** Data set in the JSON-stat format.
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| Statistical data in the chosen format (depends on the format chosen in the API call). |
+**Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
 
 </details>
