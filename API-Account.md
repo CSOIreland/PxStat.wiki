@@ -1,4 +1,3 @@
-# Top
 ## Read
 <details>
 <summary>
@@ -349,3 +348,6 @@ Tests if a user is a Release Approver by they type of group membership and the g
 </details>
 
 <hr>
+
+[baz1](#Read)
+[baz2](##Read)
