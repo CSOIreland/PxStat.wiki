@@ -16,7 +16,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`language`  | String  | null or empty |ISO Language code  |
+|`language`  | String  | null or empty |ISO Language Code  |
 |`dateFrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
 
 **Return:** `json`
@@ -85,8 +85,8 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|matrix | String| | Matrix code|
-|release|Int|null|Release code|
+|matrix | String| | Matrix Code|
+|release|Int|null|Release Code|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
@@ -133,8 +133,8 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|matrix | String| | Matrix code|
-|release|Int|null|Release number|
+|matrix | String| | Matrix Code|
+|release|Int|null|Release Number|
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
@@ -187,7 +187,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|release|Int|null|Release code|
+|release|Int|null|Release Code|
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
@@ -272,7 +272,7 @@ Read Pre Metadata - Details
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
 |format|String|`json-stat*`|`json-stat` or `px` or `csv`|
-|release|Int|null|Release number|
+|release|Int|null|Release Number|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
