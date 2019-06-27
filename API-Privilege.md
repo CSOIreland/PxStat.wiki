@@ -4,8 +4,8 @@
 Read - Details
 </summary>
 
-Read Privileges. If not PrvCode input parameter is supplied, it will result in all privileges being returned. 
-Otherwise it returns the privilege corresponding to the PrvCode parameter
+Read Privileges. If not Privilege Code `PrvCode `input parameter is supplied, it will result in all privileges being returned. 
+Otherwise it returns the privilege corresponding to the Privilege Code `PrvCode `parameter
 
 **Authentication:** `Windows` 
 
@@ -24,7 +24,7 @@ Otherwise it returns the privilege corresponding to the PrvCode parameter
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PrvCode` | String|Privilege Code|
-|`PrvValue`| String|Privilege name|
+|`PrvValue`| String|Privilege Name|
 
 </details>
 
