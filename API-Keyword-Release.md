@@ -17,7 +17,7 @@ Reads a Keyword Release. If no parameters are sent then all KeywordReleases will
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode`  | Integer | 0 or empty | Release code |
-|`KrlCode` | String  | null | KeywordRelease value  |
+|`KrlCode` | String  | null | Keyword Release value  |
 
 **Return:** `Array` [ `Object` ]
 
@@ -51,7 +51,7 @@ Creates a non-mandatory Release Keyword
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode`   | Integer |  | Release code  |
-|`KrlValue`  | String  |  | KeywordRelease value |
+|`KrlValue`  | String  |  | Keyword Release value |
 
 **Return:** String with value of `success`
 
@@ -77,8 +77,8 @@ Updates a Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KrlCode`  | Integer  |  | KeywordRelease code |
-|`KrlValue` | String  |  | KeywordRelease value |
+|`KrlCode`  | Integer  |  | Keyword Release code |
+|`KrlValue` | String  |  | Keyword Release value |
 
 **Return:** String with value of `success`
 
@@ -104,7 +104,7 @@ Deletes a Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KrlCode`| Integer |  | KeywordRelease code  |
+| `KrlCode`| Integer |  | Keyword Release code  |
 
 **Return:** String with value of `success`
 
