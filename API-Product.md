@@ -26,7 +26,7 @@ If ISO Language Code `LngIsoCode` is supplied then the API will return a transla
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PrcCode` | Integer  | Product Code | 
-|`PrcValue` | String| Product name | 
+|`PrcValue` | String| Product Name | 
 |`SbjCode` | Integer  | Subject Code | 
 |`PrcReleaseCount` | Integer  | Count of live Releases featuring this Product | 
 
