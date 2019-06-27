@@ -95,7 +95,7 @@ Returns the list of matrices base on the user profile
 | :--- | :--- | :--- | :--- | 
 |None|
 
-**Return:** `Array` [ `MtrCode` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |   Description  |
 | :--- | :--- |   :--- | 
