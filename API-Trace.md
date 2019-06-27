@@ -4,9 +4,9 @@
 Read - Details
 </summary>
 
-Reads trace entries. Trace entries comprise records of all attempts at accessing an API. Some APIs may have tracing disabled. AuthenticationType constants are defined in the API Constants file. You may get a list of current values by using the ReadType API (see below).
+Reads trace entries. Trace entries comprise records of all attempts at accessing an API. Some APIs may have tracing disabled. Authentication Type constants are defined in the API Constants file. You may get a list of current values by using the Read Type API (see below).
 
-The StartDate and EndDate parameters should use the Sortable Date format, i.e. "yyyy-MM-ddTHH:mm:ss"
+The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.e. "yyyy-MM-ddTHH:mm:ss"
 
 **Authentication:** `Windows` 
 
@@ -28,7 +28,7 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`TrcCcnUsername`|String|AD username of the account that logged in| 
+|`TrcCcnUsername`|String|AD User Name of the account that logged in| 
 |`TrcPrvValue`|String|Privilege of the account that logged in| 
 |`TrcIp`|String|IP address of the client| 
 |`TrcMethod`|String|Fully qualified name of the API that was called| 
