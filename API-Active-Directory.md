@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads Active Directory. Returns the entire Active Directory list if no CcnUsername parameter is supplied Otherwise return the AD entry for the specified user.
+Reads Active Directory. Returns the entire Active Directory list if no User Name `CcnUsername `parameter is supplied Otherwise return the AD entry for the specified User.
 
 **Authentication:** `Windows` 
 
