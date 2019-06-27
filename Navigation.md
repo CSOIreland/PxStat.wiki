@@ -21,7 +21,7 @@ Reads a summary of Subjects and Products for navigation purposes. If the ISO Lan
 **Return:** `Array` [ `Object` ]
 <details>
 <summary>
-Return - Details
+Object - Details
 </summary>
 
 | Name | Type |  Description  |
@@ -79,7 +79,7 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 **Return:** `Array` [ `Object` ]
 <details>
 <summary>
-Return - Details
+Object - Details
 </summary>
 
 
