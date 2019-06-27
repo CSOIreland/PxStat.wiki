@@ -349,5 +349,4 @@ Tests if a user is a Release Approver by they type of group membership and the g
 
 <hr>
 
-[baz1](#Read)
-[baz2](##Read)
+[Top](#Read)
