@@ -20,7 +20,7 @@ If no parameters are sent, all data is returned. If just the GrpCode parameter i
 |`GrpCode`     | String  |null|Group Code |
 |`CcnUsername` | String  |null|AD username |
 
-**Return:** `Array` [ `GroupAccount` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -55,7 +55,7 @@ Create the GroupAccount, i.e. creates a Group Membership.
 |`CcnUsername`        | String  |  |AD username |
 |`GccApproveFlag`     | Boolean|  |Indicates whether or not the user is a Release Approver for this Group |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -83,7 +83,7 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag.
 |`CcnUsername`     | String  |  |AD username  |
 |`GccApproveFlag`  | Boolean|  | Indicates whether or not the user is a Release Approver for this Group |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -111,8 +111,12 @@ Deletes a username/group combination.
 | `GrpCode`    | String  | |Group Code |
 | `CcnUsername`| String  | |AD username |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
