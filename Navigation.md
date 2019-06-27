@@ -102,10 +102,10 @@ Object - Details
 |`CprValue` |String |Copyright Value  |
 |`LngIsoCode` |String |ISO Language Code of the returned Matrix  |
 |`LngIsoName` |String |Language Name of the returned Matrix  |
-|`classification` |Array[Classification] |Array of Classifications  |
+|`classification` |Array[`object`] |Array of Classifications  |
 |`FrqCode` |String |Frequency Code  |
 |`FrqValue` |String |Frequency Value  |
-|`period` |Array[Period] |List of Periods  |
+|`period` |Array[`object`] |List of Periods  |
 |`Score` |Int |Relevance score for Keyword searches* |
 <p>
 *Higher score indicates more relevance. A score of zero is returned for entity searches. It is expected that entity search results take precedence over keyword searches.
