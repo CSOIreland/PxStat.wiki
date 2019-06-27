@@ -303,3 +303,9 @@ An example request call with the parameter: - Details
 **Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
 
 </details>
+
+<hr>
+
+<p align="right">
+<a href="#Read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
