@@ -4,7 +4,7 @@
 Read- Details
 </summary>
 
-Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleases corresponding to that RsnCode and the RlsCode are returned.
+Reads a ReasonRelease. If a Reason Code `RsnCode` parameter is sent then only the Reason Releases corresponding to that Reason Code `RsnCode `and the Release Code `RlsCode `are returned.
 
 **Authentication:** `Windows` 
 
@@ -16,18 +16,18 @@ Reads a ReasonRelease. If a RsnCode parameter is sent then only the ReasonReleas
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`| Int | | Release code|
-| `RsnCode`| String | null|Reason code |
+| `RlsCode`| Int | | Release Code|
+| `RsnCode`| String | null|Reason Code |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `RlsCode`| Int| Release code|
-| `RsnCode`| String | Reason code|
+| `RlsCode`| Int| Release Code|
+| `RsnCode`| String | Reason Code|
 | `RsnValueExternal`| String |Value of External Reason |
 | `RsnValueInternal`| String |Value of Internal Reason |
-| `CmmValue`| String |Comment value |
+| `CmmValue`| String |Comment Value |
 
 </details>
 
@@ -51,9 +51,9 @@ Creates a Reason Release
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release code |
-| `RsnCode`|String | |Reason code |
-| `CmmValue`| String | |Comment value |
+| `RlsCode`|Int  | |Release Code |
+| `RsnCode`|String | |Reason Code |
+| `CmmValue`| String | |Comment Value |
 
 **Return:** String with value of `success`
 
@@ -79,9 +79,9 @@ Updates a Reason Release
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release code |
-| `RsnCode`|String | |Reason code |
-| `CmmValue`| String | |Comment value |
+| `RlsCode`|Int  | |Release Code |
+| `RsnCode`|String | |Reason Code |
+| `CmmValue`| String | |Comment Value |
 
 **Return:** String with value of `success`
 
@@ -107,8 +107,8 @@ Delete- Details
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release code |
-| `RsnCode`|String | |Reason code |
+| `RlsCode`|Int  | |Release Code |
+| `RsnCode`|String | |Reason Code |
 
 **Return:** String with value of `success`
 
