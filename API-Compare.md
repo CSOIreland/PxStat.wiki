@@ -117,3 +117,7 @@ Reads the Previous Release Code to the supplied Release code.
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read-amendment">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
