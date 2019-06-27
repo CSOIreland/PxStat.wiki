@@ -24,7 +24,7 @@ The StartDate and EndDate parameters should use the Sortable Date format, i.e. "
 |`TrcUsername` | String|  |Trace User Name |
 |`TrcIp` | String|  |Trace Ip|
 
-**Return:** `Array` [ `Trace` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -70,3 +70,7 @@ Gets a list of the different Trace types.
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
