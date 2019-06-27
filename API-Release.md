@@ -16,7 +16,7 @@ Reads a Release. The view is restricted based on User Group membership.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode` | Integer  |  |Release code |
+|`RlsCode` | Integer  |  |Release Code |
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |CcnUsername |String  | System User  |System User |
 
@@ -31,7 +31,7 @@ Reads a Release. The view is restricted based on User Group membership.
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`MtrCode` |String  | Code of the Matrix associated with this Release |
-|`RlsCode` | Int  | Release code |
+|`RlsCode` | Int  | Release Code |
 |`RlsVersion` | Int | Release Version |
 |`RlsRevision` | Int  |Release Revision |
 |`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
@@ -65,7 +65,7 @@ Reads a Release. The view is restricted based on User Group membership.
 Read List- Details
 </summary>
 
- Returns the list of releases for a given matrix code. The view is restricted based on User Group membership.
+ Returns the list of releases for a given Matrix Code. The view is restricted based on User Group membership.
 
 **Authentication:** `Windows` 
 
@@ -134,7 +134,7 @@ Reads a list of Releases that are associated with a given Product
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`MtrCode`|String  |Code of the Matrix associated with this Release |
-|`RlsCode`|Int  | Release code|
+|`RlsCode`|Int  | Release Code|
 |`RlsRevision`|Int  |Release Revision |
 |`RlsVersion`|Int |Release Version  |
 
@@ -160,7 +160,7 @@ Updates the value of the Release Analytical flag
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`| Int | |Release code |
+| `RlsCode`| Int | |Release Code |
 | `RlsAnalyticalFlag`| Boolean | |Flag to indicate Analytical |
 
 **Return:** String with value of `success`
@@ -187,7 +187,7 @@ Updates the value of the Dependency Flag
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release code |
+| `RlsCode`|Int  | |Release Code |
 | `RlsDependencyFlag`|Boolean  | |RlsDependencyFlag |
 
 **Return:** String with value of `success`
@@ -214,8 +214,8 @@ Updates the Product associated with the Release
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`| Int | | Release code|
-| `PrcCode`|Int  | |Product code |
+| `RlsCode`| Int | | Release Code|
+| `PrcCode`|Int  | |Product Code |
 
 **Return:** String with value of `success`
 
@@ -241,7 +241,7 @@ Updates the Comment of a Release
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release code |
+| `RlsCode`|Int  | |Release Code |
 | `CmmValue`|String  | |Comment string |
 
 **Return:** String with value of `success`
@@ -268,7 +268,7 @@ Deletes a Release Comment
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`| Int | |Release code |
+| `RlsCode`| Int | |Release Code |
 
 **Return:** String with value of `success`
 </details>
