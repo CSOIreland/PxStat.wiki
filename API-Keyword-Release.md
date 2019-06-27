@@ -4,7 +4,7 @@
 Read - Details
 </summary>
 
-Reads a Keyword Release. If no parameters are sent then all KeywordReleases will be returned. If only the KrlValue is sent then that KeywordRelease will be returned. If only the RlsCode is sent then all KeywordReleases for that RlsCode will be returned.
+Reads a Keyword Release. If no parameters are sent then all Keyword Releases will be returned. If only the KrlValue is sent then that Keyword Release will be returned. If only the Release Code `RlsCode` is sent then all Keyword Releases for that `RlsCode` will be returned.
 
 **Authentication:** `Windows` 
 
@@ -16,15 +16,15 @@ Reads a Keyword Release. If no parameters are sent then all KeywordReleases will
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode`  | Integer | 0 or empty | Release code |
-|`KrlCode` | String  | null | Keyword Release value  |
+|`RlsCode`  | Integer | 0 or empty | Release Code |
+|`KrlCode` | String  | null | Keyword Release Value  |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`KrlCode`  | Integer  | Keyword Release code  |
-|`KrlValue`  | String| Keyword Release value  |
+|`KrlCode`  | Integer  | Keyword Release Code  |
+|`KrlValue`  | String| Keyword Release Value  |
 |`KrlMandatoryFlag`  | Boolean| Indicates if it is a Mandatory Keyword  |
 |`RlsCode`  | Integer  | Release Code  |
 
@@ -50,8 +50,8 @@ Creates a non-mandatory Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`RlsCode`   | Integer |  | Release code  |
-|`KrlValue`  | String  |  | Keyword Release value |
+|`RlsCode`   | Integer |  | Release Code  |
+|`KrlValue`  | String  |  | Keyword Release Value |
 
 **Return:** String with value of `success`
 
@@ -77,8 +77,8 @@ Updates a Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KrlCode`  | Integer  |  | Keyword Release code |
-|`KrlValue` | String  |  | Keyword Release value |
+|`KrlCode`  | Integer  |  | Keyword Release Code |
+|`KrlValue` | String  |  | Keyword Release Value |
 
 **Return:** String with value of `success`
 
@@ -104,7 +104,7 @@ Deletes a Release Keyword
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `KrlCode`| Integer |  | Keyword Release code  |
+| `KrlCode`| Integer |  | Keyword Release Code  |
 
 **Return:** String with value of `success`
 
