@@ -19,7 +19,7 @@ Reads a Reason. If no parameters are passed then all Reasons will be returned. I
 |`RsnCode` | String | null | Reason Code|
 |`RlsCode` | Int| 0 or empty| Release Code|
 
-**Return:** `Array` [ `Reason` ]
+**Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -113,4 +113,6 @@ Deletes a Reason
 
 <hr>
 
-
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
