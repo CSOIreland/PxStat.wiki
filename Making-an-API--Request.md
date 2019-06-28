@@ -52,3 +52,10 @@ If the call is successful, the system will return the data as per the following 
 ```
 
 You may wish to view this in a more conventional way in Postman. In order to do this, select JSON from the text drop down list. This will render the result with a more visually appealing structure.
+
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
