@@ -469,8 +469,6 @@ FvaXMgYWd1cyBuw61vcyBzaW5lIik9IiAiOw0KQkFTRVBFUklPRFtnYV0oIlLDoXRhIGTDrWZob3N0Yc
 Json-stat object - Details
 </summary>
 
-</details>
-
 ```json
 [
     {
