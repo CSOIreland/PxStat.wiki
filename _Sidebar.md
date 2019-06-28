@@ -60,6 +60,10 @@
 
   * Client tier
       * [Making an API Request](https://github.com/PC-Axis/PxStat/wiki/Making-an-API--Request)
+      * [Client Folder Structure](https://github.com/PC-Axis/PxStat/wiki/Client-Folder-Structure)
+      * [Client Templates](https://github.com/PC-Axis/PxStat/wiki/Client-Templates)
+      * [Client AJAX Request](https://github.com/PC-Axis/PxStat/wiki/Client-AJAX-Request)
+
       
   * Server tier
       * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
