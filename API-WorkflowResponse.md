@@ -18,11 +18,15 @@ Creates a Workflow Response
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | CmmValue|String  |  |Comment for the Workflow Response |
-|RspCode |String  |  |Response code |
-|RlsCode | Int |  |Release code |
+|RspCode |String  |  |Response Code |
+|RlsCode | Int |  |Release Code |
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
