@@ -63,6 +63,7 @@
       * [Client Folder Structure](https://github.com/PC-Axis/PxStat/wiki/Client-Folder-Structure)
       * [Client Templates](https://github.com/PC-Axis/PxStat/wiki/Client-Templates)
       * [Client AJAX Request](https://github.com/PC-Axis/PxStat/wiki/Client-AJAX-Request)
+      * [Client 3rd Party Libraries](https://github.com/PC-Axis/PxStat/wiki/Client-3rd-Party-Libraries)
 
       
   * Server tier
