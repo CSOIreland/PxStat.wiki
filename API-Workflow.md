@@ -22,7 +22,7 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The C
 **Return:** `Array` [`Object`]
 <details>
 <summary>
-Return - Details
+Object - Details
 </summary>
 
 
