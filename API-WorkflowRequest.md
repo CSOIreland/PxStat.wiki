@@ -18,8 +18,8 @@ Creates a Workflow Request
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RqsCode |String|  | Request code|
-|CmmValue |String  |  | Request comment|
+|RqsCode |String|  | Request Code|
+|CmmValue |String  |  | Request Comment|
 |WrqDatetime |DateTime  | null for FLAG,ROLLBACK,DELETE | Requested Date Time of Release|
 |RlsCode |Int  |  | Release code|
 |WrqEmergencyFlag |Boolean  | null for FLAG,ROLLBACK,DELETE |Flag to indicate Emergency Release |
