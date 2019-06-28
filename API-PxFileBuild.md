@@ -429,7 +429,7 @@ Example Parameters - Details
 Update Metadata - Details
 </summary>
 
-Update Metadata for specific PX-file and associated Data CSV file.
+Update Metadata for specific PX-file
 
 **Authentication:** `Windows` 
 
@@ -491,6 +491,89 @@ Example Parameters - Details
             }
         ]
     }
+}
+```
+</details>
+
+**Return:** String with value of `success`
+
+</details>
+
+<hr>
+
+yyyyyyyyyyyyyyyyyyyy
+
+## Update Data
+<details>
+<summary>
+Update Data - Details
+</summary>
+
+Update Data for specific PX-file and associated Data CSV file.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.Update`
+
+**Parameters:**  [Object] (for each Language)
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+
+
+|`LngIsoCode`  | String  |`en*`| System ISO Language Code e.g. "en"|
+|`MtrInput`  | JSON [object] || encoded "Base64" format |
+|format|String|`px*`|`json-stat` or `px` or `csv`|
+|`Period`  | Array [`Object`] || The Period list|
+|`data`  | Array [`string`] || CSV file string value|
+
+*This default may vary depending on API configuration
+
+`Period`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|language|String|`en*`|Language ISO Code e.g. "en"|
+|PrdCode| String| | Period Code |
+|PrdValue| String| |  PeriodCode|
+
+*This example for "English" language 
+
+**Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
+
+```json
+ {
+        "MtrInput": "data:application/octet-stream;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMDYiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkwNTE2IDE1OjI1IjsNCkRFQ0lNQUxTPTE7DQpTSE9XREVDSU1BTFM9MTsNCk1BVFJJWD0iU1BRMjMiOw0KU1VCSkVDVC1BUkVBPSJDZW5zdXMgb2YgUG9wdWxhdGlvbiI7DQpTVUJKRUNULUNPREU9IkEwMSI7DQpUSVRMRT0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwiDQoiYWN0aXZpdHkgKCUpIGJ5IFR5cGUgb2YgU3BvcnQsIFByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMgYW5kIFF1YXJ0ZXIiOw0KQ09OVEVOVFM9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSI7DQpVTklUUz0iJSI7DQpTVFVCPSJUeXBlIG9mIFNwb3J0IiwiUHJpbmNpcGFsIEVjb25vbWljIFN0YXR1cyI7DQpIRUFESU5HPSJRdWFydGVyIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpWQUxVRVMoIlF1YXJ0ZXIiKT0iMjAxM1EyIjsNCkNPREVTKCJUeXBlIG9mIFNwb3J0Iik9IjAyIiwiMDMiLCIwNCI7DQpDT0RFUygiUHJpbmNpcGFsIEVjb25vbWljIFN0YXR1cyIpPSIxIiwiMiIsIjMiOw0KQ09ERVMoIlF1YXJ0ZXIiKT0iMjAxM1EyIjsNCkRPTUFJTigiVHlwZSBvZiBTcG9ydCIpPSJTUFNQT1JUIjsNCkRPTUFJTigiUHJpbmNpcGFsIEVjb25vbWljIFN0YXR1cyIpPSJDTkpPQlMiOw0KTEFTVC1VUERBVEVEPSIyMDE1MDMxOSAxMTo1MiI7DQpTT1VSQ0U9IkNlbnRyYWwgU3RhdGlzdGljcyBPZmZpY2UsIElyZWxhbmQiOw0KREFUQUJBU0U9IlN0YXRCYW5rIElyZWxhbmQiOw0KUkVGUEVSSU9EPSIgIjsNCkJBU0VQRVJJT0Q9IiAiOw0KREFUQT0NCjEzLjYgIi4uIiA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA4Ljg7",
+        "format": "px",
+        
+                "Period": [
+                    {
+                        "PrdCode": "2013Q3",
+                        "PrdValue": "2013Q3"
+                    }
+                ]
+            
+        ,
+        "Data": "Statistic,Quarter,SPSPORT,CNJOBS,Value,
+            29797791,2013Q3,02,2,1.1,
+            29797791,2013Q3,02,3,3.3,
+            29797791,2013Q3,03,1,4.4,
+            29797791,2013Q3,03,2,5.5,
+            29797791,2013Q3,03,3,6.6,
+            29797791,2013Q3,04,1,7.7,
+            29797791,2013Q3,04,2,7.8,
+            29797791,2013Q3,02,1,11.1,
+            29797791,2013Q3,04,3,77.9,
+            29797791,2013Q2,02,1,11.3,
+            29797791,2013Q2,04,3,77.3"
+    },
+    "id": "2"
 }
 ```
 </details>
