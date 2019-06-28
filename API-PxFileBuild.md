@@ -368,6 +368,63 @@ Example Parameters - Details
 
 </details>
 
+cccc
+
+<hr>
+
+## Validate Period
+<details>
+<summary>
+Validate Period- Details
+</summary>
+
+Validate Period for Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.ValidatePeriod`
+
+**Parameters:**  "Period" Array [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`Period`  | Array [`Object`] || The Period list|
+
+`Period`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|PrdCode| String| | Period Code |
+|PrdValue| String| |  Period Value|
+
+**Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
+
+```json
+{
+     "Period": [
+                    {
+                        "PrdCode": "2013Q3",
+                        "PrdValue": "2013Q3"
+                    },
+                    {
+                        "PrdCode": "2013Q3x",
+                        "PrdValue": "2013Q3x"
+                    }
+                ]
+}
+```
+</details>
+
+**Return:** String with value of `success`
+
+</details>
+
 <hr>
 
 ## Get Data Template CSV file
@@ -501,8 +558,6 @@ Example Parameters - Details
 
 <hr>
 
-yyyyyyyyyyyyyyyyyyyy
-
 ## Update Data
 <details>
 <summary>
@@ -533,9 +588,8 @@ Update Data for specific PX-file and associated Data CSV file.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|language|String|`en*`|Language ISO Code e.g. "en"|
 |PrdCode| String| | Period Code |
-|PrdValue| String| |  PeriodCode|
+|PrdValue| String| |  Period Value|
 
 *This example for "English" language 
 
