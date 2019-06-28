@@ -423,8 +423,6 @@ Example Parameters - Details
 
 <hr>
 
-XXXXXXXXXXXXXXXXXXXXXX
-
 ## Update Metadata
 <details>
 <summary>
@@ -501,6 +499,7 @@ Example Parameters - Details
 
 </details>
 
+<hr>
 
 <p align="right">
 <a href="#Create">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
