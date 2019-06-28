@@ -20,7 +20,7 @@ Creates a Workflow Request
 | :--- | :--- | :--- | :--- | 
 |RqsCode |String|  | Request code|
 |CmmValue |String  |  | Request comment|
-|WrqDatetime |DateTime  | null for FLAG,ROLLBACK,DELETE | Requested Datetime of Release|
+|WrqDatetime |DateTime  | null for FLAG,ROLLBACK,DELETE | Requested Date Time of Release|
 |RlsCode |Int  |  | Release code|
 |WrqEmergencyFlag |Boolean  | null for FLAG,ROLLBACK,DELETE |Flag to indicate Emergency Release |
 |WrqReservationFlag | Boolean   | null for ROLLBACK,DELETE |Flag to indicate Reservation |
@@ -28,7 +28,7 @@ Creates a Workflow Request
 |WrqAlertFlag | Boolean   | null ROLLBACK,DELETE | Flag to indicate Alert|
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -40,7 +40,7 @@ Creates a Workflow Request
 Delete - Details
 </summary>
 
-Deletes a Workflow Request. This may only be done if the WorkflowRequest is in the AwaitingResponse status. 
+Deletes a Workflow Request. This may only be done if the Workflow Request is in the Awaiting Response status. 
 
 **Authentication:** `Windows` 
 
@@ -55,8 +55,12 @@ Deletes a Workflow Request. This may only be done if the WorkflowRequest is in t
 |RlsCode |Int  |  | Release code|
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
