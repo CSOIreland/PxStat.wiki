@@ -368,8 +368,6 @@ Example Parameters - Details
 
 </details>
 
-cccc
-
 <hr>
 
 ## Validate Period
