@@ -16,7 +16,7 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The C
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RlsCode |Int  |0 or empty  |Release code |
+|RlsCode |Int  |0 or empty  |Release Code |
 |WrqCurrentFlagOnly|Boolean|true |Flag to indicate if we only want to view Current Workflow Requests|
 
 **Return:** `Array` [`Object`]
@@ -28,23 +28,23 @@ Object - Details
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|RlsCode | Int | Release code  |
+|RlsCode | Int | Release Code  |
 |WrqDatetime | Datetime | Time and Date of scheduled release |
 |WrqEmergencyFlag | Boolean | Emergency flag indicator |
 |WrqReservationFlag | Boolean | Reservation flag indicator |
 |WrqArchiveFlag | Boolean | Archive flag indicator |
 |WrqAlertFlag | Boolean | Alert flag indicator |
-|RqsCode | String | Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|RqsCode | String | Workflow Request Code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
 |RqsValue | String | Description of the Workflow Request type  |
 |RqsCmmValue | String | Comment for the Workflow Request  |
 |RqsCcnCreateUsername | String | AD username of the account that created the Workflow Request |
 |RqsDtgCreateDatetime | Datetime | Time and Date of Workflow Request creation |
-|RspCode | String | Workflow Response code, e.g. one of "APPROVED","REJECTED" |
+|RspCode | String | Workflow Response Code, e.g. one of "APPROVED","REJECTED" |
 |RspValue | String | Description of Workflow Response |
 |RspCmmValue | String | Comment for Workflow Response |
 |RspCcnCreateUsername | String | AD username of the account the created the Workflow Response |
 |RspDtgCreateDatetime | Datetime | Time and Date of Workflow Response creation |
-|SgnCode | String |  Workflow Signoff code, e.g. one of "APPROVED","REJECTED" |
+|SgnCode | String |  Workflow Signoff Code, e.g. one of "APPROVED","REJECTED" |
 |SgnValue | String | Description of the Workflow Signoff|
 |SgnCmmValue | String | Comment for the Workflow Signoff|
 |SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
@@ -74,7 +74,7 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RlsCode |Int  |0 or empty  |Release code |
+|RlsCode |Int  |0 or empty  |Release Code |
 |CcnUsername |String  | System User  |System User |
 
 **Return:** `Array` [ `Object` ]
@@ -112,7 +112,7 @@ Reads a list of Workflows that are in a state of Awaiting Response
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RlsCode |Int  |0 or empty  |Release code |
+|RlsCode |Int  |0 or empty  |Release Code |
 |CcnUsername |String   | System User |System User |
 
 **Return:** `Array` [ `Object` ]
@@ -189,7 +189,7 @@ Reads a Workflow History
 **Return:** `Array` [ `Object` ]
 <details>
 <summary>
-Return - Details
+Object - Details
 </summary>
 
 
