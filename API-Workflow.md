@@ -4,7 +4,7 @@
 Read  - Details
 </summary>
 
-Gets details of a Workflow Request and corresponding Response and Signoff. The WrqCurrentFlagOnly parameter is used to indicate whether or not we only want to read the current Workflow Request. 
+Gets details of a Workflow Request and corresponding Response and Signoff. The Current Workflow Requests `WrqCurrentFlagOnly `parameter is used to indicate whether or not we only want to read the current Workflow Request. 
 
 **Authentication:** `Windows` 
 
@@ -17,9 +17,9 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The W
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release code |
-|WrqCurrentFlagOnly|Boolean|true |Flag to indicate if we only want to view current Workflow Requests|
+|WrqCurrentFlagOnly|Boolean|true |Flag to indicate if we only want to view Current Workflow Requests|
 
-**Return:** `Array` `Workflow` 
+**Return:** `Array` [`Object`]
 <details>
 <summary>
 Return - Details
@@ -81,14 +81,14 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`RlsCode` | Int | Release code |
-|`MtrCode` | String | Matrix code |
+|`RlsCode` | Int | Release Code |
+|`MtrCode` | String | Matrix Code |
 |`GrpCode` | String | Code of the Group to which the Release is assigned |
 |`GrpName` | String | Name of the Group to which the Release is assigned |
-|`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
-|`RqsValue` | String | Description of the Workflow Request type |
+|`RqsCode` | String |  Workflow Request Code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|`RqsValue` | String | Description of the Workflow Request Yype |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
-|`CmmResponseValue` | String |Comment for the Workflow Response  |
+|`CmmResponseValue` | String | Comment for the Workflow Response  |
 
 </details>
 
@@ -119,12 +119,12 @@ Reads a list of Workflows that are in a state of Awaiting Response
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`RlsCode` | Int | Release code |
-|`MtrCode` | String | Matrix code |
+|`RlsCode` | Int | Release Code |
+|`MtrCode` | String | Matrix Code |
 |`GrpCode` | String | Code of the Group to which the Release is assigned |
 |`GrpName` | String | Name of the Group to which the Release is assigned |
-|`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
-|`RqsValue` | String | Description of the Workflow Request type |
+|`RqsCode` | String |  Workflow Request Code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|`RqsValue` | String | Description of the Workflow Request Type |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 
 </details>
@@ -156,8 +156,8 @@ Reads a list of Workflows that are in a state of Work In Progress
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`RlsCode` | Int | Release code |
-|`MtrCode` | String | Matrix code |
+|`RlsCode` | Int | Release Code |
+|`MtrCode` | String | Matrix Code |
 |`GrpCode` | String | Code of the Group to which the Release is assigned |
 |`GrpName` | String | Name of the Group to which the Release is assigned |
 
@@ -183,7 +183,7 @@ Reads a Workflow History
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RlsCode |Int  |0 or empty  |Release code |
+|RlsCode |Int  |0 or empty  |Release Code |
 |CcnUsername |String  | System User |System User |
 
 **Return:** `Array` [ `Object` ]
@@ -197,7 +197,7 @@ Return - Details
 | :--- | :--- |  :--- | 
 | `RlsCode`| Int| |
 |`RqsCode` | String |  Workflow Request code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
-|`RqsValue` | String | Description of the Workflow Request type |
+|`RqsValue` | String | Description of the Workflow Request Type |
 | `WrqCmmValue`| String | Comment for the Workflow Request |
 | `WrqDateTime`| Datetime|Time and Date of scheduled release |
 | `WrqEmergencyFlag`| Boolean|Emergency flag indicator |
@@ -222,3 +222,7 @@ Return - Details
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
