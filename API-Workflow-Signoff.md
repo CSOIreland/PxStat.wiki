@@ -14,34 +14,34 @@ Creates a Workflow Signoff.
      
      Request type PUBLISH
      - Release must be Work In Progress (WIP)
-     - The Create action sets the DatetimeFrom of the release to the WorkflowRequest Datetime
+     - The Create action sets the Date time From of the release to the Workflow Request Date time
      - Updates the Emergency flag, Reservation flag, Archive flag, Alert flag values of the 
 	 release to the corresponding values of the Workflow Request 
-     - If there is a previous release for that Matrix Code, it sets the DatetimeTo to the 
-	 WorkflowRequest Datetime
+     - If there is a previous release for that Matrix Code, it sets the Date time To to the 
+	 Workflow Request Date time
      - There must be a live Product associated with the Release before it can be published
 
      
      Request type FLAG
-     - Release must either be LiveNow or LiveNext
+     - Release must either be Live Now or Live Next
      - The create action updates the Emergency flag, Reservation flag, Archive flag and Alert flag values of the release to the corresponding values of the Workflow Request
      
      Request type DELETE (not to be confused with Rollback - see below)
-     - Release must either be LiveNow or LiveNext or WIP
-     - If the requested release is LiveNext, the API sets the corresponding LiveNow release 
-	 DatetimeTo to NOW. Then soft delete the LiveNext release.
-     - Alternatively, if the requested release is LiveNow, it sets the corresponding 
-	 LiveNow release DatetimeTo to NOW.
+     - Release must either be Live Now or Live Next or WIP
+     - If the requested release is Live Next, the API sets the corresponding Live Now release 
+	 Date time To to NOW. Then soft delete the Live Next release.
+     - Alternatively, if the requested release is Live Now, it sets the corresponding 
+	 Live Now release Date time To to NOW.
      - Alternatively, if the requested release is WIP, it deletes the WIP release.
      - If the request release is any other status, output an error.
      
      Request type ROLLBACK
-     - Release must either be LiveNow or LiveNext
-     - If the requested release is LiveNext, the API deletes the LiveNext release. 
-	 Then set the corresponding LiveNow release DatetimeTo to null
-     - If the requested release is LiveNow, it finds the LivePrevious and deletes 
-	 the LiveNow release. Then it sets the DatetimeTo of LivePrevious to null. 
-     - If no LivePrevious is found then return an error.
+     - Release must either be Live Now or Live Next
+     - If the requested release is Live Next, the API deletes the Live Next release. 
+	 Then set the corresponding Live Now release Date time To to null
+     - If the requested release is Live Now, it finds the Live Previous and deletes 
+	 the Live Now release. Then it sets the Date time To of Live Previous to null. 
+     - If no Live Previous is found then return an error.
      - If the request release is any other status, output an error.
 
 **Authentication:** `Windows` 
@@ -54,8 +54,8 @@ Creates a Workflow Signoff.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RlsCode | Int |  | Release code|
-|SgnCode | String |  | Signoff code|
+|RlsCode | Int |  | Release Code|
+|SgnCode | String |  | Signoff Code|
 |CmmValue | String |  | Comment for Signoff|
 |CcnUsername |String  | System User  |System User |
 
@@ -64,3 +64,7 @@ Creates a Workflow Signoff.
 </details>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
