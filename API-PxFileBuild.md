@@ -184,11 +184,7 @@ Example Parameters - Details
 ```
 </details>
 
-**Return:** 
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|String with value of `success` or error|
+**Return:** String with value of `success` 
 
 </details>
 
@@ -241,11 +237,7 @@ Example Parameters - Details
 ```
 </details>
 
-**Return:** 
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|String with value of `success` or error|
+**Return:** String with value of `success`
 
 </details>
 
@@ -306,11 +298,7 @@ Example Parameters - Details
 ```
 </details>
 
-**Return:** 
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|String with value of `success` or error|
+**Return:** String with value of `success`
 
 </details>
 
@@ -374,11 +362,7 @@ Example Parameters - Details
 ```
 </details>
 
-**Return:** 
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|String with value of `success` or error|
+**Return:** String with value of `success`
 
 </details>
 
@@ -435,3 +419,8 @@ Example Parameters - Details
 `"MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE"`
 </details>
 
+<hr>
+
+<p align="right">
+<a href="#Create">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
