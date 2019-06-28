@@ -22,10 +22,14 @@ Reads the list of Request entities
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|RqsCode | String | Request code |
-|RqsValue | String | Request value|
-|RlsCode | Integer| Release code |
+|RqsCode | String | Request Code |
+|RqsValue | String | Request Value|
+|RlsCode | Integer| Release Code |
 
 </summary>
 
 <hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
