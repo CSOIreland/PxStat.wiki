@@ -1342,7 +1342,7 @@ Update Data for specific PX-file and associated Data CSV file.
 |`MtrInput`  | JSON [object] || encoded "Base64" format |
 |format|String|`px*`|`json-stat` or `px` or `csv`|
 |`Period`  | Array [`Object`] || The Period list|
-|`data`  | Array [`string`] || CSV file string value|
+|`data`  | `string] || CSV file string value|
 
 *This default may vary depending on API configuration
 
