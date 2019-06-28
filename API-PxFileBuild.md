@@ -328,6 +328,7 @@ Validate Classification for Matrix Properties
 |`Variable`  | Array [Object] || The Classification Variable's list|
 
 `Variable`
+
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`VrbCode`  | String  | |The Variable Code|
