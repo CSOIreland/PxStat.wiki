@@ -521,8 +521,6 @@ Update Data for specific PX-file and associated Data CSV file.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-
-
 |`LngIsoCode`  | String  |`en*`| System ISO Language Code e.g. "en"|
 |`MtrInput`  | JSON [object] || encoded "Base64" format |
 |format|String|`px*`|`json-stat` or `px` or `csv`|
