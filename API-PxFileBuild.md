@@ -423,6 +423,77 @@ Example Parameters - Details
 
 <hr>
 
+XXXXXXXXXXXXXXXXXXXXXX
+
+## Update Metadata
+<details>
+<summary>
+Update Metadata - Details
+</summary>
+
+Update Metadata for specific PX-file and associated Data CSV file.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.UpdateMetadata`
+
+**Parameters:**  [Object] (for each Language)
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrCode`  | String  | |The Matrix Code|
+|`MtrOfficialFlag`  | String  || The Matrix Official Flag |
+|`LngIsoCode`  | String  |`en*`| LngIsoCode e.g. "en"|
+|`MtrInput`  | Array [Object] || The Classification Variable's list|
+|`format`  | Array [Object] || The Classification Variable's list|
+|`Dimension`  | Array [Object] || The Dimension list for each language|
+
+*This default may vary depending on API configuration
+
+`Variable`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`VrbCode`  | String  | |The Variable Code|
+|`VrbValue`  | String  || The Variable Value |
+
+
+**Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
+
+```json
+{
+    "ClsCode": "ClassificationsCode",
+    "ClsValue": "ClassificationsValue",
+    "ClsGeoUrl": "",
+    "Variable": [
+        {
+            "VrbCode": "01",
+            "VrbValue": "State"
+        },
+        {
+            "VrbCode": "02",
+            "VrbValue": "Dublin"
+        },
+        {
+            "VrbCode": "03",
+            "VrbValue": "Cork"
+        }
+    ]
+}
+```
+</details>
+
+**Return:** String with value of `success`
+
+</details>
+
+
 <p align="right">
 <a href="#Create">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
