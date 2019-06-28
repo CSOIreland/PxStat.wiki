@@ -21,7 +21,7 @@ Creates a Workflow Request
 |RqsCode |String|  | Request Code|
 |CmmValue |String  |  | Request Comment|
 |WrqDatetime |DateTime  | null for FLAG,ROLLBACK,DELETE | Requested Date Time of Release|
-|RlsCode |Int  |  | Release code|
+|RlsCode |Int  |  | Release Code|
 |WrqEmergencyFlag |Boolean  | null for FLAG,ROLLBACK,DELETE |Flag to indicate Emergency Release |
 |WrqReservationFlag | Boolean   | null for ROLLBACK,DELETE |Flag to indicate Reservation |
 |WrqArchiveFlag |Boolean    | null for ROLLBACK,DELETE |Flag to indicate Archive |
@@ -52,7 +52,7 @@ Deletes a Workflow Request. This may only be done if the Workflow Request is in 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|RlsCode |Int  |  | Release code|
+|RlsCode |Int  |  | Release Code|
 |CcnUsername |String  | System User  |System User |
 
 **Return:** String with value of `success`
@@ -62,5 +62,5 @@ Deletes a Workflow Request. This may only be done if the Workflow Request is in 
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Create">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
