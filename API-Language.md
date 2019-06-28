@@ -36,7 +36,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 Create - Details
 </summary>
 
- The Create method must receive ``LngIsoCode`` and ``LngIsoName`` as parameters. If these are validated successfully, and the ``LngIsoCode`` doesn't already exist then this method will create the new entry.
+ The Create method must receive ISO Language Name ``LngIsoCode`` and ISO Language Code ``LngIsoName`` as parameters. If these are validated successfully, and the ISO Language Code ``LngIsoCode`` doesn't already exist then this method will create the new entry.
 
 **Authentication:** `Windows` 
 
@@ -49,9 +49,9 @@ Create - Details
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String |  | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
-| `LngIsoName `| String  |  |ISO language name|
+| `LngIsoName `| String  |  |ISO Language Name|
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -63,7 +63,7 @@ Create - Details
 Update - Details
 </summary>
 
-Updates a language entity. Only the ``LngIsoName`` can be changed.
+Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be changed.
 
 **Authentication:** `Windows` 
 
@@ -76,9 +76,9 @@ Updates a language entity. Only the ``LngIsoName`` can be changed.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
-| `LngIsoName `| String |  |ISO language name |
+| `LngIsoName `| String |  |ISO Language Name |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
@@ -104,7 +104,7 @@ Delete - Details
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success`
 
 </details>
 
