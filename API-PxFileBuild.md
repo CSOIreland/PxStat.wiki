@@ -460,7 +460,7 @@ FvaXMgYWd1cyBuw61vcyBzaW5lIik9IiAiOw0KQkFTRVBFUklPRFtnYV0oIlLDoXRhIGTDrWZob3N0Yc
         
     },
 ```
-</details>
+
 
 **Return:** Json-stat object.
 
@@ -1184,6 +1184,7 @@ Json-stat object - Details
 ]
 
 ```
+</details>
 
 </details>
 
