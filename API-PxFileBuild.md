@@ -384,7 +384,7 @@ Validate Period for Matrix Properties
 
 **Method:** `PxStat.Build.PxFileBuild_API.ValidatePeriod`
 
-**Parameters:**  "Period" Array [Object]
+**Parameters:**  List of Period's
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -424,6 +424,771 @@ Example Parameters - Details
 </details>
 
 <hr>
+
+kkkkk
+
+## Read Json Stat 
+<details>
+<summary>
+Read Json Stat  - Details
+</summary>
+
+Return Json Stat object from specivic PX-file
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.PxFileBuild_API.ReadJsonStat`
+
+**Parameters:**  
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrInput`  | JSON [object] || encoded "Base64" format |
+
+**Example Parameters:**
+<details>
+<summary>
+Example Parameters - Details
+</summary>
+
+```json
+ {        
+        "MtrInput": "data:application/octet-stream;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkxBTkdVQUdFUz0iZW4iLCJnYSI7DQpDUkVBVElPTi1EQVRFPSIiOw0KREVDSU1BTFM9MDsNCk1BVFJJWD0iQUNPREUiOw0KU1VCSkVDVC1BUkVBPSJOT05FIjsNClNVQkpFQ1QtQ09ERT0iIjsNCkRFU0NSSVBUSU9OPSJUaGUgdGl0bGUiOw0KVElUTEU9IlRoZSB0aXRsZShTZXgsQ291bnR5KSI7DQpDT05URU5UUz0iVGhlIHRpdGxlIjsNClVOSVRTPSJQZW9wbGUiOw0KVU5JVFM9IlBlcmNlbnRhZ2UiOw0KU1RVQj0iSXRlbSIsIlllYXJseSI7DQpIRUFESU5HPSJTZXgiLCJDb3VudHkiOw0KQ09OVFZBUklBQkxFPSJJdGVtIjsNClZBTFVFUygiSXRlbSIpPSJVbmVtcGxveWVkIHBlcnNvbnMgMTUgeWVhcnMgYW5kIG9sZGVyIiwiVW5lbXBsb3ltZW50IFJhdGUiOw0KVkFMVUVTKCJZZWFybHkiKT0iWWVhcmx5IjsNClZBTFVFUygiU2V4Iik9Ik1hbGUiLCJGZW1hbGUiOw0KVkFMVUVTKCJDb3VudHkiKT0iQ29yayIsIkxpbWVyaWNrIiwiV2F0ZXJmb3JkIjsNClRJTUVWQUwoIlllYXJseSIpPVRMSVNUKEExKSwiLi4iOw0KQ09ERVMoIlNleCIpPSJNIiwiRiI7DQpDT0RFUygiQ291bnR5Iik9IkNLIiwiTEsiLCJXVCI7DQpDT0RFUygiSXRlbSIpPSJRTEYwOEMwMSIsIlFMRjA4QzAyIjsNCkRPTUFJTigiU2V4Iik9IjAxIjsNCkRPTUFJTigiQ291bnR5Iik9IjAyIjsNCk1BUCgiQ291bnR5Iik9IkFCQ0QiOw0KVU5JVFMoIlVuZW1wbG95ZWQgcGVyc29ucyAxNSB5ZWFycyBhbmQgb2xkZXIiKT0iUGVvcGxlIjsNClVOSVRTKCJVbmVtcGxveW1lbnQgUmF0ZSIpPSJQZXJjZW50YWdlIjsNClJFRlBFUklPRCgiVW5lbXBsb3llZCBwZXJzb25zIDE1IHllYXJzIGFuZCBvbGRlciIpPSIgIjsNClJFRlBFUklPRCgiVW5lbXBsb3ltZW50IFJhdGUiKT0iICI7DQpCQVNFUEVSSU9EKCJVbmVtcGxveWVkIHBlcnNvbnMgMTUgeWVhcnMgYW5kIG9sZGVyIik9IiAiOw0KQkFTRVBFUklPRCgiVW5lbXBsb3ltZW50IFJhdGUiKT0iICI7DQpTT1VSQ0U9IkNlbnRyYWwgU3RhdGlzdGljcyBPZmZpY2UsIElyZWxhbmQiOw0KTk9URT0iQSBub3RlIC0gU3ViamVjdHMgYXJlIG1hbmFnZWQgdmlhIFB4U3RhdC5TeXN0ZW0uTmF2aWdhdGlvbi5TdWJqZWN0X0FQSS4gU2ltaWxhcmx5IHRvIFByb2R1Y3RzLCBTdWJqZWN0cyBhcmUgaW5pdGlhbGx5IGRlZmluZWQgaW4gdGhlIGRlZmF1bHQgbGFuZ3VhZ2UgYnV0IGFsdGVybmF0aXZlIGxhbmd1YWdlIHZlcnNpb25zIGNhbiBiZSBjcmVhdGVkIHZpYSB0aGUgVXBkYXRlIG1ldGhvZC4gT25jZSB0aGUgYWx0ZXJuYXRpdmVzIGFyZSBjcmVhdGVkLCBpdCBpcyBwb3NzaWJsZSB0byBzcGVjaWZ5IHdoaWNoIGxhbmd1YWdlIHZlcnNpb24gd2Ugd2FudCBpbiB0aGUgUmVhZCBhY3Rpb24uIElmIGEgdmVyc2lvbiBleGlzdHMgaW4gdGhlIHJlcXVlc3RlZCBsYW5ndWFnZSwgdGhpcyB3aWxsIGJlIHJldHVybmVkLCBpZiBpdCBkb2Vzbid0IGV4aXN0IHRoZW4gdGhlIGRlZmF1bHQgbGFuZ3VhZ2UgdmVyc2lvbiB3aWxsIGJlIHJldHVybmVkLiBUaGUgUHhTdGF0LlN5c3RlbS5OYXZpZ2F0aW9uLk5hdmlnYXRpb25fQVBJLlNlYXJjaCBtZXRob2QgZW5hYmxlcyB0aGUgdXNlciB0byBzZWFyY2ggZm9yIFJlbGVhc2VzIHVzaW5nIGEgY29tYmluYXRpb24gb2YgS2V5d29yZCBzZWFyY2ggYW5kIHNwZWNpZmljIGVudGl0aWVzIHJlbGF0ZWQgdG8gUmVsZWFzZXMuIEZvciBLZXl3b3JkIHNlYXJjaCB0byB3b3JrLCBvbmNlIGVpdGhlciBhIFJlbGVhc2UsIGEgU3ViamVjdCBvciBhIFByb2R1Y3QgYXJlIGNyZWF0ZWQvYW1lbmRlZCB3ZSBjcmVhdGUgYSBzZXQgb2Yga2V5d29yZHMgaW4gb3JkZXIgdG8gZW5hYmxlIGZhc3Qgc2VhcmNoIGFuZCBtYXRjaGluZy4iOw0KUFJFQ0lTSU9OKCJJdGVtIiwiVW5lbXBsb3ltZW50IFJhdGUiKT0xOw0KU1VCSkVDVC1BUkVBW2dhXT0iTk9ORSI7DQpTVUJKRUNULUNPREVbZ2FdPSIiOw0KREVTQ1JJUFRJT05bZ2FdPSJBbiB0ZWlkZWFsIjsNClRJVExFW2dhXT0iQW4gdGVpZGVhbChHbsOpYXMsQ29udGFlKSI7DQpDT05URU5UU1tnYV09IkFuIHRlaWRlYWwiOw0KVU5JVFNbZ2FdPSJEYW9pbmUiOw0KVU5JVFNbZ2FdPSJDw6lhdGFkw6FuIjsNClNUVUJbZ2FdPSLDgWJoYXIiLCJCbGlhbnTDumlsIjsNCkhFQURJTkdbZ2FdPSJHbsOpYXMiLCJDb250YWUiOw0KQ09OVFZBUklBQkxFW2dhXT0iw4FiaGFyIjsNClZBTFVFU1tnYV0oIsOBYmhhciIpPSJEYW9pbmUgRMOtZmhvc3RhaXRoZSAxNSBibGlhbmEgZOKAmWFvaXMgYWd1cyBuw61vcyBzaW5lIiwiUsOhdGEgZMOtZmhvc3Rhw61vY2h0YSI7DQpWQUxVRVNbZ2FdKCJCbGlhbnTDumlsIik9IkJsaWFudMO6aWwiOw0KVkFMVUVTW2dhXSgiR27DqWFzIik9IkZpcmVhbm4iLCJCYWlubmVhbm4iOw0KVkFMVUVTW2dhXSgiQ29udGFlIik9IkNvcmNhaWdoIiwiTHVpbW5lYWNoIiwiUG9ydCBMYWlyZ2UiOw0KVElNRVZBTFtnYV0oIkJsaWFudMO6aWwiKT1UTElTVChBMSksIi4uIjsNCkNPREVTW2dhXSgiR27DqWFzIik9Ik0iLCJGIjsNCkNPREVTW2dhXSgiQ29udGFlIik9IkNLIiwiTEsiLCJXVCI7DQpDT0RFU1tnYV0oIsOBYmhhciIpPSJRTEYwOEMwMSIsIlFMRjA4QzAyIjsNCkRPTUFJTltnYV0oIkduw6lhcyIpPSIwMSI7DQpET01BSU5bZ2FdKCJDb250YWUiKT0iMDIiOw0KTUFQW2dhXSgiQ29udGFlIik9IkFCQ0QiOw0KVU5JVFNbZ2FdKCJEYW9pbmUgRMOtZmhvc3RhaXRoZSAxNSBibGlhbmEgZOKAmWFvaXMgYWd1cyBuw61vcyBzaW5lIik9IkRhb2luZSI7DQpVTklUU1tnYV0oIlLDoXRhIGTDrWZob3N0YcOtb2NodGEiKT0iQ8OpYXRhZMOhbiI7DQpSRUZQRVJJT0RbZ2FdKCJEYW9pbmUgRMOtZmhvc3RhaXRoZSAxNSBibGlhbmEgZOKAmWFvaXMgYWd1cyBuw61vcyBzaW5lIik9IiAiOw0KUkVGUEVSSU9EW2dhXSgiUsOhdGEgZMOtZmhvc3Rhw61vY2h0YSIpPSIgIjsNCkJBU0VQRVJJT0RbZ2FdKCJEYW9pbmUgRMOtZmhvc3RhaXRoZSAxNSBibGlhbmEgZOKAmW
+FvaXMgYWd1cyBuw61vcyBzaW5lIik9IiAiOw0KQkFTRVBFUklPRFtnYV0oIlLDoXRhIGTDrWZob3N0YcOtb2NodGEiKT0iICI7DQpTT1VSQ0VbZ2FdPSJDZW50cmFsIFN0YXRpc3RpY3MgT2ZmaWNlLCBJcmVsYW5kIjsNCk5PVEVbZ2FdPSJOw7N0YSAtIEJow60gZmVhciBhbm4gZmFkw7MgYWd1cyBpcyDDqSBhaW5tIGEgYmjDrSBhaXIgbsOhIFPDqWFkbmEuIEdyw6lhc2HDrSBhYiBlYSDDqS4gQmjDrSB0aWdoIGJlYWcgZGVhcyBjbHV0aGFyIGFpZ2UgYWcgYnVuIGNudWljLCBhciB0aGFvYmggbmEgZm90aGFuYS4gQmjDrSBjYXRoYW9pciBzaMO6Z8OhaW4gYWlnZSBkbyBkaGVpbiBzw6kgZsOpaW4gZG8gZsOpaW4sIGFndXMgYmEgZ2huw6F0aCBsZWlzIHN1w60gaW50aSB1bSB0aHLDoXRobsOzbmEsIG51YWlyIGEgYmjDrW9kaCBvYmFpciBhbiBsYWUgY3LDrW9jaG5haXRoZSwgYWd1cyBudWFpciBhIHNodcOtb2RoIHPDqSBpbnRpIGJow61vZGggc8OpIGFyIGEgc2jDoXN0YWNodC4gQmjDrSBtZWFsYmjDs2cgbWluZSBhaWdlIGFyIGNyb2NoYWRoIGluIGFpY2UgbmEgdGluZSwgYWd1cyBhbm9pcyBhZ3VzIGFyw61zIGNodWlyZWFkaCBzw6kgYSBsw6FtaCBpbnRpIGFndXMgdGjDs2dhZGggc8OpIGzDoW4gYSBkaG9pcm4gZGVuIG1oaW4sIGFndXMgYmjDrW9kaCBzw6kgZGjDoSBjb2dhaW50IGFyIGEgc2h1YWltaG5lYXMuIEJow60gY3Jhbm4gw7psbCBhZyBmw6FzIGFyIGFuIGR0YW9iaCBhbXXigJkgZGUgZGhvcmFzIGFpZ2UsIGFndXMgbnVhaXIgYSBiaMOtb2RoIHRhcnQgYWlyIMOzIGJoZWl0aCBhZyBjb2dhaW50IG5hIG1pbmUsIGNodWlyZWFkaCBzw6kgbMOhbWggc2EgY2hyYW5uIHNhbiBhZ3VzIHRow7NnYWRoIHPDqSBjZWFubiBkZSBzbmEgaMO6bGxhaWJoLCBhZ3VzIGTigJlpdGhlYWRoIHPDqSDDqS4gTMOhIGTDoSByYWliaCBzw6kgYWcgZMOpYW5hbWggYnLDs2csIHRodWcgc8OpIGbDqSBuZGVhcmEgbsOhIHJhaWJoIGEgdGh1aWxsZWFkaCBsZWF0aGFpciBhaWdlLCBuw6EgYSB0aHVpbGxlYWRoIHNuw6F0aGEsIG7DoSBhIHRodWlsbGVhZGggY8OpaXJlYWNoLiBCaMOtIGFuIHRhb2liaMOtbiBkw6lhbmFjaCB0aHVhcyBhZ3VzIGFuIGdyZWltIGTDqWFuYWNoIGN1cnRoYSwgYWd1cyBuw61vcmJoIGZob2zDoWlyIGRvIGR1bCBhZ3VzIGFiaGFyIGRvIHNob2zDoXRoYXIgc3VsYSBiaGbDqWFkZmFkaCBzw6kgYSB0aHVpbGxlYWRoIGJyw7NnIGEgZGjDqWFuYW1oLiBEbyBnaGx1YWlzIHPDqSBhciBtYWlkaW4sIGFndXMgYmjDrSB0csOtIHNjaWxsaW5nZSDigJluYSBwaMOzY2EsIGFndXMgbsOtIHJhaWJoIHPDqSBhY2ggbcOtbGUgw7NuIGR0aWdoIG51YWlyIGEgYmh1YWlsIGR1aW5lIGJvY2h0IHVpbWUsIGEgZOKAmWlhcnJhaWRoIGTDqWFyY2EuIjsNClBSRUNJU0lPTltnYV0oIsOBYmhhciIsIlLDoXRhIGTDrWZob3N0YcOtb2NodGEiKT0xOw0KREFUQT0NCiIuLiIgMjIuNSAiLi4iICIuLiIgIi4uIiAiLi4iIA0KIi4uIiAiLi4iICIuLiIgIi4uIiAiLi4iICIuLiI7DQo="
+        
+    },
+```
+</details>
+
+**Return:** Json-stat object.
+
+<details>
+<summary>
+Json-stat object - Details
+</summary>
+
+</details>
+
+```json
+[
+    {
+        "class": "dataset",
+        "dimension": {
+            "Statistic": {
+                "category": {
+                    "index": [
+                        "0",
+                        "1"
+                    ],
+                    "label": {
+                        "0": "Demographic Characteristics of Individuals0 (%)",
+                        "1": "Demographic Characteristics of Individuals1 (%)"
+                    },
+                    "unit": {
+                        "0": {
+                            "decimals": 0,
+                            "label": "%0",
+                            "position": "end0"
+                        },
+                        "1": {
+                            "decimals": 1,
+                            "label": "%1",
+                            "position": "end1"
+                        }
+                    }
+                },
+                "label": "Statistic"
+            },
+            "TLIST(H1)": {
+                "category": {
+                    "index": [
+                        "2012",
+                        "2013",
+                        "2014",
+                        "2015",
+                        "2016",
+                        "2017"
+                    ],
+                    "label": {
+                        "2012": "2012",
+                        "2013": "2013",
+                        "2014": "2014",
+                        "2015": "2015",
+                        "2016": "2016",
+                        "2017": "2017"
+                    }
+                },
+                "label": "Year"
+            },
+            "Region": {
+                "category": {
+                    "index": [
+                        "IE04",
+                        "IE05",
+                        "IE06"
+                    ],
+                    "label": {
+                        "IE04": "Northern and Western",
+                        "IE05": "Southern",
+                        "IE06": "Eastern and Midland"
+                    }
+                },
+                "label": "Region",
+                "link": {
+                    "enclosure": [
+                        {
+                            "type": "application/geo+json",
+                            "href": "https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json"
+                        }
+                    ]
+                }
+            },
+            "Deciles": {
+                "category": {
+                    "index": [
+                        "-",
+                        "01",
+                        "02",
+                        "03",
+                        "04",
+                        "05",
+                        "06",
+                        "07",
+                        "08",
+                        "09",
+                        "10"
+                    ],
+                    "label": {
+                        "10": "10th decile",
+                        "-": "All deciles",
+                        "01": "1st decile",
+                        "02": "2nd decile",
+                        "03": "3rd decile",
+                        "04": "4th decile",
+                        "05": "5th decile",
+                        "06": "6th decile",
+                        "07": "7th decile",
+                        "08": "8th decile",
+                        "09": "9th decile"
+                    }
+                },
+                "label": "Deciles"
+            }
+        },
+        "extension": {
+            "matrix": "SIA50",
+            "reasons": [],
+            "language": "en",
+            "contact": {
+                "name": "Dr.John Murpy",
+                "email": "census@cso.ie",
+                "phone": "(+353) 21 4324 324"
+            },
+            "copyright": {
+                "label": "Central Statistics Office, Ireland",
+                "href": "http://www.cso.ie/"
+            },
+            "emergency": false,
+            "official": true,
+            "reservation": true,
+            "archive": true,
+            "analytical": true,
+            "dependency": true
+        },
+        "id": [
+            "Statistic",
+            "TLIST(H1)",
+            "Region",
+            "Deciles"
+        ],
+        "label": "Demographic Characteristics of Individuals (%)",
+        "note": [
+            "en QNHS calendar quarter benchmarking began in February 2004.In November 2006 the following changes where made to variable descriptors.Unemployment Benefit changed to Jobseekers BenefitUnemployment Assistance changed to Jobseekers Assistance <A href=http://www.cso.ie/en/methods/labourmarket/> See Background Notes "
+        ],
+        "role": {
+            "geo": [
+                "Region"
+            ],
+            "metric": [
+                "Statistic"
+            ],
+            "time": [
+                "TLIST(H1)"
+            ]
+        },
+        "size": [
+            1,
+            6,
+            3,
+            11
+        ],
+        "updated": "2019-04-26T11:00:00.000Z",
+        "value": [
+            999,
+            11.2,
+            11.5,
+            9.1,
+            9.8,
+            8.3,
+            8.5,
+            3.8,
+            100,
+            11.6,
+            10.7,
+            10.5,
+            12.3,
+            10.5,
+            9.2,
+            9.5,
+            8.2,
+            6.2,
+            100,
+            8.4,
+            900,
+            12,
+            11.2,
+            11,
+            8.5,
+            7.7,
+            9.2,
+            7.9,
+            10,
+            10.6,
+            10.9,
+            11.8,
+            14.9,
+            11.7,
+            9.8,
+            10.2,
+            9.7,
+            8.8,
+            6.9,
+            100,
+            8.5,
+            7.5,
+            8.8,
+            9.9,
+            8.7,
+            9.5,
+            10.3,
+            10.8,
+            11.9,
+            14.1,
+            100,
+            100,
+            12.6,
+            10.8,
+            16.6,
+            10.1,
+            11.2,
+            11,
+            8.6,
+            11.1,
+            10.5,
+            11.7,
+            9,
+            8.3,
+            7.1,
+            4.5,
+            100,
+            15,
+            11.8,
+            11.3,
+            11.6,
+            12.3,
+            10.1,
+            8.4,
+            6.9,
+            7.5,
+            5,
+            100,
+            10.4,
+            11.8,
+            11,
+            10.9,
+            9.2,
+            10.1,
+            10.1,
+            10.1,
+            8.9,
+            7.4,
+            100,
+            7.9,
+            8.1,
+            8.8,
+            8.8,
+            9.7,
+            9.9,
+            10.5,
+            11.1,
+            13.6,
+            11.6,
+            100,
+            12.8,
+            12.3,
+            12,
+            9,
+            11.4,
+            9.9,
+            11.1,
+            8.8,
+            7.3,
+            5.4,
+            100,
+            10,
+            11.8,
+            10.1,
+            11.5,
+            9.3,
+            9.7,
+            11.2,
+            9.2,
+            10.2,
+            7,
+            100,
+            9,
+            8,
+            9.2,
+            9.3,
+            10,
+            10.2,
+            8.8,
+            11,
+            10.9,
+            13.8,
+            100,
+            12.9,
+            12.9,
+            13.8,
+            13.3,
+            9.2,
+            8.5,
+            9.8,
+            7.3,
+            7.8,
+            4.5,
+            100,
+            10.3,
+            11,
+            10.3,
+            10,
+            12,
+            9.9,
+            9.7,
+            10.2,
+            10.3,
+            6.3,
+            100,
+            8.8,
+            8.3,
+            8.4,
+            8.8,
+            8.9,
+            10.6,
+            10.3,
+            10.8,
+            10.6,
+            14.5,
+            100,
+            12.1,
+            14.4,
+            10.9,
+            9.9,
+            10.4,
+            13.1,
+            9.5,
+            8.3,
+            6.1,
+            5.1,
+            100,
+            10.4,
+            10.4,
+            12.6,
+            12.3,
+            9.6,
+            8.6,
+            9,
+            11,
+            9.5,
+            6.6,
+            100,
+            8.9,
+            8.1,
+            8,
+            8.5,
+            10.1,
+            9.9,
+            10.9,
+            9.9,
+            11.7,
+            14
+        ],
+        "version": "2.0"
+    },
+    {
+        "class": "dataset",
+        "dimension": {
+            "Statistic": {
+                "category": {
+                    "index": [
+                        "0",
+                        "1"
+                    ],
+                    "label": {
+                        "0": "Demographic Characteristics of Individuals0 (%) ga",
+                        "1": "Demographic Characteristics of Individuals1 (%) ga"
+                    },
+                    "unit": {
+                        "0": {
+                            "decimals": 0,
+                            "label": "%",
+                            "position": "end"
+                        },
+                        "1": {
+                            "decimals": 1,
+                            "label": "%",
+                            "position": "end"
+                        }
+                    }
+                },
+                "label": "Statistic"
+            },
+            "TLIST(H1)": {
+                "category": {
+                    "index": [
+                        "2012",
+                        "2013",
+                        "2014",
+                        "2015",
+                        "2016",
+                        "2017"
+                    ],
+                    "label": {
+                        "2012": "2012",
+                        "2013": "2013",
+                        "2014": "2014",
+                        "2015": "2015",
+                        "2016": "2016",
+                        "2017": "2017"
+                    }
+                },
+                "label": "Year ga"
+            },
+            "Region": {
+                "category": {
+                    "index": [
+                        "IE04",
+                        "IE05",
+                        "IE06"
+                    ],
+                    "label": {
+                        "IE04": "Northern and Western ga",
+                        "IE05": "Southern ga",
+                        "IE06": "Eastern and Midland ga"
+                    }
+                },
+                "label": "Region",
+                "link": {
+                    "enclosure": [
+                        {
+                            "type": "application/geo+json",
+                            "href": "https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json"
+                        }
+                    ]
+                }
+            },
+            "Deciles": {
+                "category": {
+                    "index": [
+                        "-",
+                        "01",
+                        "02",
+                        "03",
+                        "04",
+                        "05",
+                        "06",
+                        "07",
+                        "08",
+                        "09",
+                        "10"
+                    ],
+                    "label": {
+                        "10": "10th decile ga",
+                        "-": "All deciles ga",
+                        "01": "1st decile ga",
+                        "02": "2nd decile ga",
+                        "03": "3rd decile ga",
+                        "04": "4th decile ga",
+                        "05": "5th decile ga",
+                        "06": "6th decile ga",
+                        "07": "7th decile ga",
+                        "08": "8th decile ga",
+                        "09": "9th decile ga"
+                    }
+                },
+                "label": "Deciles"
+            }
+        },
+        "extension": {
+            "matrix": "SIA50",
+            "reasons": [],
+            "language": "ga",
+            "contact": {
+                "name": "Dr.John Murpy",
+                "email": "census@cso.ie",
+                "phone": "(+353) 21 4324 324"
+            },
+            "copyright": {
+                "label": "Central Statistics Office, Ireland",
+                "href": "http://www.cso.ie/"
+            },
+            "emergency": false,
+            "official": true,
+            "reservation": true,
+            "archive": true,
+            "analytical": true,
+            "dependency": true
+        },
+        "id": [
+            "Statistic",
+            "TLIST(H1)",
+            "Region",
+            "Deciles"
+        ],
+        "label": "Demographic Characteristics of Individuals (%) ga",
+        "note": [
+            "ga QNHS calendar quarter benchmarking began in February 2004.In November 2006 the following changes where made to variable descriptors.Unemployment Benefit changed to Jobseekers BenefitUnemployment Assistance changed to Jobseekers Assistance <A href=http://www.cso.ie/en/methods/labourmarket/> See Background Notes "
+        ],
+        "role": {
+            "geo": [
+                "Region"
+            ],
+            "metric": [
+                "Statistic"
+            ],
+            "time": [
+                "TLIST(H1)"
+            ]
+        },
+        "size": [
+            1,
+            6,
+            3,
+            11
+        ],
+        "updated": "2019-04-26T11:00:00.000Z",
+        "value": [
+            999,
+            11.2,
+            11.5,
+            9.1,
+            9.8,
+            8.3,
+            8.5,
+            3.8,
+            100,
+            11.6,
+            10.7,
+            10.5,
+            12.3,
+            10.5,
+            9.2,
+            9.5,
+            8.2,
+            6.2,
+            100,
+            8.4,
+            900,
+            12,
+            11.2,
+            11,
+            8.5,
+            7.7,
+            9.2,
+            7.9,
+            10,
+            10.6,
+            10.9,
+            11.8,
+            14.9,
+            11.7,
+            9.8,
+            10.2,
+            9.7,
+            8.8,
+            6.9,
+            100,
+            8.5,
+            7.5,
+            8.8,
+            9.9,
+            8.7,
+            9.5,
+            10.3,
+            10.8,
+            11.9,
+            14.1,
+            100,
+            100,
+            12.6,
+            10.8,
+            16.6,
+            10.1,
+            11.2,
+            11,
+            8.6,
+            11.1,
+            10.5,
+            11.7,
+            9,
+            8.3,
+            7.1,
+            4.5,
+            100,
+            15,
+            11.8,
+            11.3,
+            11.6,
+            12.3,
+            10.1,
+            8.4,
+            6.9,
+            7.5,
+            5,
+            100,
+            10.4,
+            11.8,
+            11,
+            10.9,
+            9.2,
+            10.1,
+            10.1,
+            10.1,
+            8.9,
+            7.4,
+            100,
+            7.9,
+            8.1,
+            8.8,
+            8.8,
+            9.7,
+            9.9,
+            10.5,
+            11.1,
+            13.6,
+            11.6,
+            100,
+            12.8,
+            12.3,
+            12,
+            9,
+            11.4,
+            9.9,
+            11.1,
+            8.8,
+            7.3,
+            5.4,
+            100,
+            10,
+            11.8,
+            10.1,
+            11.5,
+            9.3,
+            9.7,
+            11.2,
+            9.2,
+            10.2,
+            7,
+            100,
+            9,
+            8,
+            9.2,
+            9.3,
+            10,
+            10.2,
+            8.8,
+            11,
+            10.9,
+            13.8,
+            100,
+            12.9,
+            12.9,
+            13.8,
+            13.3,
+            9.2,
+            8.5,
+            9.8,
+            7.3,
+            7.8,
+            4.5,
+            100,
+            10.3,
+            11,
+            10.3,
+            10,
+            12,
+            9.9,
+            9.7,
+            10.2,
+            10.3,
+            6.3,
+            100,
+            8.8,
+            8.3,
+            8.4,
+            8.8,
+            8.9,
+            10.6,
+            10.3,
+            10.8,
+            10.6,
+            14.5,
+            100,
+            12.1,
+            14.4,
+            10.9,
+            9.9,
+            10.4,
+            13.1,
+            9.5,
+            8.3,
+            6.1,
+            5.1,
+            100,
+            10.4,
+            10.4,
+            12.6,
+            12.3,
+            9.6,
+            8.6,
+            9,
+            11,
+            9.5,
+            6.6,
+            100,
+            8.9,
+            8.1,
+            8,
+            8.5,
+            10.1,
+            9.9,
+            10.9,
+            9.9,
+            11.7,
+            14
+        ],
+        "version": "2.0"
+    }
+]
+
+```
+
+</details>
+
+<hr>
+
 
 ## Get Data Template CSV file
 <details>
