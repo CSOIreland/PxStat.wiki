@@ -53,12 +53,11 @@ The "index.preview.html" HTML code for Preview file content is loaded via "api.c
 api.content.load("#upload-modal-preview .modal-body", "entity/upload/index.preview.html");
 ```
 
-![upload-modal-preview](https://user-images.githubusercontent.com/5030226/60433056-bce91800-9bfb-11e9-9a1b-4f30e32dfbc3.PNG)
+![upload-modal-preview](https://user-images.githubusercontent.com/5030226/60433056-bce91800-9bfb-11e9-9a1b-4f30e32dfbc3.PNG )
 
 </details>
 
 <hr>
-
 
 <p align="right">
 <a href="#client-application-entity">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
