@@ -1,8 +1,10 @@
 ### Client Folder Structure
 
 Client-Side applications contains folder:
-1. #### Root folder
+1. #### Root folder files
    
+
+
 1.1. "index.html" main entry for application (https://domain.name/index.html#)
 >The file contains all necessary HTML setting and loading required external java script libraries (CDN), CSS, icons, >fonts, Client-Side Applications constants, configurations and libraries. The file contains main HTML structure of Client->Side Applications and loading java script code: “index.js”.
 
@@ -18,9 +20,10 @@ Contains code run after document ready (laded) "index.html".
 >-	Spinner, Modals, alerts etc,
 >-	Load default Navigation Menu “Data” ("entity/data/", "#nav-link-data")
 
-1.2 “config.json”
+1.3 “config.json”
 
-Contains Client-Side applications defult configuration parameters and constants.
+Contains Client-Side applications default configuration parameters and constants.
+
 
 Example:
 - Default System Language: `language.iso.code`
@@ -44,6 +47,14 @@ Example:
 	},
 ```
 
+Each Deployment environment have specific config.json file: 
+- "config.json.live"
+- "config.json.td"
+- "config.json.uat"
+
+1. #### Root folder - template folder
+
+The template folder
 
 <hr>
 
