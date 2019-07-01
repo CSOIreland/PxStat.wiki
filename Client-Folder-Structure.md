@@ -102,7 +102,7 @@ The template folder contains HTML, CSS, java script template files loaded at app
 Root folder - css Folder - Details
 </summary>
 
-The template folder contains CSS styling defintions for Aplication and specific java script libraries.
+The template folder contains CSS styling definitions for Application and specific java script libraries.
 
 ![Root folder - css Folder](https://user-images.githubusercontent.com/5030226/60427828-6aa1fa00-9bef-11e9-9e0f-d8c36e9c4d01.PNG)
 
@@ -124,16 +124,22 @@ The template folder contains CSS styling defintions for Aplication and specific 
 Root folder - css Folder - Details
 </summary>
 
-The template folder contains CSS styling defintions for Aplication and specific java script libraries.
+The template folder contains java script code for Specific Application and specific 3rd Party libraries.
 
+![Root folder - js Folder](https://user-images.githubusercontent.com/5030226/60428000-d08e8180-9bef-11e9-852b-681f854bf581.PNG)
 
-* "css\app.bootstrap.guideline.css" - bootstrap base styling definition 
-* "css\app.bootstrap.override.css" - specific override bootstrap base styling definition 
-* "css\app.library.css" - Application library specific styling definition 
-* "css\app.media.css" - Application media library specific styling definition 
-* "css\app.prism.css" - Application prism base library specific styling definition 
-* "css\app.prism.override.css" - Application override prism library specific styling definition  
-* "css\app.xbbcode.css" - Application xbbcode library specific styling definition 
+- js\app.bootstable.js" - java script code for Specific `bootstable `library
+- js\app.config.js" - java script code for Specific Application `config`(Load config.json file)
+- js\app.constant.js" - java script code for Specific Application `constant` (Definitions of constant)
+- js\app.global.js" - java script code for Specific Application - DEPRECATED
+- js\app.library.group.js" - java script code for Specific Application `group` shared library
+- js\app.library.js" - java script code for Specific Application shared `library`
+- js\app.library.user.js"- java script code for Specific Application `user`shared library
+- js\app.mindmup.editabletable.js" - java script code for Specific `mindmup.editabletable `library
+- js\app.plugin.js" - java script code for Specific `plugin` library
+- js\app.prism.js" - java script code for Specific`prism` library
+- js\app.twbs-pagination.min.js" - java script code for Specific `twbs-pagination`library
+- js\app.xbbcode.js" - java script code for Specific `xbbcode` library
 
 </details>
 
