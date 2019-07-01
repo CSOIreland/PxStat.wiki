@@ -26,7 +26,7 @@ app.language.ajax.readUpdate = function (idn) {
 
 * Ensure that the correct URL is used from configuration "config.json" by deployment environment file 
 
-(http://[your url]/api.jsonrpc/)
+> (http://[your url]/api.jsonrpc/)
 
 > - "app.config.url.api.private" - private API service URL.
 > - "app.config.url.api.public" - public API service URL.
@@ -37,7 +37,7 @@ app.language.ajax.readUpdate = function (idn) {
  "PxStat.System.Settings.Language_API.Read",
 ```
 
-* include required parameters for " "PxStat.System.Settings.Language_API.Read"," at "api.ajax.jsonrpc.request" method 
+* include required request parameters for API service method "PxStat.System.Settings.Language_API.Read"," at "api.ajax.jsonrpc.request" method 
 
 ```java script
  { LngIsoCode: idn },
@@ -46,14 +46,14 @@ app.language.ajax.readUpdate = function (idn) {
 * include Application callback parameters (example: `idn`)  at "api.ajax.jsonrpc.request" method 
 
 
-```diff
+```java script
 app.language.ajax.readUpdate = function (idn) {
    api.ajax.jsonrpc.request(
     app.config.url.api.private,
     "PxStat.System.Settings.Language_API.Read",
     { LngIsoCode: idn },
     "app.language.callback.readUpdate",
-    idn //Callback Parameter/Parametes/Object
+    idn //Callback Parameter/Parameters/Object
   );
 };
 ```
@@ -88,7 +88,7 @@ If the call is successful, the system will return the data as per the following 
 ```
 
 ### Client AJAX Request - Sync request
-Make sure we are using { async: false } for CREATE, UPDATE, DELETE, exclude for read unless you want to simulate a spinner.
+Make sure we are using `{ async: false }` for CREATE, UPDATE, DELETE, exclude for read unless you want to simulate a spinner.
 
 ```java script
 app.create.language.ajax.create = function (apiParams) {
