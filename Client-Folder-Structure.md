@@ -104,6 +104,8 @@ Root folder - css Folder - Details
 
 The template folder contains CSS styling defintions for Aplication and specific java script libraries.
 
+![Root folder - css Folder](https://user-images.githubusercontent.com/5030226/60427828-6aa1fa00-9bef-11e9-9e0f-d8c36e9c4d01.PNG)
+
 * "css\app.bootstrap.guideline.css" - bootstrap base styling definition 
 * "css\app.bootstrap.override.css" - specific override bootstrap base styling definition 
 * "css\app.library.css" - Application library specific styling definition 
@@ -113,6 +115,28 @@ The template folder contains CSS styling defintions for Aplication and specific 
 * "css\app.xbbcode.css" - Application xbbcode library specific styling definition 
 
 </details>
+
+<hr>
+
+4. #### Root folder - js Folder 
+<details>
+<summary>
+Root folder - css Folder - Details
+</summary>
+
+The template folder contains CSS styling defintions for Aplication and specific java script libraries.
+
+
+* "css\app.bootstrap.guideline.css" - bootstrap base styling definition 
+* "css\app.bootstrap.override.css" - specific override bootstrap base styling definition 
+* "css\app.library.css" - Application library specific styling definition 
+* "css\app.media.css" - Application media library specific styling definition 
+* "css\app.prism.css" - Application prism base library specific styling definition 
+* "css\app.prism.override.css" - Application override prism library specific styling definition  
+* "css\app.xbbcode.css" - Application xbbcode library specific styling definition 
+
+</details>
+
 <hr>
 
 <p align="right">
