@@ -3,7 +3,7 @@
 Client-Side applications contains folder:
 1. #### Root folder files
    
-
+![rootfolder](https://user-images.githubusercontent.com/5030226/60425855-565bfe00-9beb-11e9-9276-b6888dcfc3c7.PNG)
 
 1.1. "index.html" main entry for application (https://domain.name/index.html#)
 >The file contains all necessary HTML setting and loading required external java script libraries (CDN), CSS, icons, >fonts, Client-Side Applications constants, configurations and libraries. The file contains main HTML structure of Client->Side Applications and loading java script code: “index.js”.
@@ -55,6 +55,8 @@ Each Deployment environment have specific config.json file:
 1. #### Root folder - template folder
 
 The template folder
+
+
 
 <hr>
 
