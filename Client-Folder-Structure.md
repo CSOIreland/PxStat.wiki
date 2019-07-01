@@ -1,7 +1,13 @@
 ### Client Folder Structure
 
 Client-Side applications contains folder:
+
 1. #### Root folder files
+<details>
+<summary>
+Root folder files - Details
+</summary>
+
    
 ![rootfolder](https://user-images.githubusercontent.com/5030226/60425855-565bfe00-9beb-11e9-9276-b6888dcfc3c7.PNG)
 
@@ -52,12 +58,61 @@ Each Deployment environment have specific config.json file:
 - "config.json.td"
 - "config.json.uat"
 
-1. #### Root folder - template folder
-
-The template folder
+</details>
 
 
+***
 
+
+2. #### Root folder - Template Folder 
+<details>
+<summary>
+Root folder - Template Folder - Details
+</summary>
+
+The template folder contains HTML, CSS, java script template files loaded at application start (“index.js”). 
+
+
+![TemplateFolder](https://user-images.githubusercontent.com/5030226/60426214-1f3a1c80-9bec-11e9-9a7b-15582573cb20.png)
+
+* "template\footer.html" - footer html markup
+* "template\header.html" - header html markup
+* "template\modal.group.html" - modal.group html markup
+* "template\modal.html" - modal html markup
+* "template\modal.user.html" - modal.user html markup
+* "template\navigation.html" - navigation html markup
+* "template\css" folder - definition CSS styling for HTML temnplates
+> - "template\css\navigation.css"
+> - "template\css\footer.css"
+> - "template\css\header.css"
+* "template\js" folder - definition java script code for HTML temnplates
+> - "template\js\navigation.library.js"
+> - "template\js\entity.js"
+> - "template\js\footer.js"
+> - "template\js\header.js"
+> - "template\js\navigation.js"
+
+</details>
+
+***
+
+3. #### Root folder - css Folder 
+<details>
+<summary>
+Root folder - css Folder - Details
+</summary>
+
+The template folder contains CSS styling defintions for Aplication and specific java script libraries.
+
+* "css\app.bootstrap.guideline.css" - bootstrap base styling definition 
+* "css\app.bootstrap.override.css" - specific override bootstrap base styling definition 
+* "css\app.library.css" - Application library specific styling definition 
+* "css\app.media.css" - Application media library specific styling definition 
+* "css\app.prism.css" - Application prism base library specific styling definition 
+* "css\app.prism.override.css" - Application override prism library specific styling definition  
+* "css\app.xbbcode.css" - Application xbbcode library specific styling definition 
+
+</details>
 <hr>
 
 <p align="right">
