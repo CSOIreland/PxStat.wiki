@@ -59,5 +59,5 @@ api.content.load("#upload-modal-preview .modal-body", "entity/upload/index.previ
 
 
 <p align="right">
-<a href="#Client">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#client-application-entity">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
