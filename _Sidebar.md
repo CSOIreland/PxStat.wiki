@@ -61,7 +61,7 @@
   * Client tier
       * [Making an API Request](https://github.com/PC-Axis/PxStat/wiki/Making-an-API--Request)
       * [Client Folder Structure](https://github.com/PC-Axis/PxStat/wiki/Client-Folder-Structure)
-      * [Client Templates](https://github.com/PC-Axis/PxStat/wiki/Client-Templates)
+      * [Client Templates](https://github.com/PC-Axis/PxStat/wiki/Client-Application-Entity)
       * [Client AJAX Request](https://github.com/PC-Axis/PxStat/wiki/Client-AJAX-Request)
       * [Client 3rd Party Libraries](https://github.com/PC-Axis/PxStat/wiki/Client-3rd-Party-Libraries)
 
