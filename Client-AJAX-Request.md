@@ -90,6 +90,23 @@ If the call is successful, the system will return the data as per the following 
 ### Client AJAX Request - Sync request
 Make sure we are using `{ async: false }` for CREATE, UPDATE, DELETE, exclude for read unless you want to simulate a spinner.
 
+`api.ajax.jsonrpc.request` Method Definition:
+
+```java script
+api.ajax.jsonrpc.request = function (pAPI_URL, 
+                                     pAPI_Method, 
+                                     pAPI_Params, 
+                                     callbackFunctionName_onSuccess, 
+                                     callbackParams_onSuccess, 
+                                     callbackFunctionName_onError, 
+                                     callbackParams_onError, 
+                                     pAJAX_Params) {
+...
+}
+```
+
+Example Code:
+
 ```java script
 app.create.language.ajax.create = function (apiParams) {
     api.ajax.jsonrpc.request(
