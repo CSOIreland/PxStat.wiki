@@ -43,18 +43,25 @@ app.language.ajax.readUpdate = function (idn) {
  { LngIsoCode: idn },
 ```
 
-* include Application callback parameters  at "api.ajax.jsonrpc.request" method 
+* include Application callback parameters (example: `idn`)  at "api.ajax.jsonrpc.request" method 
 
-```java script
-{ LngIsoCode: idn },
+
+```diff
+app.language.ajax.readUpdate = function (idn) {
+   api.ajax.jsonrpc.request(
+    app.config.url.api.private,
+    "PxStat.System.Settings.Language_API.Read",
+    { LngIsoCode: idn },
+    "app.language.callback.readUpdate",
+    idn //Callback Parameter/Parametes/Object
+  );
+};
 ```
 
 * include required Application callback method name at "api.ajax.jsonrpc.request" method 
 ```java script
 "app.language.callback.readUpdate",
 ```
-
-
  
 ### Example request object
 For this example, we are attempting to find out the name of a Language based on the given ISO Code **"ga"**. For this we must tell the application that we're attempting to execute the `Read` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
@@ -88,9 +95,9 @@ app.create.language.ajax.create = function (apiParams) {
     api.ajax.jsonrpc.request(
         app.config.url.api.private,
         "PxStat.Build.PxFileBuild_API.Create",
-        apiParams,
+        apiParams, //API Parameters request
         "app.create.language.callback.create",
-        apiParams,
+        apiParams, //API Parameters callback
         null,
         null,
         { async: false });
