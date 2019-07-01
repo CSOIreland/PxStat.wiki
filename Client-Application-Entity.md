@@ -1,29 +1,16 @@
 ### Client Application Entity
-The available Client Templates
 
-### JS Templates
+Specific Client Application HTML, CSS, java script code is defined under specific folder under root the "Entity" folder.
 
-Properties:
-* entity.js
-
-#### Root folder - `entity` Folder 
+#### Upload Application - "Upload" folder of "Root" folder - `entity`
 <details>
 <summary>
-Root folder - `entity` Folder - Details
+Upload Application - "Upload" folder of "Root" folder - `entity - Details
+
 </summary>
 
-The `entity` folder contains HTML, CSS, java script code for Specific Applications.
+The "Upload" folder of "Root" folder contains HTML, CSS, java script code for the Upload Application.
 
- - entity\build" - HTML, CSS, java script code for `Build` Application
- - entity\configuration" - HTML, CSS, java script code for `Configuration` Application
- - entity\data" - HTML, CSS, java script code for `Data` Application
- - entity\developer" - HTML, CSS, java script code for `Developer` Application
- - entity\keyword" - HTML, CSS, java script code for `Keyword` Application
- - entity\manage" - HTML, CSS, java script code for `Manage` Application
- - entity\release" - HTML, CSS, java script code for `Release` Application
- - entity\upload" - HTML, CSS, java script code for `Upload` Application
-
-Example Upload Application: 
 - Web browser screen shot
 
 ![Data Upload - web](https://user-images.githubusercontent.com/5030226/60430243-bd31e500-9bf4-11e9-9077-d8dc5c16b091.png)
@@ -32,12 +19,44 @@ Example Upload Application:
 
 ![Data Upload - code](https://user-images.githubusercontent.com/5030226/60430251-c15e0280-9bf4-11e9-908a-4949497c3fd5.png)
 
+
+## 1. The "entity\upload" folder- HTML, CSS, java script code for `Upload` Application
+
+-  entity\upload\css"
+> - upload.css - the Upload Application specific CSS styling code
+
+  - entity\upload\js"
+> - entity\upload\js\upload.js" - the Upload Application specific java script "ready document" `upload` code
+> - entity\upload\js\upload.library.js" - the Upload Application specific java script `upload.library` code
+> - entity\upload\js\upload.panel.js" - the Upload Application specific java script panel "ready document" `upload.panel` code
+> - entity\upload\js\upload.panel.library.js" - the Upload Application specific java script `upload.panel.library` code
+> - entity\upload\js\upload.preview.js" - the Upload Application specific java script "ready document" `upload.preview` code
+
+  - entity\upload\index.html" - the Upload Application specific `index` HTML code
+  - entity\upload\index.panel.html" - the Upload Application specific `index.panel` HTML code
+  - entity\upload\index.preview.html" - the Upload Application specific `index.preview` HTML code
+
+The entry Application (entity) page "index.html" load the "upload.js",  "upload.library.js" and any other required libraries.
+
+The "index.panel.html" HTML code for "Allowed File Formats" at Side panel is loaded via "api.content.load" method at "upload.js".
+
+```javascript
+api.content.load("#panel", "entity/upload/index.panel.html");
+```
+
+
+
+
+The "index.preview.html" HTML code for Preview file content is loaded via "api.content.load" method at "upload.library.js".
+
+```javascript
+api.content.load("#upload-modal-preview .modal-body", "entity/upload/index.preview.html");
+```
+
 </details>
 
 <hr>
 
-
-<hr>
 
 <p align="right">
 <a href="#Client">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
