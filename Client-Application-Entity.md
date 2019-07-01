@@ -1,4 +1,4 @@
-### Client Application Entity Summary
+### Client Application Entity
 The available Client Templates
 
 ### JS Templates
@@ -6,7 +6,7 @@ The available Client Templates
 Properties:
 * entity.js
 
-5. #### Root folder - `entity` Folder 
+#### Root folder - `entity` Folder 
 <details>
 <summary>
 Root folder - `entity` Folder - Details
