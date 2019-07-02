@@ -1,7 +1,8 @@
 ### Summary
-The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
+The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a **POST** method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
 
-**N.B.** The GET method is disabled by default and it is recommended to keep it disabled especially for a Live environment. By the way, you can enable it by changing the `handlers `in the _Web.config_ for a Test & Developemnt environment.
+**N.B.** The **GET** method is enabled as well but it is recommended to use it only for debugging or URL ReWrite (i.e.  if you want to provide shortcuts or backward compatibility with a previous system).
+You can change the `verb `in the `handlers `section of the `Web.config`
 
 ```xml
 <handlers>
@@ -23,7 +24,7 @@ If you are using Postman, set the following items for the request:
 * In the Body tab, enable the "Raw" radio button and change the text type to JSON(application/json)
 * Compose the JSON call in the text window and press Send
 
-You may also make a JSON-RPC call via a browser (this will, de facto, be a GET request that must be enabled as described above).  Type the following into the URL window of the browser:<p>
+You may also make a JSON-RPC call via a browser (this will, de facto, be a GET request).  Type the following into the URL window of the browser:<p>
 
 ```json
 http://[your url]/api.jsonrpc/?data={"jsonrpc": "2.0", "method" : "PxStat.System.Settings.Language_API.Read", "params" : { "LngIsoCode":"ga" }, "id": "1" }
