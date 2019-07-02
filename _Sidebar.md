@@ -1,8 +1,8 @@
  <details>
 <summary>Installation</summary>
 
-  * [Requirements](Requirements)
   * [Architecture](Architecture)
+  * [Requirements](Installation-Requirements)
   * [Client tier](Installation-of-Client-tier)
   * [Server tier](Installation-of-Server-tier)
   * [Cache tier](Installation-of-Cache-tier)
