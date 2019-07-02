@@ -1,4 +1,4 @@
-Please read the [Requirements](Requirements) first.
+Please read the [Requirements](Installation-Requirements) first.
 
 ### Create folders to store your Client side files.
 
