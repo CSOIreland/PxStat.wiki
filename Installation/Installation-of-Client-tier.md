@@ -1,5 +1,6 @@
-### Create folders to store your Client side files.
+Please read the [Requirements](Requirements) first.
 
+### Create folders to store your Client side files.
 
 [[/images/Installation-Client/createiis.png]]
 
