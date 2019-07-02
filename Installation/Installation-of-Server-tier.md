@@ -2,11 +2,7 @@
 
 [[/images/Installation-Server/createiis.png]]
 
-
-
-### Open Command Prompt and go to the `server `folder created above
-add screenshot
-
+### Open Command Prompt and go to the `ws `folder created above
 
 ### Run the following code to create the `public `and `private `Hard Links / Directory Junctions
 `mklink /j private server` 
