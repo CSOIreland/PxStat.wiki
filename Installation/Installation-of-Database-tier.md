@@ -14,7 +14,7 @@ The items selected in blue are optional depending on your organisations password
 
 ### Install the AlwaysEncrypted Certificate on the Server
 
-[[Installation-of-AlwaysEncrypted-Certificate]]
+[[Installation-of-Always-Encrypted-Certificate]]
 
 ### Run **Windows PowerShell** script as Administrator. 
 
