@@ -28,46 +28,65 @@ Font Awesome is designed to be used with inline elements and we recommend sticki
 > DataTables is a plug-in for the jQuery Javascript library. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds all of these advanced features to any HTML table.
 
 *  [Datatables Bootstrap](https://datatables.net/examples/styling/bootstrap4)
-> 
-*  [Datatables Buttons](https://datatables.net)
-> 
+> As with Bootstrap 3, DataTables can also be integrated seamlessly with Bootstrap 4. This integration is done simply by including the DataTables Bootstrap 4 files (CSS and JS) which sets the defaults needed for DataTables to be initialised as normal, as shown in this example.
+
+*  [Datatables Buttons](https://datatables.net/extensions/buttons/)
+> Editor can display buttons in each of its editing modes (edit(), bubble() and inline()) which, typically, provides the end user with a method of saving the form, or optionally closing it. However, the buttons shown are exceptionally configurable and can be configured to perform almost any action as they will run a defined function when activated.
 
 *  [Datatables Responsive](https://datatables.net/extensions/responsive/)
-> 
+> In the modern world of responsive web design tables can often cause a particular problem for designers due to their row based layout. Responsive is an extension for DataTables that resolves that problem by optimising the table's layout for different screen sizes through the dynamic insertion and removal of columns from the table.
+
 *  [MomentJS](https://momentjs.com)
-> 
+> Parse, validate, manipulate, and display dates and times in JavaScript.
+
 *  [Datetime for Moment](https://datatables.net/plug-ins/sorting/datetime-moment)
-> 
+> This plug-in for DataTables represents the ultimate option in extensibility for sorting date / time strings correctly. It uses Moment.js to create automatic type detection and sorting plug-ins for DataTables based on a given format. This way, DataTables will automatically detect your temporal information and sort it correctly.
+
 *  [Bootstable](https://www.jqueryscript.net/table/table-editing-creation-bootstable.html)
-> 
+> Dynamic Table Row Editing And Creation Plugin For Bootstrap 4 - Bootstable
+
 *  [Editable-table](https://github.com/mindmup/editable-table)
-> 
+> jQuery plugin turns any table into an editable spreadsheet.
+
 *  [Date Range Picker](http://www.daterangepicker.com/)
-> 
-*  [Highcharts](https://code.highcharts.com/highcharts.js)
-> 
+> A JavaScript component for choosing date ranges, dates and times.
+
+*  [Highcharts](https://www.highcharts.com/)
+> Make your data come alive. Highcharts makes it easy for developers to set up interactive charts in their web pages
+
 *  [Google Charts](https://developers.google.com/chart/)
-> 
+> Display live data on your site. Google chart tools are powerful, simple to use, and free. Try out our rich gallery of interactive charts and data tools.
+
 *  [JQuery Validate](https://jqueryvalidation.org/)
-> 
+> This jQuery plugin makes simple clientside form validation easy, whilst still offering plenty of customization options.
+
 *  [JSON-Stat](https://json-stat.com/)
-> 
-*  [JSON-Stat GitHub](https://github.com/badosa/JSON-stat)
-> 
+> The JSON-stat format is a simple lightweight JSON format for data dissemination. It is based in a cube model that arises from the evidence that the most common form of data dissemination is the tabular form. In this cube model, datasets are organized in dimensions. Dimensions are organized in categories.
+
+*  [JSON-Stat Javascript Toolkit (JJT) GitHub](https://github.com/badosa/JSON-stat)
+>  The goal of the JSON-stat Javascript Toolkit (JJT) is to help dealing with JSON-stat responses in Javascript.
+
 *  [JQuery-CSV](https://github.com/typeiii/jquery-csv)
-> 
+> jQuery-csv is an artifact of a simpler time (ie 2012) when the JS library ecosystem was still very underdeveloped. This was the first and still is one of the fastest spec compliant CSV parsers available.
+This is a complete, customizable, battle tested, performance optimized CSV parser that follows the traditional jQuery-style of syntax. Convert a CSV String to an array. Convert a multi-line CSV string to a 2D array. Convert a multi-line CSV string to an array of objects.
+
 *  [Bootstrap Toggle](http://www.bootstraptoggle.com/)
-> 
+> Bootstrap Toggle is a highly flexible Bootstrap plugin that converts checkboxes into toggles
+
 *  [Bootstrap Pagination](https://github.com/josecebe/twbs-pagination)
-> 
+> This jQuery plugin simplifies the usage of Bootstrap Pagintion. It uses appropriate classes: .pagination (you change this one), .active and .disabled. 
+
 *  [ClipboardJS](https://clipboardjs.com/)
->  
+>  A modern approach to copy text to clipboard.No Flash. No frameworks.
+
 *  [Select2](https://select2.org/)
-> 
+> Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options.
+
 *  [xBBcode](https://www.npmjs.com/package/xbbcode-parser/)
-> 
+> This is an extendible BBCode parser for JavaScript.
+
 *  [PrismJS 1.16.0](https://prismjs.com/download.html#themes=prism&languages=clike+json&plugins=line-numbers)
-> 
+> Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in thousands of websites, including some of those you visit daily.
 
 <hr>
 
