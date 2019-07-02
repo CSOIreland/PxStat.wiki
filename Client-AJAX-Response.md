@@ -121,5 +121,5 @@ If the call is successful, the system will return the data as per the following 
 <hr>
 
 <p align="right">
-<a href="#client-ajax-request">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#client-ajax-response">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
