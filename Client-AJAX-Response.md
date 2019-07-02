@@ -2,10 +2,12 @@
 
 ### Summary
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
-The Client AJAX Response will contain "data" or string with value "success" (app.constant.js = > C_APP_API_SUCCESS)
+The Client AJAX Response will contain "data" or string with value "success" (app.constant.js = > C_APP_API_SUCCESS).
 
-### For Client AJAX Response quest, set check response.data as below:
+### For Client AJAX response, set check response.data as below:
 #### * Read Application java script method (API Read)
+
+For reading data for display (API Read Method) add if statement `if (response.data !== undefined)`
 
 ```java script
 app.language.callback.read = function (response) {
@@ -23,6 +25,7 @@ app.language.callback.read = function (response) {
 
 #### * Read Application java script method (API Read) for Update/Edit record
 
+For reading data for update record (API Read Method) add if statement `if (response.data)`
 
 ```java script
 
@@ -48,6 +51,8 @@ app.language.callback.readUpdate = function (response, idn) {
 ```
 
 #### * Create/Update/Delete Application java script method (API Create/Update/Delete)
+
+For reading data for update record (API  Create/Update/Delete Method) add if statement `if (response.data == C_APP_API_SUCCESS)`
 
 ```java script
 app.language.callback.create = function (response, callbackParam) {
@@ -115,7 +120,7 @@ For this example, we are attempting to find out the name of a Language based on 
 
 ### Example response object Create
 
-In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Read` and there is one parameter `"LngIsoCode":"rr"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
+In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Create` and there is one parameter `"LngIsoCode":"rr"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
 
 If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
@@ -123,6 +128,39 @@ If the call is successful, the system will return the data as per the following 
 {
     "jsonrpc": "2.0",
     "data": "success",
+    "id": "2"
+}
+```
+
+## 2. Example API Delete (Scenario: delete non existent record)
+
+### Example request object Delete (Scenario: delete non existent record)
+For this example, we are attempting to find out the name of a Language based on the given ISO Code **"xxxxx"**. For this we must tell the application that we're attempting to execute the `Delete` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
+
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.System.Settings.Language_API.Delete",
+    "params": {
+        "LngIsoCode": "xxxxx"
+    },
+    "id": "2"
+}
+```
+
+### Example response object Delete (Scenario: delete non existent record)
+
+In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Delete` and there is one parameter `"LngIsoCode":"xxxxx"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
+
+In this case scenario the call is unsuccessful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
+
+```json
+{
+    "jsonrpc": "2.0",
+    "error": {
+        "code": -32099,
+        "message": "Validation failed. Please review your input."
+    },
     "id": "2"
 }
 ```
