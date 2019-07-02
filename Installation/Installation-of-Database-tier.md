@@ -1,3 +1,5 @@
+Please read the [Requirements](Requirements) first.
+
 ### Create a SysAdmin user (`DB_SYS_ADMIN`) with SQL Server Authentication.
 
 The items selected in blue are optional depending on your organisations password policy. 
