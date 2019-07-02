@@ -5,7 +5,7 @@ The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wik
 The Client AJAX Response will contain "data" or string with value "success" (app.constant.js = > C_APP_API_SUCCESS).
 
 ### For Client AJAX response, set check response.data as below:
-#### * Read Application java script method (API Read)
+* #### Read Application java script method (API Read)
 
 For reading data for display (API Read Method) add if statement `if (response.data !== undefined)`
 
@@ -23,7 +23,7 @@ app.language.callback.read = function (response) {
 };
 ```
 
-#### * Read Application java script method (API Read) for Update/Edit record
+* #### Read Application java script method (API Read) for Update/Edit record
 
 For reading data for update record (API Read Method) add if statement `if (response.data)`
 
@@ -50,7 +50,7 @@ app.language.callback.readUpdate = function (response, idn) {
 
 ```
 
-#### * Create/Update/Delete Application java script method (API Create/Update/Delete)
+* #### Create/Update/Delete Application java script method (API Create/Update/Delete)
 
 For reading data for update record (API  Create/Update/Delete Method) add if statement `if (response.data == C_APP_API_SUCCESS)`
 
@@ -65,6 +65,8 @@ app.language.callback.create = function (response, callbackParam) {
   } else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
 };
 ```
+<hr>
+
 ## 1. Example API Read
 
 ### Example request object Read
@@ -131,8 +133,9 @@ If the call is successful, the system will return the data as per the following 
     "id": "2"
 }
 ```
+<hr>
 
-## 2. Example API Delete (Scenario: delete non existent record)
+## 3. Example API Delete (Scenario: delete non existent record)
 
 ### Example request object Delete (Scenario: delete non existent record)
 For this example, we are attempting to find out the name of a Language based on the given ISO Code **"xxxxx"**. For this we must tell the application that we're attempting to execute the `Delete` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
