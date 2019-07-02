@@ -11,22 +11,27 @@ Root folder files - Details
    
 ![rootfolder](https://user-images.githubusercontent.com/5030226/60425855-565bfe00-9beb-11e9-9276-b6888dcfc3c7.PNG)
 
-1.1. "index.html" main entry for application (https://domain.name/index.html#)
->The file contains all necessary HTML setting and loading required external java script libraries (CDN), CSS, icons, >fonts, Client-Side Applications constants, configurations and libraries. The file contains main HTML structure of Client->Side Applications and loading java script code: “index.js”.
+1.1. `index.html` main entry for application (https://domain.name/index.html#)
+>The file contains all necessary HTML setting and loading required external java script libraries (CDN), CSS, icons, >fonts, Client-Side Applications constants, configurations and libraries. The file contains main HTML structure of Client->Side Applications and loading java script code: `index.js`.
 
 ![Client-Side Main](https://user-images.githubusercontent.com/5030226/60424790-ffedc000-9be8-11e9-9572-dc8c95c00390.png)
 
-1.2 “index.js”
+1.2 `index.js`
 Contains code run after document ready (laded) "index.html".
 
->The code loading applications HTML files: 
->-	Navigation Menu (“navigation.html”),
->-	Header (“header.html”),
->-	Footer (“footer.html”),
->-	Spinner, Modals, alerts etc,
->-	Load default Navigation Menu “Data” ("entity/data/", "#nav-link-data")
+> The code loading applications HTML files: 
+-	Navigation Menu (`navigation.html`),
+-	Header (`header.html`),
+-	Footer (`footer.html`),
+-	Spinner, Modals, alerts etc,
+-	Load default Navigation Menu “Data” ("entity/data/", "#nav-link-data")
+>
+```java script
+// Default entity on page load
+  api.content.goTo("entity/data/", "#nav-link-data");
+```
 
-1.3 “config.json”
+1.3 `config.json`
 
 Contains Client-Side applications default configuration parameters and constants.
 
@@ -42,6 +47,7 @@ Example:
 	},
 ```
 - Default System Date Display: `mask.datatime.display`
+
 ```json
 "mask": {
 		"datatime": {
@@ -53,10 +59,10 @@ Example:
 	},
 ```
 
-Each Deployment environment have specific config.json file: 
-- "config.json.live"
-- "config.json.td"
-- "config.json.uat"
+Each Deployment environment have specific `config.json` file: 
+- `config.json.live`
+- `config.json.td`
+- `config.json.uat`
 
 </details>
 
@@ -70,27 +76,27 @@ Each Deployment environment have specific config.json file:
 Root folder - Template Folder - Details
 </summary>
 
-The template folder contains HTML, CSS, java script template files loaded at application start (“index.js”). 
+The template folder contains HTML, CSS, java script template files loaded at application start (`index.js`). 
 
 
 ![TemplateFolder](https://user-images.githubusercontent.com/5030226/60426214-1f3a1c80-9bec-11e9-9a7b-15582573cb20.png)
 
-* "template\footer.html" - footer html markup
-* "template\header.html" - header html markup
-* "template\modal.group.html" - modal.group html markup
-* "template\modal.html" - modal html markup
-* "template\modal.user.html" - modal.user html markup
-* "template\navigation.html" - navigation html markup
-* "template\css" folder - definition CSS styling for HTML temnplates
-> - "template\css\navigation.css"
-> - "template\css\footer.css"
-> - "template\css\header.css"
-* "template\js" folder - definition java script code for HTML temnplates
-> - "template\js\navigation.library.js"
-> - "template\js\entity.js"
-> - "template\js\footer.js"
-> - "template\js\header.js"
-> - "template\js\navigation.js"
+* `template\footer.html` - footer html markup
+* `template\header.html` - header html markup
+* `template\modal.group.html` - modal.group html markup
+* `template\modal.html` - modal html markup
+* `template\modal.user.html` - modal.user html markup
+* `template\navigation.html` - navigation html markup
+* `template\css folder` - definition CSS styling for HTML temnplates
+> - `template\css\navigation.css`
+> - `template\css\footer.css`
+> - `template\css\header.css`
+* template\js folder - definition java script code for HTML templates
+> - `template\js\navigation.library.js`
+> - `template\js\entity.js`
+> - `template\js\footer.js`
+> - `template\js\header.js`
+> - `template\js\navigation.js`
 
 </details>
 
@@ -106,13 +112,13 @@ The template folder contains CSS styling definitions for Application and specifi
 
 ![Root folder - css Folder](https://user-images.githubusercontent.com/5030226/60427828-6aa1fa00-9bef-11e9-9e0f-d8c36e9c4d01.PNG)
 
-* "css\app.bootstrap.guideline.css" - bootstrap base styling definition 
-* "css\app.bootstrap.override.css" - specific override bootstrap base styling definition 
-* "css\app.library.css" - Application library specific styling definition 
-* "css\app.media.css" - Application media library specific styling definition 
-* "css\app.prism.css" - Application prism base library specific styling definition 
-* "css\app.prism.override.css" - Application override prism library specific styling definition  
-* "css\app.xbbcode.css" - Application xbbcode library specific styling definition 
+* `css\app.bootstrap.guideline.css` - bootstrap base styling definition 
+* `css\app.bootstrap.override.css` - specific override bootstrap base styling definition 
+* `css\app.library.css` - Application library specific styling definition 
+* `css\app.media.css` - Application media library specific styling definition 
+* `css\app.prism.css` - Application prism base library specific styling definition 
+* `css\app.prism.override.css` - Application override prism library specific styling definition  
+* `css\app.xbbcode.css` - Application xbbcode library specific styling definition 
 
 </details>
 
@@ -128,18 +134,18 @@ The template folder contains java script code for Specific Application and speci
 
 ![Root folder - js Folder](https://user-images.githubusercontent.com/5030226/60428000-d08e8180-9bef-11e9-852b-681f854bf581.PNG)
 
-- js\app.bootstable.js" - java script code for Specific `bootstable `library
-- js\app.config.js" - java script code for Specific Application `config`(Load config.json file)
-- js\app.constant.js" - java script code for Specific Application `constant` (Definitions of constant)
-- js\app.global.js" - java script code for Specific Application - DEPRECATED
-- js\app.library.group.js" - java script code for Specific Application `group` shared library
-- js\app.library.js" - java script code for Specific Application shared `library`
-- js\app.library.user.js"- java script code for Specific Application `user`shared library
-- js\app.mindmup.editabletable.js" - java script code for Specific `mindmup.editabletable `library
-- js\app.plugin.js" - java script code for Specific `plugin` library
-- js\app.prism.js" - java script code for Specific`prism` library
-- js\app.twbs-pagination.min.js" - java script code for Specific `twbs-pagination`library
-- js\app.xbbcode.js" - java script code for Specific `xbbcode` library
+- `js\app.bootstable.js` - `java script code for Specific `bootstable `library
+- `js\app.config.js` - `java script code for Specific Application `config`(Load config.json file)
+- `js\app.constant.js` - `java script code for Specific Application `constant` (Definitions of constant)
+- `js\app.global.js` - `java script code for Specific Application - `DEPRECATED
+- `js\app.library.group.js` - `java script code for Specific Application `group` shared library
+- `js\app.library.js` - `java script code for Specific Application shared `library`
+- `js\app.library.user.js`- `java script code for Specific Application `user`shared library
+- `js\app.mindmup.editabletable.js` - `java script code for Specific `mindmup.editabletable `library
+- `js\app.plugin.js` - `java script code for Specific `plugin` library
+- `js\app.prism.js` - `java script code for Specific`prism` library
+- `js\app.twbs-pagination.min.js` - `java script code for Specific `twbs-pagination`library
+- `js\app.xbbcode.js` - `java script code for Specific `xbbcode` library
 
 </details>
 
@@ -153,14 +159,14 @@ Root folder - `entity` Folder - Details
 
 The `entity` folder contains HTML, CSS, java script code for Specific Applications.
 
- - entity\build" - HTML, CSS, java script code for `Build` Application
- - entity\configuration" - HTML, CSS, java script code for `Configuration` Application
- - entity\data" - HTML, CSS, java script code for `Data` Application
- - entity\developer" - HTML, CSS, java script code for `Developer` Application
- - entity\keyword" - HTML, CSS, java script code for `Keyword` Application
- - entity\manage" - HTML, CSS, java script code for `Manage` Application
- - entity\release" - HTML, CSS, java script code for `Release` Application
- - entity\upload" - HTML, CSS, java script code for `Upload` Application
+ - `entity\build` - HTML, CSS, java script code for `Build` Application
+ - `entity\configuration` - HTML, CSS, java script code for `Configuration` Application
+ - `entity\data` - HTML, CSS, java script code for `Data` Application
+ - `entity\developer` - HTML, CSS, java script code for `Developer` Application
+ - `entity\keyword` - HTML, CSS, java script code for `Keyword` Application
+ - `entity\manage` - HTML, CSS, java script code for `Manage` Application
+ - `entity\release` - HTML, CSS, java script code for `Release` Application
+ - `entity\upload` - HTML, CSS, java script code for `Upload` Application
 
 Example Upload Application: 
 - Web browser screen shot
