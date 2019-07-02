@@ -1,4 +1,4 @@
-Please read the [Requirements](Requirements) first.
+Please read the [Requirements](Installation-Requirements) first.
 
 ### Create a SysAdmin user (`DB_SYS_ADMIN`) with SQL Server Authentication.
 
