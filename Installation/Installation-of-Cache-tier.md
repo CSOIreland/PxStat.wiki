@@ -1,4 +1,4 @@
-The present documentation is based on the compiled version of **MemCacheD (1.5.15)** and the **NSSM (2.24)** both for Windows 64bit.
+Please read the [Requirements](Requirements) first.
 
 ### Download stable Windows Binaries for **MemCacheD**  (https://github.com/nono303/memcached)
 
