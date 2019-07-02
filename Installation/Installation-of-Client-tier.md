@@ -1,7 +1,3 @@
-The present documentation is based on on the following environment:
-* Microsoft Windows Server 2012 R2 Standard
-* IIS 8.5 - Internet Information Services
-
 ### Create folders to store your Client side files.
 
 
