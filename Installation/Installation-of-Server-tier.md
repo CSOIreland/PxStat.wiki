@@ -1,8 +1,3 @@
-The present documentation is based on on the following environment:
-* Microsoft Windows Server 2012 R2 Standard, Version 6.2 (Build 9200) 
-* IIS 8.5 - Internet Information Services (Version 8.5.9600.16384)
-* .NET Framework 4.7.2
-
 ### Create a `server` folder to store your Server side files.
 
 [[/images/Installation-Server/createiis.png]]
