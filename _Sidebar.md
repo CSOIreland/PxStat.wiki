@@ -58,7 +58,6 @@
  
 <details>
 <summary>Developer</summary>
-
   * Client tier
       * [Folder Structure](Client-Folder-Structure)
       * [Client Application Entity](https://github.com/PC-Axis/PxStat/wiki/Client-Application-Entity)
