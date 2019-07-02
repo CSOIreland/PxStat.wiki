@@ -4,8 +4,8 @@
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
 The Client AJAX Response will contain "data" or string with value "success" (app.constant.js = > C_APP_API_SUCCESS)
 
-For Client AJAX Response quest, set check response.data as below:
-* Read Application java script method (API Read)
+### For Client AJAX Response quest, set check response.data as below:
+#### * Read Application java script method (API Read)
 
 ```java script
 app.language.callback.read = function (response) {
@@ -21,7 +21,7 @@ app.language.callback.read = function (response) {
 };
 ```
 
-* Read Application java script method (API Read) for Update/Edit record
+#### * Read Application java script method (API Read) for Update/Edit record
 
 
 ```java script
@@ -47,7 +47,7 @@ app.language.callback.readUpdate = function (response, idn) {
 
 ```
 
-* Create/Update/Delete Application java script method (API Create/Update/Delete)
+#### * Create/Update/Delete Application java script method (API Create/Update/Delete)
 
 ```java script
 app.language.callback.create = function (response, callbackParam) {
@@ -60,6 +60,7 @@ app.language.callback.create = function (response, callbackParam) {
   } else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
 };
 ```
+## 1. Example API Read
 
 ### Example request object Read
 For this example, we are attempting to find out the name of a Language based on the given ISO Code **"ga"**. For this we must tell the application that we're attempting to execute the `Read` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
@@ -83,6 +84,38 @@ If the call is successful, the system will return the data as per the following 
 
 ```json
 {"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}
+```
+<hr>
+
+## 2. Example API Create
+
+### Example request object Create
+For this example, we are attempting to find out the name of a Language based on the given ISO Code **"rr"**. For this we must tell the application that we're attempting to execute the `Create` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
+
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.System.Settings.Language_API.Create",
+    "params": {
+        "LngIsoCode": "rr",
+        "LngIsoName": "rr"
+    },
+    "id": "2"
+}
+```
+
+### Example response object Create
+
+In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Read` and there is one parameter `"LngIsoCode":"rr"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
+
+If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
+
+```json
+{
+    "jsonrpc": "2.0",
+    "data": "success",
+    "id": "2"
+}
 ```
 
 <hr>
