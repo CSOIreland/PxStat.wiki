@@ -1,4 +1,4 @@
-Please read the [Requirements](Requirements) first.
+Please read the [Requirements](Installation-Requirements) first.
 
 ### Download stable Windows Binaries for **MemCacheD**  (https://github.com/nono303/memcached)
 
