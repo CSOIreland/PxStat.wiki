@@ -1,13 +1,13 @@
  <details>
 <summary>Installation</summary>
 
-  * [Requirements](Architecture2)
-  * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Installation/Architecture)
-  * [Client tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-tier)
-  * [Server tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-tier)
-  * [Cache tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Cache-tier)
-  * [DB tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Database-tier)
-  * [AlwaysEncrypted Certificate](https://github.com/PC-Axis/PXStat/wiki/Installation-of-AlwaysEncrypted-Certificate)
+  * [Requirements](Requirements)
+  * [Architecture](Architecture)
+  * [Client tier](Installation-of-Client-tier)
+  * [Server tier](Installation-of-Server-tier)
+  * [Cache tier](Installation-of-Cache-tier)
+  * [DB tier](Installation-of-Database-tier)
+  * [AlwaysEncrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
  </details>
  
