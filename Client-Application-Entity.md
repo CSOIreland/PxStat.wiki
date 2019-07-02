@@ -2,10 +2,10 @@
 
 Specific Client Application HTML, CSS, java script code is defined under specific folder under root the `Entity` folder.
 
-#### Upload Application - "Upload" folder of "Root" folder - `entity`
+#### Upload Application - `Upload` folder of `Root` folder - `entity`
 <details>
 <summary>
-Upload Application - "Upload" folder of "Root" folder - `entity - Details
+Upload Application - `Upload` folder of `Root` folder - `entity - Details
 
 </summary>
 
