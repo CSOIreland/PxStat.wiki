@@ -2,7 +2,7 @@
 <summary>Installation</summary>
 
   * [Requirements](https://github.com/PC-Axis/PXStat/wiki/Requirements)
-  * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Architecture)
+  * [Architecture](https://github.com/PC-Axis/PXStat/wiki/Installation/Architecture)
   * [Client tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Client-tier)
   * [Server tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Server-tier)
   * [Cache tier](https://github.com/PC-Axis/PXStat/wiki/Installation-of-Cache-tier)
