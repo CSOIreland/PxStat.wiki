@@ -1,7 +1,5 @@
 ### Client 3rd Party Libraries
 
-![upload-modal-preview](https://user-images.githubusercontent.com/52486201/60580216-99011000-9d7c-11e9-9009-f68a0c46d37d.PNG)
-
 * [JQuery 3.X](https://jquery.com/?target=_blank)
 > jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript. 
 
@@ -89,9 +87,6 @@ This is a complete, customizable, battle tested, performance optimized CSV parse
 
 *  [PrismJS 1.16.0](https://prismjs.com/download.html#themes=prism&languages=clike+json&plugins=line-numbers)
 > Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in thousands of websites, including some of those you visit daily.
-
-
-![upload-modal-preview](https://user-images.githubusercontent.com/5030226/60580343-da91bb00-9d7c-11e9-9739-ddf032d44956.PNG)
 
 <hr>
 
