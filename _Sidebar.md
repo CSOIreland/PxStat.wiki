@@ -68,7 +68,7 @@
       * [3rd Party Libraries](Client-3rd-Party-Libraries)
       
   * Server tier
-      * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
+      * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/Server-Custom-Attributes)
       * [Multilingual Support](https://github.com/PC-Axis/PxStat/wiki/Multilingual-Support)
       * [Base Templates](https://github.com/PC-Axis/PxStat/wiki/Base-Templates)
       * [DTO](https://github.com/PC-Axis/PxStat/wiki/DTO)
