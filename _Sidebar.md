@@ -69,7 +69,7 @@
       
   * Server tier
       * [Custom Attributes](Server-Custom-Attributes)
-      * [Multilingual Support](Multilingual-Support)
+      * [Multilingual Support](Server-Multilingual-Support)
       * [Base Templates](Server-Base-Templates)
       * [DTO](Server-DTO)
       * [BSO](Server-BSO)
