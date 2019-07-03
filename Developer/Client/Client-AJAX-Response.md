@@ -2,7 +2,7 @@
 
 ### Summary
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
-The Client AJAX Response will contain "data" or string with value "success" (`app.constant.js` = > `C_APP_API_SUCCESS`).
+The Client AJAX Response `response.data` will contain "data" or string with value "success" (`app.constant.js` = > `C_APP_API_SUCCESS`). The Client AJAX Response `response.error` will contain the `error` and `response.error.message` message in the case of error scenario.
 
 ### 1. For Client AJAX response, set check response.error as below:
 * #### Read Application java script method (API Read)
