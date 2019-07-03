@@ -8,7 +8,7 @@ Calls to the API will typically be from a structured front-end. However, you may
 
 
 for Client AJAX Request, set the following items for the request:
-* create java script method Method for specific application using "api.ajax.jsonrpc.request" method 
+* create java script method Method for specific application using `api.ajax.jsonrpc.request` method 
 
 Example:
 
@@ -24,26 +24,30 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-* Ensure that the correct URL is used from configuration "config.json" by deployment environment file 
+* Ensure that the correct URL is used from configuration `config.json` by deployment environment file 
 
-> (http://[your url]/api.jsonrpc/)
+```json
 
-> - "app.config.url.api.private" - private API service URL.
-> - "app.config.url.api.public" - public API service URL.
+ (http://[your url]/api.jsonrpc/)
 
-* include required API Service method name at "api.ajax.jsonrpc.request" method 
+ ```
+
+> - `app.config.url.api.private` - private API service URL.
+> - `app.config.url.api.public` - public API service URL.
+
+* include required API Service method name at `api.ajax.jsonrpc.request` method 
 
 ```java script
  "PxStat.System.Settings.Language_API.Read",
 ```
 
-* include required request parameters for API service method "PxStat.System.Settings.Language_API.Read"," at "api.ajax.jsonrpc.request" method 
+* include required request parameters for API service method `PxStat.System.Settings.Language_API.Read`, at `api.ajax.jsonrpc.request` method 
 
 ```java script
  { LngIsoCode: idn },
 ```
 
-* include Application callback parameters (example: `idn`)  at "api.ajax.jsonrpc.request" method 
+* include Application callback parameters (example: `idn`)  at `api.ajax.jsonrpc.request` method 
 
 
 ```java script
@@ -58,7 +62,7 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-* include required Application callback method name at "api.ajax.jsonrpc.request" method 
+* include required Application callback method name at `api.ajax.jsonrpc.request` method 
 ```java script
 "app.language.callback.readUpdate",
 ```
@@ -84,7 +88,16 @@ In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Lang
 If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
 ```json
-{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}
+{
+    "jsonrpc": "2.0",
+    "data": [
+        {
+            "LngIsoCode": "ga",
+            "LngIsoName": "Irish"
+        }
+    ],
+    "id": "2"
+}
 ```
 
 ### Client AJAX Request - Sync request
