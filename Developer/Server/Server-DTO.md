@@ -23,3 +23,8 @@ The constructor is used in order to populate the DTO properties with the Request
 
 In this case, the DTO has two properties and the constructor is used to populate the properties from the parameters. Also note that the  LngIsoCode property takes the [LowerCase] custom attribute.
 
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
