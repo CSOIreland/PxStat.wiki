@@ -1,8 +1,8 @@
 ### Summary
-The available API classes generally call BSO classes in order to Create, Read,Update, Delete and other functions. Because most of the BSO classes share a great deal of functionality, it is useful to confine these common functions to base classes and allow the individual BSO classes to inherit them. The BaseTemplate class is defined as a Generic in order for it to use a variety of DTO and Validator objects, and the inheriting classes use similar generics in order to inject the DTO and Validator objects.
+The available API classes generally call BSO classes in order to Create, Read,Update, Delete and other functions. Because most of the BSO classes share a great deal of functionality, it is useful to confine these common functions to base classes and allow the individual BSO classes to inherit them. The Base Template class is defined as a Generic in order for it to use a variety of DTO and Validator objects, and the inheriting classes use similar generics in order to inject the DTO and Validator objects.
 
-### BaseTemplate
-All of the other BaseTemplate classes inherit this class. 
+### Base Template
+All of the other Base Template classes inherit this class. 
 
 Properties:
 * Ado - An instance of the ADO class to enable database interaction
@@ -38,26 +38,32 @@ Default Methods
 * HasUserToBeAuthenticated
 * IsUserAuthenticated
 
-### BaseTemplateRead
-Inherits the BaseTemplate. Inherited by BSO_Read classes.
+### Base Template Read
+Inherits the Base Template. Inherited by BSO_Read classes.
 
 Methods:
 * Constructor - Checks authentication, cleans the parameters, gets the DTO, Sanitizes the DTO, runs validation, creates analytics (if required), reads cache (if required), catches errors and disposes.
 
-### BaseTemplateCreate
-Inherits the BaseTemplate. Inherited by BSO_Create classes.
+### Base Template Create
+Inherits the Base Template. Inherited by BSO_Create classes.
 
 Methods:
 * Constructor - Checks authentication, cleans the parameters, gets the DTO, Sanitizes the DTO, runs validation, flushes cache if necessary, manages transaction,  catches errors and disposes.
 
-### BaseTemplateUpdate
-Inherits the BaseTemplate. Inherited by BSO_Update classes.
+### Base Template Update
+Inherits the Base Template. Inherited by BSO_Update classes.
 
 Methods:
 * Constructor - Checks authentication, cleans the parameters, gets the DTO, Sanitizes the DTO, runs validation, flushes cache if necessary, manages transaction,  catches errors and disposes.
 
-### BaseTemplateDelete
-Inherits the BaseTemplate. Inherited by BSO_Delete classes.
+### Base Template Delete
+Inherits the Base Template. Inherited by BSO_Delete classes.
 
 Methods:
 * Constructor - Checks authentication, cleans the parameters, gets the DTO, Sanitizes the DTO, runs validation, flushes cache if necessary, manages transaction,  catches errors and disposes.
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
