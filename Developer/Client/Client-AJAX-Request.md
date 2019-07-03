@@ -2,10 +2,45 @@
 
 ### Summary
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
+[Making an API Request details](Client-Making-an-API-Request)
 
-### Practicalities
-Calls to the API will typically be from a structured front-end. However, you may also need to test the API prior to integrating it in a project. For this, a good approach is to use a dedicated test application, e.g. [Postman](https://www.getpostman.com/) or [SoapUI](https://www.soapui.org/).
+### 1. Making Client AJAX Request
+1.1. Making Client AJAX Request Calls to the API via test application, e.g. [Postman](https://www.getpostman.com/) or [SoapUI](https://www.soapui.org/).
 
+
+
+
+
+`api.ajax.jsonrpc.request` Method Definition:
+
+```java script
+api.ajax.jsonrpc.request = function (pAPI_URL, 
+                                     pAPI_Method, 
+                                     pAPI_Params, 
+                                     callbackFunctionName_onSuccess, 
+                                     callbackParams_onSuccess, 
+                                     callbackFunctionName_onError, 
+                                     callbackParams_onError, 
+                                     pAJAX_Params) {
+...
+}
+```
+
+Example Code:
+
+```java script
+app.create.language.ajax.create = function (apiParams) {
+    api.ajax.jsonrpc.request(
+        app.config.url.api.private,
+        "PxStat.Build.PxFileBuild_API.Create",
+        apiParams, //API Parameters request
+        "app.create.language.callback.create",
+        apiParams, //API Parameters callback
+        null,
+        null,
+        { async: false });
+}
+```
 
 for Client AJAX Request, set the following items for the request:
 * create java script method Method for specific application using `api.ajax.jsonrpc.request` method 
