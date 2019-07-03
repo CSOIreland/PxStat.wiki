@@ -4,10 +4,10 @@
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
 [Making an API Request details](Client-Making-an-API-Request)
 
-### 1. Making Client AJAX Request (Postman)
+### 1. Making Client AJAX Request
 > ### 1.1. Making Client AJAX Request Calls to the API via test application, e.g. [Postman](https://www.getpostman.com/) or [SoapUI](https://www.soapui.org/).
 
-> ### Example request object
+> ### Example request object (Postman)
 > For this example, we are attempting to find out the name of a Language based on the given ISO Code **"ga"**. For this we must tell the application that we're attempting to execute the `Read` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
 
 ```json
