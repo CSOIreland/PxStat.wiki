@@ -1,6 +1,7 @@
 ### Client 3rd Party Libraries
 
-* [JQuery 3.X](https://jquery.com)
+* [JQuery 3.X](https://jquery.com){:target="_blank" rel="noopener"}
+
 > jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript. 
 
 * [Cookie Consent plugin by Silktide](http://silktide.com/cookieconsent)
