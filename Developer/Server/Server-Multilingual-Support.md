@@ -83,3 +83,9 @@ It may be useful to keep lists of ignored words, e.g. (articles, prepositions, c
 **List<string> ExtractSplit(string readString)** - Extract the words without transforming them
 
 **string Sanitize(string words)** - Remove unwanted characters
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
