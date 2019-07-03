@@ -61,11 +61,11 @@
 
   * Client tier
       * [Folder Structure](Client-Folder-Structure)
-      * [Application Entity](https://github.com/PC-Axis/PxStat/wiki/Client-Application-Entity)
-      * [Making an API Request](https://github.com/PC-Axis/PxStat/wiki/Making-an-API--Request)
-      * [AJAX Request](https://github.com/PC-Axis/PxStat/wiki/Client-AJAX-Request)
-      * [AJAX Response](https://github.com/PC-Axis/PxStat/wiki/Client-AJAX-Response)
-      * [3rd Party Libraries](https://github.com/PC-Axis/PxStat/wiki/Client-3rd-Party-Libraries)
+      * [Application Entity](Client-Application-Entity)
+      * [Making an API Request](Making-an-API--Request)
+      * [AJAX Request](Client-AJAX-Request)
+      * [AJAX Response](Client-AJAX-Response)
+      * [3rd Party Libraries](Client-3rd-Party-Libraries)
       
   * Server tier
       * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/CustomAttributes)
