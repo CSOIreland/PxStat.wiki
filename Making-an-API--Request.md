@@ -49,7 +49,16 @@ In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Lang
 If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
 ```json
-{"jsonrpc":"2.0","data":[{"LngIsoCode":"ga","LngIsoName":"Irish"}],"id":"2"}
+{
+    "jsonrpc": "2.0",
+    "data": [
+        {
+            "LngIsoCode": "ga",
+            "LngIsoName": "Irish"
+        }
+    ],
+    "id": "2"
+}
 ```
 
 You may wish to view this in a more conventional way in Postman. In order to do this, select JSON from the text drop down list. This will render the result with a more visually appealing structure.
