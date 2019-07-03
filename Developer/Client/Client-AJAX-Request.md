@@ -40,9 +40,9 @@ If the call is successful, the system will return the data as per the following 
 }
 ```
 > ### 1.2. Making Client AJAX Request Calls to the API via java script application,
-The java script application making Client AJAX Request Calls using method `request` from Library `api.ajax.jsonrpc`
+> ### 1.2.1 The java script application making Client AJAX Request Calls using method `request` from Library `api.ajax.jsonrpc`
 
-`api.ajax.jsonrpc.request` Method Definition:
+> `api.ajax.jsonrpc.request` Method Definition:
 
 ```java script
 api.ajax.jsonrpc.request = function (pAPI_URL, 
@@ -56,6 +56,18 @@ api.ajax.jsonrpc.request = function (pAPI_URL,
 ...
 }
 ```
+
+
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`pAPI_URL` | app.config.url.api.private | | Server API URL Access Point |
+|`pAPI_Method` | "PxStat.System.Settings.Language_API.Read" | | Server API Method Name |
+|`pAPI_Params` | Object | null| Request Parameter or Parameters or Object |
+|`callbackFunctionName_onSuccess` | app.language.callback.readUpdate | | Client Side Callback Function Name Evoke On Success Request |
+|`callbackParams_onSuccess` | Object | null| Parameter or Parameters or Object pass to `callbackFunctionName_onSuccess` Method |
+|`callbackFunctionName_onError` | null | null| Callback Function Name Evoke On Error |
+|`callbackParams_onError` | null | null| Callback Params On Error pass to `callbackFunctionName_onError` Method |
+|`pAJAX_Params` | Boolean | true| False - Making  asynchronous call with simulation synchronous call with a spinner.  |
 
 Example java script code using `api.ajax.jsonrpc.request` method for making Client AJAX Request:
 
@@ -71,10 +83,23 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-For Client AJAX Request, set the following items for the request:
-* create java script method Method for specific application using `api.ajax.jsonrpc.request` method 
+> ### 1.2.2  Set up Java Script Client AJAX Request:
+* create Java Script for example `app.language.ajax.readUpdate` Method for specific application using `api.ajax.jsonrpc.request` method 
 
-* Ensure that the correct URL is used from configuration `config.json` by deployment environment file 
+```java script
+app.language.ajax.readUpdate = function (idn) {
+  api.ajax.jsonrpc.request(
+  ...
+};
+```
+
+* Ensure that the correct URL is used at `api.ajax.jsonrpc.request` method pass to parameter `pAPI_URL`
+Use configuration `config.json` get `app.config.url.api.private` or `app.config.url.api.public` varible by deployment environment. 
+
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`pAPI_URL` | app.config.url.api.private | | Private Access Server API URL Access Point |
+|`pAPI_URL` | app.config.url.api.public | | Public Access Server API URL Access Point |
 
 ```json
 
@@ -82,10 +107,11 @@ For Client AJAX Request, set the following items for the request:
 
  ```
 
-> - `app.config.url.api.private` - private API service URL.
-> - `app.config.url.api.public` - public API service URL.
-
 * include required API Service method name at `api.ajax.jsonrpc.request` method 
+
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`pAPI_Method` | "PxStat.System.Settings.Language_API.Read" | | Server API Method Name |
 
 ```java script
  "PxStat.System.Settings.Language_API.Read",
@@ -93,11 +119,29 @@ For Client AJAX Request, set the following items for the request:
 
 * include required request parameters for API service method `PxStat.System.Settings.Language_API.Read`, at `api.ajax.jsonrpc.request` method 
 
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`pAPI_Params` | Object | null| Request Parameter or Parameters or Object |
+
 ```java script
  { LngIsoCode: idn },
 ```
 
+* include required Application callback method name at `api.ajax.jsonrpc.request` method 
+
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`callbackFunctionName_onSuccess` | app.language.callback.readUpdate | | Client Side Callback Function Name Evoke On Success Request | 
+
+```java script
+"app.language.callback.readUpdate",
+```
+
 * include Application callback parameters (example: `idn`)  at `api.ajax.jsonrpc.request` method 
+
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`callbackParams_onSuccess` | Object | null| Parameter or Parameters or Object pass to `callbackFunctionName_onSuccess` Method |
 
 
 ```java script
@@ -106,21 +150,24 @@ app.language.ajax.readUpdate = function (idn) {
     app.config.url.api.private,
     "PxStat.System.Settings.Language_API.Read",
     { LngIsoCode: idn },
+```
+```java script
     "app.language.callback.readUpdate",
-    idn //Callback Parameter/Parameters/Object
+```
+```diff
++    idn //Callback Parameter/Parameters/Object
+```
+```java script
   );
 };
 ```
 
-* include required Application callback method name at `api.ajax.jsonrpc.request` method 
-```java script
-"app.language.callback.readUpdate",
-```
- 
-
-
-### Client AJAX Request - Sync request
+### 1.2.3  Client AJAX Request - Making  asynchronous call with simulation synchronous call with a spinner.
 Make sure we are using `{ async: false }` for CREATE, UPDATE, DELETE, exclude for read unless you want to simulate a spinner.
+
+| Parameter | Value | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`pAJAX_Params` | Boolean | true| False - Making  asynchronous call with simulation synchronous call with a spinner.  |
 
 `api.ajax.jsonrpc.request` Method Definition:
 
@@ -132,7 +179,11 @@ api.ajax.jsonrpc.request = function (pAPI_URL,
                                      callbackParams_onSuccess, 
                                      callbackFunctionName_onError, 
                                      callbackParams_onError, 
-                                     pAJAX_Params) {
+```
+```diff
++                                     pAJAX_Params) {
+```
+```java script
 ...
 }
 ```
@@ -149,7 +200,13 @@ app.create.language.ajax.create = function (apiParams) {
         apiParams, //API Parameters callback
         null,
         null,
-        { async: false });
+```
+```diff
++        { async: false });
+```
+
+
+```java script
 }
 ```
 
