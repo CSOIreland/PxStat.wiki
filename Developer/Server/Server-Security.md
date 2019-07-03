@@ -10,3 +10,10 @@ AD configuration is in web.config
 * API_AD_ATTRIBUTE_EMAIL - The AD attribute used to denote email
 * API_AD_ATTRIBUTE_FIRSTNAME - The AD attribute used to denote first name
 * API_AD_ATTRIBUTE_LASTNAME - The AD attribute used to denote last name
+
+
+<hr>
+
+<p align="right">
+<a href="#Client">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

@@ -9,4 +9,9 @@ Specific error messages to be returned to the API are defined in Resources/Error
 The BaseTemplate classes each have a try,catch,finally structure. All errors thrown within the application are caught here.
 
 
+<hr>
+
+<p align="right">
+<a href="#Client">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 

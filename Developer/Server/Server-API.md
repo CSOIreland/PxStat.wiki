@@ -31,3 +31,10 @@ An API is called from an external client, using the namespace,API and method nam
     	},
     "id": "2"
 }
+
+
+<hr>
+
+<p align="right">
+<a href="#Client">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
