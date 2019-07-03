@@ -4,7 +4,7 @@
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
 [Making an API Request details](Client-Making-an-API-Request)
 
-### 1. Making Client AJAX Request
+### 1. Making Client AJAX Request (Postman)
 > ### 1.1. Making Client AJAX Request Calls to the API via test application, e.g. [Postman](https://www.getpostman.com/) or [SoapUI](https://www.soapui.org/).
 
 > ### Example request object
@@ -21,7 +21,7 @@ The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wik
 }
 ```
 
-### Example response object
+> ### Example response object (Postman)
 
 In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Read` and there is one parameter `"LngIsoCode":"ga"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
 
@@ -107,37 +107,90 @@ Use configuration `config.json` get `app.config.url.api.private` or `app.config.
 
  ```
 
-* include required API Service method name at `api.ajax.jsonrpc.request` method 
+```java script
+app.language.ajax.readUpdate = function (idn) {
+  api.ajax.jsonrpc.request(
+```
+```diff
++    app.config.url.api.private,
+```
+```java script
+    "PxStat.System.Settings.Language_API.Read",
+    { LngIsoCode: idn },
+    "app.language.callback.readUpdate",
+    idn
+  );
+};
+```
+
+
+* `pAPI_Method` include required API Service method name at `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`pAPI_Method` | "PxStat.System.Settings.Language_API.Read" | | Server API Method Name |
 
 ```java script
- "PxStat.System.Settings.Language_API.Read",
+app.language.ajax.readUpdate = function (idn) {
+  api.ajax.jsonrpc.request(
+    app.config.url.api.private,
+```
+```diff
++    "PxStat.System.Settings.Language_API.Read",
+```
+```java script
+    { LngIsoCode: idn },
+    "app.language.callback.readUpdate",
+    idn
+  );
+};
 ```
 
-* include required request parameters for API service method `PxStat.System.Settings.Language_API.Read`, at `api.ajax.jsonrpc.request` method 
+* `pAPI_Params` include request parameters for API service method `PxStat.System.Settings.Language_API.Read`, at `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`pAPI_Params` | Object | null| Request Parameter or Parameters or Object |
 
 ```java script
- { LngIsoCode: idn },
+app.language.ajax.readUpdate = function (idn) {
+  api.ajax.jsonrpc.request(
+    app.config.url.api.private,
+    "PxStat.System.Settings.Language_API.Read",
+```
+```diff
++    { LngIsoCode: idn },
+```
+```java script
+    "app.language.callback.readUpdate",
+    idn
+  );
+};
 ```
 
-* include required Application callback method name at `api.ajax.jsonrpc.request` method 
+* `callbackFunctionName_onSuccess` include Application callback method name at `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`callbackFunctionName_onSuccess` | app.language.callback.readUpdate | | Client Side Callback Function Name Evoke On Success Request | 
 
 ```java script
-"app.language.callback.readUpdate",
+app.language.ajax.readUpdate = function (idn) {
+  api.ajax.jsonrpc.request(
+    app.config.url.api.private,
+    "PxStat.System.Settings.Language_API.Read",
+    { LngIsoCode: idn },
+```
+```diff
++    "app.language.callback.readUpdate",
+```
+```java script
+    idn
+  );
+};
 ```
 
-* include Application callback parameters (example: `idn`)  at `api.ajax.jsonrpc.request` method 
+* `callbackParams_onSuccess` include Application callback parameters (example: `idn`)  at `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
