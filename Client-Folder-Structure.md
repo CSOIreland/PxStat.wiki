@@ -17,7 +17,7 @@ Root folder files - Details
 ![Client-Side Main](https://user-images.githubusercontent.com/5030226/60424790-ffedc000-9be8-11e9-9572-dc8c95c00390.png)
 
 1.2 `index.js`
-Contains code run after document ready (laded) "index.html".
+Contains code run after document ready (laded) `index.html`.
 
 > The code loading applications HTML files: 
 -	Navigation Menu (`navigation.html`),
@@ -154,7 +154,7 @@ The template folder contains java script code for Specific Application and speci
 5. #### Root folder - `entity` Folder 
 <details>
 <summary>
-Root folder - `entity` Folder - Details
+Root folder - <code>entity</code> Folder - Details
 </summary>
 
 The `entity` folder contains HTML, CSS, java script code for Specific Applications.
