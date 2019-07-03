@@ -70,16 +70,16 @@
   * Server tier
       * [Custom Attributes](https://github.com/PC-Axis/PxStat/wiki/Server-Custom-Attributes)
       * [Multilingual Support](https://github.com/PC-Axis/PxStat/wiki/Multilingual-Support)
-      * [Base Templates](https://github.com/PC-Axis/PxStat/wiki/Base-Templates)
-      * [DTO](https://github.com/PC-Axis/PxStat/wiki/DTO)
-      * [BSO](https://github.com/PC-Axis/PxStat/wiki/BSO)
-      * [ADO](https://github.com/PC-Axis/PxStat/wiki/ADO)
-      * [API](https://github.com/PC-Axis/PxStat/wiki/API)
-      * [Validation](https://github.com/PC-Axis/PxStat/wiki/Validation)
-      * [Sanitization and Cleansing](https://github.com/PC-Axis/PxStat/wiki/Sanitization-and-Cleansing)
-      * [Cache](https://github.com/PC-Axis/PxStat/wiki/Cache)
-      * [Error handling and Logging](https://github.com/PC-Axis/PxStat/wiki/Error-handling-and-Logging)
-      * [Security](https://github.com/PC-Axis/PxStat/wiki/Security)
+      * [Base Templates](https://github.com/PC-Axis/PxStat/wiki/Server-Base-Templates)
+      * [DTO](https://github.com/PC-Axis/PxStat/wiki/Server-DTO)
+      * [BSO](https://github.com/PC-Axis/PxStat/wiki/Server-BSO)
+      * [ADO](https://github.com/PC-Axis/PxStat/wiki/Server-ADO)
+      * [API](https://github.com/PC-Axis/PxStat/wiki/Server-API)
+      * [Validation](https://github.com/PC-Axis/PxStat/wiki/Server-Validation)
+      * [Sanitization and Cleansing](https://github.com/PC-Axis/PxStat/wiki/Server-Sanitization-and-Cleansing)
+      * [Cache](https://github.com/PC-Axis/PxStat/wiki/Server-Cache)
+      * [Error handling and Logging](https://github.com/PC-Axis/PxStat/wiki/Server-Error-handling-and-Logging)
+      * [Security](https://github.com/PC-Axis/PxStat/wiki/Server-Security)
 </details>
  
 <details>
