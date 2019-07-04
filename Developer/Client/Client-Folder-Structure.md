@@ -1,4 +1,4 @@
-### Client Folder Structure XXX
+### Client Folder Structure
 
 Client-Side applications contains folder:
 
