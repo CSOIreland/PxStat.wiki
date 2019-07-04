@@ -15,5 +15,5 @@ AD configuration is in web.config
 <hr>
 
 <p align="right">
-<a href="#Summary">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Server-Security">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
