@@ -45,7 +45,7 @@
     * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
     * [Frequency](https://github.com/PC-Axis/PXStat/wiki/API-Frequency)
   * Workflow
-    * [Request](https://github.com/PC-Axis/PXStat/wiki/API_Request)
+    * [Request](https://github.com/PC-Axis/PXStat/wiki/API-Workflow-Request)
     * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
     * [Workflow Sign Off](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
     * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
