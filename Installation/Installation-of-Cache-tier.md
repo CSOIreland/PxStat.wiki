@@ -38,7 +38,7 @@ Change eventually the version numbe rot the one you downloaded (i.e. `1.5.15`)
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Installation-of-Cache-tier">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
 
 

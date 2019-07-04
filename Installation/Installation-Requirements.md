@@ -47,5 +47,5 @@ If you look for running SQL Server on Linux, then you can check out the [Install
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Installation-Requirements">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

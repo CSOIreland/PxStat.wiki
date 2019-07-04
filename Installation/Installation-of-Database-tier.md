@@ -78,7 +78,7 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Installation-of-Database-tier">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
 
 
