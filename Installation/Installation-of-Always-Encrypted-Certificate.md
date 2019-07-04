@@ -78,6 +78,6 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 <hr>
 
 <p align="right">
-<a href="#Installation-of-Always-Encrypted-Certificate">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
       
