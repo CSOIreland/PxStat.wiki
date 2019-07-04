@@ -19,7 +19,11 @@ Columns provide details on the `User`, `Privilege`, `Date`, `IP` and `Method`.
 
 All columns can be sorted in Ascending or Descending order. 
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 
 
 

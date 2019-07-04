@@ -32,4 +32,8 @@ Clicking on the  Delete Product Keyword button allows you to delete a keyword.
 
 You will be prompted to confirm your action before deletion. A success message will be displayed.
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

@@ -75,6 +75,10 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 
 [[/images/Installation-Create-Database/tdt_value.png]]
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 
 

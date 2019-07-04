@@ -27,3 +27,9 @@ Clicking the 'Update' button should successfully update the database and a Succe
 A 'Delete' button on screen allows a person to delete an alert from the database. 
 
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated.
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

@@ -36,4 +36,8 @@ You will be prompted to confirm your action before deletion. A success message w
 ## View Data
 This will display a pop up where you can view the data associated with the release.
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

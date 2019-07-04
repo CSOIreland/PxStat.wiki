@@ -187,3 +187,9 @@ If you want to use lightGallery to develop commercial sites, themes, projects, a
 #### Open source license
 
 If you are creating an open source application under a license compatible with the GNU GPL license v3, you may use this project under the terms of the GPLv3.
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

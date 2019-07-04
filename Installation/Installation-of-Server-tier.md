@@ -102,3 +102,8 @@ https://www.iis.net/downloads/microsoft/url-rewrite
 
 [[/images/Installation-Server/installiismodule9.png]]
 
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

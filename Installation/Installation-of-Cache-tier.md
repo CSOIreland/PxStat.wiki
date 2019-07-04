@@ -35,7 +35,11 @@ Change eventually the version numbe rot the one you downloaded (i.e. `1.5.15`)
 ### Start the MemCacheD-1.5.15 that should be available under your Local Services.
 [[/images/Installation-MemCacheD/runnssm3.png]]
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 
 
 

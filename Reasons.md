@@ -28,3 +28,9 @@ A confirmation pop up window will appear asking an authorised person to confirm 
 
 ## Insert Link :  
  The 'Insert Link' pop up window will appear allowing a person to add a link to the internal and/or external description fields.  Clicking the 'Ok' button should successfully update the details.  
+
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

@@ -12,6 +12,10 @@ Columns with a sort tab can be sorted in  `Ascending` or  `Descending` order.
 ### Pagination : 
 If multiple pages exist for a Navigation menu item you can use the  previous, next and page number tabs to find the selection you require. 
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 
 

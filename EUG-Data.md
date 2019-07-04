@@ -23,3 +23,8 @@ You get options to download your selection in a JSON-stat, PX or CSV file format
 
 Contact details are displayed here.
 
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

@@ -32,5 +32,9 @@ A group cannot be deleted if it has `Users` associated with it.
 
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. 
 
+<hr>
 
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
 

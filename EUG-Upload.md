@@ -12,4 +12,8 @@ If the file is invalid an Error pop up window will appear with an error message.
 ## Upload :  
 Once validated the user can click on the 'Upload' button. This will upload the file to the database and a success message will appear. 
 
-   
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>

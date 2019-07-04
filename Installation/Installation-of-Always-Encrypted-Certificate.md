@@ -75,5 +75,9 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 
 [[/images/Installation-OpenSSL/InstallCert5.png]]
 
-      
+<hr>
+
+<p align="right">
+<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
       
