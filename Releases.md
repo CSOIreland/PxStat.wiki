@@ -66,5 +66,5 @@ The Workflow History section displays details or the Releases workflow history.
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

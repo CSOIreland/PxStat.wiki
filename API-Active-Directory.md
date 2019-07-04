@@ -31,5 +31,5 @@ Reads Active Directory. Returns the entire Active Directory list if no User Name
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

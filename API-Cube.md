@@ -307,5 +307,5 @@ An example request call with the parameter: - Details
 <hr>
 
 <p align="right">
-<a href="#read-collection">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

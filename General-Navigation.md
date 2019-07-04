@@ -15,7 +15,7 @@ If multiple pages exist for a Navigation menu item you can use the  previous, ne
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
 
 
