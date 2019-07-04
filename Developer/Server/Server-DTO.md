@@ -26,5 +26,5 @@ In this case, the DTO has two properties and the constructor is used to populate
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Server-DTO">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

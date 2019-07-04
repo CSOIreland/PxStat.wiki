@@ -22,6 +22,6 @@ Applied to an API method (Create, Update and Delete methods only). If this is as
 <hr>
 
 <p align="right">
-<a href="#read">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Server-Custom-Attributes">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
 

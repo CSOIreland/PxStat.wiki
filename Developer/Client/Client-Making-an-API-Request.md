@@ -67,5 +67,5 @@ You may wish to view this in a more conventional way in Postman. In order to do 
 <hr>
 
 <p align="right">
-<a href="#Summary">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Client-Making-an-API-Request">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

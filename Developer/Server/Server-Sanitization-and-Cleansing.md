@@ -7,5 +7,5 @@ The Sanitization and Cleansing stages are both applied by the BaseTemplates.
 <hr>
 
 <p align="right">
-<a href="#Client">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#Server-Sanitization-and-Cleansing">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
