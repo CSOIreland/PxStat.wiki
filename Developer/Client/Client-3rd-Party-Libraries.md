@@ -91,5 +91,5 @@ This is a complete, customizable, battle tested, performance optimized CSV parse
 <hr>
 
 <p align="right">
-<a href="#Client-3rd-Party-Libraries">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>

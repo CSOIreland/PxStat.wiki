@@ -18,5 +18,5 @@ The Validator is applied to a specific DTO. Therefore your DTO must be defined b
 <hr>
 
 <p align="right">
-<a href="#Server-Validation">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
