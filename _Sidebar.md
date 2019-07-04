@@ -7,7 +7,7 @@
   * [Server tier](Installation-of-Server-tier)
   * [Cache tier](Installation-of-Cache-tier)
   * [DB tier](Installation-of-Database-tier)
-  * [AlwaysEncrypted Certificate](Installation-of-Always-Encrypted-Certificate)
+  * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
  </details>
  
@@ -18,7 +18,7 @@
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
   * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
-  * [ReasonRelease](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
+  * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
   * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
   * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
 * Security
@@ -26,7 +26,7 @@
   * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
   * [Analytic](https://github.com/PC-Axis/PXStat/wiki/API-Analytic)
   * [Group](https://github.com/PC-Axis/PXStat/wiki/API-Group)
-  * [GroupAccount](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
+  * [Group Account](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
   * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
   * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
 * System
@@ -47,12 +47,12 @@
   * Workflow
     * [Request](https://github.com/PC-Axis/PXStat/wiki/API_Request)
     * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
-    * [WorkflowSignoff](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
-    * [WorkflowRequest](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
-    * [WorkflowResponse](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
+    * [Workflow Sign Off](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
+    * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
+    * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
-* PxBuild
-  * [PxFileBuild](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
+* Px Build
+  * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
 
 </details>
  
