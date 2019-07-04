@@ -48,5 +48,5 @@ The **Option (B)** is probably the best solution performance-wise, where the Ser
 <hr>
 
 <p align="right">
-<a href="#Architecture">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
