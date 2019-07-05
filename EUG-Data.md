@@ -1,10 +1,16 @@
 # Data
 
 ## Details: 
-Data details are displayed on screen. 
+(Data details are displayed on screen.)
+The Data Screen on opening contains:
+*  Table of the Latest Releases, 
+*  Browse function
+*  Search Function.
 
 
 ## Browse Subjects : 
+All release Subjects are available under the Browse drop down icon.
+Each Subject contains Products relating to the subject.
 
 ## Sort :  
 You can sort the results in order of Relevance, Oldest First or Newest First.
