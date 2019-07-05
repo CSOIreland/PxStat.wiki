@@ -3,10 +3,10 @@
 
   * [Architecture](Architecture)
   * [Requirements](Installation-Requirements)
-  * [Client tier](Installation-of-Client-tier)
-  * [Server tier](Installation-of-Server-tier)
-  * [Cache tier](Installation-of-Cache-tier)
-  * [DB tier](Installation-of-Database-tier)
+  * [Client Tier](Installation-of-Client-tier)
+  * [Server Tier](Installation-of-Server-tier)
+  * [Cache Tier](Installation-of-Cache-tier)
+  * [DB Tier](Installation-of-Database-tier)
   * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
  </details>
@@ -78,7 +78,7 @@
       * [Validation](Server-Validation)
       * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
       * [Cache](Server-Cache)
-      * [Error handling and Logging](Server-Error-handling-and-Logging)
+      * [Error Handling and Logging](Server-Error-handling-and-Logging)
       * [Security](Server-Security)
 </details>
  
