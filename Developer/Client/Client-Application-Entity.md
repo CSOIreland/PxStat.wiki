@@ -2,10 +2,10 @@
 
 Specific Client Application HTML, CSS, java script code is defined under specific folder under root the `Entity` folder.
 
-#### Upload Application - `Upload`folder of `Root` folder - `entity`
+#### Upload Application - `Upload`folder of `Root` folder - `Entity`
 <details>
 <summary>
-Upload Application -  <code>Upload</code> folder of <code>Root</code> folder - <code>entity</code> - Details
+Upload Application -  <code>Upload</code> folder of <code>Root</code> folder - <code>Entity</code> - Details
 
 </summary>
 
@@ -36,7 +36,7 @@ The "Upload" folder of "Root" folder contains HTML, CSS, java script code for th
   - `entity\upload\index.panel.html` - the Upload Application specific `index.panel` HTML code - `Allowed File Formats` at Side Panel
   - `entity\upload\index.preview.html` - the Upload Application specific `index.preview` HTML code - Preview file content at modal
 
-The entry Application (`entity`) page `index.html` load the `upload.js`,  `upload.library.js` and any other required libraries.
+The entry Application (`Entity`) page `index.html` load the `upload.js`,  `upload.library.js` and any other required libraries.
 
 The `index.panel.html` HTML code for `Allowed File Formats` at Side panel is loaded via `api.content.load` method at `upload.js`.
 
