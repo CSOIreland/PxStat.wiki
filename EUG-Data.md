@@ -9,6 +9,7 @@ The Data Screen on opening contains:
 ## Browse Subjects : 
 * All release Subjects are available under the Browse drop down icon.
 * Each Subject contains Products relating to the subject.
+* Selection of a Product will display Releases related to that product.
 
 ## Sort :  
 You can sort the results in order of Relevance, Oldest First or Newest First.
