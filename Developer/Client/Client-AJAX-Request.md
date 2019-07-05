@@ -88,8 +88,13 @@ app.language.ajax.readUpdate = function (idn) {
 
 ```java script
 app.language.ajax.readUpdate = function (idn) {
-  api.ajax.jsonrpc.request(
+```
+```diff
++  api.ajax.jsonrpc.request(
   ...
+  );
+```
+```java script
 };
 ```
 
