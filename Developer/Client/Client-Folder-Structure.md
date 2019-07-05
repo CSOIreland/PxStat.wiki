@@ -168,7 +168,7 @@ The `entity` folder contains HTML, CSS, java script code for Specific Applicatio
  - `entity\release` - HTML, CSS, java script code for `Release` Application
  - `entity\upload` - HTML, CSS, java script code for `Upload` Application
 
-Example Upload Application: 
+Example the `Upload `Application: 
 - Web browser screen shot
 
 ![Data Upload - web](https://user-images.githubusercontent.com/5030226/60430243-bd31e500-9bf4-11e9-9077-d8dc5c16b091.png)
