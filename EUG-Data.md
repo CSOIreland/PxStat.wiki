@@ -1,6 +1,5 @@
 # Data
 
-## Details: 
 The Data Screen on opening contains:
 *  Table of the Latest Releases, 
 *  Browse function
