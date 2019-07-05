@@ -12,7 +12,10 @@ The Data Screen on opening contains:
 * Selection of a Product will display Releases related to that product.
 
 ## Sort :  
-You can sort the results in order of Relevance, Oldest First or Newest First.
+You can sort the Releases in order of:
+*  Relevance
+*  Oldest First 
+*  Newest First.
 
 
 ## Select Matrix  :  
