@@ -151,10 +151,10 @@ The template folder contains java script code for Specific Application and speci
 
 <hr>
 
-5. #### Root folder - `entity` Folder 
+5. #### Root folder - `Entity` Folder 
 <details>
 <summary>
-Root folder - <code>entity</code> Folder - Details
+Root folder - <code>Entity</code> Folder - Details
 </summary>
 
 The `entity` folder contains HTML, CSS, java script code for Specific Applications.
