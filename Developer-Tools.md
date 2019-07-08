@@ -68,10 +68,36 @@ Increase the power of Visual Studio Code through Extensions
 
 #### Recommended Extensions:
 
-* Toggle <a href="xxx" target="_blank">Toggle</a>
-* Toggle <a href="xxx" target="_blank">Toggle</a>
-* Toggle <a href="xxx" target="_blank">Toggle</a>
-* Toggle <a href="xxx" target="_blank">Toggle</a>
+* Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code 
+
+> <a href="https://marketplace.visualstudio.com/items?itemName=thekalinga.bootstrap4-vscode" target="_blank">Download Visual Studio Code Extension</a>
+
+* Bracket Pair Colorizer
+> <a href="https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer" target="_blank">Download Visual Studio Code Extension</a>
+
+* C# for Visual Studio Code (powered by OmniSharp)
+> <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp" target="_blank">Download Visual Studio Code Extension</a>
+
+* Spelling Checker for Visual Studio Code
+> <a href="https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker" target="_blank">Download Visual Studio Code Extension</a>
+
+* compareit
+> <a href="https://marketplace.visualstudio.com/items?itemName=in4margaret.compareit" target="_blank">Download Visual Studio Code Extension</a>
+
+* Icon Fonts for Visual Studio Code
+> <a href="https://marketplace.visualstudio.com/items?itemName=idleberg.icon-fonts" target="_blank">Download Visual Studio Code Extension</a>
+
+* IntelliSense for CSS class names in HTML
+> <a href="https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion" target="_blank">Download Visual Studio Code Extension</a>
+
+* Visual Studio IntelliCode 
+> <a href="https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode" target="_blank">Download Visual Studio Code Extension</a>
+
+* CSS Peek
+> <a href="https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek" target="_blank">Download Visual Studio Code Extension</a>
+
+* VSCODE-TODO-HIGHLIGHT
+> <a href="https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight" target="_blank">Download Visual Studio Code Extension</a>
 
 <hr>
 
