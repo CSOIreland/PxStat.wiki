@@ -1,4 +1,4 @@
-# Manage Products
+
 
 ## Product Details: 
 You must select a Subject first in order to view the product details.
