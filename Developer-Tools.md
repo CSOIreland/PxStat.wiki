@@ -47,15 +47,15 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 ### Visual Studio Code - Extensions 
 Increase the power of Visual Studio Code through Extensions
 
-#### Required Extensions:
-
+### Required Extensions:
 * Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a>
-> Settings for Visual Studio Code `settings.json`
+
+### Visual Studio Code Required Settings - for GitHub commit:
+> Visual Studio Code Settings defined at file: `settings.json`
 
 > `settings.json` file location 
 > $:\Users\polakr\AppData\Roaming\Code\User\settings.json
 
-#### Required Settings - for GitHub commit:
 
 ```json
  "extensions.ignoreRecommendations": false,
@@ -66,7 +66,7 @@ Increase the power of Visual Studio Code through Extensions
     "cSpell.userWords": [
 ```
 
-#### Recommended Extensions:
+### Recommended Extensions:
 
 * Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code 
 
@@ -98,6 +98,10 @@ Increase the power of Visual Studio Code through Extensions
 
 * VSCODE-TODO-HIGHLIGHT
 > <a href="https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight" target="_blank">Download Visual Studio Code Extension</a>
+
+<hr>
+
+
 
 <hr>
 
