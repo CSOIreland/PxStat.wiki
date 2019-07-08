@@ -1,4 +1,3 @@
-# Manage Groups
 
 ## Group Details: 
 Group details are displayed on screen. 
