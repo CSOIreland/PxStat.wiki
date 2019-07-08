@@ -1,4 +1,4 @@
-# Manage Analytics
+
 
 ## Select: 
 Subject details are displayed on screen. 
