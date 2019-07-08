@@ -1,4 +1,4 @@
-# Manage Alerts
+
 
 ## Details: 
 Alert details are displayed on screen. 
