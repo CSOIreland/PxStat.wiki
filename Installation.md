@@ -31,3 +31,9 @@ The PxStat Application Data Base Tier Installation and set up.
 The PxStat Application `Always Encrypted Certificate` Installation and set up.
 
 * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
+
+<hr>
+
+<p align="right">
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
