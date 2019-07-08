@@ -1,11 +1,14 @@
 ### Developer - Content
 
-* Home - this page
-Developer - List of pages  
-[Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
+* Home
+> Developer - List of pages (this page) 
+
+> [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
 * Statistic Data
-  * [Data Formats](Data-Formats)
+> Common use statistic Data Formats JSON-stat, CSV File, PX File, RDF Data Cube, JSON-RPC, JSON, GeoJSON.
+
+> [Data Formats](Data-Formats)
 
 * Open Source Code and Developer Tools
   * [Open Source Code](https://github.com/CSOIreland/PxStat)
