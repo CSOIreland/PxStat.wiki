@@ -19,7 +19,7 @@ This Entity on opening contains:
 * Once displayed a releases can be down loaded using: JSON-stat,PX or CSV file format.
 
 ## Search :
-Search for a Release with  using the language selected.
+Search for a Release by text and using the language selected.
 
 
 
