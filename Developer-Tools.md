@@ -101,7 +101,47 @@ Increase the power of Visual Studio Code through Extensions
 
 <hr>
 
+### Visual Studio (Required 2015 or higher)
+Microsoft Visual Studio is an integrated development environment (IDE) from Microsoft. It is used to develop computer programs, as well as websites, web apps, web services and mobile apps. Visual Studio uses Microsoft software development platforms such as Windows API, Windows Forms, Windows Presentation Foundation, Windows Store and Microsoft Silverlight. It can produce both native code and managed code.
 
+* Visual Studio <a href="https://visualstudio.microsoft.com/" target="_blank">Visual Studio</a>
+* Visual Studio Download <a href="https://visualstudio.microsoft.com/downloads/" target="_blank">Visual Studio Download</a>
+
+### Visual Studio (Required 2015 or higher) - settings requirements
+
+>  #### .NET Framework 4.7
+
+* .NET Framework 4.7 <a href="https://dotnet.microsoft.com/download/dotnet-framework/net47" target="_blank">.NET Framework 4.7</a>
+
+* .NET Framework 4.7 Download <a href="https://dotnet.microsoft.com/download/thank-you/net47-developer-pack" target="_blank">Download SDK .NET Framework 4.7 </a>
+
+* .NET Framework 4.7 Download <a href="https://dotnet.microsoft.com/download/thank-you/net47-developer-pack" target="_blank">Download SDK .NET Framework 4.7 </a>
+
+>  #### NuGet Package Manager
+NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
+
+* NuGet Package Manager <a href="https://www.nuget.org/" target="_blank">NuGet Package Manager</a>
+* NuGet Package Manager Download <a href="https://www.nuget.org/downloads" target="_blank">Download NuGet Package Manager </a>
+
+<hr>
+
+### Microsoft SQL Server Management Studio (SSMS)
+SQL Server Management Studio (SSMS) is an integrated environment for managing any SQL infrastructure, from SQL Server to Azure SQL Database.
+* SQL Server Management Studio<a href="https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017" target="_blank">SQL Server Management Studio</a>
+
+<hr>
+
+### Postman
+Manage all of your organization's APIs in Postman, with the industry's most complete API development environment.
+* Postman <a href="https://www.getpostman.com/" target="_blank">Postman</a>
+* Download Postman <a href="https://www.getpostman.com/downloads/" target="_blank">Download Postman </a>
+
+<hr>
+
+### SoapUI
+The Most Advanced REST & SOAP Testing Tool in the World
+* SoapUI <a href="https://www.soapui.org/" target="_blank">Postman</a>
+* Download SoapUI <a href="https://www.soapui.org/downloads/soapui.html" target="_blank">Download SoapUI</a>
 
 <hr>
 
