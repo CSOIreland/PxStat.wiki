@@ -1,16 +1,27 @@
+
+This Entity on opening contains:
+* Upload Data
+* Upload History
+* Copyrights
+* Allowed Languages
+* Allowed File Formats
+
 # Upload Data
+* Allows a user to upload a px file to the database. 
+* The px file must be assigned to a group. 
 
+## Upload History
+Table showing the status of files uploaded to the database.
 
-* This screen allows a user to validate and upload a px file to the database. 
-* The px file must be assigned to a group before it can be validated and uploaded. 
+## Copyrights :
+Table of copyright owners.
 
-## Validate :
-Clicking the 'Validate' button will check the file to see if it is valid or not. If it is valid a message saying that validation was a success will appear.
+## Allowed Languages :
+Table of allowed languages.
 
-If the file is invalid an Error pop up window will appear with an error message.  
+## Allowed File Formats :
+Table of allowed file formats. 
 
-## Upload :  
-Once validated the user can click on the 'Upload' button. This will upload the file to the database and a success message will appear. 
 
 <hr>
 
