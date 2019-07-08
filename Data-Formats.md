@@ -62,3 +62,9 @@
     <li>GeoJSON: <a href="https://geojson.org/" target="_blank">GeoJSON</a></li>
     <li>GeoJSON Wiki: <a href="https://en.wikipedia.org/wiki/GeoJSON" target="_blank">GeoJSON Wiki</a></li>
 </ul>
+
+<hr>
+
+<p align="right">
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
