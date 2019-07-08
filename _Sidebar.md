@@ -61,6 +61,9 @@
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
+* Data Formats
+      * [Folder Structure](Data-Formats)
+
   * Client tier
       * [Folder Structure](Client-Folder-Structure)
       * [Application Entity](Client-Application-Entity)
