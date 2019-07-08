@@ -97,7 +97,7 @@
    * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
    * [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data)
    * [Upload](https://github.com/PC-Axis/PXStat/wiki/EUG-Upload)
-   * [Releases](https://github.com/PC-Axis/PXStat/wiki/Releases)
+   * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Releases)
 
    * Manage
       * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users)
