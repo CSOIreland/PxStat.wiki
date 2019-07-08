@@ -57,7 +57,7 @@
 </details>
  
 <details>
-<summary>Developer</summary>
+<summary>[Developer](https://github.com/PC-Axis/PXStat/wiki/Developer)</summary>
 
   * Client tier
       * [Folder Structure](Client-Folder-Structure)
