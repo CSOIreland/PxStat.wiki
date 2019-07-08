@@ -1,7 +1,16 @@
-# Releases
+This Entity on opening contains :
+* Select
+* Work In Progress
+* Awaiting Response
+* Awaiting Sign-Off
 
-## Details: 
-Release details are displayed on screen. 
+
+## Select
+* 
+
+
+
+
 
 
 ## Matrix : 
