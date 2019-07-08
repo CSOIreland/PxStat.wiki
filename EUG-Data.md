@@ -6,10 +6,10 @@ The Data Screen on opening contains:
 *  Search Function.
 
 ## Latest Releases
-This table by default displays all the latest releases for the last 30 days.
-Using the date picker the display can be reduced to the last 7 days or specific dates
+* This table by default displays all the latest releases for the last 30 days.
+* Using the date picker the display can be reduced to the last 7 days or specific dates
 can be selected.
-Selection of a release will display the details of the release under release headings.
+* Selection of a release will display the details of the release under release headings.
 
 ## Browse Subjects : 
 * All release Subjects are available under the Browse drop down icon.
