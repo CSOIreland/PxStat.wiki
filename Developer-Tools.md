@@ -1,6 +1,6 @@
 ### Developer Tools
 
-<div class="card border-primary mb-4">
+
     <div class="card-header bg-primary text-white">
         Open Source Code
     </div>
@@ -38,4 +38,11 @@
             <li>For Cloning a repository see: <a href="https://help.github.com/en/articles/cloning-a-repository" target="_blank">How to clone a repository</a></li>
         </ul>
     </div>
-</div>
+
+
+
+<hr>
+
+<p align="right">
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
