@@ -105,12 +105,12 @@
 
    * Manage
       * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users)
-      * [Groups](https://github.com/PC-Axis/PXStat/wiki/Groups)
-      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Subjects)
-      * [Products](https://github.com/PC-Axis/PXStat/wiki/Products) 
-      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/Alerts)
-      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/Tracing)
-      * [Analytics](https://github.com/PC-Axis/PXStat/wiki/Analytics)
+      * [Groups](https://github.com/PC-Axis/PXStat/wiki/EUG-Groups)
+      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Subjects)
+      * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Products) 
+      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)
+      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing)
+      * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
 
    * Configuration
       * [Languages](https://github.com/PC-Axis/PXStat/wiki/Languages)
