@@ -15,12 +15,11 @@ This Entity on opening contains:
 * Each Subject contains Products relating to the subject.
 * Selection of a Product will display Releases related to that product.
 * Releases can be sorted by Relevance, Oldest First or Newest First.
-* All Releases can be down loaded using: JSON-stat,PX or CSV file format.
+* Select a Release to display details.
+* Once displayed a releases can be down loaded using: JSON-stat,PX or CSV file format.
 
 ## Search :
 Search for a Release with  using the language selected.
-
-
 
 
 
