@@ -1,4 +1,4 @@
-# Manage Subjects
+
 
 ## Details: 
 Subject details are displayed on screen. 
