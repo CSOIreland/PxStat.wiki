@@ -14,7 +14,7 @@ This Entity on opening contains:
 Table showing the status of files uploaded to the database.
 
 ## Copyrights :
-Table of copyright owners.
+Table of allowed copyright owners.
 
 ## Allowed Languages :
 Table of allowed languages.
