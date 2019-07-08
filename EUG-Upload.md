@@ -6,7 +6,7 @@ This Entity on opening contains:
 * Allowed Languages
 * Allowed File Formats
 
-# Upload Data
+## Upload Data
 * Allows a user to upload a px file to the database. 
 * The px file must be assigned to a group. 
 
