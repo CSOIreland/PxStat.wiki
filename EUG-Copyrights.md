@@ -1,4 +1,4 @@
-# Configuration - Copyrights
+
 
 ## Copyright Details: 
 Copyright details are displayed on screen. 
