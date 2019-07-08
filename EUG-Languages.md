@@ -1,4 +1,4 @@
-# Configuration - Languages
+
 
 ## Language Details: 
 Language details are displayed on screen. 
