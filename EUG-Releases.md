@@ -7,11 +7,16 @@ This Entity on opening contains :
 
 ## Select :
 * Displays the status of all releases for selected Matrix.
-* Select Release to display details.  
-      **Details Displayed** :
-       * 1. Information
-       * 2. Flags
-
+* Select Release to display details.
+  
+# Details Displayed :
+* Information about the matrix
+* Flags 
+* Source of the matrix
+* Reason- Reasons for the release.
+* Public Comment- Comment for the public to see.
+* Workflow Request-  
+      
 
 
 
