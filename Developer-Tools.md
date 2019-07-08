@@ -4,16 +4,16 @@
 
 TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It's intuitive and easy to use, since it doesn't require the Subversion command line client to run. And it is free to use, even in a commercial environment. Simply the coolest Interface to (Sub)Version Control!
 
-* Tortoise SVN<a href="https://tortoisesvn.net/" target="_blank">Tortoise SVN</a>
-* Tortoise SVN Download<a href="https://tortoisesvn.net/downloads.html" target="_blank">Tortoise SVN Download</a>
+* Tortoise SVN <a href="https://tortoisesvn.net/" target="_blank">Tortoise SVN</a>
+* Tortoise SVN Download <a href="https://tortoisesvn.net/downloads.html" target="_blank">Tortoise SVN Download</a>
 
-### Tortoise Git- `Recommendation`
+### Tortoise Git - `Recommendation`
 
 The Power of Git – in a Windows Shell.
 TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's open source and can fully be build with freely available software.
 
-* Tortoise Git<a href="https://tortoisegit.org/" target="_blank">Tortoise Git</a>
-* Tortoise Git Download<a href="https://tortoisegit.org/download/" target="_blank">Tortoise Git Download</a>
+* Tortoise Git <a href="https://tortoisegit.org/" target="_blank">Tortoise Git</a>
+* Tortoise Git Download <a href="https://tortoisegit.org/download/" target="_blank">Tortoise Git Download</a>
 
 <hr>
 
@@ -30,9 +30,48 @@ Git for Windows focuses on offering a lightweight, native set of tools that brin
 | Repository | Comment |
 | :--- | :--- | 
 | Git Hub PxStat repository | https://github.com/CSOIreland/PxStat.git |
-| Git Hub PxStat repository clone command: | `$ git clone https://github.com/CSOIreland/PxStat.git`  |
+| Git Hub PxStat repository clone command | `$ git clone https://github.com/CSOIreland/PxStat.git`  |
 
   * For Cloning a repository see: <a href="https://help.github.com/en/articles/cloning-a-repository" target="_blank">How to clone a repository</a>
+
+<hr>
+
+### Visual Studio Code
+Visual Studio Code (VSCode) is a source code editor developed by Microsoft that can be run on Windows, macOS, and Linux. It is free, open-source, and provides support for debugging as well as built-in Git version control, syntax highlights, snippets, and so on.
+
+* Visual Studio Code <a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a>
+* Visual Studio Code Download <a href="https://code.visualstudio.com/download" target="_blank">Visual Studio Code Download</a>
+
+<hr>
+
+### Visual Studio Code - Extensions 
+Increase the power of Visual Studio Code through Extensions
+
+#### Required Extensions:
+
+* Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a>
+> Settings for Visual Studio Code `settings.json`
+
+> `settings.json` file location 
+> $:\Users\polakr\AppData\Roaming\Code\User\settings.json
+
+#### Required Settings - for GitHub commit:
+
+```json
+ "extensions.ignoreRecommendations": false,
+    "team.showWelcomeMessage": false,
+    "editor.formatOnSave": true,
+    "html.format.endWithNewline": true,
+    "html.format.wrapLineLength": 256,
+    "cSpell.userWords": [
+```
+
+#### Recommended Extensions:
+
+* Toggle <a href="xxx" target="_blank">Toggle</a>
+* Toggle <a href="xxx" target="_blank">Toggle</a>
+* Toggle <a href="xxx" target="_blank">Toggle</a>
+* Toggle <a href="xxx" target="_blank">Toggle</a>
 
 <hr>
 
