@@ -1,11 +1,11 @@
 
 
 This Entity on opening contains:
-*  Table of the Latest Releases, 
+*  Latest Releases, 
 *  Browse
 *  Search
 
-## Table of the Latest Releases
+## Latest Releases
 * This table by default displays all the latest releases. 
 * The date picker can be used to select specific dates.
 * Selection of a release will display the details of the release. 
