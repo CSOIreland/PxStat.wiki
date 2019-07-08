@@ -15,7 +15,9 @@
  
  <details>
  <summary>API</summary>
- 
+
+  * [Home](https://github.com/PC-Axis/PXStat/wiki/API)
+
 * Data
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
