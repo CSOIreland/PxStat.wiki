@@ -113,15 +113,15 @@
       * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
 
    * Configuration
-      * [Languages](https://github.com/PC-Axis/PXStat/wiki/Languages)
-      * [Formats](https://github.com/PC-Axis/PXStat/wiki/Formats)
-      * [Copyrights](https://github.com/PC-Axis/PXStat/wiki/Copyrights)
-      * [Reasons](https://github.com/PC-Axis/PXStat/wiki/Reasons) 
+      * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages)
+      * [Formats](https://github.com/PC-Axis/PXStat/wiki/EUG-Formats)
+      * [Copyrights](https://github.com/PC-Axis/PXStat/wiki/EUG-Copyrights)
+      * [Reasons](https://github.com/PC-Axis/PXStat/wiki/EUG-Reasons) 
 
    * Keywords
-      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/Keyword-Subject)
-      * [Products](https://github.com/PC-Axis/PXStat/wiki/Keyword-Product)
-      * [Releases](https://github.com/PC-Axis/PXStat/wiki/Keyword-Release) 
+      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Subject)
+      * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Product)
+      * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Release) 
 
  </details>
 
