@@ -11,6 +11,10 @@ The Data Screen on opening contains:
 * Each Subject contains Products relating to the subject.
 * Selection of a Product will display Releases related to that product.
 
+## Search :
+You can search for a Release using the Search function.
+
+
 ## Sort :  
 You can sort the Releases in order of:
 *  Relevance
