@@ -6,8 +6,11 @@ This Entity on opening contains :
 
 
 ## Select
-* 
-
+* Displays the status of all releases for selected Matrix.
+* Select Release to display details.  
+      # Details Displayed
+       1. Information
+       2. Flags
 
 
 
