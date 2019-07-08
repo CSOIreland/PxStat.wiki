@@ -61,8 +61,11 @@
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
-* Data Formats
-      * [Folder Structure](Data-Formats)
+  * Statistic Data
+      * [Data Formats](Data-Formats)
+
+  * Developer Tools
+      * [Developer Tools](Developer-Tools)
 
   * Client tier
       * [Folder Structure](Client-Folder-Structure)
