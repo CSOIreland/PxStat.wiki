@@ -1,7 +1,7 @@
 ### Developer - Content
 
 * Home
-> Developer - List of pages (this page) 
+> Developer - List of Content Pages (this page) 
 
 > [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
@@ -11,11 +11,18 @@
 > [Data Formats](Data-Formats)
 
 * Open Source Code and Developer Tools
-  * [Open Source Code](https://github.com/CSOIreland/PxStat)
+>Location of Source Code PxStat - Data Dissemination Management System for National Statistical Institutes and Statistical Organisations, developed by the CSO (Central Statistics Office, Ireland) with the support of the PcAxis Statistical Community.
+> * [Open Source Code](https://github.com/CSOIreland/PxStat)
+
+>The PxStat Application - Developer Tools Recommendation, requirements and settings.
+Some software examples: Tortoise SVN, Tortoise Git, Visual Studio Code, Visual Studio Code - Extensions, Visual Studio, NuGet and Postman.
   * [Developer Tools](Developer-Tools)
 
 * Client tier
+>Walk through PxStat Application Client-Side folders, code files list, include configuration and examples.
   * [Folder Structure](Client-Folder-Structure)
+
+
   * [Application Entity](Client-Application-Entity)
   * [Making an API Request](Client-Making-an-API-Request)
   * [AJAX Request](Client-AJAX-Request)
