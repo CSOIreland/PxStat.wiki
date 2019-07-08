@@ -18,18 +18,34 @@ You can sort the Releases in order of:
 *  Newest First.
 
 
-## Select Matrix  :  
-When you select your table from the list you will get the selection card to allow you to selection the cells you require.
+## Select Release Matrix  :  
+* Select a Release Matrix to display the details of the release under four headings.
+* Select View All to display a table containing all details.
+* Filters can be used to reduce data displayed on the table.
+* Selection of an item in the text areas can also be used to reduce the data displayed on the table.
+* The Reset button will reset the data.
+* Show Codes will show the codes for each item displayed. 
+* Hide Codes will hide the codes from view.
+* Map Button will display the data in on the Map of Ireland.
+
 
 ## Download Results : 
+Download Results gives three options to download your selection:
+* JSON-stat
+*  PX 
+*  CSV file format.
 
-You get options to download your selection in a JSON-stat, PX or CSV file format.
+##Download Full Dataset:
 
-## Download Full Dataset : 
+You can down load the full dataset using:
+* JSON-stat
+*  PX 
+*  CSV file format.
+
 
 ## Contact : 
 
-Contact details are displayed here.
+Contact details of the owner of the release are displayed here.
 
 <hr>
 
