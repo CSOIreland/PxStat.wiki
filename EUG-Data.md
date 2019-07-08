@@ -5,6 +5,11 @@ The Data Screen on opening contains:
 *  Browse function
 *  Search Function.
 
+## Latest Releases
+This table by default displays all the latest releases for the last 30 days.
+Using the date picker the display can be reduced to the last 7 days or specific dates
+can be selected.
+Selection of a release will display the details of the release under release headings.
 
 ## Browse Subjects : 
 * All release Subjects are available under the Browse drop down icon.
@@ -23,7 +28,7 @@ You can sort the Releases in order of:
 
 
 ## Select Release Matrix  :  
-* Select a Release Matrix to display the details of the release under four headings.
+* Select a Release Matrix to display the details of the release under release headings.
 * Select View All to display a table containing all details.
 * Filters can be used to reduce data displayed on the table.
 * Selection of an item in the text areas can also be used to reduce the data displayed on the table.
