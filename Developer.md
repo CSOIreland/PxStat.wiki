@@ -41,7 +41,7 @@ Postman request/response example for different types of API Request.
 
   * [AJAX Request](Client-AJAX-Request)
 
-  How  to check Ajax API Response in Java Script Client-Side code. Check for response.error, response.error.message, response.data  and handle Response exception.
+  How  to check Ajax API Response in Java Script Client-Side code. Check for `response.error`, `response.error.message`, `response.data` and handle Response exception.
 Postman request/response examples for different types of API Request. 
 
   * [AJAX Response](Client-AJAX-Response)
@@ -52,19 +52,54 @@ MomentJS, Highcharts, JSON-Stat, ClipboardJS and Select2.
   * [3rd Party Libraries](Client-3rd-Party-Libraries)
       
 * Server Tier
-   * [Custom Attributes](Server-Custom-Attributes)
-   * [Multilingual Support](Server-Multilingual-Support)
-   * [Base Templates](Server-Base-Templates)
-   * [DTO](Server-DTO)
-   * [BSO](Server-BSO)
-   * [ADO](Server-ADO)
-   * [API](Server-API)
-   * [Validation](Server-Validation)
-   * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
-   * [Cache](Server-Cache)
-   * [Error Handling and Logging](Server-Error-handling-and-Logging)
-   * [Security](Server-Security)
 
+  List of Server Side C# Class `Custom Attributes` available.
+
+   * [Custom Attributes](Server-Custom-Attributes)
+
+   Walk through PxStat Application Server Side Multilingual Support include required steps to accommodate another language.
+
+   * [Multilingual Support](Server-Multilingual-Support)
+
+   The PxStat Application Server Side `Base Template` definitions, Properties, Methods and Abstract Methods.
+
+   * [Base Templates](Server-Base-Templates)
+
+   DTO (Data Transfer Object) definition and  example.
+
+   * [DTO](Server-DTO)
+
+   BSO (Business System Object) definition and example.
+
+   * [BSO](Server-BSO)
+
+   ADO (Active Data Object) definition.
+
+   * [ADO](Server-ADO)
+
+   Definition the API methods and example API call.
+
+   * [API](Server-API)
+
+   Use `FluentValidation `as a validation framework with code example for Creating the Validator.
+
+   * [Validation](Server-Validation)
+
+   Definition of Server Sanitization and Cleansing.
+
+   * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
+
+   Configuration Server Cache using `Memcached `with examples.
+
+   * [Cache](Server-Cache)
+
+   Server Error handling and Logging with `log4Net `description.
+
+   * [Error Handling and Logging](Server-Error-handling-and-Logging)
+
+   Server Security Summary and `web.config` configuration variables definitions. 
+
+   * [Security](Server-Security)
 
 <hr>
 
