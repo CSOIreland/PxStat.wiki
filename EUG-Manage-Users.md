@@ -1,3 +1,7 @@
+[Home](Home) / [End User Guide](End-User-Guide) / [Data](EUG-Manage-Users)
+
+# Manage Users
+
 This entity contains :
 * Users
 
