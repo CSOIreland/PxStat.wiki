@@ -13,17 +13,17 @@ A link icon in the 'No. Products' column allows you to link to the relevant Prod
 
 **To use any of these options you must be registered as a Power User or an Administrator.**
 
-## Add : 
+## Add: 
 The 'Add Subject' pop up window will appear allowing a person to add a Subject. Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update :  
+## Update:  
  The 'Update Subject' pop up window will appear allowing a person to update a subject. Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete : 
+## Delete: 
 A 'Delete' button on screen allows a person to delete a subject from the database. 
 
 **A subject with a product/s associated with it cannot be deleted.** 
