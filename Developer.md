@@ -1,7 +1,6 @@
 ### Developer - Content
 
-* Home
-  
+ 
   Developer - List of Content Wiki Pages (this page) 
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
