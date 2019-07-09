@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [AJAX Response](Client-AJAX-Response)
 
-### AJAX Response
+# AJAX Response
 
 ### Summary
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
