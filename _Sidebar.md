@@ -80,7 +80,7 @@
       * [AJAX Response](Client-AJAX-Response)
       * [3rd Party Libraries](Client-3rd-Party-Libraries)
       
-  * Server tier
+  * Server Tier
       * [Custom Attributes](Server-Custom-Attributes)
       * [Multilingual Support](Server-Multilingual-Support)
       * [Base Templates](Server-Base-Templates)
