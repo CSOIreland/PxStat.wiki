@@ -16,17 +16,17 @@ The 'Add Reason' pop up window will appear allowing a person to add a reason. Al
 
 An 'Insert/Edit Link' icon can be used to add a link to the Internal or External description.   
 
-## Update Reason :  
+## Update Reason:  
  The 'Update Reason' pop up window will appear allowing a person to update a reason. Mandatory fields are marked with a red asterix. Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
 An 'Insert/Edit Link' icon can be used to add a link to the Internal or External description. 
 
-## Delete Reason : 
+## Delete Reason: 
 A 'Delete' button on screen allows a person to delete a reason from the database. 
 <br/>
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated.
 
-## Insert Link :  
+## Insert Link:  
  The 'Insert Link' pop up window will appear allowing a person to add a link to the internal and/or external description fields.  Clicking the 'Ok' button should successfully update the details.  
 
 <hr>
