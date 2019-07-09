@@ -2,7 +2,7 @@
 
 # Architecture
 
-# Multi-Tier Architecture
+### Multi-Tier Architecture
 
 The core-system is based on a Three-Tier architecture with an optional Tier for the Caching:
 1. **Client**
