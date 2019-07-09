@@ -1,3 +1,7 @@
+[Home](Home) / [Installation](Installation) / [Server Tier](Installation-of-Server-tier)
+
+# Server Tier
+
 Please read the [Requirements](Installation-Requirements) first.
 
 ### Download and install the [.NET Framework 4.7.2 Runtime](https://dotnet.microsoft.com/download/dotnet-framework/net472) (or higher)
