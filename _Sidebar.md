@@ -8,7 +8,7 @@
   * [Client Tier](Installation-of-Client-tier)
   * [Server Tier](Installation-of-Server-tier)
   * [Cache Tier](Installation-of-Cache-tier)
-  * [DB Tier](Installation-of-Database-tier)
+  * [Data Base Tier](Installation-of-Database-tier)
   * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
  </details>
