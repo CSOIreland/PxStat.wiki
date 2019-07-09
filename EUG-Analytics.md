@@ -1,12 +1,25 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Analytics](EUG-Analytics)
 
-# Analytics
+This entity contains :
+* Select
+* Summary
+* Analytics
+* Hits Over Time
+* Referrer
+* Browser
+* Operating System
+* Matrix Language
+
+## Access :
+Only the following can access Analytics :
+* Administrator
+* Power User
 
 ## Select: 
-Subject details are displayed on screen. 
+Allow for the selection of specific Data.
 
-
-**To use any of these options you must be registered as a Power User or an Administrator.**
+## Summery :
+Displays a total of the Analytics.
 
 ## Analytics: 
   
