@@ -9,11 +9,11 @@ Clicking the dropdown button will display a list of current Matrices to select f
 
 You can also type into the search bar to find a Matrix.
 
-## Releases  : 
+## Releases: 
 The 'Releases' are displayed. Click on a release to display the associated 'Release Keywords'
 
 
-## Release Keywords  : 
+## Release Keywords: 
 
 The 'Release Keywords' are displayed. 
 
