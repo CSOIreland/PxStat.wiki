@@ -1,3 +1,7 @@
+[Home](Home) / [Developer](Developer) / [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
+
+# Sanitization and Cleansing
+
 ## Summary
 Before validation, PxStat applies two stages of data cleansing - Cleansing works by amending the Json string passed in as an API parameter and Sanitization is applied to the populated DTO.
 
