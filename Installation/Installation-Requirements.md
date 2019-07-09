@@ -1,3 +1,7 @@
+[Home](Home) / [Installation](Installation) / [Requirements](Installation-Requirements)
+
+# Requirements
+
 The following are the minimum requirements for each Tier.
 
 ### Client tier
