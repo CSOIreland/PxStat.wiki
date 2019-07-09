@@ -1,3 +1,7 @@
+[Home](Home) / [Installation](Installation) / [Client Tier](Installation-of-Client-tier)
+
+# Client Tier
+
 Please read the [Requirements](Installation-Requirements) first.
 
 ### Create folders to store your Client side files.
