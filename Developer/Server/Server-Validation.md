@@ -1,3 +1,7 @@
+[Home](Home) / [Developer](Developer) / [Validation](Server-Validation)
+
+# Validation
+
 ## Summary
 PxStat uses FluentValidation as a validation framework. For details, please see https://fluentvalidation.net/. 
 The FluentValidation Validators are part of the BaseTemplate model - a relevant validator must be injected into the Base class during construction.
