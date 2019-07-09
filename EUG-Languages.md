@@ -1,7 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Languages](EUG-Languages)
 
 This entity contains :
-* Languages
+* Languages - That Releases can be uploaded in.
 
 ## Language :
 Only the following can Add, Update or Delete a Language. : 
