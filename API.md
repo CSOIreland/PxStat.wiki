@@ -2,7 +2,7 @@
 
 API - List of Content Wiki Pages (this page).
 
-* Data
+* #### Data
 
   The API `Cube `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
   `Read Collection`, `Read Dataset`, `Read Metadata`, `Read Pre Dataset`, `Read Pre Metadata`.  
@@ -32,7 +32,10 @@ API - List of Content Wiki Pages (this page).
 `Read Amendment`, `Read Addition`, `Read Deletion`, `Read Previous Release`.
 
   * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
-* Security
+
+<hr>
+
+* #### Security
 
   The API `Account `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read`, `Read Current`, `Read Current Access`, `Create`, `Update`, `Delete`, `Read Is Administrator`, `Read Is Moderator`, `Read Is Power User`, `Read Is Registered`, `Read Is In AD`, `Read Is Approver`.
@@ -69,8 +72,10 @@ API - List of Content Wiki Pages (this page).
 
   * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
 
-* System
-  * Navigation
+<hr>
+
+* #### System
+  * #### Navigation
 
     The API `Alert` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read`, `Read Live`, `Create`, `Update`, `Delete`.
@@ -107,7 +112,9 @@ API - List of Content Wiki Pages (this page).
 
      * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)  
 
-  * Settings
+
+
+  * #### Settings
 
     The API `Copyright` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read`, `Create`, `Update`, `Delete`.
@@ -133,7 +140,10 @@ API - List of Content Wiki Pages (this page).
 `Read`.
 
     * [Frequency](https://github.com/PC-Axis/PXStat/wiki/API-Frequency)
-  * Workflow
+
+
+
+  * #### Workflow
 
    The API `Request` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read`.
@@ -160,7 +170,9 @@ API - List of Content Wiki Pages (this page).
 
     * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
-* Px Build
+<hr>
+
+* #### Px Build
 
    The API `Px File Build` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Create`, `Validate Header`, `Validate Dimension`, `Validate Statistic`, `Validate Classification`, `Validate Period`, `Read Json Stat`, `Get Data Template CSV file`, `Update Metadata`, `Update Data`.
