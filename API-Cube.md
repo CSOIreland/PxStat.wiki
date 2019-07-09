@@ -1,4 +1,4 @@
-[Home](Home) / [API](API) / [Cube](Cube)
+[Home](Home) / [API](API) / [Cube](API-Cube)
 
 # Cube
 
