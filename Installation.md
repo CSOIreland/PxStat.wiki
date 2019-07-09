@@ -1,4 +1,6 @@
-### Installation - Content
+[Home](Home) / [Installation](Installation)
+
+# Installation - Content
   Installation - List of Content Wiki Pages (this page).
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
