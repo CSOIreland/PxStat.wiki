@@ -5,11 +5,11 @@ This Entity on opening contains :
 * Awaiting Sign-Off
 
 
-## Select :
+## Select:
 * Displays the status of all releases for selected Matrix.
 * Select Release to display details.
   
-### Release Details Displayed :
+### Release Details Displayed:
 * Information - Displays information relating to the matrix
 * Flags- Provides details if release has an Alert, is under reservation or is Archived.
 * Source -  Displays details of the source of the matrix
@@ -19,15 +19,15 @@ This Entity on opening contains :
 * Workflow History - Displays the status of a workflow request
       
 
-## Work in Progress : 
+## Work in Progress: 
  
 Table of releases that are in progress.
 
-## Awaiting Approval : 
+## Awaiting Approval: 
 
 Table of releases that are in progress.
 
-## Awaiting Sign Off : 
+## Awaiting Sign Off: 
 
 Table of releases awaiting sign off. 
 
