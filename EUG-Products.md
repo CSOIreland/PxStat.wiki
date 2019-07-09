@@ -10,12 +10,12 @@ The 'Add Product' pop up window will appear allowing a person to add a Product. 
 
 Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update Product :  
+## Update Product:  
  The 'Update Product' pop up window will appear allowing a person to update a Product. Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete Product : 
+## Delete Product: 
 A 'Delete' button on screen allows a person to delete a Product from the database. 
 <br/>
 
