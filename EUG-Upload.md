@@ -6,22 +6,21 @@ This Entity on opening contains:
 * Allowed Languages
 * Allowed File Formats
 
-## Upload Data
+## Upload Data:
 * Allows a user to upload a px file to the database. 
 * The px file must be assigned to a group. 
 
-## Upload History
+## Upload History:
 Table showing the status of files uploaded to the database.
 
-## Copyrights :
+## Copyrights:
 Table of allowed copyright owners.
 
-## Allowed Languages :
+## Allowed Languages:
 Table of allowed languages.
 
-## Allowed File Formats :
+## Allowed File Formats:
 Table of allowed file formats. 
-
 
 <hr>
 
