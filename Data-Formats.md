@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Data Formats](Data-Formats) # Data Formats
+[Home](Home) / [Developer](Developer) / [Data Formats](Data-Formats)
 
 ### Data Formats
 
