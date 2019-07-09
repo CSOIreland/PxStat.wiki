@@ -98,7 +98,7 @@
 <details>
 <summary>End User Guide</summary>
 
-   * [Home](https://github.com/PC-Axis/PXStat/wiki/End--User-Guide)   
+   * [Home](https://github.com/PC-Axis/PXStat/wiki/End-User-Guide)   
    * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
    * [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data)
    * [Upload](https://github.com/PC-Axis/PXStat/wiki/EUG-Upload)
