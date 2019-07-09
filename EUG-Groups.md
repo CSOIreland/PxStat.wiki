@@ -7,7 +7,7 @@ This entity contains:
 * Members
 * Edit
 
-## Groups : 
+## Groups: 
 Only the following can Add, Update or Delete a group or group member :
 * Administrator  
 * Power User
