@@ -1,3 +1,8 @@
+[Home](Home) / [Developer](Developer) / [API](Server-API)
+
+# API
+
+
 ## Summary
 The API classes contain the API methods, each of which is an entry point to the application for API clients. Typically the methods will call one of the BSO classes that inherit the BaseTemplate classes. 
 
