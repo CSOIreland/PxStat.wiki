@@ -27,8 +27,21 @@ The Application `Releases` functionality walk through.
 <hr>
 
 * Manage
+
+  The Application `Manage Users` functionality walk through.
+`User Details`, `Add User`, `Update User`, `Delete User`.
+
+
   * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users)
+
+  The Application `Groups` functionality walk through.
+`Add Group`, `Update Group`, `Delete Group`.
+
   * [Groups](https://github.com/PC-Axis/PXStat/wiki/EUG-Groups)
+
+  The Application `Subjects` functionality walk through.
+`Details`, `Add`, `Update`, `Delete`.
+
   * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Subjects)
   * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Products) 
   * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)
@@ -49,3 +62,9 @@ The Application `Releases` functionality walk through.
   * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Subject)
   * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Product)
   * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Release) 
+
+<hr>
+
+<p align="right">
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
