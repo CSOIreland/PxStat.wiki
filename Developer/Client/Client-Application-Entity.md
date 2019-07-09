@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Application Entity](Client-Application-Entity)
 
-### Application Entity
+# Application Entity
 
 Specific Client Application HTML, CSS, java script code is defined under specific folder under root the `Entity` folder.
 
