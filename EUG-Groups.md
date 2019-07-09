@@ -1,3 +1,7 @@
+[Home](Home) / [End User Guide](End-User-Guide) / [Groups](EUG-Groups)
+
+# Groups
+
 This entity contains:
 * Groups
 * Members
