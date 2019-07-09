@@ -9,7 +9,7 @@ API - List of Content Wiki Pages (this page).
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
 
   The API `Matrix `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
-  `Read`, `Read Code List`, `Read History`, `Validate`, `Create`
+  `Read`, `Read Code List`, `Read History`, `Validate`, `Create`.
 
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)  
 
@@ -19,7 +19,7 @@ API - List of Content Wiki Pages (this page).
   * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
 
   The API `Reason Release` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
-`Read`, `Create`, `Update`, `Delete`
+`Read`, `Create`, `Update`, `Delete`.
 
   * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
 
@@ -108,19 +108,63 @@ API - List of Content Wiki Pages (this page).
      * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)  
 
   * Settings
+
+    The API `Copyright` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
+
+    The API `Format` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`.
+
     * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
+
+    The API `Language` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Language](https://github.com/PC-Axis/PXStat/wiki/API-Language)
+
+    The API `Reason` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
+
+    The API `Frequency` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`.
+
     * [Frequency](https://github.com/PC-Axis/PXStat/wiki/API-Frequency)
   * Workflow
+
+   The API `Request` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`.
+
     * [Request](https://github.com/PC-Axis/PXStat/wiki/API-Workflow-Request)
+
+    The API `Workflow` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Read Awaiting Sign off`, `Read Awaiting Response`, `Read Work In Progress`, `Read History`.
+
     * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
+
+    The API `Workflow Signoff` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Create`.
+
     * [Workflow Sign Off](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
+
+    The API `Workflow Request` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Create`, `Delete`.
+
     * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
+
+    The API `Workflow Response` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Create`.
+
     * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
 * Px Build
+
+   The API `Px File Build` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Create`, `Validate Header`, `Validate Dimension`, `Validate Statistic`, `Validate Classification`, `Validate Period`, `Read Json Stat`, `Get Data Template CSV file`, `Update Metadata`, `Update Data`.
+
   * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
 
 <hr>
