@@ -2,6 +2,9 @@
 
 API - List of Content Wiki Pages (this page).
 
+* [Home](https://github.com/PC-Axis/PXStat/wiki/API)
+
+
 * #### Data
 
   The API `Cube `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
