@@ -5,12 +5,12 @@ This Entity on opening contains:
 *  Browse
 *  Search
 
-## Latest Releases
+## Latest Releases:
 * This table by default displays all the latest releases. 
 * The date picker can be used to select specific dates.
 * Selection of a release will display the details of the release. 
 
-## Browse : 
+## Browse: 
 * All release Subjects are available under the Browse drop down icon.
 * Each Subject contains Products relating to the subject.
 * Selection of a Product will display Releases related to that product.
@@ -18,10 +18,8 @@ This Entity on opening contains:
 * Select a Release to display details.
 * Once displayed a releases can be down loaded using: JSON-stat,PX or CSV file format.
 
-## Search :
+## Search:
 Search for a Release by text and using the language selected.
-
-
 
 
 <hr>
