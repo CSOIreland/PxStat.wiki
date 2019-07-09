@@ -18,14 +18,14 @@ All fields must be filled before a Language can be added.
 
 Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update Language :  
+## Update Language:  
  The 'Update Language' pop up window will appear allowing a person to update a Users access type. 
 
 Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete Language : 
+## Delete Language: 
 
 A 'Delete' button on screen allows a person to delete a language from the database. 
 
