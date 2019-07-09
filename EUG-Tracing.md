@@ -5,11 +5,11 @@ This screen logs which API's are being run and who ran them.
 
 **This screen is only accessible to Administrators.**
 
-## Select 
+## Select: 
 
 You can select a `Date Range` and `Authentication Level` to narrow down the tracing records displayed. 
 
-## Tracing
+## Tracing:
 
 Tracing details are displayed here.  
 
