@@ -1,3 +1,7 @@
+[Home](Home) / [API](API) / [Classification](API-Classification)
+
+# Classification
+
 ## Search
 <details>
 <summary>
