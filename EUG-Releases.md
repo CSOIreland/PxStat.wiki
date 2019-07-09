@@ -31,22 +31,6 @@ Table of releases that are in progress.
 
 Table of releases awaiting sign off. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <hr>
 
 <p align="right">
