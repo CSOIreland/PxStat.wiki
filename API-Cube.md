@@ -1,3 +1,7 @@
+[Home](Home) / [API](API) / [Cube](Cube)
+
+# Cube
+
 ## Read Collection
 <details>
 <summary>
