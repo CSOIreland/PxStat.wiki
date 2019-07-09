@@ -4,13 +4,13 @@ Please read the [Requirements](Installation-Requirements) first.
 
 The items selected in blue are optional depending on your organisations password policy. 
 
-[[/images/Installation-Create-Database/adminuser2.png]]
+![adminuser2](https://user-images.githubusercontent.com/5030226/60881864-884e0f80-a23e-11e9-96ce-99022886f3e5.png)
 
 ### Create a new database (`pxstat.test`)
 
-[[/images/Installation-Create-Database/database.png]]
+![database](https://user-images.githubusercontent.com/5030226/60881883-9439d180-a23e-11e9-986e-33abecd1250a.png)
 
-[[/images/Installation-Create-Database/newdatabase.png]]
+![newdatabase](https://user-images.githubusercontent.com/5030226/60881906-a451b100-a23e-11e9-878b-d5406c1ec09d.png)
 
 ### Install the AlwaysEncrypted Certificate on the Server
 
@@ -18,13 +18,13 @@ The items selected in blue are optional depending on your organisations password
 
 ### Run **Windows PowerShell** script as Administrator. 
 
-[[/images/Installation-Create-Database/runadmin.png]]
+![runadmin](https://user-images.githubusercontent.com/5030226/60881940-bcc1cb80-a23e-11e9-88cc-475996baa5da.png)
 
 ### Open the `Deploy.ps1` script in **Windows PowerShell** and execute it.
 **N.B.** Use the `DB_SYS_ADMIN `as Username/Password when prompted.
 This will create the `Data Model`, `User`, `Types`, `Views` and `Stored Procedures` objects in the database.
 
-[[/images/Installation-Create-Database/rundeploy.png]]
+![rundeploy](https://user-images.githubusercontent.com/5030226/60881965-c51a0680-a23e-11e9-860f-8dc3d56e4248.png)
 
 ### Manually create Encryption Keys on the database as `SYS_ADMIN_USER`
 
@@ -36,27 +36,27 @@ Use the Object Explorer to locate the database:
 * Go to the Security tab and select the Always Encrypted Keys option 
 * Right-click and select New Column Master Key
 
-[[/images/Installation-Create-Database/encryption.png]]
+![encryption](https://user-images.githubusercontent.com/5030226/60882022-e67af280-a23e-11e9-948d-441982a5f855.png)
 
 * Enter the name of the Column Master Key (`CMK`) - Set the Key Store to` Local Machine`
 
-[[/images/Installation-Create-Database/masterkey.png]]
+![masterkey](https://user-images.githubusercontent.com/5030226/60882036-f2ff4b00-a23e-11e9-811e-0021339379b6.png)
 
 * Specify Key store, (Windows Certificates Store in this case) for the local machine certificate store and then select your AlwaysEncrypted SSL certificate from the list
 
-[[/images/Installation-Create-Database/encryptionkey.png]]
+![encryptionkey](https://user-images.githubusercontent.com/5030226/60882058-fb578600-a23e-11e9-9bc1-03e3efdd0844.png)
 
 * Select New Column Encryption Keys
 * Enter the name of the column encryption key (`CEK_MTR_INPUT`, `CEK_TDT_VALUE`)
 * Use the drop-down and select the Column Master Key (`CMK`)
 
-[[/images/Installation-Create-Database/enckey1.png]]
+![enckey1](https://user-images.githubusercontent.com/5030226/60882114-1b874500-a23f-11e9-848d-a157e42b35fb.png)
 
-[[/images/Installation-Create-Database/enckey2.png]]
+![enckey2](https://user-images.githubusercontent.com/5030226/60882138-2641da00-a23f-11e9-950a-9734b9c45998.png)
 
 * Verify the Always Encrypted Keys have been created
 
-[[/images/Installation-Create-Database/verify.png]]
+![verify](https://user-images.githubusercontent.com/5030226/60882149-2cd05180-a23f-11e9-912e-56b5bfe07a62.png)
 
 ###  Encrypt the columns in the Database
 Encrypt the columns in the Database as `SYS_ADMIN_USER`.
@@ -65,15 +65,15 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 * Browse the Columns tab 
 * Right-click the column and select Encrypt Column . Repeat for the `TD_DATA/TDT_VALUE` column and `TD_MATRIX/MTR_INPUT` column
 
-[[/images/Installation-Create-Database/encryptcolumn1.png]]
+![encryptcolumn1](https://user-images.githubusercontent.com/5030226/60882184-407bb800-a23f-11e9-93db-d290c0817ecb.png)
 
 * Tick the box next to the column you are encrypting. 
 * Set the Encryption Type to **Deterministic** from the options. 
 * Use the drop-down, and select the relevant Column Encryption Key, which is already tied with the Column Master Key 
 
-[[/images/Installation-Create-Database/mtr_input.png]]
+![mtr_input](https://user-images.githubusercontent.com/5030226/60882203-496c8980-a23f-11e9-8344-a00bf9f58c33.png)
 
-[[/images/Installation-Create-Database/tdt_value.png]]
+![tdt_value](https://user-images.githubusercontent.com/5030226/60882220-538e8800-a23f-11e9-965f-0618f5da69d7.png)
 
 <hr>
 
