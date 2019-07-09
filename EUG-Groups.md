@@ -1,4 +1,4 @@
-This contains:
+This Entity contains:
 * Groups
 * Members
 * Edit
