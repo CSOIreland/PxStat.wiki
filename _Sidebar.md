@@ -72,7 +72,7 @@
       * [Open Source Code](https://github.com/CSOIreland/PxStat)
       * [Developer Tools](Developer-Tools)
 
-  * Client tier
+  * Client Tier
       * [Folder Structure](Client-Folder-Structure)
       * [Application Entity](Client-Application-Entity)
       * [Making an API Request](Client-Making-an-API-Request)
