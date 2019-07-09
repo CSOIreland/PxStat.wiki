@@ -7,17 +7,17 @@
 
 * Statistic Data
   
-  Common use Statistic Data Formats JSON-stat, CSV File, PX File, RDF Data Cube, JSON-RPC, JSON, GeoJSON.
+  Common use Statistic `Data Formats` JSON-stat, CSV File, PX File, RDF Data Cube, JSON-RPC, JSON, GeoJSON.
 
   * [Data Formats](Data-Formats)
 
 * Open Source Code and Developer Tools
   
-  Location of Source Code PxStat - Data Dissemination Management System for National Statistical Institutes and Statistical Organisations, developed by the CSO (Central Statistics Office, Ireland) with the support of the PcAxis Statistical Community.
+  Location of `Source Code` PxStat - Data Dissemination Management System for National Statistical Institutes and Statistical Organisations, developed by the CSO (Central Statistics Office, Ireland) with the support of the PcAxis Statistical Community.
 
   * [Open Source Code](https://github.com/CSOIreland/PxStat)
   
-  The PxStat Application - Developer Tools Recommendation, requirements and settings.
+  The PxStat Application - `Developer Tools` Recommendation, requirements and settings.
 Some software examples: Tortoise SVN, Tortoise Git, Visual Studio Code, Visual Studio Code - Extensions, Visual Studio, NuGet and Postman.
   * [Developer Tools](Developer-Tools)
 
@@ -25,29 +25,29 @@ Some software examples: Tortoise SVN, Tortoise Git, Visual Studio Code, Visual S
 
 * Client Tier
   
-  Walk through PxStat Application Client-Side folders, code files list, include configuration and examples.
+  Walk through PxStat Application `Client-Side` folders, code files list, include configuration and examples.
     
   * [Folder Structure](Client-Folder-Structure)
 
-  Presentation Client-Side the "Entity" folder containing list of Client Application (folder). Introduction to The Client Application (folder) structure and code files HTML, CSS, Java Script.
+  Presentation Client-Side the `Entity `folder containing list of Client Application (folder). Introduction to The Client Application (folder) structure and code files HTML, CSS, Java Script.
     
   * [Application Entity](Client-Application-Entity)
 
-  Presentation making Client-Side Ajax API Request with configuration Postman and request/response example.
+  Presentation making `Client-Side Ajax API Request` with configuration Postman and request/response example.
 
   * [Making an API Request](Client-Making-an-API-Request)
 
-   How  to make Java Script Client-Side Ajax API Request with configuration setup, code and request/response examples. Examples using the api.ajax.jsonrpc.request method for making Java Script Client-Side Ajax API Request.
+   How  to make `Java Script Client-Side Ajax API Request` with configuration setup, code and request/response examples. Examples using the api.ajax.jsonrpc.request method for making Java Script Client-Side Ajax API Request.
 Postman request/response example for different types of API Request. 
 
   * [AJAX Request](Client-AJAX-Request)
 
-  How  to check Ajax API Response in Java Script Client-Side code. Check for `response.error`, `response.error.message`, `response.data` and handle Response exception.
+  How  to check `Client-Side Ajax API Response` in Java Script Client-Side code. Check for `response.error`, `response.error.message`, `response.data` and handle Response exception.
 Postman request/response examples for different types of API Request. 
 
   * [AJAX Response](Client-AJAX-Response)
 
-  List of Client side use 3rd Party Libraries with description. JQuery 3.X, Bootstrap, TinyMCE, Font-awesome, Datatables, 
+  List of Client side use `3rd Party Libraries` with description. JQuery 3.X, Bootstrap, TinyMCE, Font-awesome, Datatables, 
 MomentJS, Highcharts, JSON-Stat, ClipboardJS and Select2.
 
   * [3rd Party Libraries](Client-3rd-Party-Libraries)
@@ -60,7 +60,7 @@ MomentJS, Highcharts, JSON-Stat, ClipboardJS and Select2.
 
    * [Custom Attributes](Server-Custom-Attributes)
 
-   Walk through PxStat Application Server Side Multilingual Support include required steps to accommodate another language.
+   Walk through PxStat Application `Server Side Multilingual Support` include required steps to accommodate another language.
 
    * [Multilingual Support](Server-Multilingual-Support)
 
@@ -68,39 +68,39 @@ MomentJS, Highcharts, JSON-Stat, ClipboardJS and Select2.
 
    * [Base Templates](Server-Base-Templates)
 
-   DTO (Data Transfer Object) definition and  example.
+   `DTO` (Data Transfer Object) definition and  example.
 
    * [DTO](Server-DTO)
 
-   BSO (Business System Object) definition and example.
+   `BSO` (Business System Object) definition and example.
 
    * [BSO](Server-BSO)
 
-   ADO (Active Data Object) definition.
+   `ADO` (Active Data Object) definition.
 
    * [ADO](Server-ADO)
 
-   Definition the API methods and example API call.
+   Definition the `API methods` and example API call.
 
    * [API](Server-API)
 
-   Use `FluentValidation `as a validation framework with code example for Creating the Validator.
+   `Server-Validation` use `FluentValidation `as a validation framework with code example for Creating the Validator.
 
    * [Validation](Server-Validation)
 
-   Definition of Server Sanitization and Cleansing.
+   Definition of `Server Sanitization and Cleansing`.
 
    * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
 
-   Configuration Server Cache using `Memcached `with examples.
+   Configuration `Server Cache` using `Memcached `with examples.
 
    * [Cache](Server-Cache)
 
-   Server Error handling and Logging with `log4Net `description.
+   `Server Error` handling and Logging with `log4Net `description.
 
    * [Error Handling and Logging](Server-Error-handling-and-Logging)
 
-   Server Security Summary and `web.config` configuration variables definitions. 
+   `Server Security` Summary and `web.config` configuration variables definitions. 
 
    * [Security](Server-Security)
 
