@@ -15,7 +15,7 @@ Mandatory fields are marked with a red asterix and must be filled before a Group
 
 Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update Group :  
+## Update Group:  
 An edit icon next to the Group code allows a person to update group details. 
   
 The 'Update Group' drop down menu will appear allowing a person to update a Group. 
@@ -24,7 +24,7 @@ A User must be on the Active Directory in order to be updated.
 
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete Group : 
+## Delete Group: 
 A 'Delete' button on screen allows a person to delete groups from the database. 
 
 A group cannot be deleted if it has `Users` associated with it. 
