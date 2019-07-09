@@ -2,27 +2,27 @@
 You can download the latest version from the official Microsoft site: 
 (https://support.microsoft.com/en-ie/help/2977003/the-latest-supported-visual-c-downloads)
 
-[[/images/Installation-OpenSSL/PreRequisite1.png]]
+![PreRequisite1](https://user-images.githubusercontent.com/5030226/60882412-bbdd6980-a23f-11e9-9fbe-53eeb7fc0d2b.png)
 
 ### Install `OpenSSL` for Windows
 Access the links to install OpenSSL binaries for Windows from the following site:
 (https://wiki.openssl.org/index.php/Binaries)
 
-[[/images/Installation-OpenSSL/Install1.png]]
+![Install1](https://user-images.githubusercontent.com/5030226/60882428-c39d0e00-a23f-11e9-8b4a-bc3b9b9ec454.png)
 
 Download a version for Windows from the following link: 
 (https://slproweb.com/products/Win32OpenSSL.html)
 
-[[/images/Installation-OpenSSL/Install2.png]]
+![Install2](https://user-images.githubusercontent.com/5030226/60882438-ca2b8580-a23f-11e9-8028-fd874936a761.png)
 
 Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` and select the option to copy the OpenSSL DLLs to `The OpenSSL binaries (/bin) directory`
 (https://slproweb.com/download/Win64OpenSSL_Light-1_1_0j.exe)
 
-[[/images/Installation-OpenSSL/Install3.png]]
+![Install3](https://user-images.githubusercontent.com/5030226/60882441-cc8ddf80-a23f-11e9-8bfc-71d5f1e90fa4.png)
 
 ### Open the openSSL.exe file.
 
-[[/images/Installation-OpenSSL/OpenSSL0.png]]
+![OpenSSL0](https://user-images.githubusercontent.com/5030226/60882482-eaf3db00-a23f-11e9-9ffb-daf1bfe55624.png)
 
 ### Run the following command:
 `req -config C:\OpenSSL-Win64\bin\openssl.cfg -days 36525 -x509 -sha256 -nodes -newkey rsa:2048 -keyout AlwaysEncrypted.key -out AlwaysEncrypted.pem`
@@ -35,45 +35,45 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 * Common Name (append `AlwaysEncrypted `for a quick and visual reference)
 * Email address
 
-[[/images/Installation-OpenSSL/OpenSSL1.png]]
+![OpenSSL1](https://user-images.githubusercontent.com/5030226/60882503-f34c1600-a23f-11e9-91ab-798759a8ae50.png)
 
 ### The `AlwaysEncrypted.key` and `AlwaysEncrypted.pem` are created in the `OpenSSL-Win64\bin` directory.
 
-[[/images/Installation-OpenSSL/OpenSSL2.png]]
+![OpenSSL2](https://user-images.githubusercontent.com/5030226/60882515-fb0bba80-a23f-11e9-8f65-2881c3b594df.png)
 
 ### Run the following command to export the certificate to the PFX format for Windows:
 `pkcs12 -export -out AlwaysEncrypted.pfx -inkey AlwaysEncrypted.key -in AlwaysEncrypted.pem`
 
-[[/images/Installation-OpenSSL/OpenSSL3.png]]
+![OpenSSL3](https://user-images.githubusercontent.com/5030226/60882527-019a3200-a240-11e9-9025-638472959950.png)
 
 ### Enter and Verify the Export Password when prompted
 **N.B.** Store this Password in a safe place. You will need this Password to import the Certificate later on.
 
 ### The `AlwaysEncrypted.pfx` file is created in your `OpenSSL-win64/bin` directory.
 
-[[/images/Installation-OpenSSL/OpenSSL4.png]]
+![OpenSSL4](https://user-images.githubusercontent.com/5030226/60882548-0ced5d80-a240-11e9-82ca-c0dc52626114.png)
 
 ### Copy the `AlwaysEncrypted.pfx` to your database server having the SQL Server instance and double click on the file install the certificate. 
 
 ### The `Certificate Import Wizard` will open. Select the option for `Local machine`.
 
-[[/images/Installation-OpenSSL/InstallCert1.png]]
+![InstallCert1](https://user-images.githubusercontent.com/5030226/60882678-4756fa80-a240-11e9-8bb3-0e638870f0ae.png)
 
 ### Select the previously generated `AlwaysEncrypted.pfx` file to import.
 
-[[/images/Installation-OpenSSL/InstallCert2.png]]
+![InstallCert2](https://user-images.githubusercontent.com/5030226/60882707-5342bc80-a240-11e9-87ee-3045dbc8df19.png)
 
 ### Enter the `Password` previously chosen during the export process.
 
-[[/images/Installation-OpenSSL/InstallCert3.png]]
+![InstallCert3](https://user-images.githubusercontent.com/5030226/60882716-59389d80-a240-11e9-91bd-37d8d6491cfd.png)
 
 ### Select the `Automatically select the certificate store based on type of certificate` option.
 
-[[/images/Installation-OpenSSL/InstallCert4.png]]
+![InstallCert4](https://user-images.githubusercontent.com/5030226/60882789-84bb8800-a240-11e9-87dd-71348353ff1e.png)
 
 ### Click `Finish` to complete the installation of the Certificate.
 
-[[/images/Installation-OpenSSL/InstallCert5.png]]
+![InstallCert5](https://user-images.githubusercontent.com/5030226/60882807-8be29600-a240-11e9-9ccf-f33d8c02faca.png)
 
 <hr>
 
