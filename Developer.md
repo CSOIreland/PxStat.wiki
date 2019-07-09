@@ -22,6 +22,8 @@
 Some software examples: Tortoise SVN, Tortoise Git, Visual Studio Code, Visual Studio Code - Extensions, Visual Studio, NuGet and Postman.
   * [Developer Tools](Developer-Tools)
 
+<hr>
+
 * Client Tier
   
   Walk through PxStat Application Client-Side folders, code files list, include configuration and examples.
@@ -50,6 +52,8 @@ Postman request/response examples for different types of API Request.
 MomentJS, Highcharts, JSON-Stat, ClipboardJS and Select2.
 
   * [3rd Party Libraries](Client-3rd-Party-Libraries)
+
+<hr>
       
 * Server Tier
 
