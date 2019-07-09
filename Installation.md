@@ -1,8 +1,7 @@
 ### Installation - Content
+  Installation - List of Content Wiki Pages (this page).
 
-Installation - List of Content Wiki Pages (this page).
-
-* [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
+  * [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
 
 The PxStat Application Server, Client, Cache, Data Base Architecture, Infrastructure and Configuration.
 
