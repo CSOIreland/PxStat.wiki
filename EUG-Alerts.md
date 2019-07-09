@@ -1,8 +1,12 @@
-This entity contains :
+[Home](Home) / [End User Guide](End-User-Guide) / [Alerts](EUG-Alerts)
+
+# Alerts
+
+This entity contains:
 * Alerts
 
 ## Alerts
-Only the following can Add, Update or Delete an Alert :
+Only the following can Add, Update or Delete an Alert:
 * Administrator 
 * Power User
 
