@@ -1,4 +1,6 @@
+[Home](Home) / [End User Guide](End-User-Guide) / [Tracing](EUG-Tracing)
 
+# Tracing
 
 ## Details: 
 This screen logs which API's are being run and who ran them. 
