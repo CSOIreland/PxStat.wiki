@@ -1,3 +1,7 @@
+[Home](Home) / [Developer](Developer) / [Cache](Server-Cache)
+
+# Cache
+
 ## Summary
 PxStat uses Memcached as a caching system. See https://memcached.org/ for details. 
 
