@@ -11,19 +11,19 @@ A delete button allows a person to delete an alert from the database.
 
 **To use any of these options you must be registered as a Power User or an Administrator.**
 
-## Add : 
+## Add: 
 The 'Add Subject' pop up window will appear allowing a person to add a Subject. 
 
 Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update :  
+## Update:  
  The 'Update Alert' pop up window will appear allowing a person to update an alert. Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete : 
+## Delete: 
 A 'Delete' button on screen allows a person to delete an alert from the database. 
 
 A confirmation pop up window will appear asking an authorised person to confirm the deletion. The database should be updated.
