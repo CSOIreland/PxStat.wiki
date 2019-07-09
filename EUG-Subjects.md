@@ -1,5 +1,5 @@
 This entity contains :
-* Subjects- Theme that a Product is related.
+* Subjects- These are Themes that Product can be related to.
 
 ## Subjects :
 Only the following can Add, Update or Delete a subject. : 
