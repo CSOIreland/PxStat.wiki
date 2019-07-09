@@ -1,3 +1,7 @@
+[Home](Home) / [API](API) / [Frequency](API-Frequency)
+
+# Frequency
+
 ## Read
 <details>
 <summary>
