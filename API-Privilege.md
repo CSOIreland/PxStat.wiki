@@ -1,3 +1,7 @@
+[Home](Home) / [API](API) / [Privilege](API-Privilege)
+
+# Privilege
+
 ## Read
 <details>
 <summary>
