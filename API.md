@@ -4,51 +4,109 @@ API - List of Content Wiki Pages (this page).
 
 * Data
 
-  The API Cube Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+  The API `Cube `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
   `Read Collection`, `Read Dataset`, `Read Metadata`, `Read Pre Dataset`, `Read Pre Metadata`.  
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
 
-  The API Matrix Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+  The API `Matrix `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
   `Read`, `Read Code List`, `Read History`, `Validate`, `Create`
 
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)  
 
-  The API Release Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+  The API `Release `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read`, `Read List`, `Read List By Product`, `Update Analytical Flag`, `Update Dependency Flag`, `Update Product`, `Update Comment`, `Delete Comment`.  
 
   * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
 
-  The API Reason Release Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+  The API `Reason Release` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read`, `Create`, `Update`, `Delete`
 
   * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
 
-  The API Classification Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+  The API `Classification `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Search`, `Read`.
 
   * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
 
-  The API Compare Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+  The API `Compare `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
 `Read Amendment`, `Read Addition`, `Read Deletion`, `Read Previous Release`.
 
   * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
 * Security
+
+  The API `Account `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Read Current`, `Read Current Access`, `Create`, `Update`, `Delete`, `Read Is Administrator`, `Read Is Moderator`, `Read Is Power User`, `Read Is Registered`, `Read Is In AD`, `Read Is Approver`.
+
   * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
+
+  The API `Active Directory` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`.
+
   * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
+
+  The API `Analytic` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Read Browser`, `Read Time Line`, `Read Os`, `Read Referrer`.
+
   * [Analytic](https://github.com/PC-Axis/PXStat/wiki/API-Analytic)
+
+  The API `Group` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Read Access`, `Create`, `Update`, `Delete`.
+
   * [Group](https://github.com/PC-Axis/PXStat/wiki/API-Group)
+
+  The API `Group Account` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
   * [Group Account](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
+
+  The API `Privilege` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`.
+
   * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
+
+  The API `Trace` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`.
+
   * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
+
 * System
   * Navigation
+
+    The API `Alert` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Read Live`, `Create`, `Update`, `Delete`.
+
     * [Alert](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
+
+    The API `Keyword Product` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Keyword  Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Product)
+
+    The API `Keyword Release` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Keyword  Release](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Release)
+
+    The API `Keyword Subject` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
+
+    The API `Product` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
+
+    The API `Subject` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Create`, `Update`, `Delete`.
+
     * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
-    * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)   
+
+    The API `Navigation` Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
+`Read`, `Search`.
+
+     * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)  
+
   * Settings
     * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
     * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
