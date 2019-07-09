@@ -25,7 +25,7 @@ Some software examples: Tortoise SVN, Tortoise Git, Visual Studio Code, Visual S
 
 * Client Tier
   
-  Walk through PxStat Application `Client-Side` folders, code files list, include configuration and examples.
+  Walk through PxStat Application `Client-Side folders`, code files list, include configuration and examples.
     
   * [Folder Structure](Client-Folder-Structure)
 
