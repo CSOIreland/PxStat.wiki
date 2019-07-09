@@ -10,12 +10,12 @@ An `Add User` button on screen allows a person to add users to the database.
 <br/>    
  The 'Add User' pop up window will appear allowing a person to add a User. A User must be on the Active Directory in order to be added. All fields must be filled and a Type selected before a User can be added. Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update User :  
+## Update User:  
 An edit icon next to the Username allows a person to update users access to the database. 
 <br/>  
 The 'Update User' pop up window will appear allowing a person to update a Users access type. A User must be on the Active Directory in order to be updated. Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete User : 
+## Delete User: 
 A 'Delete' button on screen allows a person to delete users from the database. 
 <br/>
 
