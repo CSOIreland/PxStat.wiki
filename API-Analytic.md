@@ -1,3 +1,7 @@
+[Home](Home) / [API](API) / [Analytic](API-Analytic)
+
+# Analytic
+
 API's to read analytics. All API's take a parameter of ExcludeInternal (true/false). If this parameter is asserted, it means that the requester wishes to exclude certain IP addresses from the calculations. A comma separated list of such IP addresses is held in the API config file.
 
 
