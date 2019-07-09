@@ -4,20 +4,20 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ### Click on `Clone or download` and select the `Download ZIP` option.
 
-[[/images/Installation-MemCacheD/Download1.png]]
+![Download1](https://user-images.githubusercontent.com/5030226/60880380-7c148300-a23b-11e9-9325-a4ab580cfa1a.png)
 
 ### Create  a new folder and name it to the latest stable version number (i.e. `1.5.15`) and extract the Zipped files to this folder.
 
-[[/images/Installation-MemCacheD/memcachefolder.png]]
+![memcachefolder](https://user-images.githubusercontent.com/5030226/60880411-86368180-a23b-11e9-8563-43e82a776044.png)
 
 ### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/download)
 No "installation" of **NSSM** is needed. Just place it somewhere on the system  and run it.
 
-[[/images/Installation-MemCacheD/downloadnssm.png]]
+![downloadnssm](https://user-images.githubusercontent.com/5030226/60880431-90588000-a23b-11e9-9246-358ec4832155.png)
 
 ### Extract the Zip files into a versioned folder.
 
-[[/images/Installation-MemCacheD/runnssm1.png]]
+![runnssm1](https://user-images.githubusercontent.com/5030226/60880460-9ea69c00-a23b-11e9-8ecb-1324935b7a73.png)
 
 ### Open an Admin command prompt and Run **NSSM** to install **MemCacheD** as a service.
 Change eventually the version numbe rot the one you downloaded (i.e. `1.5.15`)
@@ -30,10 +30,10 @@ Change eventually the version numbe rot the one you downloaded (i.e. `1.5.15`)
 
 `-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB, usually as much closer to the largest dataset in the DB (i.e. -I 128M)
 
-[[/images/Installation-MemCacheD/runnssm2.png]]
+![runnssm2](https://user-images.githubusercontent.com/5030226/60880467-a1a18c80-a23b-11e9-8e29-1ca36f414625.png)
 
 ### Start the MemCacheD-1.5.15 that should be available under your Local Services.
-[[/images/Installation-MemCacheD/runnssm3.png]]
+![runnssm3](https://user-images.githubusercontent.com/5030226/60880473-a36b5000-a23b-11e9-8639-d98ebcad6a62.png)
 
 <hr>
 
