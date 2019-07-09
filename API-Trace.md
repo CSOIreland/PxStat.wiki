@@ -1,3 +1,7 @@
+[Home](Home) / [API](API) / [Trace](API-Trace)
+
+# Trace
+
 ## Read
 <details>
 <summary>
