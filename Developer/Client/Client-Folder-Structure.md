@@ -1,6 +1,6 @@
-[Home](Home) / [Developer](Developer) / [Client Folder Structure](Client-Folder-Structure)
+[Home](Home) / [Developer](Developer) / [Folder Structure](Client-Folder-Structure)
 
-### Client Folder Structure
+# Folder Structure
 
 Client-Side applications contains folder:
 
