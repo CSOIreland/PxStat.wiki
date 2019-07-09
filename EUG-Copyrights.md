@@ -18,14 +18,14 @@ All fields must be filled before a copyright can be added.
 
 Clicking the 'Add' button should successfully update the database and a Success message will be displayed.   
 
-## Update Copyright :  
+## Update Copyright:  
  The 'Update Language' pop up window will appear allowing a person to update a copyright. 
 
 Mandatory fields are marked with a red asterix. 
 
 Clicking the 'Update' button should successfully update the database and a Success message will be displayed.  
 
-## Delete Copyright : 
+## Delete Copyright: 
 
 A 'Delete' button on screen allows a person to delete a copyright from the database. 
 
