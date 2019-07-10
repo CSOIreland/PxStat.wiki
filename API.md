@@ -9,13 +9,7 @@ API - List of Content Wiki Pages (this page).
 
 * #### Data
 
-  The API `Cube `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
-  `Read Collection`, `Read Dataset`, `Read Metadata`, `Read Pre Dataset`, `Read Pre Metadata`.  
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
-
-  The API `Matrix `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
-  `Read`, `Read Code List`, `Read History`, `Validate`, `Create`.
-
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)  
 
   The API `Release `Methods list with Parameters, Return examples. The Postman Examples of request call with the parameters.  
