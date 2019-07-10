@@ -1,12 +1,14 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Languages](EUG-Languages)
 
-This entity contains :
-* Languages - That Releases can be uploaded in.
+This entity allows the management of the Languages to be used in Releases. 
 
-## Languages:
-Only the following can Add, Update or Delete a Language. : 
-* Administrator
-* Power User 
+It is possible to **Add**, **Update** and **Delete** a Language.
+
+**N.B.** Languages must adhere to the ISO standard.
+
+The access is restricted to users with the following privileges : 
+* `Administrator`
+* `Power User `
 
 
 
