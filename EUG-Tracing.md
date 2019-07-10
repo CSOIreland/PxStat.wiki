@@ -2,7 +2,7 @@
 
 This entity allows the viewing of a persons use of the applications by the API's they run.
 
-Records can be selected by dates and user.
+Records can be viewed by dates and user.
 
 
 Access is restricted to users with the following privileges.
