@@ -10,12 +10,6 @@ The items selected in blue are optional depending on your organisations password
 
 ![adminuser2](https://user-images.githubusercontent.com/5030226/60881864-884e0f80-a23e-11e9-96ce-99022886f3e5.png)
 
-### Create a new database (`pxstat.test`)
-
-![database](https://user-images.githubusercontent.com/5030226/60881883-9439d180-a23e-11e9-986e-33abecd1250a.png)
-
-![newdatabase](https://user-images.githubusercontent.com/5030226/60881906-a451b100-a23e-11e9-878b-d5406c1ec09d.png)
-
 ### Install the AlwaysEncrypted Certificate on the Server
 
 [[Installation-of-Always-Encrypted-Certificate]]
@@ -25,8 +19,8 @@ The items selected in blue are optional depending on your organisations password
 ![runadmin](https://user-images.githubusercontent.com/5030226/60881940-bcc1cb80-a23e-11e9-88cc-475996baa5da.png)
 
 ### Open the `Deploy.ps1` script in **Windows PowerShell** and execute it.
-**N.B.** Use the `DB_SYS_ADMIN `as Username/Password when prompted.
-This will create the `Data Model`, `User`, `Types`, `Views` and `Stored Procedures` objects in the database.
+Follow the instruction on screen and provide the required information when prompted.
+This will create the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored Procedures`, `Jobs`.
 
 ![rundeploy](https://user-images.githubusercontent.com/5030226/60881965-c51a0680-a23e-11e9-860f-8dc3d56e4248.png)
 
