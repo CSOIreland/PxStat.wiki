@@ -1,16 +1,17 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Groups](EUG-Groups)
 
-# Groups
 
-This entity contains:
-* Groups
-* Members
-* Edit
+This entity allows the management of Groups and Group members for the application.
 
-## Groups: 
-Only the following can Add, Update or Delete a group or group member :
-* Administrator  
-* Power User
+
+It is possible to **Add**, **Update** and **Delete** a Group or a Group Member.
+
+
+
+The access is restricted to users with the following privileges :
+
+* `Administrator`
+* `Power User`
 
 
 
