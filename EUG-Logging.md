@@ -1,6 +1,6 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Tracing](EUG-Logging)
 
-This entity allows viewing of logging of events recorded by the applications.
+This entity allows viewing of events logged by the applications.
 
 Records can be viewed by dates.
 
