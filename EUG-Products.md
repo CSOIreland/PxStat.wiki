@@ -1,6 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Products](EUG-Products)
 
-This entity allows the management of Products. Products must be associated to a Subject and they contain Releases
+This entity allows the management of Products.
+Products must be associated to a Subject and they contain Releases
 as part of the navigation system. 
 
 
