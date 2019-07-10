@@ -10,7 +10,7 @@ This entity contains :
 * Operating System
 * Matrix Language
 
-## Access :
+## Access:
 Only the following can access Analytics :
 * Administrator
 * Power User
@@ -18,7 +18,7 @@ Only the following can access Analytics :
 ## Select: 
 Allow for the selection of specific Data.
 
-## Summery :
+## Summery:
 Displays a total of the Analytics.
 
 ## Analytics: 
