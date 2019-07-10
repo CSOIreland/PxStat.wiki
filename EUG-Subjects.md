@@ -1,14 +1,13 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Subjects](EUG-Subjects)
 
-# Subjects
 
-This entity contains :
-* Subjects- These are Themes that Products can be related to.
+This entity allows the management of Subjects which are Themes that Products can be related to.
 
-## Subjects:
-Only the following can Add, Update or Delete a subject. : 
-* Administrator
-* Power User
+It is possible to **Add**, **Update** and **Delete** a Subject.
+
+Access is restricted to users with the following privileges : 
+* `Administrator`
+* `Power User`
 
 **A subject with a product/s associated with it cannot be deleted.** 
 
