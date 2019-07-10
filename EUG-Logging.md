@@ -1,0 +1,15 @@
+[Home](Home) / [End User Guide](End-User-Guide) / [Tracing](EUG-Logging)
+
+This entity allows viewing of logging of events recorded by the applications.
+
+Access is restricted to users with the following privileges.
+* `Administrators`
+
+
+
+
+<hr>
+
+<p align="right">
+<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+</p>
