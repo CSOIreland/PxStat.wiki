@@ -1,14 +1,15 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Alerts](EUG-Alerts)
 
-# Alerts
 
-This entity contains:
-* Alerts
+This entity allows the management of Alerts.
+Alerts are used to announce when a release or a change will be published.
 
-## Alerts:
-Only the following can Add, Update or Delete an Alert:
-* Administrator 
-* Power User
+It is possible to  **Add**, **Update** or **Delete** an Alert.
+
+Access is restricted to users with the following privileges :
+
+* `Administrator`
+* `Power User`
 
 
 <hr>
