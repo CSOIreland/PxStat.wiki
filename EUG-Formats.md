@@ -1,7 +1,10 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Formats](EUG-Formats)
 
-# Formats
+This entity displays Formats to be used in Releases.
 
-## Format Details: 
+The access is restricted to users with the following privileges :
 
-A list of all valid PX file versions will be displayed on screen.
+* `Administrator`
+* `Power User`
+
+**N.B.** A list of all valid PX file versions will be displayed on screen.
