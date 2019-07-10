@@ -1,4 +1,4 @@
-[Home](Home) / [End User Guide](End-User-Guide) / [Tracing](EUG-Logging)
+[Home](Home) / [End User Guide](End-User-Guide) / [Logging](EUG-Logging)
 
 This entity allows viewing of events logged by the applications.
 
