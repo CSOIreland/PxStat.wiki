@@ -109,9 +109,10 @@
       * [Groups](https://github.com/PC-Axis/PXStat/wiki/EUG-Groups)
       * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Subjects)
       * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Products) 
-      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)
-      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing)
+      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)    
       * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
+      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing)
+      * [Logging](https://github.com/PC-Axis/PXStat/wiki/EUG-Logging)
 
    * Configuration
       * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages)
