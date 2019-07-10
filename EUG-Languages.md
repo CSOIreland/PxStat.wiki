@@ -3,7 +3,7 @@
 This entity contains :
 * Languages - That Releases can be uploaded in.
 
-## Language :
+## Languages:
 Only the following can Add, Update or Delete a Language. : 
 * Administrator
 * Power User 
