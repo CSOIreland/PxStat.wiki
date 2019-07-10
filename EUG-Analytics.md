@@ -1,6 +1,8 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Analytics](EUG-Analytics)
 
-This entity contains :
+This entity is provides an analysis of how the application is used.
+
+
 * Select
 * Summary
 * Analytics
