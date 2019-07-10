@@ -11,7 +11,7 @@ Access is restricted to users with the following privileges :
 * `Administrator`
 * `Power User`
 
-**A subject with a product/s associated with it cannot be deleted.** 
+**N.B.** A subject with a product/s associated with it cannot be deleted. 
 
 
 
