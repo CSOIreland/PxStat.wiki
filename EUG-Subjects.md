@@ -1,7 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Subjects](EUG-Subjects)
 
 
-This entity allows the management of Subjects that Products can be associated with.
+This entity allows the management of Subjects under which a Products can be associated.
 
 It is possible to **Add**, **Update** and **Delete** a Subject.
 
