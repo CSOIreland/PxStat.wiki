@@ -1,14 +1,17 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Data](EUG-Manage-Users)
 
-# Manage Users
 
-This entity contains:
-* Users
+This entity allows the management of users privileges for the application.
 
-## User:
-Only the following can Add, Update or Delete a User :
-* Administrator - can add anyone to the database.
-* Power User - can add Power Users or Moderators.
+
+It is possible to **Add**, **Update** and **Delete** a User.
+
+
+
+The access is restricted to users with the following privileges :
+
+* `Administrator`
+* `Power User`
 
 <hr>
 
