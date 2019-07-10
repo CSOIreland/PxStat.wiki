@@ -56,15 +56,19 @@ The Application `Releases` functionality walk through.
 
   * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)
 
+  The Application `Analytics` functionality walk through.
+`Select`, `Analytics `, `Hits over Time - All Data`, `Referrer - All Data`, `Browser - All Data`, `Operating System - All Data`.
+
+  * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
+
   The Application `Tracing` functionality walk through.
 `Details`, `Select`, `Tracing`.
 
   * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing)
 
-  The Application `Analytics` functionality walk through.
-`Select`, `Analytics `, `Hits over Time - All Data`, `Referrer - All Data`, `Browser - All Data`, `Operating System - All Data`.
+  The Application `Logging` functionality walk through.
 
-  * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
+  * [Logging](https://github.com/PC-Axis/PXStat/wiki/EUG-Logging)
 
 <hr>
 
