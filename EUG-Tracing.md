@@ -1,16 +1,12 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Tracing](EUG-Tracing)
 
-This entity contains :
-* Select
-* Tracing
+This entity allows the tracing of a persons use of the applications by the API's they run.
 
-## Select:
-Allows the selection of specific tracing records.
+Records can be selected by dates and user.
 
-## Tracing:
-Displays details of which API's are being run and who ran them.
 
-**This screen is only accessible to Administrators.**
+Access is restricted to users with the following privileges.
+* `Administrators`
 
 
 
