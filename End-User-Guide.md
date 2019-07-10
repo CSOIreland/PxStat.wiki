@@ -77,7 +77,7 @@ The Application `Releases` functionality walk through.
   The Application `Languages` functionality walk through.
 `Language Details`, `Add Language`, `Update Language`, `Delete Language`.
 
-  * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages)#
+  * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages)
 
   The Application `Formats` functionality walk through.
 `Format Details`.
