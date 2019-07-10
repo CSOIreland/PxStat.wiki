@@ -19,17 +19,17 @@ The 'Release Keywords' are displayed.
 
 **Mandatory keywords may not be edited or deleted.**
 
-## Add Release Keyword
+## Add Release Keyword:
 
 Clicking on the button will bring up the 'Add Release Keyword' window. 
 
 Here you can add a keyword to the Release. These keywords can be deleted or updated afterwards.
 
-## Update Release Keyword
+## Update Release Keyword:
 
 The 'Update Release Keyword' window allows you to change the text of your keyword.
 
-## Delete Release Keyword
+## Delete Release Keyword:
 
 Clicking on the 'Delete' button allows you to delete a keyword. 
 
