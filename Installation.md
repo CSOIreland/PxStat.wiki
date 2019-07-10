@@ -35,6 +35,12 @@ The PxStat Application `Always Encrypted Certificate` Installation and set up.
 
 <hr>
 
+![fa-chevron-up](https://user-images.githubusercontent.com/5030226/60982049-5668a600-a32f-11e9-99ae-52a12ebec627.png)
+
 <p align="right">
 <a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
 </p>
+<img src="https://user-images.githubusercontent.com/5030226/60982049-5668a600-a32f-11e9-99ae-52a12ebec627.png" width="48">
+
+
+<p><img src='https://upload.wikimedia.org/wikipedia/commons/1/11/Foo.svg'></p>
