@@ -2,18 +2,13 @@
 
 # Manage Users
 
-This entity contains :
+This entity contains:
 * Users
 
-## User :
+## User:
 Only the following can Add, Update or Delete a User :
 * Administrator - can add anyone to the database.
 * Power User - can add Power Users or Moderators.
-
-  
-
-
-
 
 <hr>
 
