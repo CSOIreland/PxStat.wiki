@@ -2,6 +2,8 @@
 
 This entity allows viewing of logging of events recorded by the applications.
 
+Records can be viewed by dates and user.
+
 Access is restricted to users with the following privileges.
 * `Administrators`
 
