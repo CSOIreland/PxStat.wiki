@@ -1,6 +1,6 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Tracing](EUG-Tracing)
 
-This entity allows the tracing of a persons use of the applications by the API's they run.
+This entity allows the viewing of a persons use of the applications by the API's they run.
 
 Records can be selected by dates and user.
 
