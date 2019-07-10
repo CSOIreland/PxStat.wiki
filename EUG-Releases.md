@@ -1,6 +1,5 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Releases](EUG-Releases)
 
-# Releases
 
 This Entity on opening contains :
 * Select
