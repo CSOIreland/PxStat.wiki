@@ -4,10 +4,10 @@ This entity contains :
 * Select
 * Tracing
 
-## Select 
+## Select:
 Allows the selection of specific tracing records.
 
-## Tracing
+## Tracing:
 Displays details of which API's are being run and who ran them.
 
 **This screen is only accessible to Administrators.**
