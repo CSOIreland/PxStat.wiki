@@ -1,7 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Data](EUG-Manage-Users)
 
 
-This entity allows the management of users privileges for the application.
+This entity allows the management of users privileges for the application. A user is anyone who has access to the application.
 
 
 It is possible to **Add**, **Update** and **Delete** a User.
