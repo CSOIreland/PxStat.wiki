@@ -5,7 +5,7 @@
 This entity contains:
 * Alerts
 
-## Alerts
+## Alerts:
 Only the following can Add, Update or Delete an Alert:
 * Administrator 
 * Power User
