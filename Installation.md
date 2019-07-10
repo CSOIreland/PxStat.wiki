@@ -27,7 +27,7 @@ The PxStat Application `Cache Tier Installation` and set up.
 
 The PxStat Application `Data Base Tier Installation` and set up.
 
-* [DB Tier](Installation-of-Database-tier)
+* [Data Base Tier](Installation-of-Database-tier)
 
 The PxStat Application `Always Encrypted Certificate` Installation and set up.
 
