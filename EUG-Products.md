@@ -2,11 +2,11 @@
 
 # Products
 
-This entity on opening contains : 
+This entity on opening contains: 
 * Select- Select a Subject to display Products.
 
 
-## Products - Name a Matrix is linked to. :
+## Products - Name a Matrix is linked to:
 Only the following can Add, Update and Delete a Product
 * Administrator
 * Power User
