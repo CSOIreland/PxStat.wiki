@@ -2,7 +2,7 @@
 
 This entity allows the management of Groups and Group members for the application.
 A Group must be related to a section.
-Only a Group member will have access to Releases by a Group.
+Only a Group member will have access to Releases by that Group.
 
 **N.B** A user can be a member of multiple Groups.
 
