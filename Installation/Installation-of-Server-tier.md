@@ -22,7 +22,7 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![hardlink](https://user-images.githubusercontent.com/5030226/60879791-415e1b00-a23a-11e9-9cba-6bfff216febf.png)
 
-### Copy compiled/published server content 
+### Compile the C# code according to the relevant environment (TD, UAT, Live) and publish into the `server `folder 
 
 ![copy](https://user-images.githubusercontent.com/5030226/60879817-5470eb00-a23a-11e9-847e-f0c2afac9eea.png)
 
@@ -92,20 +92,6 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 ### Click on `OK` to continue.
 
 ![installiismodule7](https://user-images.githubusercontent.com/5030226/60880120-e4af3000-a23a-11e9-9442-522dfe20edc8.png)
-
-Replace next slides with the .NET Framework 4.7.2 installation and move the installation to the top
-Add installation of URL ReWrite
-https://www.iis.net/downloads/microsoft/url-rewrite
-
-### Click on `Next` to  continue.
-
-![installiismodule8](https://user-images.githubusercontent.com/5030226/60880138-ee389800-a23a-11e9-83b5-025abe600b43.png)
-
-
-### Click on Install to continue.
-
-![installiismodule9](https://user-images.githubusercontent.com/5030226/60880157-f55fa600-a23a-11e9-9d3b-d4851c06e7d0.png)
-
 <hr>
 
 <p align="right">
