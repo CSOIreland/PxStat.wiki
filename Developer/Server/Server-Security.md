@@ -1,11 +1,11 @@
 [Home](Home) / [Developer](Developer) / [Security](Server-Security)
 
-# Security
+###  **Server Security** Summary and **web.config** configuration variables definitions. 
 
-## Summary
+### Summary
 PxStat uses Windows Authentication using an Active Directory (AD). Generally speaking, users are whitelisted on an Accounts table in the PxStat database. The user is only identified by AD username. It is assumed that collateral details (e.g. name, email, phone etc) are available in Active Directory. When the application needs user details, a call is also made to Active Directory and the AD specific data is bundled with the application data and returned to the API.
 
-## AD Configuration
+### AD Configuration
 AD configuration is in web.config
 * API_AD_DOMAIN - Active Directory Domain <p>
 * API_AD_USERNAME - Active Directory username for accessing AD
