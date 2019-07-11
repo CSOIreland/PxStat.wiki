@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-# Account
+### The API **Account** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
