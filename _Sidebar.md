@@ -64,16 +64,9 @@
 <summary>Developer</summary>
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
-
-  * Data Formats
-      * [Data Formats](Data-Formats)
-
-  * Open Source Code
-      * [Open Source Code](https://github.com/CSOIreland/PxStat)
-
-  * Developer Tools
-      * [Developer Tools](Developer-Tools)
-
+  * [Data Formats](Data-Formats)
+  * [Open Source Code](https://github.com/CSOIreland/PxStat)
+  * [Developer Tools](Developer-Tools)
   * Client Tier
       * [Folder Structure](Client-Folder-Structure)
       * [Application Entity](Client-Application-Entity)
