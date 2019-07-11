@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Copyright](API-Copyright)
 
-# Copyright
+### The API **Copyright** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
