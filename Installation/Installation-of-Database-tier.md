@@ -24,6 +24,11 @@ This will create the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored
 
 ![rundeploy](https://user-images.githubusercontent.com/5030226/60881965-c51a0680-a23e-11e9-860f-8dc3d56e4248.png)
 
+### The above script created the application user `pxstat` with a default random password. 
+### Please change the password for the `pxstat` login using **SSMS**
+
+![image](https://user-images.githubusercontent.com/45821392/61066435-736baa80-a3fd-11e9-9308-0a72b0c7b422.png)
+
 ### Manually create Encryption Keys on the database as `SYS_ADMIN_USER`
 
 **N.B.** This should be done locally on the server. To add the encryption to the database you will need to be logged into the Sql Server box and run **SSMS** (SQL server Management Studio) as an  **Administrator**.
