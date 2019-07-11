@@ -49,14 +49,15 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 ### Visual Studio Code - Extensions 
 Increase the power of Visual Studio Code through Extensions
 
-### Required Extensions:
+### Toggle Format on Save Extensions: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 * Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a>
 
-### Visual Studio Code Required Settings - for GitHub commit:
-> Visual Studio Code Settings defined at file: `settings.json`
+### Visual Studio Code Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
-> `settings.json` file location 
-> $:\Users\polakr\AppData\Roaming\Code\User\settings.json
+>  Visual Studio Code Settings defined at file: `settings.json`
+
+>  `settings.json` file location 
+>  $:\Users\polakr\AppData\Roaming\Code\User\settings.json
 
 
 ```json
@@ -102,13 +103,13 @@ Increase the power of Visual Studio Code through Extensions
 
 <hr>
 
-### Visual Studio (Required 2015 or higher)
+### Visual Studio (Required 2015 or higher) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 Microsoft Visual Studio is an integrated development environment (IDE) from Microsoft. It is used to develop computer programs, as well as websites, web apps, web services and mobile apps. Visual Studio uses Microsoft software development platforms such as Windows API, Windows Forms, Windows Presentation Foundation, Windows Store and Microsoft Silverlight. It can produce both native code and managed code.
 
 * Visual Studio <a href="https://visualstudio.microsoft.com/" target="_blank">Visual Studio</a>
 * Visual Studio Download <a href="https://visualstudio.microsoft.com/downloads/" target="_blank">Visual Studio Download</a>
 
-### Visual Studio (Required 2015 or higher) - settings requirements
+### .NET Framework (Required 4.7.2) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 >  #### .NET Framework 4.7.2
 
@@ -118,7 +119,8 @@ Microsoft Visual Studio is an integrated development environment (IDE) from Micr
 
 * .NET Framework 4.7.2 Download <a href="https://dotnet.microsoft.com/download/thank-you/net472-developer-pack" target="_blank">Download SDK .NET Framework 4.7.2 </a>
 
->  #### NuGet Package Manager
+### NuGet Package Manager ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+
 NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
 
 * NuGet Package Manager <a href="https://www.nuget.org/" target="_blank">NuGet Package Manager</a>
@@ -126,7 +128,7 @@ NuGet is the package manager for .NET. The NuGet client tools provide the abilit
 
 <hr>
 
-### Microsoft SQL Server Management Studio (SSMS)
+### Microsoft SQL Server Management Studio (SSMS) 17.4
 SQL Server Management Studio (SSMS) is an integrated environment for managing any SQL infrastructure, from SQL Server to Azure SQL Database.
 * SQL Server Management Studio version 17.4 (14.0.17213.0) <a href="https://docs.microsoft.com/en-us/sql/ssms/release-notes-ssms?view=sql-server-2017#download-ssms-174" target="_blank">SQL Server Management Studio 17.4 (14.0.17213.0)</a>
 
