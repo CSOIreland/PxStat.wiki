@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Keyword Release](API-Keyword-Release)
 
-# Keyword Release
+### The API **Keyword Release** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
