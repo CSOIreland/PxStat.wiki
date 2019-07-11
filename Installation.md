@@ -2,7 +2,7 @@
 
 #### The PxStat Application Installation presentation of Architecture, Infrastructure, Configuration minimum Requirements. Installation and setup of The PxStat Application Tiers and Always Encrypted Certificate.
 
-Installation - List of Content Wiki Pages (this page).  
+Here you can find the following information about the **Installation**:
 
 * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Installation)
 * [Architecture](Architecture)
