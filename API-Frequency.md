@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Frequency](API-Frequency)
 
-# Frequency
+### The API **Frequency** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
