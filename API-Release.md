@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Release](API-Release)
 
-# Release
+### The API **Release** Methods list with Parameters, Return examples.
 
 ## Read
 <details>
