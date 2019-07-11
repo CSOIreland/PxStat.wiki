@@ -1,8 +1,6 @@
 [Home](Home) / [API](API) / [Analytic](API-Analytic)
 
-### The API **Analytic** Methods list with Parameters and Return examples.
-
-API's to read analytics. All API's take a parameter of ExcludeInternal (true/false). If this parameter is asserted, it means that the requester wishes to exclude certain IP addresses from the calculations. A comma separated list of such IP addresses is held in the API config file.
+### API's to read analytics. All API's take a parameter of ExcludeInternal (true/false). If this parameter is asserted, it means that the requester wishes to exclude certain IP addresses from the calculations. A comma separated list of such IP addresses is held in the API config file.
 
 
 ## Read
