@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Requirements](Installation-Requirements)
 
-# Requirements
+### The PxStat Application Server, Client, Cache, Data Base Requirements.
 
 The following are the minimum requirements for each Tier.
 
