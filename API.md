@@ -2,7 +2,7 @@
 
 ### The PxStat Application API available method list with Parameters, Return examples. The Postman Examples of request call with the parameters. 
 
-Here you can find the following information about the API:
+Here you can find the following information about the **API**:
 
 * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/API)
 
