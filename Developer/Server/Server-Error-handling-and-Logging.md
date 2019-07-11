@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Error handling and Logging](Server-Error-handling-and-Logging)
 
-# Error Handling and Logging
+### **Server Error** handling and Logging with **log4Net **description.
 
 ## Logging
 PxStat uses the Apache log4Net framework for logging events. Details at https://logging.apache.org/log4net/ . The framework has its own config file at Resources/log4Net.config.
