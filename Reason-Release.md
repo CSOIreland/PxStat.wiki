@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Reason Release](Reason-Release)
 
-# Reason Release
+### The API **Reason Release** Methods list with Parameters and  Return examples.
 
 ## Read
 <details>
