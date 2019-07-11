@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Group](API-Group)
 
-# Group
+### The API **Group** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
