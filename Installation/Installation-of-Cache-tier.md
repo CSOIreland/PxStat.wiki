@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Cache Tier](Installation-of-Cache-tier)
 
-# Cache Tier
+### The PxStat Application Cache Tier Installation and set up.
 
 Please read the [Requirements](Installation-Requirements) first.
 
