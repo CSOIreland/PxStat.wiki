@@ -28,7 +28,7 @@ Table of releases that are in progress.
 
 ## Awaiting Approval: 
 
-Table of releases that are awaiting approval.
+Table of releases awaiting approval.
 
 ## Awaiting Sign Off: 
 
