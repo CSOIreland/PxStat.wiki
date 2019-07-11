@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
-# Always Encrypted Certificate
+### The PxStat Application Always Encrypted Certificat` Installation and set up.
 
 ### Install the `Visual C++ Redistributable Package` as a prerequisite.
 You can download the latest version from the official Microsoft site: 
