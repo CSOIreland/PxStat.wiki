@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Alert](API-Alert)
 
-# Alert
+### The API **Alert** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
