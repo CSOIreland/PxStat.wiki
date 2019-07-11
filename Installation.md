@@ -1,40 +1,22 @@
 [Home](Home) / [Installation](Installation)
 
-# Installation - Content
-  Installation - List of Content Wiki Pages (this page).
+### The PxStat Application Installation presentation of Architecture, Infrastructure, Configuration minimum Requirements. Installation and setup of The PxStat Application Tiers and Always Encrypted Certificate.
 
-  * [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
+Installation - List of Content Wiki Pages (this page).  
 
-The PxStat Application `Architecture` Server, Client, Cache, Data Base Architecture, Infrastructure and Configuration.
-
+* [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
 * [Architecture](Architecture)
-
-The PxStat Application Server, Client, Cache, Data Base `Installation Requirements`.
-
 * [Requirements](Installation-Requirements)
-
-The PxStat Application `Client Tier Installation` and set up of Open `IIS`.
-
 * [Client Tier](Installation-of-Client-tier)
-
-The PxStat Application `Server Tier Installation` and set up.
-
 * [Server Tier](Installation-of-Server-tier)
-
-The PxStat Application `Cache Tier Installation` and set up.
-
 * [Cache Tier](Installation-of-Cache-tier)
-
-The PxStat Application `Data Base Tier Installation` and set up.
-
 * [Data Base Tier](Installation-of-Database-tier)
-
-The PxStat Application `Always Encrypted Certificate` Installation and set up.
-
 * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
+
+<div color="red" border="10" size="48px">hello</div>
 
 <hr>
 
 <p align="right">
-<a href="#">Top<img src="https://user-images.githubusercontent.com/5030226/60982049-5668a600-a32f-11e9-99ae-52a12ebec627.png" width="48"></a>
+<a href="#">Top<img src="https://user-images.githubusercontent.com/5030226/60982049-5668a600-a32f-11e9-99ae-52a12ebec627.png" color="red" style="background-color: white; color: blue;}" width="48"></a>
 </p>
