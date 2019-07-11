@@ -1,7 +1,6 @@
 [Home](Home) / [Developer](Developer) / [AJAX Request](Client-AJAX-Request)
 
-### How  to make **Java Script Client-Side Ajax API Request** with configuration setup, code and request/response examples. Examples using the api.ajax.jsonrpc.request method for making Java Script Client-Side Ajax API Request.
-Postman request/response example for different types of API Request. 
+### How  to make **Java Script Client-Side Ajax API Request** with configuration setup, code and request/response examples. Examples using the api.ajax.jsonrpc.request method for making Java Script Client-Side Ajax API Request. Postman request/response example for different types of API Request. 
 
 ### Summary
 The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
