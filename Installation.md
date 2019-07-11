@@ -4,7 +4,7 @@
 
 Installation - List of Content Wiki Pages (this page).  
 
-* [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
+* [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Installation)
 * [Architecture](Architecture)
 * [Requirements](Installation-Requirements)
 * [Client Tier](Installation-of-Client-tier)
@@ -13,12 +13,8 @@ Installation - List of Content Wiki Pages (this page).
 * [Data Base Tier](Installation-of-Database-tier)
 * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
-<div color="red" border="10" size="48px">hello</div>
-
 <hr>
 
 <p align="right">
-<a href="#">Top<img src="https://user-images.githubusercontent.com/5030226/60982049-5668a600-a32f-11e9-99ae-52a12ebec627.png" color="red" style="background-color: white; color: blue;}" width="48"></a>
+<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
 </p>
-<img src="https://user-images.githubusercontent.com/5030226/61032148-c4a57b00-a3b8-11e9-8119-01ea1a3205d2.png" color="red" style="background-color: white; color: blue;}" width="48">
-![Picture2](https://user-images.githubusercontent.com/5030226/61032148-c4a57b00-a3b8-11e9-8119-01ea1a3205d2.png)
