@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Classification](API-Classification)
 
-# Classification
+### The API **Classification ** Methods list with Parameters and  Return examples.
 
 ## Search
 <details>
