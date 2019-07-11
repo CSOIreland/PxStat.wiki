@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Reason](API-Reason)
 
-# Reason
+### The API **Reason** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
