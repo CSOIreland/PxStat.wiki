@@ -14,8 +14,8 @@ This entity is provides an analysis of how the application is used.
 
 ## Access:
 Only the following can access Analytics :
-* Administrator
-* Power User
+* `Administrator`
+* `Power User`
 
 ## Select: 
 Allow for the selection of specific Data.
