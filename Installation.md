@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation)
 
-### The PxStat Application Installation presentation of Architecture, Infrastructure, Configuration minimum Requirements. Installation and setup of The PxStat Application Tiers and Always Encrypted Certificate.
+#### The PxStat Application Installation presentation of Architecture, Infrastructure, Configuration minimum Requirements. Installation and setup of The PxStat Application Tiers and Always Encrypted Certificate.
 
 Installation - List of Content Wiki Pages (this page).  
 
