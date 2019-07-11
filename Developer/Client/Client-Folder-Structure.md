@@ -4,7 +4,7 @@
 
 Client-Side applications contains folder:
 
-1. #### Root folder files
+1. ### Root folder files
 <details>
 <summary>
 Root folder files - Details
@@ -72,7 +72,7 @@ Each Deployment environment have specific `config.json` file:
 ***
 
 
-2. #### Root folder - Template Folder 
+2. ### Root folder - Template Folder 
 <details>
 <summary>
 Root folder - Template Folder - Details
@@ -104,7 +104,7 @@ The template folder contains HTML, CSS, java script template files loaded at app
 
 ***
 
-3. #### Root folder - css Folder 
+3. ### Root folder - css Folder 
 <details>
 <summary>
 Root folder - css Folder - Details
@@ -126,7 +126,7 @@ The template folder contains CSS styling definitions for Application and specifi
 
 <hr>
 
-4. #### Root folder - js Folder 
+4. ### Root folder - js Folder 
 <details>
 <summary>
 Root folder - css Folder - Details
@@ -153,7 +153,7 @@ The template folder contains java script code for Specific Application and speci
 
 <hr>
 
-5. #### Root folder - `Entity` Folder 
+5. ### Root folder - `Entity` Folder 
 <details>
 <summary>
 Root folder - <code>Entity</code> Folder - Details
