@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Compare](API-Compare)
 
-# Compare
+### The API **Compare** Methods list with Parameters and  Return examples.
 
 ## Read Amendment
 <details>
