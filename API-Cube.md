@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Cube](API-Cube)
 
-# Cube
+### Reading data collection, Dataset, Metadata, Pre Dataset and Pre Metadata from Matrix. The API Cube Methods list with Parameters, Return examples.
 
 ## Read Collection
 <details>
