@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Trace](API-Trace)
 
-# Trace
+### The API **Trace** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
