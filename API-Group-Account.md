@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Group Account](API-Group-Account)
 
-# Group Account
+### The API **Group Account** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
