@@ -1,15 +1,15 @@
 [Home](Home) / [Developer](Developer) / [Developer Tools](Developer-Tools)
 
-# Developer Tools
+### The PxStat Application - **Developer Tools** Recommendation, requirements and settings.
 
-### Tortoise SVN - `Recommendation`
+### Tortoise SVN - `Recommended`
 
 TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It's intuitive and easy to use, since it doesn't require the Subversion command line client to run. And it is free to use, even in a commercial environment. Simply the coolest Interface to (Sub)Version Control!
 
 * Tortoise SVN <a href="https://tortoisesvn.net/" target="_blank">Tortoise SVN</a>
 * Tortoise SVN Download <a href="https://tortoisesvn.net/downloads.html" target="_blank">Tortoise SVN Download</a>
 
-### Tortoise Git - `Recommendation`
+### Tortoise Git - `Recommended`
 
 The Power of Git – in a Windows Shell.
 TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's open source and can fully be build with freely available software.
@@ -61,11 +61,10 @@ Increase the power of Visual Studio Code through Extensions
 
 ```json
  "extensions.ignoreRecommendations": false,
-    "team.showWelcomeMessage": false,
     "editor.formatOnSave": true,
     "html.format.endWithNewline": true,
     "html.format.wrapLineLength": 256,
-    "cSpell.userWords": [
+    ...
 ```
 
 ### Recommended Extensions:
