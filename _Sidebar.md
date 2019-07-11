@@ -65,11 +65,13 @@
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
-  * Statistic Data
+  * Data Formats
       * [Data Formats](Data-Formats)
 
-  * Open Source Code and Developer Tools
+  * Open Source Code
       * [Open Source Code](https://github.com/CSOIreland/PxStat)
+
+  * Developer Tools
       * [Developer Tools](Developer-Tools)
 
   * Client Tier
