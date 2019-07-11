@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Database Tier](Installation-of-Database-tier)
 
-# Database Tier
+### The PxStat Application `Data Base Tier Installation` and set up.
 
 Please read the [Requirements](Installation-Requirements) first.
 
