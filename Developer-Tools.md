@@ -2,8 +2,12 @@
 
 ### The PxStat Application - **Developer Tools** Recommendation, requirements and settings.
 
-### Tortoise SVN - 
+### Tortoise SVN - [![Recommended](https://i.imgur.com/hgS76Kz.png)](../labels/help-wanted)
 ```diff +Recommended```
+```diff +sdfsda```
+
+
+[xzczxc](http://i.stack.imgur.com/T0oPO.png)</kbd>.
 
 TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It's intuitive and easy to use, since it doesn't require the Subversion command line client to run. And it is free to use, even in a commercial environment. Simply the coolest Interface to (Sub)Version Control!
 
