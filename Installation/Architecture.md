@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Architecture](Architecture)
 
-# Architecture
+### The PxStat Application `Architecture` Server, Client, Cache, Data Base Architecture, Infrastructure and Configuration.
 
 ### Multi-Tier Architecture
 
