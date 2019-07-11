@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Active Directory](API-Active-Directory)
 
-# Active Directory
+### The API **Active Directory** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
