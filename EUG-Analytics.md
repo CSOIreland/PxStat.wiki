@@ -1,7 +1,6 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Analytics](EUG-Analytics)
 
-This entity is provides an analysis of how the application is used.
-
+This entity is provides an analysis of how the application is used under the following headings.
 
 * Select
 * Summary
@@ -18,24 +17,32 @@ Only the following can access Analytics :
 * `Power User`
 
 ## Select: 
-Allow for the selection of specific Data.
+Allows for the selection of data by **Date**, **Subject**, **Product** and **IPAddess**
 
 ## Summery:
-Displays a total of the Analytics.
+Displays a totals of :
+* Bots - None Browser actions.
+* M2M - Machine to Machine actions
+* Users - Number of people who view a release
+* Total - Total of above
 
 ## Analytics: 
-  
+Table that displays the Bots, M2M and Users for each Matrix.
 
-## Hits over Time - All Data:  
- 
+## Hits over Time :  
+Graph of number of hits per day of Bots, M2M, Users and Total.
 
-## Referrer - All Data: 
+## Referrer : 
+Graph of number hits to the site that are referred from other sites.
 
+## Browser  
+Graph of the percentages the site is hit by different Browsers.
 
-## Browser - All Data: 
+## Operating System  : 
+Graph for the percentages the site is hit by different Operating Systems.
 
-
-## Operating System - All Data: 
+## Matrix Language :
+Graph of the percentages the site is hit in different Languages.
 
 
 <hr>
