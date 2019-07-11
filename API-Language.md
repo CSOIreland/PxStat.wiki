@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Language](API-Language)
 
-# Language
+### The API **Language** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
