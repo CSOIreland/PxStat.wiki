@@ -1,6 +1,7 @@
 [Home](Home) / [Developer](Developer) / [Custom Attributes](Server-Custom-Attributes)
 
-# Custom Attributes
+### List of Server Side C# Class **Custom Attributes** available.
+
 A number of Custom Attributes have been defined in the CustomAttributes.cs file. These attributes give specific directions to some APIs, classes and methods. All of the attributes assume that the method in question extends one of the BaseTemplate classes. The attributes are listed below:
 
 ###  LowerCase
