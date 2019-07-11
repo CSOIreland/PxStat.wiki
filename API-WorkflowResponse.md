@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Workflow Response](API-WorkflowResponse)
 
-# Workflow Response
+### The API **Workflow Response** Methods list with Parameters and Return examples.
 
 ## Create
 <details>
