@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Client Tier](Installation-of-Client-tier)
 
-# Client Tier
+### The PxStat Application Client Tier Installation and set up of Open IIS.
 
 Please read the [Requirements](Installation-Requirements) first.
 
