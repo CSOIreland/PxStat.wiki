@@ -1,19 +1,17 @@
 [Home](Home) / [Developer](Developer)
 
-# Developer - Content
+### The PxStat Application Developer hand on Data Formats, Source Code, Tools, Client Tier, Server Tier.  
+Here you can find the following information about the Installation:
 
- 
-  Developer - List of Content Wiki Pages (this page) 
+  * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
-  * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
-* Data Formats
   
   Common use `Data Formats` JSON-stat, CSV File, PX File, RDF Data Cube, JSON-RPC, JSON, GeoJSON.
 
   * [Data Formats](Data-Formats)
 
-* Open Source Code and Developer Tools
+
   
   Location of `Source Code` PxStat - Data Dissemination Management System for National Statistical Institutes and Statistical Organisations, developed by the CSO (Central Statistics Office, Ireland) with the support of the PcAxis Statistical Community.
 
