@@ -67,7 +67,7 @@ Increase the power of Visual Studio Code through Extensions
     ...
 ```
 
-### Recommended Extensions:
+### Extensions: ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
 * Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code 
 
@@ -132,7 +132,8 @@ SQL Server Management Studio (SSMS) is an integrated environment for managing an
 
 <hr>
 
-### Postman
+### Postman ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
+
 Manage all of your organization's APIs in Postman, with the industry's most complete API development environment.
 * Postman <a href="https://www.getpostman.com/" target="_blank">Postman</a>
 * Download Postman <a href="https://www.getpostman.com/downloads/" target="_blank">Download Postman </a>
