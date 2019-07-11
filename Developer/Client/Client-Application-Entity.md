@@ -1,10 +1,10 @@
 [Home](Home) / [Developer](Developer) / [Application Entity](Client-Application-Entity)
 
-# Application Entity
+### Presentation Client-Side the `Entity `folder containing list of Client Application (folder). Introduction to The Client Application (folder) structure and code files HTML, CSS, Java Script.
 
 Specific Client Application HTML, CSS, java script code is defined under specific folder under root the `Entity` folder.
 
-#### Upload Application - `Upload`folder of `Root` folder - `Entity`
+#### Upload Application - `Upload`folder of `Root` folder - `Entity` (Example)
 <details>
 <summary>
 Upload Application -  <code>Upload</code> folder of <code>Root</code> folder - <code>Entity</code> - Details
