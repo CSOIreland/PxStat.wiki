@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Folder Structure](Client-Folder-Structure)
 
-# Folder Structure
+### Walk through PxStat Application **Client Side folders**, code files list, include configuration and examples.
 
 Client-Side applications contains folder:
 
