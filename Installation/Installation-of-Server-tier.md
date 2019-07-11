@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Installation) / [Server Tier](Installation-of-Server-tier)
 
-# Server Tier
+### The PxStat Application Server Tier Installation and set up.
 
 Please read the [Requirements](Installation-Requirements) first.
 
