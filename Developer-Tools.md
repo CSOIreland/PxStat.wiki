@@ -110,13 +110,13 @@ Microsoft Visual Studio is an integrated development environment (IDE) from Micr
 
 ### Visual Studio (Required 2015 or higher) - settings requirements
 
->  #### .NET Framework 4.7
+>  #### .NET Framework 4.7.2
 
-* .NET Framework 4.7 <a href="https://dotnet.microsoft.com/download/dotnet-framework/net47" target="_blank">.NET Framework 4.7</a>
+* .NET Framework 4.7.2 <a href="https://dotnet.microsoft.com/download/dotnet-framework/net472" target="_blank">.NET Framework 4.7.2</a>
 
-* .NET Framework 4.7 Download <a href="https://dotnet.microsoft.com/download/thank-you/net47-developer-pack" target="_blank">Download SDK .NET Framework 4.7 </a>
+* .NET Framework 4.7.2 Download <a href="https://dotnet.microsoft.com/download/thank-you/net472-developer-pack" target="_blank">Download SDK .NET Framework 4.7.2 </a>
 
-* .NET Framework 4.7 Download <a href="https://dotnet.microsoft.com/download/thank-you/net47-developer-pack" target="_blank">Download SDK .NET Framework 4.7 </a>
+* .NET Framework 4.7.2 Download <a href="https://dotnet.microsoft.com/download/thank-you/net472-developer-pack" target="_blank">Download SDK .NET Framework 4.7.2 </a>
 
 >  #### NuGet Package Manager
 NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
@@ -128,7 +128,7 @@ NuGet is the package manager for .NET. The NuGet client tools provide the abilit
 
 ### Microsoft SQL Server Management Studio (SSMS)
 SQL Server Management Studio (SSMS) is an integrated environment for managing any SQL infrastructure, from SQL Server to Azure SQL Database.
-* SQL Server Management Studio<a href="https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017" target="_blank">SQL Server Management Studio</a>
+* SQL Server Management Studio version 17.4 (14.0.17213.0) <a href="https://docs.microsoft.com/en-us/sql/ssms/release-notes-ssms?view=sql-server-2017#download-ssms-174" target="_blank">SQL Server Management Studio 17.4 (14.0.17213.0)</a>
 
 <hr>
 
