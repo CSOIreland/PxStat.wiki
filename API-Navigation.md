@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Navigation](API-Navigation)
 
-# Navigation
+### The API **Navigation** Methods list with Parameters and Return examples.
 
 ## Read
 <details>
