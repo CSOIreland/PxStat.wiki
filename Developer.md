@@ -7,9 +7,9 @@
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
 
-* Statistic Data
+* Data Formats
   
-  Common use Statistic `Data Formats` JSON-stat, CSV File, PX File, RDF Data Cube, JSON-RPC, JSON, GeoJSON.
+  Common use `Data Formats` JSON-stat, CSV File, PX File, RDF Data Cube, JSON-RPC, JSON, GeoJSON.
 
   * [Data Formats](Data-Formats)
 
