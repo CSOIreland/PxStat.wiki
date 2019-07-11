@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer)
 
-### The PxStat Application Developer hand on Data Formats, Source Code, Tools, Client Tier, Server Tier.  
+### The PxStat Application Developer "hand on" Data Formats, Source Code, Tools, Client Tier, Server Tier.  
 Here you can find the following information about the Installation:
 
   * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Developer)
