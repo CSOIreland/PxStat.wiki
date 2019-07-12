@@ -154,7 +154,7 @@ By reading your API’s structure, we can automatically build beautiful and inte
 
 * Swagger <a href="https://swagger.io/" target="_blank">Swagger </a>
 * What Is Swagger? <a href="https://swagger.io/docs/specification/2-0/what-is-swagger/" target="_blank">What Is Swagger</a>
-* Swagger Live Demo <a href="https://editor.swagger.io/?_ga=2.56767401.2011886796.1562918298-729562393.1561361913" target="_blank">wagger Live Demo</a>
+* Swagger Live Demo <a href="https://editor.swagger.io/?_ga=2.56767401.2011886796.1562918298-729562393.1561361913" target="_blank">Swagger Live Demo</a>
 
 <hr>
 
