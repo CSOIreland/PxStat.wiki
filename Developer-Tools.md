@@ -120,6 +120,12 @@ Increase the power of Visual Studio through Extensions
 * `Format document on Save` Visual Studio Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 > <a href="https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave" target="_blank">Format document on Save</a>
 
+* `NuGet Package Manager` Visual Studio Extension:
+> <a href="https://marketplace.visualstudio.com/items?itemName=NuGetTeam.NuGetPackageManager" target="_blank">NuGet Package Manager</a>
+
+* `ReSharper` Visual Studio Extension:
+> <a href="https://marketplace.visualstudio.com/items?itemName=JetBrains.ReSharper" target="_blank">ReSharper</a>
+
 ### .NET Framework (Required 4.7.2) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 >  #### .NET Framework 4.7.2
