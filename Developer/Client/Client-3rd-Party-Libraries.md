@@ -78,51 +78,96 @@ Font Awesome is designed to be used with inline elements and we recommend sticki
 
    [Datetime for Moment](https://datatables.net/plug-ins/sorting/datetime-moment)
 
-*  [Bootstable](https://www.jqueryscript.net/table/table-editing-creation-bootstable.html)
-> Dynamic Table Row Editing And Creation Plugin For Bootstrap 4 - Bootstable
+* ### Bootstable
 
-*  [Editable-table](https://github.com/mindmup/editable-table)
-> jQuery plugin turns any table into an editable spreadsheet.
+  Dynamic Table Row Editing And Creation Plugin For Bootstrap 4 - Bootstable
 
-*  [Date Range Picker](http://www.daterangepicker.com/)
-> A JavaScript component for choosing date ranges, dates and times.
+   [Bootstable](https://www.jqueryscript.net/table/table-editing-creation-bootstable.html)
 
-*  [Highcharts](https://www.highcharts.com/)
-> Make your data come alive. Highcharts makes it easy for developers to set up interactive charts in their web pages
+* ### Editable-table
 
-*  [Google Charts](https://developers.google.com/chart/)
-> Display live data on your site. Google chart tools are powerful, simple to use, and free. Try out our rich gallery of interactive charts and data tools.
+  jQuery plugin turns any table into an editable spreadsheet.
 
-*  [JQuery Validate](https://jqueryvalidation.org/)
-> This jQuery plugin makes simple clientside form validation easy, whilst still offering plenty of customization options.
+   [Editable-table](https://github.com/mindmup/editable-table)
 
-*  [JSON-Stat](https://json-stat.com/)
-> The JSON-stat format is a simple lightweight JSON format for data dissemination. It is based in a cube model that arises from the evidence that the most common form of data dissemination is the tabular form. In this cube model, datasets are organized in dimensions. Dimensions are organized in categories.
+* ### Date Range Picke
 
-*  [JSON-Stat Javascript Toolkit (JJT) GitHub](https://github.com/badosa/JSON-stat)
->  The goal of the JSON-stat Javascript Toolkit (JJT) is to help dealing with JSON-stat responses in Javascript.
+  A JavaScript component for choosing date ranges, dates and times.
 
-*  [JQuery-CSV](https://github.com/typeiii/jquery-csv)
-> jQuery-csv is an artifact of a simpler time (ie 2012) when the JS library ecosystem was still very underdeveloped. This was the first and still is one of the fastest spec compliant CSV parsers available.
+   [Date Range Picker](http://www.daterangepicker.com/)
+
+* ### Highcharts
+
+  Make your data come alive. Highcharts makes it easy for developers to set up interactive charts in their web pages
+
+   [Highcharts](https://www.highcharts.com/)
+
+* ### Google Chart
+
+  Display live data on your site. Google chart tools are powerful, simple to use, and free. Try out our rich gallery of interactive charts and data tools.
+
+   [Google Charts](https://developers.google.com/chart/)
+
+* ### JQuery Validate
+
+  This jQuery plugin makes simple clientside form validation easy, whilst still offering plenty of customization options.
+
+  [JQuery Validate](https://jqueryvalidation.org/)
+
+* ### JSON-Stat
+
+  The JSON-stat format is a simple lightweight JSON format for data dissemination. It is based in a cube model that arises from the evidence that the most common form of data dissemination is the tabular form. In this cube model, datasets are organized in dimensions. Dimensions are organized in categories.
+
+  [JSON-Stat](https://json-stat.com/)
+
+* ### JSON-Stat Javascript Toolkit (JJT) GitHub
+
+   The goal of the JSON-stat Javascript Toolkit (JJT) is to help dealing with JSON-stat responses in Javascript.
+
+   [JSON-Stat Javascript Toolkit (JJT) GitHub](https://github.com/badosa/JSON-stat)
+
+* ### JQuery-CSV
+
+  jQuery-csv is an artifact of a simpler time (ie 2012) when the JS library ecosystem was still very underdeveloped. This was the first and still is one of the fastest spec compliant CSV parsers available.
 This is a complete, customizable, battle tested, performance optimized CSV parser that follows the traditional jQuery-style of syntax. Convert a CSV String to an array. Convert a multi-line CSV string to a 2D array. Convert a multi-line CSV string to an array of objects.
 
-*  [Bootstrap Toggle](http://www.bootstraptoggle.com/)
-> Bootstrap Toggle is a highly flexible Bootstrap plugin that converts checkboxes into toggles
+  [JQuery-CSV](https://github.com/typeiii/jquery-csv)
 
-*  [Bootstrap Pagination](https://github.com/josecebe/twbs-pagination)
-> This jQuery plugin simplifies the usage of Bootstrap Pagintion. It uses appropriate classes: .pagination (you change this one), .active and .disabled. 
+* ### Bootstrap Toggle
 
-*  [ClipboardJS](https://clipboardjs.com/)
->  A modern approach to copy text to clipboard.No Flash. No frameworks.
+  Bootstrap Toggle is a highly flexible Bootstrap plugin that converts checkboxes into toggles
 
-*  [Select2](https://select2.org/)
-> Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options.
+  [Bootstrap Toggle](http://www.bootstraptoggle.com/)
 
-*  [xBBcode](https://www.npmjs.com/package/xbbcode-parser/)
-> This is an extendible BBCode parser for JavaScript.
+* ### Bootstrap Pagination
 
-*  [PrismJS 1.16.0](https://prismjs.com/download.html#themes=prism&languages=clike+json&plugins=line-numbers)
-> Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in thousands of websites, including some of those you visit daily.
+  This jQuery plugin simplifies the usage of Bootstrap Pagintion. It uses appropriate classes: .pagination (you change this one), .active and .disabled. 
+
+  [Bootstrap Pagination](https://github.com/josecebe/twbs-pagination)
+
+* ### ClipboardJS
+
+  A modern approach to copy text to clipboard.No Flash. No frameworks.
+
+  [ClipboardJS](https://clipboardjs.com/)
+
+* ### Select2
+
+  Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options.
+
+  [Select2](https://select2.org/)
+
+* ### xBBcode
+
+  This is an extendible BBCode parser for JavaScript.
+
+  [xBBcode](https://www.npmjs.com/package/xbbcode-parser/)
+
+* ### PrismJS
+
+  Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in thousands of websites, including some of those you visit daily.
+
+  [PrismJS 1.16.0](https://prismjs.com/download.html#themes=prism&languages=clike+json&plugins=line-numbers)
 
 <hr>
 
