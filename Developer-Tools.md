@@ -143,7 +143,7 @@ Manage all of your organization's APIs in Postman, with the industry's most comp
 
 ### SoapUI
 The Most Advanced REST & SOAP Testing Tool in the World
-* SoapUI <a href="https://www.soapui.org/" target="_blank">Postman</a>
+* SoapUI <a href="https://www.soapui.org/" target="_blank">SoapUI </a>
 * Download SoapUI <a href="https://www.soapui.org/downloads/soapui.html" target="_blank">Download SoapUI</a>
 
 ### Swagger
@@ -163,9 +163,9 @@ Open source record and playback test automation for the Web Site.
 * Download Selenium IDE Chrome <a href="https://swagger.io/" target="_blank">Download Selenium IDE Chrome</a>
 
 ### Selenium WebDriver 
-Driving a browser natively as a user would either locally or on a remote machine using the Selenium Server it marks a leap forward in terms of browser automation.
-Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. 
-* Selenium WebDriver <a href="https://swagger.io/" target="_blank">https://www.seleniumhq.org/docs/03_webdriver.jsp </a>
+Driving a browser natively as a user would either locally or on a remote machine using the Selenium Server it marks a leap forward in terms of browser automation. Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. 
+
+* Selenium WebDriver <a href="https://www.seleniumhq.org/docs/03_webdriver.jsp" target="_blank">Selenium WebDriver </a>
 
 <hr>
 
