@@ -108,12 +108,11 @@ Microsoft Visual Studio is an integrated development environment (IDE) from Micr
 * Visual Studio <a href="https://visualstudio.microsoft.com/" target="_blank">Visual Studio</a>
 * Visual Studio Download <a href="https://visualstudio.microsoft.com/downloads/" target="_blank">Visual Studio Download</a>
 
-
 ### Visual Studio - Extensions 
 Increase the power of Visual Studio through Extensions
 
 ### `Format document on Save` Visual Studio Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-* Toggle Format on Save <a href="Format document on Save" target="_blank">Format document on Save</a>
+* Toggle Format on Save <a href="https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave" target="_blank">Format document on Save</a>
 
 ### .NET Framework (Required 4.7.2) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
