@@ -49,8 +49,8 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 ### Visual Studio Code - Extensions 
 Increase the power of Visual Studio Code through Extensions
 
-### `Toggle Format on Save` Visual Studio Code Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-* Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a>
+* `Toggle Format on Save` Visual Studio Code Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+> Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a>
 
 ### Visual Studio Code Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
@@ -117,8 +117,8 @@ Microsoft Visual Studio is an integrated development environment (IDE) from Micr
 ### Visual Studio - Extensions 
 Increase the power of Visual Studio through Extensions
 
-### `Format document on Save` Visual Studio Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-* Toggle Format on Save <a href="https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave" target="_blank">Format document on Save</a>
+* `Format document on Save` Visual Studio Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+> <a href="https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave" target="_blank">Format document on Save</a>
 
 ### .NET Framework (Required 4.7.2) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
