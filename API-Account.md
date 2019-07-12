@@ -354,5 +354,5 @@ Tests if a user is a Release Approver by they type of group membership and the g
 <hr>
 
 <p align="right">
-<a href="#">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
+<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
 </p>
