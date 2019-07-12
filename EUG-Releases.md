@@ -1,7 +1,8 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Releases](EUG-Releases)
 
 
-This Entity on opening contains :
+This entity allows users to view and edit Releases under the following headings :
+
 * Select
 * Work In Progress
 * Awaiting Response
@@ -33,6 +34,9 @@ Table of releases awaiting approval.
 ## Awaiting Sign Off: 
 
 Table of releases awaiting sign off. 
+
+## Access
+* `All Users`
 
 <hr>
 
