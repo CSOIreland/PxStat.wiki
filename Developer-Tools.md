@@ -156,6 +156,17 @@ By reading your API’s structure, we can automatically build beautiful and inte
 * What Is Swagger? <a href="https://swagger.io/docs/specification/2-0/what-is-swagger/" target="_blank">What Is Swagger</a>
 * Swagger Live Demo <a href="https://editor.swagger.io/?_ga=2.56767401.2011886796.1562918298-729562393.1561361913" target="_blank">Swagger Live Demo</a>
 
+### Selenium IDE 
+Open source record and playback test automation for the Web Site.
+
+* Selenium IDE <a href="https://www.seleniumhq.org/selenium-ide/" target="_blank">Selenium IDE</a>
+* Download Selenium IDE Chrome <a href="https://swagger.io/" target="_blank">Download Selenium IDE Chrome</a>
+
+### Selenium WebDriver 
+Driving a browser natively as a user would either locally or on a remote machine using the Selenium Server it marks a leap forward in terms of browser automation.
+Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. 
+* Selenium WebDriver <a href="https://swagger.io/" target="_blank">https://www.seleniumhq.org/docs/03_webdriver.jsp </a>
+
 <hr>
 
 <p align="right">
