@@ -1,7 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Upload](EUG-Upload)
 
 
-This Entity on opening contains:
+This entity provides a platform for to allows users to Upload and track files for Releases under the following headings:
 * Upload Data
 * Upload History
 * Copyrights
@@ -24,6 +24,9 @@ List of allowed languages.
 
 ## Allowed File Formats:
 List of allowed file formats. 
+
+## Access
+* `All Users`
 
 <hr>
 
