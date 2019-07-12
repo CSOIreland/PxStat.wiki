@@ -1,7 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [Data](EUG-Data)
 
 
-This Entity on opening contains:
+This entity allows a user to search for Releases under the following headings:
 *  Latest Releases, 
 *  Browse
 *  Search
@@ -21,6 +21,9 @@ This Entity on opening contains:
 
 ## Search:
 Search for a Release by text and using the language selected.
+
+## Access:
+* `All Users`
 
 
 <hr>
