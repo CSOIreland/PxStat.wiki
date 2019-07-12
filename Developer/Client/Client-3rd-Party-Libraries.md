@@ -2,47 +2,81 @@
 
 ### List of Client Side use **3rd Party Libraries** with description. 
 
-* [JQuery 3.X](https://jquery.com/?target=_blank)
-> jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript. 
+* ### jQuery
 
-* [Cookie Consent plugin by Silktide](http://silktide.com/cookieconsent)
-> Cookie Consent is a free JavaScript plugin for alerting users about the use of cookies on your website.
+  jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript. 
+
+  [JQuery 3.X](https://jquery.com/?target=_blank)
+
+* ### Cookie Consent
+
+  Cookie Consent is a free JavaScript plugin for alerting users about the use of cookies on your website.
 It is designed to help you quickly comply with the EU, GDPR and California cookie laws. We made it fast, free, and easy for everybody.
 
-*  [Bootstrap](https://getbootstrap.com)
-> uild responsive, mobile-first projects on the web with the world’s most popular front-end component library.
+  [Cookie Consent plugin by Silktide](http://silktide.com/cookieconsent)
+
+* ### Bootstrap
+
+  Build responsive, mobile-first projects on the web with the world’s most popular front-end component library.
 Bootstrap is an open source toolkit for developing with HTML, CSS, and JS. Quickly prototype your ideas or build your entire app with our Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful plugins built on jQuery.
 
-*  [URI.js](https://github.com/medialize/URI.js)
-> URI.js is a javascript library for working with URLs. It offers a "jQuery-style" API (Fluent Interface, Method Chaining) to read and write all regular components and a number of convenience methods like .directory() and .authority().
+  [Bootstrap](https://getbootstrap.com)
+
+* ### URI.js
+
+  URI.js is a javascript library for working with URLs. It offers a "jQuery-style" API (Fluent Interface, Method Chaining) to read and write all regular components and a number of convenience methods like .directory() and .authority().
 URI.js offers simple, yet powerful ways of working with query string, has a number of URI-normalization functions and converts relative/absolute paths.
 
-*  [TinyMCE](https://www.tiny.cloud/)
-> TinyMCE is a powerful and flexible rich text editor that can be embedded in the user’s web application.
-TinyMCE is perfect for developers who want to see how the new version of TinyMCE integrates into their ecosystem.
+  [URI.js](https://github.com/medialize/URI.js)
 
-*  [Font-awesome](https://fontawesome.com/)
-> Get vector icons and social logos on your website with Font Awesome, the web's most popular icon set and toolkit.
+* ### TinyMCE  
+  
+  TinyMCE is a powerful and flexible rich text editor that can be embedded in the user’s web application. TinyMCE is perfect for developers who want to see how the new version of TinyMCE integrates into their ecosystem.
+
+  [TinyMCE](https://www.tiny.cloud/)
+
+* ### Font-awesome
+
+  Get vector icons and social logos on your website with Font Awesome, the web's most popular icon set and toolkit.
 You can place Font Awesome icons just about anywhere using a style prefix and the icon’s name. We’ve tried to make it so that icons will take on the characteristics and appear alongside text naturally.
 Font Awesome is designed to be used with inline elements and we recommend sticking with a consistent HTML element to reference them by in your project. We like the <i> tag for brevity and for the fact that most folks are using <em></em> for emphasized/italicized semantic text these days. If that’s not your cup of tea, using a <span> is more semantically correct.
 
-*  [Datatables](https://datatables.net)
-> DataTables is a plug-in for the jQuery Javascript library. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds all of these advanced features to any HTML table.
+  [Font-awesome](https://fontawesome.com/)
 
-*  [Datatables Bootstrap](https://datatables.net/examples/styling/bootstrap4)
-> As with Bootstrap 3, DataTables can also be integrated seamlessly with Bootstrap 4. This integration is done simply by including the DataTables Bootstrap 4 files (CSS and JS) which sets the defaults needed for DataTables to be initialised as normal, as shown in this example.
+* ### Datatables
+  DataTables is a plug-in for the jQuery Javascript library. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds all of these advanced features to any HTML table.
 
-*  [Datatables Buttons](https://datatables.net/extensions/buttons/)
-> Editor can display buttons in each of its editing modes (edit(), bubble() and inline()) which, typically, provides the end user with a method of saving the form, or optionally closing it. However, the buttons shown are exceptionally configurable and can be configured to perform almost any action as they will run a defined function when activated.
+  [Datatables](https://datatables.net)
 
-*  [Datatables Responsive](https://datatables.net/extensions/responsive/)
-> In the modern world of responsive web design tables can often cause a particular problem for designers due to their row based layout. Responsive is an extension for DataTables that resolves that problem by optimising the table's layout for different screen sizes through the dynamic insertion and removal of columns from the table.
+* ### Datatables Bootstrap
 
-*  [MomentJS](https://momentjs.com)
-> Parse, validate, manipulate, and display dates and times in JavaScript.
+  As with Bootstrap 3, DataTables can also be integrated seamlessly with Bootstrap 4. This integration is done simply by including the DataTables Bootstrap 4 files (CSS and JS) which sets the defaults needed for DataTables to be initialised as normal, as shown in this example.
 
-*  [Datetime for Moment](https://datatables.net/plug-ins/sorting/datetime-moment)
-> This plug-in for DataTables represents the ultimate option in extensibility for sorting date / time strings correctly. It uses Moment.js to create automatic type detection and sorting plug-ins for DataTables based on a given format. This way, DataTables will automatically detect your temporal information and sort it correctly.
+  [Datatables Bootstrap](https://datatables.net/examples/styling/bootstrap4)
+
+* ### Datatables Buttons
+
+  Editor can display buttons in each of its editing modes (edit(), bubble() and inline()) which, typically, provides the end user with a method of saving the form, or optionally closing it. However, the buttons shown are exceptionally configurable and can be configured to perform almost any action as they will run a defined function when activated.
+
+  [Datatables Buttons](https://datatables.net/extensions/buttons/)
+
+* ### Datatables Responsive
+
+  In the modern world of responsive web design tables can often cause a particular problem for designers due to their row based layout. Responsive is an extension for DataTables that resolves that problem by optimising the table's layout for different screen sizes through the dynamic insertion and removal of columns from the table.
+
+   [Datatables Responsive](https://datatables.net/extensions/responsive/)
+
+* ### MomentJS
+
+  Parse, validate, manipulate, and display dates and times in JavaScript.
+
+   [MomentJS](https://momentjs.com)
+
+* ### Datetime for Moment
+
+  This plug-in for DataTables represents the ultimate option in extensibility for sorting date / time strings correctly. It uses Moment.js to create automatic type detection and sorting plug-ins for DataTables based on a given format. This way, DataTables will automatically detect your temporal information and sort it correctly.
+
+   [Datetime for Moment](https://datatables.net/plug-ins/sorting/datetime-moment)
 
 *  [Bootstable](https://www.jqueryscript.net/table/table-editing-creation-bootstable.html)
 > Dynamic Table Row Editing And Creation Plugin For Bootstrap 4 - Bootstable
