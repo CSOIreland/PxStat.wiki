@@ -110,7 +110,9 @@ Microsoft Visual Studio is an integrated development environment (IDE) from Micr
 
 ### Visual Studio Text Editor Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
+* Visit Visual Studio Menu Tools/Options/Text Editor/C#/Tabs and set up parameters values as screen shot below 
 
+![TextEditorTabs](https://user-images.githubusercontent.com/5030226/61130084-c4d37280-a4ad-11e9-879c-89bc125e01c7.PNG)
 
 ### Visual Studio - Extensions 
 Increase the power of Visual Studio through Extensions
