@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Group Account](API-Group-Account)
 
-### The API **Group Account** Methods list with Parameters and Return examples.
+### The API **Group Account** Group Account APIs control user membership of Groups. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
