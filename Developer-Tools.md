@@ -184,9 +184,3 @@ Open source record and playback test automation for the Web Site.
 Driving a browser natively as a user would either locally or on a remote machine using the Selenium Server it marks a leap forward in terms of browser automation. Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. 
 
 * Selenium WebDriver <a href="https://www.seleniumhq.org/docs/03_webdriver.jsp" target="_blank">Selenium WebDriver </a>
-
-<hr>
-
-<p align="right">
-    <a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

@@ -18,9 +18,3 @@ Applied to an API method (Read methods only). If this is asserted then the Read 
 
 ### CacheFlush
 Applied to an API method (Create, Update and Delete methods only). If this is asserted then the cache will be flushed at the end of a successful operation. When using this attribute the CAS_REPOSITORY property must be set in order to identify the relevant cache.
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

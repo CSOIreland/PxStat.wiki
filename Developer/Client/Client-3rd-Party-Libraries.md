@@ -168,9 +168,3 @@ This is a complete, customizable, battle tested, performance optimized CSV parse
   Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in thousands of websites, including some of those you visit daily.
 
   [PrismJS 1.16.0](https://prismjs.com/download.html#themes=prism&languages=clike+json&plugins=line-numbers)
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

@@ -47,9 +47,3 @@ The Database tier is based on the **SQL server** solution and the present docume
 **N.B.** The version **2016 (Standard Edition)** (or higher) is required in order to avail of the **Always Encrypted** feature.
 
 If you look for running SQL Server on Linux, then you can check out the [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-2017)
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

@@ -78,10 +78,4 @@ Apply the encryption settings to the column(s) by browsing the table and selecti
 
 ![tdt_value](https://user-images.githubusercontent.com/5030226/60882220-538e8800-a23f-11e9-965f-0618f5da69d7.png)
 
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>
-
 

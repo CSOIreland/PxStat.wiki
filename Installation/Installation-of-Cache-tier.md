@@ -39,12 +39,6 @@ Change eventually the version numbe rot the one you downloaded (i.e. `1.5.15`)
 ### Start the MemCacheD-1.5.15 that should be available under your Local Services.
 ![runnssm3](https://user-images.githubusercontent.com/5030226/60880473-a36b5000-a23b-11e9-8639-d98ebcad6a62.png)
 
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>
-
 
 
 

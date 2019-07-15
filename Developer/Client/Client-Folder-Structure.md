@@ -180,9 +180,3 @@ Example the `Upload `Application:
 ![Data Upload - code](https://user-images.githubusercontent.com/5030226/60430251-c15e0280-9bf4-11e9-908a-4949497c3fd5.png)
 
 </details>
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

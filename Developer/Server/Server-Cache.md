@@ -27,11 +27,3 @@ Example attributes:<p>
 Example attributes:<p>
  ` [CacheFlush(CAS_REPOSITORY_DOMAIN_LIST = "C_CAS_NAVIGATION_READ")] ` <p>
  ` [CacheFlush(CAS_REPOSITORY_DOMAIN_LIST = "C_CAS_DATA_CUBE_READ/MtrCode,C_CAS_DATA_CUBE_PREREAD/RlsCode")] `
-
-
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

@@ -31,9 +31,3 @@ Reads a Format entry. If no parameters are sent then all Formats will be returne
 |`FrmVersion` | String | The version of the PX file e.g. '2013'|
 
 </details>
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

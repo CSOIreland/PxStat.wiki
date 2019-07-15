@@ -58,9 +58,3 @@ api.content.load("#upload-modal-preview .modal-body", "entity/upload/index.previ
 ![upload-modal-preview](https://user-images.githubusercontent.com/5030226/60433056-bce91800-9bfb-11e9-9a1b-4f30e32dfbc3.PNG )
 
 </details>
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

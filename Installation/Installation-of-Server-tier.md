@@ -92,8 +92,3 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 ### Click on `OK` to continue.
 
 ![installiismodule7](https://user-images.githubusercontent.com/5030226/60880120-e4af3000-a23a-11e9-9442-522dfe20edc8.png)
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

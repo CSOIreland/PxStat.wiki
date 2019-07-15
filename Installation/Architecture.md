@@ -48,9 +48,3 @@ It is possible to configure the infrastructure to optimize performance, redundan
 The **Option (B)** is probably the best solution performance-wise, where the Server and Cache tiers are sharing the same infrastructure to reduce the internal network traffic and speed up the the response time of the API calls.
 
 ![image](https://user-images.githubusercontent.com/5030226/60878819-681b5200-a238-11e9-9d18-e08baa2baa48.png)
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>

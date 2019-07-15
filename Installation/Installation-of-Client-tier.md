@@ -60,12 +60,6 @@ TO REMOVE BECAUSE EMBEDDED DIN WEB.CONFIG
 
 ![rule4](https://user-images.githubusercontent.com/5030226/60879674-fb08bc00-a239-11e9-8adb-fe5e392847f5.png)
 
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>
-
 
 
 

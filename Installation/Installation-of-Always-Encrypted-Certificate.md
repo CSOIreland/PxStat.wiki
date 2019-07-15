@@ -78,10 +78,4 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 ### Click `Finish` to complete the installation of the Certificate.
 
 ![InstallCert5](https://user-images.githubusercontent.com/5030226/60882807-8be29600-a240-11e9-9ccf-f33d8c02faca.png)
-
-<hr>
-
-<p align="right">
-<a href="#"><img src="https://user-images.githubusercontent.com/5030226/61032411-501f0c00-a3b9-11e9-8fc8-341ea30eb28c.png" width="24"></a>
-</p>
       
