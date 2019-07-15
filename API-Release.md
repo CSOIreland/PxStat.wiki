@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Release](API-Release)
 
-### The API **Release** Methods list with Parameters and  Return examples.
+### The API **Release** These APIs are concerned with reading and amending Releases. Methods list with Parameters and  Return examples.
 
 
 ## Read
