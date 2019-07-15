@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Active Directory](API-Active-Directory)
 
-### The API **Active Directory** Methods list with Parameters and Return examples.
+### The API **Active Directory** Active Directory APIs enable an interface to an Active Directory. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
