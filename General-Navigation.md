@@ -3,15 +3,16 @@
 # General Navigation
 
 ### Search Bar:
-The search bar allows you to find search the relevant pages main columns to find matches.
+The search bar allows you to search for a Release by text and language.
  
 ### Show Entries:
-The Show entries option allows you to select **10**, **25**, **50** or **All** entries for display on the page.
+The number of entries to be displayed can be changed using `Show Entries`.
 
 ### Sort Columns: 
-Columns with a sort tab can be sorted in  `Ascending` or  `Descending` order.
+Columns can be sorted in  `Ascending` or  `Descending` order.
 
-### Pagination: 
-If multiple pages exist for a Navigation menu item you can use the  previous, next and page number tabs to find the selection you require. 
+### Pagination:
+Navigate multiple pages with `Previous` and `Next` or `Page` number tabs.  
+
 
 
