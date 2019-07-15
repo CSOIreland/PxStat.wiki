@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Keyword Subject](API-Keyword-Subject)
 
-### The API **Keyword Subject** Methods list with Parameters and Return examples.
+### The API **Keyword Subject** A Keyword Subject is a search keyword, related to an individual subject, that is used to enable searches. These APIs control the creation and reading of Keyword Subjects. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
