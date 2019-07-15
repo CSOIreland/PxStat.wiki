@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Privilege](API-Privilege)
 
-### The API **Privilege** Methods list with Parameters and Return examples.
+### The API **Privilege** The Privilege APIs control user rights. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
