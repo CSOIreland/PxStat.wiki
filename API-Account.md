@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-### The API **Account** Methods list with Parameters and Return examples.
+### The API **Account** The Account APIs control the access to the application. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
