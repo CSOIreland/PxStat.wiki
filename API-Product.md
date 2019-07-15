@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Product](API-Product)
 
-### The API **Product** Methods list with Parameters and Return examples.
+### The API **Product** APIs to control creation, reading, updating and deleting of Products. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
