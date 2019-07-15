@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Copyright](API-Copyright)
 
-### The API **Copyright** Methods list with Parameters and Return examples.
+### The API **Copyright** APIs to control creating, deleting, updating and reading Copyrights. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
