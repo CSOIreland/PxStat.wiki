@@ -164,16 +164,6 @@ The Most Advanced REST & SOAP Testing Tool in the World
 * SoapUI <a href="https://www.soapui.org/" target="_blank">SoapUI </a>
 * Download SoapUI <a href="https://www.soapui.org/downloads/soapui.html" target="_blank">Download SoapUI</a>
 
-### Swagger
-The Best APIs are Built with Swagger Tools. 
-Swagger allows you to describe the structure of your APIs so that machines can read them. 
-The ability of APIs to describe their own structure is the root of all awesomeness in Swagger.
-By reading your API’s structure, we can automatically build beautiful and interactive API documentation. We can also automatically generate client libraries for your API in many languages and explore other possibilities like automated testing. Swagger does this by asking your API to return a YAML or JSON that contains a detailed description of your entire API. This file is essentially a resource listing of your API which adheres to OpenAPI Specification.
-
-* Swagger <a href="https://swagger.io/" target="_blank">Swagger </a>
-* What Is Swagger? <a href="https://swagger.io/docs/specification/2-0/what-is-swagger/" target="_blank">What Is Swagger</a>
-* Swagger Live Demo <a href="https://editor.swagger.io/?_ga=2.56767401.2011886796.1562918298-729562393.1561361913" target="_blank">Swagger Live Demo</a>
-
 ### Selenium IDE 
 Open source record and playback test automation for the Web Site.
 
