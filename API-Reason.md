@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Reason](API-Reason)
 
-### The API **Reason** Methods list with Parameters and Return examples.
+### The API **Reason** APIs to control creating, deleting, updating and reading Reasons. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
