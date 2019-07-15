@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Alert](API-Alert)
 
-### The API **Alert** Methods list with Parameters and Return examples.
+### The API **Alert** An Alert is a specific system message to be communicated to users. This API enables the creation and reading of Alerts. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
