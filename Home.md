@@ -7,5 +7,3 @@ Here you can find the following information about the system:
 * [End User Guide](End-User-Guide)
 
 Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
-
-<hr>
