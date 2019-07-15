@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Workflow Response](API-WorkflowResponse)
 
-### The API **Workflow Response** Methods list with Parameters and Return examples.
+### The API **Workflow Response** These APIs control access to the approval process for Workflow requests. Methods list with Parameters and Return examples.
 
 ## Create
 <details>
