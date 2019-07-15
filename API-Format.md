@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Format](API-Format)
 
-### The API **Format** Methods list with Parameters and Return examples.
+### The API **Format** APIs to control  reading Formats. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
