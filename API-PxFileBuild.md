@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Px File Build](API-PxFileBuild)
 
-### The API **Px File Build** Methods list with Parameters and Return examples.
+### The API **Px File Build** PxFileBuild is a set of APIs for creating new data. Methods list with Parameters and Return examples.
 
 ## Create
 <details>
