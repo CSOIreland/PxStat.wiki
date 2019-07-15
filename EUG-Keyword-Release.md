@@ -2,7 +2,7 @@
 
 This entity allows the Management of Keywords (synonyms) for a Release. The inclusion of Keywords for a Release improves the search experience for the user.
 
-N.B Mandatory Keywords may not be edited or deleted.
+**N.B** Mandatory Keywords may not be edited or deleted.
 
 It is possible to **Add**, **Update** or **Delete** a Keyword.
 
