@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Group](API-Group)
 
-### The API **Group** Methods list with Parameters and Return examples.
+### The API **Group** Group APIs enable control over application user groups. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
