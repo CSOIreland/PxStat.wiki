@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Analytic](API-Analytic)
 
-### Analytics provide data regarding web activity to the site.
+### Analytics provide data regarding web activity to the site. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
