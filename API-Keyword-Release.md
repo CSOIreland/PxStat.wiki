@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Keyword Release](API-Keyword-Release)
 
-### The API **Keyword Release** Methods list with Parameters and Return examples.
+### The API **Keyword Release** 	A Keyword Release is a search keyword, related to an individual Release, that is used to enable searches. These APIs control the creation and reading of Keyword Releases. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
