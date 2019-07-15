@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Compare](API-Compare)
 
-### The API **Compare** Methods list with Parameters and  Return examples.
+### The API **Compare** The Compare APIs allow similar releases to be compared and differences in the releases to be viewed. Methods list with Parameters and  Return examples.
 
 ## Read Amendment
 <details>
