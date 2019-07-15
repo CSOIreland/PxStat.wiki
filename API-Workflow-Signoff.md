@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Workflow Signoff](API-Workflow-Signoff)
 
-### The API **Workflow Signoff** Methods list with Parameters and Return examples.
+### The API **Workflow Signoff** These APIs control access to the Workflow-Signoff process (i.e. the final stage of a Workflow). Methods list with Parameters and Return examples.
 
 ## Create
 <details>
