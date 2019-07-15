@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Classification](API-Classification)
 
-### The API **Classification** Methods list with Parameters and  Return examples.
+### The API **Classification** These APIs are used for reading and search for Classifications. Methods list with Parameters and  Return examples.
 
 ## Search
 <details>
