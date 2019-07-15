@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Reason Release](Reason-Release)
 
-### The API **Reason Release** Methods list with Parameters and  Return examples.
+### The API **Reason Release** These APIs are used to Create, Read, Update and Delete the Reason data for a Release. Methods list with Parameters and  Return examples.
 
 ## Read
 <details>
