@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Subject](API-Subject)
 
-### The API **Subject** Methods list with Parameters and Return examples.
+### The API **Subject** APIs to control creation, reading, updating and deleting of Subjects. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
