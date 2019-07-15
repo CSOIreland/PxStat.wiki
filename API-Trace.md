@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Trace](API-Trace)
 
-### The API **Trace** Methods list with Parameters and Return examples.
+### The API **Trace** The trace APIs are used to read user interactions with APIs. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
