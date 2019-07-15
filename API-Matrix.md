@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Matrix](API-Matrix)
 
-### These APIs are used for uploading, validating and reading px file data. The API Matrix Methods list with Parameters and Return examples.
+### These APIs are used for uploading, validating and reading PX file data. The API Matrix Methods list with Parameters and Return examples.
 
 ## Read
 <details>
