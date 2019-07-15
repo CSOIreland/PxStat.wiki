@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Language](API-Language)
 
-### The API **Language** Methods list with Parameters and Return examples.
+### The API **Language** APIs to control creating, deleting, updating and reading Languages. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
