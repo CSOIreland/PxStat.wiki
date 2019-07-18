@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Logging](API-Logging)
 
-### The API **Logging** The trace APIs are used to read Application Loggings. Methods list with Parameters and Return examples.
+### The API **Logging** are used to read Application Logging's. Methods list with Parameters and Return examples.
 
 ## Read
 <details>
