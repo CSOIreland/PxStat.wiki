@@ -30,14 +30,30 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`TrcCcnUsername`|String|AD User Name of the account that logged in| 
-|`TrcPrvValue`|String|Privilege of the account that logged in| 
-|`TrcIp`|String|IP address of the client| 
-|`TrcMethod`|String|Fully qualified name of the API that was called| 
-|`TrcParams` |String|Parameters supplied when calling the API| 
-|`TrcUserAgent` |String|User Agent string from the HTTP request object| 
-|`TrcDateTime` |String|Date/Time of API Request | 
+|`LggDatetime`|String|AD User Name of the account that logged in| 
+|`LggThread`|String|Privilege of the account that logged in| 
+|`LggClass`|String|IP address of the client| 
+|`LggMethod`|String|Fully qualified name of the API that was called| 
+|`LggLine` |String|Parameters supplied when calling the API| 
+|`LggMessage` |String|User Agent string from the HTTP request object| 
+|`LggException` |String|Date/Time of API Request | 
 
 </details>
+
+```json
+[
+    {
+        "LggDatetime":"2019-07-18T10:00:21.65",
+        "LggThread":"12","LggLevel":"INFO",
+        "LggClass":"API.JSONRPC",
+        "LggMethod":"ProcessRequest",
+        "LggLine":"53",
+        "LggMessage":"API Interface Opened",
+        "LggException":""
+    }
+]
+
+```
+
 
 <hr>
