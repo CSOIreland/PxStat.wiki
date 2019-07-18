@@ -39,8 +39,6 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.
 |`LggMessage` |String|Logging entry Message details | 
 |`LggException` |String|Logging entry Exception details | 
 
-</details>
-
 Return: Example is shown below:
 
 ```json
@@ -58,6 +56,6 @@ Return: Example is shown below:
 ]
 
 ```
-
+</details>
 
 <hr>
