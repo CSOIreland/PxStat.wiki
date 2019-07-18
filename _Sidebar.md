@@ -31,6 +31,7 @@
   * [Analytic](https://github.com/PC-Axis/PXStat/wiki/API-Analytic)
   * [Group](https://github.com/PC-Axis/PXStat/wiki/API-Group)
   * [Group Account](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
+  * [Logging](https://github.com/PC-Axis/PXStat/wiki/API-Logging)
   * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
   * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
 * System
