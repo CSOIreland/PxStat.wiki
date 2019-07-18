@@ -57,5 +57,3 @@ Return: Example is shown below:
 
 ```
 </details>
-
-<hr>
