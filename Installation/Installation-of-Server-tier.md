@@ -26,14 +26,13 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![copy](https://user-images.githubusercontent.com/5030226/60879817-5470eb00-a23a-11e9-847e-f0c2afac9eea.png)
 
-### Install SSL Certificate in IIS (Declan to include documentation)
-
 ### Add the Website in IIS
 
 ![addwebsite](https://user-images.githubusercontent.com/5030226/60879836-60f54380-a23a-11e9-8905-17f30fc4d041.png)
 
 
-### Add HTTPS binding
+### Add HTTPS binding against your SSL Certificate
+N.B. You must have the SSL Certificate for your domain(s) already installed in ISS before proceeding.
 
 ![binding](https://user-images.githubusercontent.com/5030226/60879856-681c5180-a23a-11e9-8b69-9bca86cf4485.png)
 
