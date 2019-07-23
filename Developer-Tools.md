@@ -4,14 +4,13 @@
 
 ### Tortoise SVN - ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
-TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It's intuitive and easy to use, since it doesn't require the Subversion command line client to run. And it is free to use, even in a commercial environment. Simply the coolest Interface to (Sub)Version Control!
+TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It doesn't require the Subversion command line client to run and is free to use, even in a commercial environment. 
 
 * Tortoise SVN <a href="https://tortoisesvn.net/" target="_blank">Tortoise SVN</a>
 * Tortoise SVN Download <a href="https://tortoisesvn.net/downloads.html" target="_blank">Tortoise SVN Download</a>
 
-### Tortoise Git - ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
+### Tortoise Git 
 
-The Power of Git – in a Windows Shell.
 TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's open source and can fully be build with freely available software.
 
 * Tortoise Git <a href="https://tortoisegit.org/" target="_blank">Tortoise Git</a>
@@ -20,7 +19,7 @@ TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's o
 <hr>
 
 ### Git
-Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces for experienced Git users and novices alike.
+Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces.
 
 * Download Git SCM to Windows <a href="https://gitforwindows.org/" target="_blank">Download GitHub SCM</a>
 * Download GitHub Desktop <a href="https://desktop.github.com/" target="_blank">Download GitHub Desktop</a>
