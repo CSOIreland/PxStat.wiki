@@ -1,7 +1,7 @@
 [Home](Home) / [End User Guide](End-User-Guide)
 
 ### The PxStat Application End User Guide include entities description, functionality walk through and business rules.
- **Table of contants**:
+ **Table of contents**:
 
 * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/End-User-Guide)   
 * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
