@@ -27,12 +27,19 @@ FYI, `ws` stands for Web-Service
 
 ![copy](https://user-images.githubusercontent.com/5030226/60879817-5470eb00-a23a-11e9-847e-f0c2afac9eea.png)
 
+### Open the Server Certificates at the root level of the IIS Server
+
+![image](https://user-images.githubusercontent.com/5030226/60879094-e1b34000-a238-11e9-94ca-cd977a160192.png)
+
+### Import the SSL Certificate for your domain. 
+
+![image](https://user-images.githubusercontent.com/53212047/61707123-ac7f1580-ad41-11e9-8685-f7a4b97783d2.png)
+
 ### Add the Website in IIS
 
 ![addwebsite](https://user-images.githubusercontent.com/5030226/60879836-60f54380-a23a-11e9-8905-17f30fc4d041.png)
 
 ### Add HTTPS binding against your SSL Certificate
-N.B. You must have the SSL Certificate for your domain(s) already installed in ISS before proceeding.
 
 ![binding](https://user-images.githubusercontent.com/5030226/60879856-681c5180-a23a-11e9-8b69-9bca86cf4485.png)
 
