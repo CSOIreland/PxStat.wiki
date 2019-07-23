@@ -53,12 +53,10 @@ Increase the power of Visual Studio Code through Extensions
 
 ### Visual Studio Code Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
->  Visual Studio Code Settings defined at file: `settings.json`
+ Visual Studio Code Settings are defined at location: `Preferences\Settings\Extentsions\JSON\settings.json`
 
->  `settings.json` file location 
->  $:\Users\UserName\AppData\Roaming\Code\User\settings.json
-
-```java script
+ * JavaScript example:
+```
     ...
     "editor.formatOnSave": true,
     "html.format.endWithNewline": true,
@@ -69,33 +67,14 @@ Increase the power of Visual Studio Code through Extensions
 ### Extensions: ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
 * Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code 
-
-> <a href="https://marketplace.visualstudio.com/items?itemName=thekalinga.bootstrap4-vscode" target="_blank">Download Visual Studio Code Extension</a>
-
 * Bracket Pair Colorizer
-> <a href="https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer" target="_blank">Download Visual Studio Code Extension</a>
-
 * C# for Visual Studio Code (powered by OmniSharp)
-> <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp" target="_blank">Download Visual Studio Code Extension</a>
-
 * Spelling Checker for Visual Studio Code
-> <a href="https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker" target="_blank">Download Visual Studio Code Extension</a>
-
 * compareit
-> <a href="https://marketplace.visualstudio.com/items?itemName=in4margaret.compareit" target="_blank">Download Visual Studio Code Extension</a>
-
 * Icon Fonts for Visual Studio Code
-> <a href="https://marketplace.visualstudio.com/items?itemName=idleberg.icon-fonts" target="_blank">Download Visual Studio Code Extension</a>
-
-* IntelliSense for CSS class names in HTML
-> <a href="https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion" target="_blank">Download Visual Studio Code Extension</a>
-
+* IntelliSense for CSS class names in HTM
 * Visual Studio IntelliCode 
-> <a href="https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode" target="_blank">Download Visual Studio Code Extension</a>
-
 * CSS Peek
-> <a href="https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek" target="_blank">Download Visual Studio Code Extension</a>
-
 * VSCODE-TODO-HIGHLIGHT
 > <a href="https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight" target="_blank">Download Visual Studio Code Extension</a>
 
@@ -115,15 +94,12 @@ Microsoft Visual Studio is an integrated development environment (IDE) from Micr
 
 ### Visual Studio - Extensions 
 Increase the power of Visual Studio through Extensions
+* `Format document on Save` Visual Studio Extension:  <a href="https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave" target="_blank">Format document on Save</a>  ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
-* `Format document on Save` Visual Studio Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-> <a href="https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave" target="_blank">Format document on Save</a>
 
-* `NuGet Package Manager` Visual Studio Extension:
-> <a href="https://marketplace.visualstudio.com/items?itemName=NuGetTeam.NuGetPackageManager" target="_blank">NuGet Package Manager</a>
+* `NuGet Package Manager` Visual Studio Extension: <a href="https://marketplace.visualstudio.com/items?itemName=NuGetTeam.NuGetPackageManager" target="_blank">NuGet Package Manager</a>
 
-* `ReSharper` Visual Studio Extension:
-> <a href="https://marketplace.visualstudio.com/items?itemName=JetBrains.ReSharper" target="_blank">ReSharper</a>
+
 
 ### .NET Framework (Required 4.7.2) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
@@ -152,14 +128,14 @@ SQL Server Management Studio (SSMS) is an integrated environment for managing an
 
 ### Postman ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
-Manage all of your organization's APIs in Postman, with the industry's most complete API development environment.
+Manage all of your organization's APIs in Postman.
 * Postman <a href="https://www.getpostman.com/" target="_blank">Postman</a>
 * Download Postman <a href="https://www.getpostman.com/downloads/" target="_blank">Download Postman </a>
 
 <hr>
 
 ### SoapUI
-The Most Advanced REST & SOAP Testing Tool in the World
+ A REST & SOAP Testing Tool.
 * SoapUI <a href="https://www.soapui.org/" target="_blank">SoapUI </a>
 * Download SoapUI <a href="https://www.soapui.org/downloads/soapui.html" target="_blank">Download SoapUI</a>
 
