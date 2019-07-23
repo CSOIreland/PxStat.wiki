@@ -8,7 +8,7 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![image](https://user-images.githubusercontent.com/5030226/60878935-9dc03b00-a238-11e9-821a-172a03692841.png)
 
-### Create the `logs` folder where to store the IIS logging
+### Create the `inetpub/logs/pxstat/client` folder where to store the IIS logging
 
 ![image](https://user-images.githubusercontent.com/5030226/60878985-b0d30b00-a238-11e9-9b99-5e60d8033a63.png)
 
