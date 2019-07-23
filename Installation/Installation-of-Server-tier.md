@@ -102,13 +102,15 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 ![installiismodule7](https://user-images.githubusercontent.com/5030226/60880120-e4af3000-a23a-11e9-9442-522dfe20edc8.png)
 
 ### Open the `Configuration Editor` at the root level of your IIS Server
+Please note these settings can be tuned according to your environment and requirements.
+
 * Browse to the `system.web/httpRuntime` section
 * Change the setting `maxRequestLength` to cap any request size. `maxRequestLength` is expressed in **KB** (Kilo Bytes). If you want to upload up to 10 MB files, then you must allow some extra Bytes (i.e. 1 MB) required by the JSON-RPC request, for a total of 11 MB = 11 * 1024 = **11264** KB.
 * Change the setting `executionTimeout` to limit the execution time of any request. 
 
 **N.B.** The `maxRequestLength` and `executionTimeout` at the Server level must be equal or greater than the `maxRequestLength` and `executionTimeout` set in the `Web.config` of the application:
 
-```java script
+```xml
 	<system.web>
 		<compilation debug="true" targetFramework="4.7.2" />
 		<!-- executionTimeout (Seconds), maxRequestLength (KB)  -->
@@ -123,7 +125,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 **N.B.** The `maxAllowedContentLength` at the Server level must be equal or greater than the `maxAllowedContentLength` set in the `Web.config` of the application:
 
-```java script
+```xml
 	<security>
 		<requestFiltering>
 			<!-- maxAllowedContentLength (B) -->
