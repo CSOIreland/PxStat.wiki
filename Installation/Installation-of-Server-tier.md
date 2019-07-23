@@ -42,6 +42,8 @@ N.B. You must have the SSL Certificate for your domain(s) already installed in I
 
 ![converttoapp](https://user-images.githubusercontent.com/5030226/60879872-710d2300-a23a-11e9-8f90-e72a1fde7b69.png)
 
+## Open the `Advanced Settings` of the application pool `PxStat WS` and change the `Maximum Worker Processes` to `0`.
+![image](https://user-images.githubusercontent.com/53212047/61700391-89019e00-ad34-11e9-965f-11bc2d0aaaa6.png)
 
 ### Logging
 
