@@ -4,7 +4,7 @@
 
 Please read the [Requirements](Installation-Requirements) first.
 
-### Create the `client` folder where to copy the client source code
+### Create the `inetpub/pxstat/client` folder where to copy the source code of the Client tier
 
 ![image](https://user-images.githubusercontent.com/5030226/60878935-9dc03b00-a238-11e9-821a-172a03692841.png)
 
