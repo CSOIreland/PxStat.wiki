@@ -44,7 +44,7 @@ N.B. You must have the SSL Certificate for your domain(s) already installed in I
 
 ### Logging
 
-Implement this at the `PxStat WS` level.
+Implement this at the `pxstat\ws` level only.
 
 ![logging](https://user-images.githubusercontent.com/5030226/60879892-7bc7b800-a23a-11e9-8129-2d2dafef5299.png)
 
