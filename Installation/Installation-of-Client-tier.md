@@ -18,14 +18,13 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879016-bfb9bd80-a238-11e9-9ce0-67c8ec328398.png)
 
-### Add your SSL Certificate
+### Open the Server Certificates at the root level of the IIS Server
 
 ![image](https://user-images.githubusercontent.com/5030226/60879094-e1b34000-a238-11e9-94ca-cd977a160192.png)
 
-### Import your selected certificate. 
+### Import the SSL Certificate for your domain. 
 
-![image](https://user-images.githubusercontent.com/5030226/60879149-fc85b480-a238-11e9-9f79-2de8a6136503.png)
-
+![image](https://user-images.githubusercontent.com/53212047/61707123-ac7f1580-ad41-11e9-8685-f7a4b97783d2.png)
 
 ### Create new Website. 
 
