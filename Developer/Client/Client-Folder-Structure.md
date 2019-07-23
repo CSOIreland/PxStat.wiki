@@ -1,8 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Folder Structure](Client-Folder-Structure)
 
-### Walk through PxStat Application **Client Side folders**, code files list, include configuration and examples.
-
-Client-Side applications contains folder:
+### PxStat Application **Client Side folders** and code files list, includes configuration and examples.
 
 1. ### Root folder files
 <details>
@@ -13,15 +11,13 @@ Root folder files - Details
    
 ![rootfolder](https://user-images.githubusercontent.com/5030226/60425855-565bfe00-9beb-11e9-9276-b6888dcfc3c7.PNG)
 
-1.1. `index.html` main entry for application (https://domain.name/index.html#)
->The file contains all necessary HTML setting and loading required external java script libraries (CDN), CSS, icons, >fonts, Client-Side Applications constants, configurations and libraries. The file contains main HTML structure of Client->Side Applications and loading java script code: `index.js`.
+1.1. `index.html` is the entry page for application (https://domain.name/index.html#)
+The file contains all necessary HTML setting and external java script libraries (CDN), CSS, icons,fonts, Client-Side Applications constants, configurations and libraries. The file also contains the main HTML structure for the Client Side Applications and java script code: `index.js`.
 
-![Client-Side Main](https://user-images.githubusercontent.com/5030226/60424790-ffedc000-9be8-11e9-9572-dc8c95c00390.png)
+
 
 1.2 `index.js`
-Contains code run after document ready (laded) `index.html`.
-
-> The code loading applications HTML files: 
+Runs `document.ready` after the `index.html` has loaded and loads the following:.
 -	Navigation Menu (`navigation.html`),
 -	Header (`header.html`),
 -	Footer (`footer.html`),
@@ -29,7 +25,7 @@ Contains code run after document ready (laded) `index.html`.
 -	Load default Navigation Menu “Data” ("entity/data/", "#nav-link-data")
 >
 ```java script
-// Default entity on page load
+// Default entity on page load displays the Data Page
   api.content.goTo("entity/data/", "#nav-link-data");
 ```
 
