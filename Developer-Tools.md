@@ -48,15 +48,15 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 ### Visual Studio Code - Extensions 
 Increase the power of Visual Studio Code through Extensions
 
-* `Toggle Format on Save` Visual Studio Code Extension: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-> Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a>
+
+* Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a> : ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 ### Visual Studio Code Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 >  Visual Studio Code Settings defined at file: `settings.json`
 
 >  `settings.json` file location 
->  $:\Users\polakr\AppData\Roaming\Code\User\settings.json
+>  $:\Users\UserName\AppData\Roaming\Code\User\settings.json
 
 ```java script
     ...
