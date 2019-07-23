@@ -94,3 +94,11 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 ### Click on `OK` to continue.
 
 ![installiismodule7](https://user-images.githubusercontent.com/5030226/60880120-e4af3000-a23a-11e9-9442-522dfe20edc8.png)
+
+### Open the `Configuration Editor` at the root level of your IIS Server
+* Browse to the `system.web/httpRuntime` section
+* Change the setting `maxRequestLength` to cap any request size. `maxRequestLength` is expressed in **KB** (Kilo Bytes). If you want to upload up to 10 MB files, then you must allow some extra Bytes (i.e. 1 MB) required by the JSON-RPC request, for a total of 11 MB = 11 * 1024 = **11264** KB 
+![image](https://user-images.githubusercontent.com/53212047/61701947-df6fdc00-ad36-11e9-9547-7030a16d2367.png)
+* Browse to the `system.webServer/security/requestFiltering` section
+* Change the setting `requestLimits/maxAllowedContentLength` to cap any request size. `maxAllowedContentLength` is expressed in **B** (Bytes). If you want to upload up to 10 MB files, then you must allow some extra Bytes (i.e. 1 MB) required by the JSON-RPC request, for a total of 11 MB = 11 * 1024 * 1024 = **11534336** Bytes
+![image](https://user-images.githubusercontent.com/53212047/61702895-74270980-ad38-11e9-9692-05e1f96fb906.png)
