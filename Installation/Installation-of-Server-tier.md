@@ -103,8 +103,33 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ### Open the `Configuration Editor` at the root level of your IIS Server
 * Browse to the `system.web/httpRuntime` section
-* Change the setting `maxRequestLength` to cap any request size. `maxRequestLength` is expressed in **KB** (Kilo Bytes). If you want to upload up to 10 MB files, then you must allow some extra Bytes (i.e. 1 MB) required by the JSON-RPC request, for a total of 11 MB = 11 * 1024 = **11264** KB 
-![image](https://user-images.githubusercontent.com/53212047/61703192-03ccb800-ad39-11e9-9c42-92dfb91ea54f.png)
+* Change the setting `maxRequestLength` to cap any request size. `maxRequestLength` is expressed in **KB** (Kilo Bytes). If you want to upload up to 10 MB files, then you must allow some extra Bytes (i.e. 1 MB) required by the JSON-RPC request, for a total of 11 MB = 11 * 1024 = **11264** KB.
+* Change the setting `executionTimeout` to limit the execution time of any request. 
+
+**N.B.** The `maxRequestLength` and `executionTimeout` at the Server level must be equal or greater than the `maxRequestLength` and `executionTimeout` set in the `Web.config` of the application:
+
+```java script
+	<system.web>
+		<compilation debug="true" targetFramework="4.7.2" />
+		<!-- executionTimeout (Seconds), maxRequestLength (KB)  -->
+		<httpRuntime executionTimeout="3600" maxRequestLength="11264" targetFramework="4.7.2"/>
+	</system.web>
+```
+
+![image](https://user-images.githubusercontent.com/53212047/61714971-f83aba80-ad53-11e9-840b-972c040357ec.png)
+
 * Browse to the `system.webServer/security/requestFiltering` section
 * Change the setting `requestLimits/maxAllowedContentLength` to cap any request size. `maxAllowedContentLength` is expressed in **B** (Bytes). If you want to upload up to 10 MB files, then you must allow some extra Bytes (i.e. 1 MB) required by the JSON-RPC request, for a total of 11 MB = 11 * 1024 * 1024 = **11534336** Bytes
+
+**N.B.** The `maxAllowedContentLength` at the Server level must be equal or greater than the `maxAllowedContentLength` set in the `Web.config` of the application:
+
+```java script
+	<security>
+		<requestFiltering>
+			<!-- maxAllowedContentLength (B) -->
+			<requestLimits maxAllowedContentLength="11534336" />
+		</requestFiltering>
+	</security>
+```
+
 ![image](https://user-images.githubusercontent.com/53212047/61702895-74270980-ad38-11e9-9692-05e1f96fb906.png)
