@@ -6,7 +6,8 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ### Download and install the [.NET Framework 4.7.2 Runtime](https://dotnet.microsoft.com/download/dotnet-framework/net472) (or higher)
 
-### Create a `pxstat/ws/server` folder in `inetpub` to store your Server side files.
+### Create a `pxstat/ws/server` folder in `inetpub` to store your Server side files. 
+FYI, `ws` stands for Web-Service
 
 ![createiis](https://user-images.githubusercontent.com/5030226/60879770-35725900-a23a-11e9-9bfe-5320a164c331.png)
 
