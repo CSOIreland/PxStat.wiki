@@ -7,7 +7,7 @@ Subjects are the top level of the navigation system, where each Subject contains
 
 It is possible to **Add**, **Update** and **Delete** a Subject.
 
-Access is restricted to users with the following privileges : 
+Access is restricted to users with the following privileges: 
 * `Administrator`
 * `Power User`
 
