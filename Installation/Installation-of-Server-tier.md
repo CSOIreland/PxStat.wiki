@@ -31,7 +31,6 @@ FYI, `ws` stands for Web-Service
 
 ![addwebsite](https://user-images.githubusercontent.com/5030226/60879836-60f54380-a23a-11e9-8905-17f30fc4d041.png)
 
-
 ### Add HTTPS binding against your SSL Certificate
 N.B. You must have the SSL Certificate for your domain(s) already installed in ISS before proceeding.
 
