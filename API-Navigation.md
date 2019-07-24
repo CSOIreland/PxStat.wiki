@@ -3,10 +3,6 @@
 ### The API **Navigation** Navigation is a set of links used to enhance user experience. These APIs control the reading and creation of Navigation items. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read  - Details
-</summary>
 
 Reads a summary of Subjects and Products for navigation purposes. If the ISO Language Code `LngIsoCode `parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
 
@@ -23,10 +19,6 @@ Reads a summary of Subjects and Products for navigation purposes. If the ISO Lan
 |`LngIsoCode`|String |null |ISO Language Code |
 
 **Return:** `Array` [ `Object` ]
-<details>
-<summary>
-Object - Details
-</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -42,17 +34,9 @@ _product_ <p>
 |`PrcValue`  |String|Subject code  |
 |`PrcReleaseCount`  |Int |Count of live Releases associated with this Product  |
 
-</details>
-
-</details>
-
 <hr>
 
 ## Search
-<details>
-<summary>
-Search - Details
-</summary>
 
 To use this API either the "Search" parameter or at least one of the other parameters (apart from `LngIsoCode`) must be sent.<p>
 The ISO Language Code `LngIsoCode `parameter tells the API which language is used to return the data. If there is a version of a Matrix in that language then the returned data will be in that Language. 
@@ -81,11 +65,6 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`Search` |String |null |Search Term  |
 
 **Return:** `Array` [ `Object` ]
-<details>
-<summary>
-Object - Details
-</summary>
-
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -129,7 +108,3 @@ Period <p>
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
 |`PrdValue` |String | Product Value |
-
-</details>
-
-</details>
