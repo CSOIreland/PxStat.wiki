@@ -7,7 +7,7 @@ The file contains all necessary HTML setting and external java script libraries 
 
 ### Configuration sample entries at `index.html`.
 
-```java script
+```html
 <!DOCTYPE html>
 <html lang="en">
 
