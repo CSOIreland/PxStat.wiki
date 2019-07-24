@@ -3,10 +3,6 @@
 ### The API **Reason Release** These APIs are used to Create, Read, Update and Delete the Reason data for a Release. Methods list with Parameters and  Return examples.
 
 ## Read
-<details>
-<summary>
-Read- Details
-</summary>
 
 Reads a ReasonRelease. If a Reason Code `RsnCode` parameter is sent then only the Reason Releases corresponding to that Reason Code `RsnCode `and the Release Code `RlsCode `are returned.
 
@@ -33,15 +29,9 @@ Reads a ReasonRelease. If a Reason Code `RsnCode` parameter is sent then only th
 | `RsnValueInternal`| String |Value of Internal Reason |
 | `CmmValue`| String |Comment Value |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a Reason Release
 
@@ -61,15 +51,9 @@ Creates a Reason Release
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update- Details
-</summary>
 
 Updates a Reason Release
 
@@ -89,15 +73,9 @@ Updates a Reason Release
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete- Details
-</summary>
 
  Deletes a Reason Release
 
@@ -115,5 +93,3 @@ Delete- Details
 | `RsnCode`|String | |Reason Code |
 
 **Return:** String with value of `success`
-
-</details>
