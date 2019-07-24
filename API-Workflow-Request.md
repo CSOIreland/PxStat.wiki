@@ -3,11 +3,7 @@
 ### The API **Request** A Workflow Request is a user request to begin the workflow to create a live release. These APIs controls the Workflow Request process. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
 
-</details>
 Reads the list of Request entities
 
 **Authentication:** `Windows` 
@@ -29,5 +25,3 @@ Reads the list of Request entities
 |RqsCode | String | Request Code |
 |RqsValue | String | Request Value|
 |RlsCode | Integer| Release Code |
-
-</summary>
