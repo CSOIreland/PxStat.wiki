@@ -8,7 +8,7 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ### Download and install the [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) module for IIS
 
-### Create a `pxstat/ws/server` folder in `inetpub` to store the Server tier. 
+### Create a `inetpub/pxstat/ws/server` folder where to copy the compiled code of the Server tier. 
 FYI, `ws` stands for Web-Service
 
 ![createiis](https://user-images.githubusercontent.com/5030226/60879770-35725900-a23a-11e9-9bfe-5320a164c331.png)
