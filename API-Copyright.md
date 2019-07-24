@@ -3,10 +3,6 @@
 ### The API **Copyright** APIs to control creating, deleting, updating and reading Copyrights. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read  - Details
-</summary>
 
 Reads Copyright.
 
@@ -31,15 +27,9 @@ Reads Copyright.
 |`CprUrl`   | String  | The Url address of the Copyright entity |
 |`RlsCount`   | Int| The number of Releases using this Copyright |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a new Copyright
  
@@ -59,15 +49,9 @@ Creates a new Copyright
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates an existing copyright
 
@@ -89,15 +73,9 @@ Updates an existing copyright
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes a Copyright
 
@@ -114,5 +92,3 @@ Deletes a Copyright
 | `CprCode`| String |  | A code to describe the Copyright owner of the statistical data  |
 
 **Return:** String with value of `success`
-
-</details>
