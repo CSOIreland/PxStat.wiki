@@ -3,10 +3,6 @@
 ### The API **Reason** APIs to control creating, deleting, updating and reading Reasons. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads a Reason. If no parameters are passed then all Reasons will be returned. If the Reason Code `RsnCode `is passed then only that Reason will be returned. If the Reason Code `RlsCode `is returned then all Reasons for that Release will be returned.
 
@@ -31,15 +27,9 @@ Reads a Reason. If no parameters are passed then all Reasons will be returned. I
 |`RsnValueExternal` | String  | An internal description of the reason for a release |
 |`RsnValueInternal` | String  | An external description of the reason for a release  |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a Reason
 
@@ -59,15 +49,9 @@ Creates a Reason
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a Reason
 
@@ -87,15 +71,9 @@ Updates a Reason
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes a Reason
 
@@ -112,5 +90,3 @@ Deletes a Reason
 |`RsnCode` | String |  | A Code for the Reason for a Release|
 
 **Return:** String with value of `success`
-
-</details>
