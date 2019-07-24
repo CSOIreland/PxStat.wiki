@@ -3,10 +3,6 @@
 ### The API **Frequency** APIs to control read access to Frequencies. Frequencies are groupings of time periods.Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads Frequency.
 
@@ -28,5 +24,3 @@ Reads Frequency.
 | :--- | :--- |  :--- | 
 |`FrqCode`  | String  | The Frequency Code |
 |`FrqValue` | String  | The Frequency Value  |
-
-</details>
