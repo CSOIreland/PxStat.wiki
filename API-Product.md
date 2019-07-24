@@ -3,10 +3,6 @@
 ### The API **Product** APIs to control creation, reading, updating and deleting of Products. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read  - Details
-</summary>
 
 Reads Products. If neither Subject Code `SbjCode` nor Product Code `PrcCode` are supplied then all Products will be returned. If either or both of these parameters are supplied then the products corresponding to these codes will be returned.<p>
 If ISO Language Code `LngIsoCode` is supplied then the API will return a translation of the product and subject names if they exist. If there is no translation available then the API will return product and subject names in the default language of that Product.
@@ -34,15 +30,9 @@ If ISO Language Code `LngIsoCode` is supplied then the API will return a transla
 |`SbjCode` | Integer  | Subject Code | 
 |`PrcReleaseCount` | Integer  | Count of live Releases featuring this Product | 
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a new Product
 
@@ -61,15 +51,9 @@ Creates a new Product
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Language is different from the current Product Language then it is assumed that we are adding or updating a translation of the Product name to the alternative Language. If ISO Language Code `LngIsoCode` is not supplied then any update of Product name will be in the Product's default Language.
 
@@ -91,15 +75,9 @@ Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Lan
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
  Deletes a Product
 
@@ -116,5 +94,3 @@ Delete - Details
 | `PrcCode`| Integer | | Product Code |
 
 **Return:** String with value of `success`
-
-</details>
