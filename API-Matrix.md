@@ -96,7 +96,7 @@ Returns the list of matrices base on the user profile
 
 **Privilege :** `Administrator` , `Moderator` , `Power User`  
 
-PxStat.Data.Matrix_API.ReadHistory
+**Method:** `PxStat.Data.Matrix_API.ReadHistory`
 
 **Parameters:**
 
