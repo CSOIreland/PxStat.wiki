@@ -3,11 +3,6 @@
 ### These APIs are used for uploading, validating and reading PX file data. The API Matrix Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read- Details
-</summary>
-
 
 Returns the Matrix for a given release code and language
 
@@ -25,10 +20,6 @@ Returns the Matrix for a given release code and language
 |`RlsCode`    | Integer |  | |
 
 **Return:** `Array` [ `Object` ]
-<details>
-<summary>
-`Object` - Details
-</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -73,17 +64,9 @@ Returns the Matrix for a given release code and language
 |`PrcCode`     |Int  |Product code |
 |`PrcValue`     | String|Product value  |
 
-</details>
-
-</details>
-
 <hr>
 
-## Read Code List
-<details>
-<summary>
-Read Code List - Details
-</summary>
+## ReadCodeList
 
 Returns the list of matrices base on the user profile
 
@@ -105,15 +88,9 @@ Returns the list of matrices base on the user profile
 | :--- | :--- |   :--- | 
 |`MtrCode` | String | Matrix Code |
 
-</details>
-
 <hr>
 
-## Read History
-<details>
-<summary>
-Read History- Details
-</summary>
+## ReadHistory
 
 **Authentication:** `Windows` 
 
@@ -142,15 +119,9 @@ PxStat.Data.Matrix_API.ReadHistory
 |`CcnUsername`     |String | Username |
 |`CreateDateTime`     |DateTime | Date and time of creation |
 
-</details>
-
 <hr>
 
 ## Validate
-<details>
-<summary>
-Validate- Details
-</summary>
 
 Validates a .px file
 
@@ -169,15 +140,9 @@ Validates a .px file
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a matrix from the contents of a .px file
 
@@ -196,4 +161,3 @@ Creates a matrix from the contents of a .px file
 | Overwrite |Boolean| false |The Overwrite flag |
 
 **Return:** String with value of `success`
-</details>
