@@ -2,37 +2,42 @@
 
 ### PxStat Application **Client Side folders** and code files list, includes configuration and examples.
 
-1. ### Root folder files
-<details>
-<summary>
-Root folder files - Details
-</summary>
 
-   
-![rootfolder](https://user-images.githubusercontent.com/5030226/60425855-565bfe00-9beb-11e9-9276-b6888dcfc3c7.PNG)
+The Root folder contains all files and folders that are needed to display an application on screen. They can be broken
+down to the following main files and folders:
 
-1.1. `index.html` is the entry page for application (https://domain.name/index.html#)
-The file contains all necessary HTML setting and external java script libraries (CDN), CSS, icons,fonts, Client-Side Applications constants, configurations and libraries. The file also contains the main HTML structure for the Client Side Applications and java script code: `index.js`.
+**root/**
+* css
+* entity
+* js
+* template
+* `config.json`
+* `config.json.live`
+* `config.json.td`
+* `config.json.uat`
+* `index.html`
+* `index.js`
+* `web.config`
 
+### `index.html` 
+This is the entry page for the application. The file contains all necessary CSS and JavaScript resources as well as the HTML structure to display the Client Side of the Application. 
 
-
-1.2 `index.js`
-Runs `document.ready` after the `index.html` has loaded and loads the following:.
--	Navigation Menu (`navigation.html`),
--	Header (`header.html`),
--	Footer (`footer.html`),
--	Spinner, Modals, alerts etc,
--	Load default Navigation Menu “Data” ("entity/data/", "#nav-link-data")
+### `index.js`
+This is required by the `/index.html` and it loads the following from the JQuery `$(document).ready`:.
+* Navigation Menu
+* Header 
+* Footer 
+* Spinner, Modals, alerts etc,
+* Default `/entity/data`
 >
 ```java script
-// Default entity on page load displays the Data Page
+// Default entity on page load is the Data Page
   api.content.goTo("entity/data/", "#nav-link-data");
 ```
 
-1.3 `config.json`
+### `config.json`
 
-Contains Client-Side applications default configuration parameters and constants.
-
+Contains default configuration parameters and constants.
 
 Example:
 - Default System Language: `language.iso.code`
@@ -44,7 +49,7 @@ Example:
 		}
 	},
 ```
-- Default System Date Display: `mask.datatime.display`
+- Default Date Display: `mask.datatime.display`
 
 ```json
 "mask": {
@@ -57,122 +62,85 @@ Example:
 	},
 ```
 
-Each Deployment environment have specific `config.json` file: 
-- `config.json.live`
-- `config.json.td`
-- `config.json.uat`
-
-</details>
+**Each Deployment environment have specific `config.json` file:**
+* `config.json.live`
+* `config.json.td`
+* `config.json.uat`
 
 
 ***
 
 
-2. ### Root folder - Template Folder 
-<details>
-<summary>
-Root folder - Template Folder - Details
-</summary>
+ ### Template Folder 
 
-The template folder contains HTML, CSS, java script template files loaded at application start (`index.js`). 
-
-
-![TemplateFolder](https://user-images.githubusercontent.com/5030226/60426214-1f3a1c80-9bec-11e9-9a7b-15582573cb20.png)
-
-* `template\footer.html` - footer html markup
-* `template\header.html` - header html markup
-* `template\modal.group.html` - modal.group html markup
-* `template\modal.html` - modal html markup
-* `template\modal.user.html` - modal.user html markup
-* `template\navigation.html` - navigation html markup
-* `template\css folder` - definition CSS styling for HTML temnplates
-> - `template\css\navigation.css`
-> - `template\css\footer.css`
-> - `template\css\header.css`
-* template\js folder - definition java script code for HTML templates
+The template folder `/template` contains code for the headers, footers, navigation, spinners and modals to be used by the application with the following structure. 
+* `template\css`
+> - `template/css/navigation.css`
+> - `template/css/footer.css`
+> - `template/css/header.css`
+* template/js  
 > - `template\js\navigation.library.js`
-> - `template\js\entity.js`
-> - `template\js\footer.js`
-> - `template\js\header.js`
-> - `template\js\navigation.js`
-
-</details>
+> - `template/js/entity.js`
+> - `template/js/footer.js`
+> - `template/js/header.js`
+> - `template/js/navigation.js`
+* `template/footer.html` 
+* `template/header.html` 
+* `template/modal.group.html` 
+* `template/modal.html` 
+* `template/modal.user.html` 
+* `template/navigation.html`
+* `template/spiner.html`
+ 
 
 ***
+### CSS
+The template folder `/CSS` contains CSS styling definitions for the Application and specific java script libraries.
 
-3. ### Root folder - css Folder 
-<details>
-<summary>
-Root folder - css Folder - Details
-</summary>
+* `css/app.bootstrap.guideline.css`  
+* `css/app.bootstrap.override.css`  
+* `css/app.library.css` 
+* `css/app.media.css` 
+* `css/app.prism.css` 
+* `css/app.prism.override.css`  
+* `css/app.xbbcode.css`
 
-The template folder contains CSS styling definitions for Application and specific java script libraries.
-
-![Root folder - css Folder](https://user-images.githubusercontent.com/5030226/60427828-6aa1fa00-9bef-11e9-9e0f-d8c36e9c4d01.PNG)
-
-* `css\app.bootstrap.guideline.css` - `bootstrap` base styling definition 
-* `css\app.bootstrap.override.css` - specific override `bootstrap` base styling definition 
-* `css\app.library.css` - Application library specific styling definition 
-* `css\app.media.css` - Application `media` library specific styling definition 
-* `css\app.prism.css` - Application `prism` base library specific styling definition 
-* `css\app.prism.override.css` - Application override `prism` library specific styling definition  
-* `css\app.xbbcode.css` - Application `xbbcode` library specific styling definition 
-
-</details>
 
 <hr>
 
-4. ### Root folder - js Folder 
-<details>
-<summary>
-Root folder - js Folder - Details
-</summary>
+###  js  
 
-The template folder contains java script code for Specific Application and specific 3rd Party libraries.
 
-![Root folder - js Folder](https://user-images.githubusercontent.com/5030226/60428000-d08e8180-9bef-11e9-852b-681f854bf581.PNG)
+The template folder /js contains code for Specific Application and 3rd Party libraries.
 
-- `js\app.bootstable.js` - java script code for Specific `bootstable` library
-- `js\app.config.js` - java script code for Specific Application `config` (Load config.json file)
-- `js\app.constant.js` - java script code for Specific Application `constant` (Definitions of constant)
-- `js\app.global.js` - java script code for Specific Application - `DEPRECATED`
-- `js\app.library.group.js` - java script code for Specific Application `group` shared library
-- `js\app.library.js` - java script code for Specific Application shared `library`
-- `js\app.library.user.js`- java script code for Specific Application `user`shared library
-- `js\app.mindmup.editabletable.js` - java script code for Specific `mindmup.editabletable` library
-- `js\app.plugin.js` - java script code for Specific `plugin` library
-- `js\app.prism.js` - java script code for Specific `prism` library
-- `js\app.twbs-pagination.min.js` - java script code for Specific `twbs-pagination`library
-- `js\app.xbbcode.js` - java script code for Specific `xbbcode` library
+- `js/app.bootstable.js`
+- `js/app.config.js` 
+- `js/app.constant.js`
+- `js/app.global.js` 
+- `js/app.library.group.js`
+- `js/app.library.js`
+- `js/app.library.user.js`
+- `js/app.mindmup.editabletable.js`
+- `js/app.plugin.js` 
+- `js/app.prism.js` 
+- `js/app.twbs-pagination.min.js`
+- `js/app.xbbcode.js`
 
-</details>
+
 
 <hr>
 
-5. ### Root folder - `Entity` Folder 
-<details>
-<summary>
-Root folder - <code>Entity</code> Folder - Details
-</summary>
+ ###  `Entity` 
 
-The `entity` folder contains HTML, CSS, java script code for Specific Applications.
+The `entity` folder /entity contains code for the different entities that make up the Applications.
 
- - `entity\build` - HTML, CSS, java script code for `Build` Application
- - `entity\configuration` - HTML, CSS, java script code for `Configuration` Application
- - `entity\data` - HTML, CSS, java script code for `Data` Application
- - `entity\developer` - HTML, CSS, java script code for `Developer` Application
- - `entity\keyword` - HTML, CSS, java script code for `Keyword` Application
- - `entity\manage` - HTML, CSS, java script code for `Manage` Application
- - `entity\release` - HTML, CSS, java script code for `Release` Application
- - `entity\upload` - HTML, CSS, java script code for `Upload` Application
+ - `entity/build` 
+ - `entity/configuration` 
+ - `entity/data`
+ - `entity/developer`
+ - `entity/keyword` 
+ - `entity/manage` 
+ - `entity/release`
+ - `entity/upload`
 
-Example the `Upload `Application: 
-- Web browser screen shot
 
-![Data Upload - web](https://user-images.githubusercontent.com/5030226/60430243-bd31e500-9bf4-11e9-9077-d8dc5c16b091.png)
-
-- Folder structure screen shot
-
-![Data Upload - code](https://user-images.githubusercontent.com/5030226/60430251-c15e0280-9bf4-11e9-908a-4949497c3fd5.png)
-
-</details>
