@@ -3,10 +3,6 @@
 ### The API **Workflow** Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read  - Details
-</summary>
 
 Gets details of a Workflow Request and corresponding Response and Signoff. The Current Workflow Requests `WrqCurrentFlagOnly `parameter is used to indicate whether or not we only want to read the current Workflow Request. 
 
@@ -24,11 +20,6 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The C
 |WrqCurrentFlagOnly|Boolean|true |Flag to indicate if we only want to view Current Workflow Requests|
 
 **Return:** `Array` [`Object`]
-<details>
-<summary>
-Object - Details
-</summary>
-
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -54,17 +45,9 @@ Object - Details
 |SgnCcnCreateUsername | String | AD username of the account the created the Workflow Signoff|
 |SgnDtgCreateDatetime | Datetime | Time and Date of Workflow Signoff creation |
 
-</details>
-
-</details>
-
 <hr>
 
 ## Read Awaiting Sign off
-<details>
-<summary>
-Read Awaiting Sign off - Details
-</summary>
 
 Reads a list of Workflows that are in a state of Awaiting Signoff
 
@@ -94,15 +77,9 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 |`CmmResponseValue` | String | Comment for the Workflow Response  |
 
-</details>
-
 <hr>
 
 ## Read Awaiting Response
-<details>
-<summary>
-Read Awaiting Response - Details
-</summary>
 
 Reads a list of Workflows that are in a state of Awaiting Response
 
@@ -131,15 +108,9 @@ Reads a list of Workflows that are in a state of Awaiting Response
 |`RqsValue` | String | Description of the Workflow Request Type |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 
-</details>
-
 <hr>
 
 ## Read Work In Progress
-<details>
-<summary>
-Read Work In Progress - Details
-</summary>
 
 Reads a list of Workflows that are in a state of Work In Progress
 
@@ -165,15 +136,9 @@ Reads a list of Workflows that are in a state of Work In Progress
 |`GrpCode` | String | Code of the Group to which the Release is assigned |
 |`GrpName` | String | Name of the Group to which the Release is assigned |
 
-</details>
-
 <hr>
 
 ## Read History
-<details>
-<summary>
-Read History - Details
-</summary>
 
 Reads a Workflow History
 
@@ -191,11 +156,6 @@ Reads a Workflow History
 |CcnUsername |String  | System User |System User |
 
 **Return:** `Array` [ `Object` ]
-<details>
-<summary>
-Object - Details
-</summary>
-
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -220,7 +180,3 @@ Object - Details
 | `SgnCmmValue`| String |Comment for Workflow Signoff|
 | `SgnDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
 | `SgnDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
-
-</details>
-
-</details>
