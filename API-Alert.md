@@ -3,10 +3,6 @@
 ### The API **Alert** An Alert is a specific system message to be communicated to users. This API enables the creation and reading of Alerts. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads one or more Alerts, including alerts set in the future. If the Alert Code `LrtCode `parameter is passed in, then only that Alert will be returned. Otherwise, all Alerts are returned.
 
