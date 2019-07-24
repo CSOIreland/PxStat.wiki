@@ -3,10 +3,6 @@
 ### The API **Keyword Release** 	A Keyword Release is a search keyword, related to an individual Release, that is used to enable searches. These APIs control the creation and reading of Keyword Releases. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads a Keyword Release. If no parameters are sent then all Keyword Releases will be returned. If only the Keyword Release Value `KrlValue` is sent then that Keyword Release will be returned. If only the Release Code `RlsCode` is sent then all Keyword Releases for that `RlsCode` will be returned.
 
@@ -32,15 +28,9 @@ Reads a Keyword Release. If no parameters are sent then all Keyword Releases wil
 |`KrlMandatoryFlag`  | Boolean| Indicates if it is a Mandatory Keyword  |
 |`RlsCode`  | Integer  | Release Code  |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a non-mandatory Release Keyword
  
@@ -59,15 +49,9 @@ Creates a non-mandatory Release Keyword
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a Release Keyword
 
@@ -86,15 +70,9 @@ Updates a Release Keyword
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes a Release Keyword 
 
@@ -111,5 +89,3 @@ Deletes a Release Keyword
 | `KrlCode`| Integer |  | Keyword Release Code  |
 
 **Return:** String with value of `success`
-
-</details>
