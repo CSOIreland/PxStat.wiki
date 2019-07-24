@@ -3,10 +3,6 @@
 ### The API **Format** APIs to control  reading Formats. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read  - Details
-</summary>
 
 Reads a Format entry. If no parameters are sent then all Formats will be returned. Otherwise the API will return the Formats corresponding to the parameter(s) that are sent.
 
@@ -29,5 +25,3 @@ Reads a Format entry. If no parameters are sent then all Formats will be returne
 | :--- | :--- |  :--- | 
 |`FrmType`    | String | File type of PX|
 |`FrmVersion` | String | The version of the PX file e.g. '2013'|
-
-</details>
