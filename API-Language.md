@@ -3,10 +3,6 @@
 ### The API **Language** APIs to control creating, deleting, updating and reading Languages. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 The Read method is used to return one or more Languages related to the Matrix. If a valid `LngIsoCode` is passed in, the method will return the corresponding language. If the default value for  `LngIsoCode` is passed in, the method will return all languages. 
 
@@ -30,15 +26,9 @@ The Read method is used to return one or more Languages related to the Matrix. I
 | `LngIsoName `| String  |ISO language name  |
 | `RlsCount`| Int|Number of Releases that use this Language  |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
  The Create method must receive ISO Language Name ``LngIsoCode`` and ISO Language Code ``LngIsoName`` as parameters. If these are validated successfully, and the ISO Language Code ``LngIsoCode`` doesn't already exist then this method will create the new entry.
 
@@ -57,15 +47,9 @@ Create - Details
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be changed.
 
@@ -84,15 +68,9 @@ Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be chan
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
  This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
@@ -109,5 +87,3 @@ Delete - Details
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
 **Return:** String with value of `success`
-
-</details>
