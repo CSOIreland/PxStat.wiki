@@ -3,10 +3,6 @@
 ### The API **Compare** The Compare APIs allow similar releases to be compared and differences in the releases to be viewed. Methods list with Parameters and  Return examples.
 
 ## Read Amendment
-<details>
-<summary>
-Read Amendment- Details
-</summary>
 
 Reads data to the supplied Release Code. Data include "Corrected flag" ("status") for each record.
 
@@ -27,15 +23,9 @@ Reads data to the supplied Release Code. Data include "Corrected flag" ("status"
 
 **Return:** Data in `JSON-stat` format.
 
-</details>
-
 <hr>
 
 ## Read Addition
-<details>
-<summary>
-Read Addition- Details
-</summary>
 
 Reads data to the supplied Release Code. Data include "Added flag" ("status") for each record.
 
@@ -56,15 +46,9 @@ Reads data to the supplied Release Code. Data include "Added flag" ("status") fo
 
 **Return:**  Data in `JSON-stat` format.
 
-</details>
-
 <hr>
 
-## Read Deletion
-<details>
-<summary>
-Read Deletion- Details
-</summary>
+## ReadDeletion
 
 Reads data to the supplied Release Code. Data include "Deleted flag" ("status") for each record.
 
@@ -85,15 +69,9 @@ Reads data to the supplied Release Code. Data include "Deleted flag" ("status") 
 
 **Return:**  Data in `JSON-stat` format.
 
-</details>
-
 <hr>
 
-## Read Previous Release
-<details>
-<summary>
-Read Previous Release- Details
-</summary>
+## ReadPreviousRelease
 
 Reads the Previous Release Code to the supplied Release code.
 
@@ -117,8 +95,6 @@ Reads the Previous Release Code to the supplied Release code.
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PreviousRlsCode` |String  | Code of the Previous Release Code |
-
-</details>
 
 <hr>
 
