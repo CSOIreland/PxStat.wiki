@@ -3,10 +3,6 @@
 ### The API **Keyword Subject** A Keyword Subject is a search keyword, related to an individual subject, that is used to enable searches. These APIs control the creation and reading of Keyword Subjects. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads a subject keyword. If no parameters are sent then all Keyword Subjects will be returned. If only Keyword Subject Code `KsbCode` is sent then that Keyword Subject will be returned. If only Subject Code `SbjCode` is sent then all Keyword Subjects for that Subject Code `SbjCode` will be returned.
 
@@ -33,15 +29,9 @@ Reads a subject keyword. If no parameters are sent then all Keyword Subjects wil
 |`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
 |`SbjCode` | Integer  | Subject Code |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
  Creates a non-mandatory Subject Keyword.
 
@@ -60,15 +50,9 @@ Create - Details
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a subject keyword.
 
@@ -87,15 +71,9 @@ Updates a subject keyword.
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes a subject keyword. 
 
@@ -112,5 +90,3 @@ Deletes a subject keyword.
 | `KsbCode`| Integer | | Keyword Subject Code|
 
 **Return:** String with value of `success`
-
-</details>
