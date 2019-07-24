@@ -3,10 +3,6 @@
 ### The API **Workflow Request** Methods list with Parameters and Return examples.
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a Workflow Request 
 
@@ -32,15 +28,9 @@ Creates a Workflow Request
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes a Workflow Request. This may only be done if the Workflow Request is in the Awaiting Response status. 
 
@@ -58,5 +48,3 @@ Deletes a Workflow Request. This may only be done if the Workflow Request is in 
 |CcnUsername |String  | System User  |System User |
 
 **Return:** String with value of `success`
-
-</details>
