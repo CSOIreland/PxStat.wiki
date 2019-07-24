@@ -3,10 +3,6 @@
 ### Cube APIs are used for reading data and metadata. The API Cube Methods list with Parameters, Return examples.
 
 ## Read Collection
-<details>
-<summary>
-Read Collection - Details
-</summary>
 
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -67,15 +63,9 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
     "version": "2.0"
 }
 ```
-</details>
-
 <hr>
 
 ## Read Dataset
-<details>
-<summary>
-Read Dataset - Details
-</summary>
 
 Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -115,15 +105,10 @@ An example request call with the parameter:
 ```
 
 **Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
-</details>
 
 <hr>
 
 ## Read Metadata
-<details>
-<summary>
-Read Metadata - Details
-</summary>
 
 Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -168,8 +153,6 @@ An example request call with the parameter: - Details
 </details>
 
 **Return:** Metadata in JSON-stat format. (`json-stat` or `px` or `csv`)
-
-</details>
 
 <hr>
 
