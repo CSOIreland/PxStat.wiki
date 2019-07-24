@@ -2,7 +2,7 @@
 
 ### The API **Compare** The Compare APIs allow similar releases to be compared and differences in the releases to be viewed. Methods list with Parameters and  Return examples.
 
-## Read Amendment
+## ReadAmendment
 
 Reads data to the supplied Release Code. Data include "Corrected flag" ("status") for each record.
 
@@ -25,7 +25,7 @@ Reads data to the supplied Release Code. Data include "Corrected flag" ("status"
 
 <hr>
 
-## Read Addition
+## ReadAddition
 
 Reads data to the supplied Release Code. Data include "Added flag" ("status") for each record.
 
@@ -95,9 +95,3 @@ Reads the Previous Release Code to the supplied Release code.
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`PreviousRlsCode` |String  | Code of the Previous Release Code |
-
-<hr>
-
-<p align="right">
-<a href="#read-amendment">Top <i class="fa fa-chevron-up" aria-hidden="true"></i></a>
-</p>
