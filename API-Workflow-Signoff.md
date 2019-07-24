@@ -3,10 +3,6 @@
 ### The API **Workflow Signoff** These APIs control access to the Workflow-Signoff process (i.e. the final stage of a Workflow). Methods list with Parameters and Return examples.
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a Workflow Signoff.
 
@@ -62,5 +58,3 @@ Creates a Workflow Signoff.
 |CcnUsername |String  | System User  |System User |
 
 **Return:** String with value of `success` or error
-
-</details>
