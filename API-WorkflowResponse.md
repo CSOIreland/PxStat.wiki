@@ -3,10 +3,6 @@
 ### The API **Workflow Response** These APIs control access to the approval process for Workflow requests. Methods list with Parameters and Return examples.
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a Workflow Response 
 
@@ -26,4 +22,3 @@ Creates a Workflow Response
 |CcnUsername |String  | System User  |System User |
 
 **Return:** String with value of `success`
-</details>
