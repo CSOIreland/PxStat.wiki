@@ -3,10 +3,6 @@
 ### The API **Logging** are used to read Application Logging's. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads logging entries. Logging entries level is defined by deployment environment (All – Log everything
 Debug, Info, Warn, Error, Fatal, Off – Don’t log anything). You may get a list of current values by using the Read Type API (see below).
@@ -56,4 +52,3 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.
 ]
 
 ```
-</details>
