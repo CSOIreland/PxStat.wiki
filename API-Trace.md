@@ -3,10 +3,6 @@
 ### The API **Trace** The trace APIs are used to read user interactions with APIs. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads trace entries. Trace entries comprise records of all attempts at accessing an API. Some APIs may have tracing disabled. Authentication Type constants are defined in the API Constants file. You may get a list of current values by using the Read Type API (see below).
 
@@ -40,15 +36,9 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.
 |`TrcUserAgent` |String|User Agent string from the HTTP request object| 
 |`TrcDateTime` |String|Date/Time of API Request | 
 
-</details>
-
 <hr>
 
-## Read Type
-<details>
-<summary>
-Read Type - Details
-</summary>
+## ReadType
 
 Gets a list of the different Trace types. 
 
@@ -71,4 +61,3 @@ Gets a list of the different Trace types.
 | :--- | :--- |  :--- | 
 |`AuthenticationType` |String   |The defined authentication type  |
 
-</details>
