@@ -32,15 +32,9 @@ If the ISO Language Code `LngIsoCode` parameter is supplied then the API will re
 |`SbjValue` | String  |  |
 |`PrcCount` | Int | Count of Products attached to this Subject |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a new Subject. 
 
@@ -58,15 +52,9 @@ Creates a new Subject.
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a Subject. If the ISO Language Code `LngIsoCode` parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
 
@@ -86,15 +74,9 @@ Updates a Subject. If the ISO Language Code `LngIsoCode` parameter is supplied, 
 
 **Return:** String with value of `success` 
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes a Subject
 
@@ -111,5 +93,3 @@ Deletes a Subject
 | `SbjCode`| Integer |  | Subject Code |
 
 **Return:** String with value of `success` 
-
-</details>
