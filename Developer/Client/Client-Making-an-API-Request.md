@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Making an API Request](Client-Making-an-API-Request)
 
-### **Client Side Ajax API Request** and Postman configuration with request/response example.
+This demonstrates how to make a Client Side Ajax API Request and a request using Postman with request/response example.
 
 ### Summary
 APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This means the API sends the request and the parameters in a JSON structure by using  **POST** or **GET** method for all actions (including create, update and delete) against the `api.jsonrpc` endpoint as shown in the handler below. In return, the response will also have a JSON structure.
