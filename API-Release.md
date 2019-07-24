@@ -2,12 +2,7 @@
 
 ### The API **Release** These APIs are concerned with reading and amending Releases. Methods list with Parameters and  Return examples.
 
-
 ## Read
-<details>
-<summary>
-Read- Details
-</summary>
 
 Reads a Release. The view is restricted based on User Group membership.
 
@@ -28,10 +23,6 @@ Reads a Release. The view is restricted based on User Group membership.
 *This default may vary depending on API configuration
 
 **Return:**  `Object`
-<details>
-<summary>
-`Object` - Details
-</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -57,18 +48,10 @@ Reads a Release. The view is restricted based on User Group membership.
 |`PrcCode` |String |Code to identify the Product of this Release |
 |`PrcValue` | String  |Name of the Product of this Release |
 
-</details>
-
-</details>
-
 <hr>
 
 
-## Read List
-<details>
-<summary>
-Read List- Details
-</summary>
+## ReadList
 
  Returns the list of releases for a given Matrix Code. The view is restricted based on User Group membership.
 
@@ -85,10 +68,6 @@ Read List- Details
 |`MtrCode` | String |  | Code of the Matrix associated with this Release|
 
 **Return:** `Array` [ `Object` ]
-<details>
-<summary>
-`Object` - Details
-</summary>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
@@ -106,17 +85,9 @@ Read List- Details
 |`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 
-</details>
-
-</details>
-
 <hr>
 
-## Read List By Product
-<details>
-<summary>
-Read List By Product- Details
-</summary>
+## ReadListByProduct
 
 Reads a list of Releases that are associated with a given Product
 
@@ -143,15 +114,9 @@ Reads a list of Releases that are associated with a given Product
 |`RlsRevision`|Int  |Release Revision |
 |`RlsVersion`|Int |Release Version  |
 
-</details>
-
 <hr>
 
-## Update Analytical Flag
-<details>
-<summary>
-Update Analytical Flag- Details
-</summary>
+## UpdateAnalyticalFlag
 
 Updates the value of the Release Analytical flag
 
@@ -170,15 +135,9 @@ Updates the value of the Release Analytical flag
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
-## Update Dependency Flag
-<details>
-<summary>
-Update Dependency Flag- Details
-</summary>
+## UpdateDependencyFlag
 
 Updates the value of the Dependency Flag
 
@@ -197,15 +156,9 @@ Updates the value of the Dependency Flag
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
-## Update Product
-<details>
-<summary>
-Update Product- Details
-</summary>
+## UpdateProduct
 
 Updates the Product associated with the Release
 
@@ -224,15 +177,9 @@ Updates the Product associated with the Release
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
-## Update Comment
-<details>
-<summary>
-Update Comment- Details
-</summary>
+## UpdateComment
 
 Updates the Comment of a Release
 
@@ -251,15 +198,9 @@ Updates the Comment of a Release
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
-## Delete Comment
-<details>
-<summary>
-Delete Comment - Details
-</summary>
+## DeleteComment
 
 Deletes a Release Comment
 
@@ -276,7 +217,6 @@ Deletes a Release Comment
 | `RlsCode`| Int | |Release Code |
 
 **Return:** String with value of `success`
-</details>
 
 <hr>
 
