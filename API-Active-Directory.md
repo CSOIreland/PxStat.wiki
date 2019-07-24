@@ -3,10 +3,6 @@
 ### The API **Active Directory** Active Directory APIs enable an interface to an Active Directory. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Reads Active Directory. Returns the entire Active Directory list if no User Name `CcnUsername `parameter is supplied Otherwise return the AD entry for the specified User.
 
@@ -29,5 +25,3 @@ Reads Active Directory. Returns the entire Active Directory list if no User Name
 |CcnUsername |String  | AD User Name|
 |CcnName|String   |First and Last Name of User |
 |CcnEmail |String  | User's email address |
-
-</details>
