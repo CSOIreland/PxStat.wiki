@@ -34,7 +34,7 @@ Reads the user Groups. If no Group Code `GrpCode `parameter is supplied then all
 
 <hr>
 
-## Read Access
+## ReadAccess
 
 Reads the user Groups to which a user has access. If no CcnUsername is supplied then it is assumed that the request is for the current user. If the user is a Power User or Admin, all groups are returned. Otherwise only the groups to which the user has been assigned are returned.
 
