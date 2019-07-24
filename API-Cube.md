@@ -133,10 +133,6 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 *This default may vary depending on API configuration
 
 **An example request call with the parameter:**
-<details>
-<summary>
-An example request call with the parameter: - Details
-</summary>
 
 ```json
 {
@@ -150,17 +146,12 @@ An example request call with the parameter: - Details
     "id": "2"
 }
 ```
-</details>
 
 **Return:** Metadata in JSON-stat format. (`json-stat` or `px` or `csv`)
 
 <hr>
 
 ## Read Pre Dataset
-<details>
-<summary>
-Read Pre Dataset- Details
-</summary>
 
 Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -183,10 +174,6 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 *These defaults may vary depending on API configuration
 
 **An example request call with the parameter:**
-<details>
-<summary>
-An example request call with the parameter: - Details
-</summary>
 
 ```json
 {
@@ -228,22 +215,11 @@ An example request call with the parameter: - Details
 }
 ```
 
-</details>
-
 **Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
-
-
-</details>
 
 <hr>
 
 ## Read Pre Metadata
-<details>
-<summary>
-Read Pre Metadata - Details
-</summary>
-
-
 
  Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -268,10 +244,6 @@ Read Pre Metadata - Details
 *This default may vary depending on API configuration
 
 **An example request call with the parameter:**
-<details>
-<summary>
-An example request call with the parameter: - Details
-</summary>
 
 ```json
 {
@@ -285,8 +257,5 @@ An example request call with the parameter: - Details
     "id": "2"
 }
 ```
-</details>
 
 **Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
-
-</details>
