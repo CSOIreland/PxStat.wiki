@@ -15,7 +15,7 @@
    
   * [Folder Structure](Client-Folder-Structure)
 
-  * [Folder Structure](Client-Configuration)
+  * [Configuration](Client-Configuration)
 
   * [Application Entity](Client-Application-Entity)
 
