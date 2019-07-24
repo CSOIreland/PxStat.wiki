@@ -74,12 +74,12 @@ Example:
  ### Template Folder 
 
 The template folder `/template` contains code for the headers, footers, navigation, spinners and modals to be used by the application with the following structure. 
-* `template\css`
+* `template/css`
 > - `template/css/navigation.css`
 > - `template/css/footer.css`
 > - `template/css/header.css`
 * template/js  
-> - `template\js\navigation.library.js`
+> - `template/js/navigation.library.js`
 > - `template/js/entity.js`
 > - `template/js/footer.js`
 > - `template/js/header.js`
