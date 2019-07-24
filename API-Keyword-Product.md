@@ -3,10 +3,7 @@
 ### The API **Keyword Product** A Keyword Product is a search keyword, related to an individual product, that is used to enable searches. These APIs control the creation and reading of Keyword Products. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
+
 
 Reads product keywords. If all parameters are sent then all Keyword Products are returned. Otherwise the set will be restricted to Keyword Products that correspond to the parameter combination.
 
@@ -35,15 +32,9 @@ Reads product keywords. If all parameters are sent then all Keyword Products are
 |`SbjCode` | Integer  | Subject Code|
 |`PrcCode` | Integer| Product Value|
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 Creates a non-mandatory product keyword 
 
@@ -62,15 +53,9 @@ Creates a non-mandatory product keyword
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update - Details
-</summary>
 
 Updates a product keyword.
 
@@ -89,15 +74,9 @@ Updates a product keyword.
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Create - Details
-</summary>
 
  Deletes a product keyword.
 
@@ -114,5 +93,3 @@ Create - Details
 | `KprCode`| Integer | | Keyword Product Code |
 
 **Return:** String with value of `success`
-
-</details>
