@@ -30,15 +30,9 @@ Reads one or more Alerts, including alerts set in the future. If the Alert Code 
 |`LrtDatetime`| DateTime  | The Time and Date of the Alert|
 |`LrtMessage`| String| The Alert Message |
 
-</details>
-
 <hr>
 
 ## Read Live
-<details>
-<summary>
-Read Live - Details
-</summary>
 
 Reads one or more alerts but only if they are in the past
 
@@ -62,15 +56,9 @@ Reads one or more alerts but only if they are in the past
 |`LrtDatetime`| DateTime  | Issue Date/Time of Alert|
 |`LrtMessage`| String| The Alert message |
 
-</details>
-
 <hr>
 
 ## Create
-<details>
-<summary>
-Create - Details
-</summary>
 
 **Authentication:** `Windows` 
 
@@ -87,15 +75,9 @@ Create - Details
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Update
-<details>
-<summary>
-Update- Details
-</summary>
 
 Updates an Alert
 
@@ -115,15 +97,9 @@ Updates an Alert
 
 **Return:** String with value of `success`
 
-</details>
-
 <hr>
 
 ## Delete
-<details>
-<summary>
-Delete - Details
-</summary>
 
 Deletes an Alert
 
@@ -140,6 +116,3 @@ Deletes an Alert
 |`LrtCode`| Integer  | The Alert Code  |
 
 **Return:** String with value of `success`
-
-</details>
-
