@@ -159,7 +159,7 @@ Deletes an Account
 
 <hr>
 
-## Read Is Administrator
+## ReadIsAdministrator
 
 Tests if a user is an administrator.  If no CcnUsername is passed then the api will test the current user.
 
@@ -239,7 +239,7 @@ Tests if a user is registered on the system. If no User Name `CcnUsername `is pa
 
 <hr>
 
-## Read Is In AD
+## ReadIsInAD
 
 Tests if a user is in Active Directory. If no User Name `CcnUsername `is passed then the api will test the current user.
 
