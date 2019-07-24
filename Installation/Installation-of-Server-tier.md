@@ -6,6 +6,8 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ### Download and install the [.NET Framework 4.7.2 Runtime](https://dotnet.microsoft.com/download/dotnet-framework/net472) (or higher)
 
+### Download and install the [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) module for IIS
+
 ### Create a `pxstat/ws/server` folder in `inetpub` to store the Server tier. 
 FYI, `ws` stands for Web-Service
 
