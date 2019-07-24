@@ -47,7 +47,7 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The C
 
 <hr>
 
-## Read Awaiting Sign off
+## ReadAwaitingSignoff
 
 Reads a list of Workflows that are in a state of Awaiting Signoff
 
@@ -79,7 +79,7 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 
 <hr>
 
-## Read Awaiting Response
+## ReadAwaitingResponse
 
 Reads a list of Workflows that are in a state of Awaiting Response
 
@@ -110,7 +110,7 @@ Reads a list of Workflows that are in a state of Awaiting Response
 
 <hr>
 
-## Read Work In Progress
+## ReadWorkInProgress
 
 Reads a list of Workflows that are in a state of Work In Progress
 
@@ -138,7 +138,7 @@ Reads a list of Workflows that are in a state of Work In Progress
 
 <hr>
 
-## Read History
+## ReadHistory
 
 Reads a Workflow History
 
