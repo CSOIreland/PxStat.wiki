@@ -3,10 +3,6 @@
 ### Analytics provide data regarding web activity to the site. Methods list with Parameters and Return examples.
 
 ## Read
-<details>
-<summary>
-Read - Details
-</summary>
 
 Read a summary of analytics
 
@@ -43,15 +39,9 @@ Read a summary of analytics
 |`NltUser`  |Table    | Security_Analytic_InternalNetworks - User Defined Yype            |
 |`Total`           |Integer  | Counts                                                                             |
 
-</details>
-
 <hr>
 
-## Read Browser
-<details>
-<summary>
-Read Browser - Details
-</summary>
+## ReadBrowser
 
 Reads an analytic report based on Browser
 
@@ -81,15 +71,9 @@ Reads an analytic report based on Browser
 |`MtrCode`           |Integer  | Matrix Code                                                        |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
-</details>
-
 <hr>
 
-## Read Time Line
-<details>
-<summary>
-Read Time Line - Details
-</summary>
+## ReadTimeLine
 
 Reads an analytic report based on Dates
 
@@ -120,15 +104,9 @@ Reads an analytic report based on Dates
 |`MtrCode`           |Integer  | Matrix Code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
-</details>
-
 <hr>
 
-## Read Os
-<details>
-<summary>
-Read Os - Details
-</summary>
+## ReadOs
 
 Read an analytic report based on Operating System
 
@@ -159,15 +137,9 @@ Read an analytic report based on Operating System
 |`MtrCode`           |Integer  | Matrix Code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
 
-</details>
-
 <hr>
 
-## Read Referrer
-<details>
-<summary>
-Read Referrer - Details
-</summary>
+## ReadReferrer
 
 Reads an analytic report based on Referrers
 
@@ -197,6 +169,3 @@ Reads an analytic report based on Referrers
 |`DateTo`            |Date     | End of the date range for Read                                    |
 |`MtrCode`           |Integer  | Matrix Code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
-
-</details>
-
