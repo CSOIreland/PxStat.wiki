@@ -28,7 +28,7 @@ Reads one or more Alerts, including alerts set in the future. If the Alert Code 
 
 <hr>
 
-## Read Live
+## ReadLive
 
 Reads one or more alerts but only if they are in the past
 
