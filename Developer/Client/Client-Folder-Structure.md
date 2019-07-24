@@ -125,7 +125,7 @@ The template folder contains CSS styling definitions for Application and specifi
 4. ### Root folder - js Folder 
 <details>
 <summary>
-Root folder - css Folder - Details
+Root folder - js Folder - Details
 </summary>
 
 The template folder contains java script code for Specific Application and specific 3rd Party libraries.
