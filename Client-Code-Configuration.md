@@ -55,6 +55,67 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * `config.json.td`
 * `config.json.uat`
 
+>* ####  API end point URL configuration
+
+```json
+      {
+	"url": {
+		"api": {
+			"public": "https://test-incubator.cso.ie/ws.cso.ie/public/api.jsonrpc",
+			"private": "https://test-incubator.cso.ie/ws.cso.ie/private/api.jsonrpc"
+		},
+	},
+	...
+      }
+```
+
+>* ####  `Footer` configuration
+
+```json
+      {
+	"url": {
+		"footer": [
+			{
+				"text": "CSO.ie",
+				"href": "https://www.cso.ie/en/index.html"
+			},
+			{
+				"text": "Contact Us",
+				"href": "https://www.cso.ie/en/aboutus/contactus"
+			},
+			{
+				"text": "Privacy",
+				"href": "https://www.cso.ie/en/aboutus/lgdp/dataprotectiontransparency/websiteprivacystatement"
+			},
+			{
+				"text": "Copyright",
+				"href": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy"
+			},
+			{
+				"text": "Freedom of Information",
+				"href": "https://www.cso.ie/en/freedomofinformation"
+			}
+		]
+	},
+	...
+      }
+```
+
+>* ####  `System language` configuration
+
+```json
+      {
+	"language": {
+		"iso": {
+			"code": "en",
+			"value": "English"
+		}
+	},
+	...
+      }
+```
+
+
 ### Configuration entries at `/config.json` file.
 
 ```json
