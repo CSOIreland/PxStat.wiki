@@ -31,7 +31,7 @@ app.language.callback.read = function (response) {
   else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
 };
 ```
-This is an example of a request to delete a language using a ISO code that does not exist. This is done by executing the `Delete` method of the `Language_API` class, under the namespace `PxStat.System.Settings` with one parameter by sending the following request:<p>
+* This is an example of a request to delete a language using a ISO code that does not exist. This is done by executing the `Delete` method of the `Language_API` class, under the namespace `PxStat.System.Settings` with one parameter by sending the following request:<p>
 
 ```json
 {
@@ -78,7 +78,7 @@ app.language.callback.read = function (response) {
 };
 ```
 
-This is an example of how to use the Read API. To find the name for a language based on ISO Code **"ga"** execute the `Read` method for the `Language_API` class, using the  namespace `PxStat.System.Settings`.
+* This is an example of how to use the Read API where the is data returned. To find the name for a language based on ISO Code **"ga"** execute the `Read` method for the `Language_API` class, using the  namespace `PxStat.System.Settings`.
 
 ```json
 {
@@ -109,7 +109,7 @@ For a successful call, the system will return the data. If you're doing this on 
 }
 ```
 
-This example is an API Read us called but it might return no `data`, i.e. when a record is Updated or Edited. In this example the `if (response.data)` is replaced with `if(!response.data)` in the function checks.
+* This example how to use API Read where it might return no `data`, i.e. when a record is Updated or Edited. In this example the `if (response.data)` is replaced with `if(!response.data)` in the function checks.
 
 ```java script
 app.language.callback.readUpdate = function (response, idn) {
