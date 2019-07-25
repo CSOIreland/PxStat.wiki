@@ -9,7 +9,45 @@ The **Server API Library** Solution need to be compile and use as reference at T
 More details about Server API Library Installation at [Server API Library Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation).
 
 
-### 2. Solution web.config - Configuration
+### 2. Solution Package References
+The **Server API Library** Solution need to include Package References as listed below: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+
+```html
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <package id="DeviceDetector.NET" version="3.11.6" targetFramework="net472" />
+  <package id="EnyimMemcached" version="2.16.0" targetFramework="net472" />
+  <package id="FluentValidation" version="8.4.0" targetFramework="net472" />
+  <package id="HtmlAgilityPack" version="1.11.7" targetFramework="net472" />
+  <package id="log4net" version="2.0.8" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights" version="2.10.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.Agent.Intercept" version="2.4.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.DependencyCollector" version="2.9.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.JavaScript" version="0.22.9-build00167" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.Log4NetAppender" version="2.10.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.PerfCounterCollector" version="2.9.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.Web" version="2.9.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.WindowsServer" version="2.9.0" targetFramework="net472" />
+  <package id="Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel" version="2.9.0" targetFramework="net472" />
+  <package id="Microsoft.AspNet.TelemetryCorrelation" version="1.0.5" targetFramework="net472" />
+  <package id="Microsoft.CodeDom.Providers.DotNetCompilerPlatform" version="2.0.1" targetFramework="net472" />
+  <package id="Microsoft.Net.Compilers" version="2.10.0" targetFramework="net472" developmentDependency="true" />
+  <package id="Newtonsoft.Json" version="12.0.2" targetFramework="net472" />
+  <package id="System.Collections.Concurrent" version="4.3.0" targetFramework="net472" />
+  <package id="System.ComponentModel.Annotations" version="4.5.0" targetFramework="net472" />
+  <package id="System.ComponentModel.Primitives" version="4.3.0" targetFramework="net472" />
+  <package id="System.Diagnostics.DiagnosticSource" version="4.5.0" targetFramework="net472" />
+  <package id="System.ValueTuple" version="4.4.0" targetFramework="net472" />
+  <package id="YamlDotNet" version="6.0.0" targetFramework="net472" />
+  <package id="YamlDotNet.Signed" version="6.0.0" targetFramework="net472" />
+</packages>
+```
+
+More details about Server API Library Installation at [Server API Library Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation).
+
+
+
+### 3. Solution web.config - Configuration
 
   * #### IIS - Compilation & Worker limit
 
@@ -141,3 +179,126 @@ More details about Server API Library Installation at [Server API Library Instal
 </configuration>
 ```
 
+  * #### API - ReCAPTCHA
+
+```c#
+<configuration>
+   ...
+   <appSettings>
+    <!-- ReCAPTCHA - Switch on [TRUE] or off [FALSE] the ReCaptcha -->
+    <add key="API_RECAPTCHA_ENABLED" value="FALSE" />
+    <!-- ReCAPTCHA - URL -->
+    <add key="API_RECAPTCHA_URL" value="https://www.google.com/recaptcha/api/siteverify?secret={0}&amp;response={1}" />
+    <!-- ReCAPTCHA - Private Key -->
+    <add key="API_RECAPTCHA_PRIVATE_KEY" value="" />
+
+   </appSettings>
+  ...
+</configuration>
+```
+
+  * #### API - eMail
+
+```c#
+<configuration>
+   ...
+   <appSettings>
+    <!-- EMAIL - MAIL - Sender (it covers From and ReplyTo as well) -->
+    <add key="API_EMAIL_MAIL_SENDER" value="" />
+    <!-- EMAIL - SMTP - Server IP address -->
+    <add key="API_EMAIL_SMTP_SERVER" value="" />
+    <!-- EMAIL - SMTP - Port number -->
+    <add key="API_EMAIL_SMTP_PORT" value="" />
+    <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the authentication -->
+    <add key="API_EMAIL_SMTP_AUTHENTICATION" value="FALSE" />
+    <!-- EMAIL - SMTP - Set the Username if authentication is required -->
+    <add key="API_EMAIL_SMTP_USERNAME" value="" />
+    <!-- EMAIL - SMTP - Set the Password if authentication is required -->
+    <add key="API_EMAIL_SMTP_PASSWORD" value="" />
+    <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the SSL -->
+    <add key="API_EMAIL_SMTP_SSL" value="FALSE" />
+    <!-- EMAIL - TEMPLATE - Title -->
+    <add key="API_EMAIL_TEMPLATE_TITLE" value="PxStat" />
+    <!-- EMAIL - TEMPLATE - Sub Title -->
+    <add key="API_EMAIL_TEMPLATE_SUBTITLE" value="localhost/data.cso.ie" />
+    <!-- EMAIL - TEMPLATE - Website Name -->
+    <add key="API_EMAIL_TEMPLATE_WEBSITE_NAME" value="CSO.ie" />
+    <!-- EMAIL - TEMPLATE - Website URL -->
+    <add key="API_EMAIL_TEMPLATE_WEBSITE_URL" value="https://www.cso.ie" />
+
+   </appSettings>
+  ...
+</configuration>
+```
+
+  * #### API - ADO
+
+```c#
+<configuration>
+   ...
+   <appSettings>
+    <!-- ADO - Default Connection Name -->
+    <add key="API_ADO_DEFAULT_CONNECTION" value="defaultConnection" />
+    <!-- ADO - Execution timeout in seconds -->
+    <add key="API_ADO_EXECUTION_TIMEOUT" value="600" />
+    <!-- ADO - Bulk Copy timeout in seconds -->
+    <add key="API_ADO_BULKCOPY_TIMEOUT" value="600" />
+    <!-- ADO - Bulk Copy BatchSize in number of rows (below 5000) -->
+    <add key="API_ADO_BULKCOPY_BATCHSIZE" value="4999" />
+
+   </appSettings>
+  ...
+</configuration>
+```
+
+  * #### API - MemCacheD
+
+```c#
+<configuration>
+   ...
+   <appSettings>
+    <!-- MemCacheD - Switch on [TRUE] or off [FALSE] the MemCacheD -->
+    <add key="API_MEMCACHED_ENABLED" value="TRUE" />
+    <!-- MemCacheD - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000) -->
+    <add key="API_MEMCACHED_MAX_VALIDITY" value="2592000" />
+    <!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
+    <add key="API_MEMCACHED_SALSA" value="test-incubator.cso.ie/ws.cso.ie/td10" />
+
+
+   </appSettings>
+  ...
+</configuration>
+```
+
+  * #### DB - Connection Strings 
+
+```c#
+<configuration>
+   ...
+   <connectionStrings>
+    <add name="defaultConnection" connectionString="Server=X.X.X.XX;Initial Catalog=pxstat.XX;User ID=XXX;Password=XXX;Persist Security Info=False;Column Encryption Setting=enabled;" />
+    <add name="msdbConnection" connectionString="Server=X.X.X.XX;Initial Catalog=msdb;User ID=XXX;Password=XXX;Persist Security Info=False;Column Encryption Setting=enabled;" />
+  </connectionStrings>
+
+  ...
+</configuration>
+```
+
+  * #### CACHE - MemCacheD
+
+```c#
+<configuration>
+   ...  
+    <enyim.com>
+    <memcached protocol="Binary">
+      <servers>
+        <!-- N.B. Make sure you use the same ordering of nodes in every configuration you have -->
+        <add address="X.X.X.XX" port="XXXXX" />
+      </servers>
+      <socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
+    </memcached>
+  </enyim.com>
+   
+  ...
+</configuration>
+```
