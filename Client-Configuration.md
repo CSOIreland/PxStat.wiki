@@ -3,7 +3,16 @@
 ### PxStat Application **Client Side Configuration**.
  
 `index.html` is the entry page for application (https://domain.name/index.html#)
-The file contains all necessary HTML setting and external java script libraries (CDN), CSS, icons,fonts, Client-Side Applications constants, configurations and libraries. 
+The file contains entries for Client API Library Java Script listed as below:
+
+* api.constant.js
+* api.config.js
+* api.library.js
+* api.plugin.js
+* api.plugin.dragndrop.js
+
+More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS)
+
 
 ### Configuration sample entries at `index.html`.
 
