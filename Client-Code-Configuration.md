@@ -181,5 +181,13 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 ### 3. Customization.
 
+  * `/index.html` - title page
+
+  ```html
+     <title>data.cso.ie</title>
+  ```
+
+
+
 
 
