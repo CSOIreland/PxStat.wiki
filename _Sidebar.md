@@ -15,7 +15,8 @@
 <details>
 
 <summary>Configuration</summary>  
-  
+
+  * [Home](https://github.com/PC-Axis/PxStat/wiki/Configuration)
   * [Client Code](Client-Code-Configuration)  
   * [Server Code](Server-Code-Configuration)  
 
