@@ -187,12 +187,48 @@ More details about Client API Library Java Script at [Client API Library Java Sc
      <title>data.cso.ie</title>
   ```
 
-* `/index.html` - Icons, Colour
+  * `/index.html` - Icons, Colour
 
-For more detail visit Resources - App Documentation [Resources]()
+   For more detail visit Resources - App Documentation [Resources](Client-Resources)
+
+   Entries example:
 
   ```html
-     <title>data.cso.ie</title>
+    <link rel="apple-touch-icon" sizes="57x57" href="https://cdn.cso.ie/client/2.0.0/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="https://cdn.cso.ie/client/2.0.0/favicon/apple-icon-60x60.png">v
+    ...
+
+  ```
+
+  * `/index.html` - CSS styling (Change Bootstrap version)
+   
+   The PxStat application use Bootstrap v4.1.3 with required dependencies 
+
+   ```html
+    <!-- Bootstrap https://getbootstrap.com -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+    ...
+  ```
+  
+   The PxStat application use copied Client API Library CSS template definition files listed as below:
+
+   * \template\css\app.bootstrap.guideline.css - contains Bootstrap v4.1.3 style definition
+
+   * \template\css\app.bootstrap.override.css - contains Bootstrap override code
+
+   The PxStat application:
+   * css\app.bootstrap.guideline.css - contains Bootstrap v4.1.3 style definition
+   * css\app.bootstrap.override.css - contains Bootstrap override code
+
+   For more detail visit Resources - App Documentation [Resources](Client-Resources)
+
+   Entries example:
+
+  ```html
+    <link rel="stylesheet" href="css/app.bootstrap.guideline.css">
+    <link rel="stylesheet" href="css/app.bootstrap.override.css">    ...
   ```
 
 
