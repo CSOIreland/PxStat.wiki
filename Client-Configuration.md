@@ -1,7 +1,7 @@
 [Home](Home) / [Developer](Developer) / [Configuration](Client-Configuration)
 
-### PxStat Application **Client Side Configuration**.
- 
+### 1. PxStat Application **Client Side Configuration**.
+
 `index.html` is the entry page for application (https://domain.name/index.html#)
 The file contains entries for Client API Library Java Script listed as below:
 
@@ -64,4 +64,11 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 </head>
 
 ```
-### PxStat Application **Server Side Configuration**.
+
+### 2. PxStat Application **Server Side Configuration**.
+The **Server API Library** Solution need to be compile and use as reference at The PxStat Application.
+
+
+
+
+
