@@ -1,7 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Resources](Client-Code-Configuration)
 
 ### 1. `/index.html` **Configuration** file.
-
 `/index.html` is the entry page for application (https://domain.name/index.html#)
 The file contains entries for Client API Library Java Script listed as below:
 
@@ -181,13 +180,13 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 ### 3. Customization.
 
-  * `/index.html` - title page
+  * #### `/index.html` - title page
 
   ```html
      <title>data.cso.ie</title>
   ```
 
-  * `/index.html` - Icons, Colour
+  * #### `/index.html` - Icons, Colour
 
    For more detail visit Resources - App Documentation [Resources](Client-Resources)
 
@@ -200,9 +199,9 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
   ```
 
-  * `/index.html` - CSS styling (Change Bootstrap version)
+  * #### `/index.html` - CSS styling (Change Bootstrap version)
    
-   The PxStat application use Bootstrap v4.1.3 with required dependencies 
+   The PxStat application use Bootstrap v4.1.3 with required dependencies. The version can be updated at `/index.html` file 
 
    ```html
     <!-- Bootstrap https://getbootstrap.com -->
@@ -218,6 +217,8 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
    * \template\css\app.bootstrap.override.css - contains Bootstrap override code
 
+   For more detail visit [Client API Library](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library)
+
    The PxStat application:
    * css\app.bootstrap.guideline.css - contains Bootstrap v4.1.3 style definition
    * css\app.bootstrap.override.css - contains Bootstrap override code
@@ -231,7 +232,22 @@ More details about Client API Library Java Script at [Client API Library Java Sc
     <link rel="stylesheet" href="css/app.bootstrap.override.css">    ...
   ```
 
+  * #### `/template\header.html` - Change Logo image and Company Name at page header.
 
-
-
+  ```html
+    <div class="container-fluid">
+    <div class="m-3">
+        <div class="row align-items-end">
+            <div class="col-sm-8">
+                <img id="main-logo" class="img-responsive" alt="Central Statistics Office" src="https://cdn.cso.ie/client/2.0.0/img/cso_logo.png"
+                />
+            </div>
+            <div class="col-sm-4">
+                <h1 class="text-right align-bottom text-primary">data.cso.ie</h1>
+            </div>
+        </div>
+    </div>
+</div>
+   ...
+  ```
 
