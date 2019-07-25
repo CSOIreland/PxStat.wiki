@@ -2,7 +2,6 @@
 <summary>Installation</summary>
 
   * [Home](https://github.com/PC-Axis/PxStat/wiki/Installation)
-
   * [Architecture](Architecture)
   * [Requirements](Installation-Requirements)
   * [Client Tier](Installation-of-Client-tier)
@@ -14,9 +13,12 @@
  </details>
 
  <details>
-<summary>Configuration</summary>
-      * [Configuration Client Code](Client-Code-Configuration)
-      * [Configuration Server Code](Client-Server-Configuration)
+
+<summary>Configuration</summary>  
+
+      * [Configuration Client Code](Client-Code-Configuration)  
+      * [Configuration Server Code](Client-Server-Configuration)  
+
  </details>
  
  <details>
