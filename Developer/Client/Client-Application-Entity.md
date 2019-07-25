@@ -1,6 +1,7 @@
 [Home](Home) / [Developer](Developer) / [Application Entity](Client-Application-Entity)
 
-### Presentation Client-Side the `Entity `folder containing list of Client Application (folder). Introduction to The Client Application (folder) structure and code files HTML, CSS, Java Script.
+This is an example of one of the entities within the `Entity` folder showing the structure of the folder and the files it contains.
+
 
 Specific Client Application HTML, CSS, java script code is defined under specific folder under root the `Entity` folder.
 
@@ -11,18 +12,10 @@ Upload Application -  <code>Upload</code> folder of <code>Root</code> folder - <
 
 </summary>
 
-The "Upload" folder of "Root" folder contains HTML, CSS, java script code for the Upload Application.
-
-- Web browser screen shot
-
-![Data Upload - web](https://user-images.githubusercontent.com/5030226/60430243-bd31e500-9bf4-11e9-9077-d8dc5c16b091.png)
-
-- Folder structure screen shot
-
-![Data Upload - code](https://user-images.githubusercontent.com/5030226/60430251-c15e0280-9bf4-11e9-908a-4949497c3fd5.png)
+The "Upload" folder of "Root" folder contains HTML, CSS, java script code for the Upload Application
 
 
-## 1. The "entity\upload" folder- HTML, CSS, java script code for `Upload` Application
+##  The "entity\upload" folder- HTML, CSS, java script code for `Upload` Application
 
 -  `entity\upload\css`
 > - `upload.css - the Upload Application specific CSS styling code
