@@ -89,13 +89,13 @@ api.ajax.jsonrpc.request = function (pAPI_URL,
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`pAPI_URL`| app.config.url.api.private||Server API URL Access Point|
-|`pAPI_Method`| "PxStat.System.Settings.Language_API.Read"||Server API Method Name|
-|`pAPI_Params`| Object| null| Request Parameter or Parameters or Object|
-|`callbackFunctionName_onSuccess`  app.language.callback.readUpdate || Client Side Callback Function Name Evoke On Success Request|
+|`pAPI_Method`| "PxStat.System.Settings.Language_API.Read"| |Server API Method Name |
+|`pAPI_Params`| Object| null | Request Parameter or Parameters or Object |
+|`callbackFunctionName_onSuccess`  app.language.callback.readUpdate | | Client Side Callback Function Name Evoke On Success Request|
 |`callbackParams_onSuccess` | Object | null| Parameter or Parameters or Object pass to `callbackFunctionName_onSuccess` Method |
-|`callbackFunctionName_onError` |null| null|Callback Function Name Evoke On Error |
-|`callbackParams_onError` |null |null| Callback Params On Error pass to `callbackFunctionName_onError` Method|
-|`pAJAX_Params` | Boolean |true| False - Making  asynchronous call with simulation synchronous call with a spinner.|
+|`callbackFunctionName_onError` | null | null| Callback Function Name Evoke On Error |
+|`callbackParams_onError` | null | null | Callback Params On Error pass to `callbackFunctionName_onError` Method |
+|`pAJAX_Params` | Boolean | true | False - Making  asynchronous call with simulation synchronous call with a spinner.|
 
 
 ## Examples
