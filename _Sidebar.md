@@ -12,6 +12,12 @@
   * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
  </details>
+
+ <details>
+<summary>Configuration</summary>
+      * [Configuration Client Code](Client-Code-Configuration)
+      * [Configuration Server Code](Client-Server-Configuration)
+ </details>
  
  <details>
  <summary>API</summary>
@@ -70,7 +76,7 @@
   * [Developer Tools](Developer-Tools)
   * Client Tier
       * [Folder Structure](Client-Folder-Structure)
-      * [Configuration](Client-Configuration)
+      * [Resources](Client-Resources)
       * [Application Entity](Client-Application-Entity)
       * [Making an API Request](Client-Making-an-API-Request)
       * [AJAX Request](Client-AJAX-Request)
