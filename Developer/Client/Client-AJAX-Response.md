@@ -1,15 +1,17 @@
 [Home](Home) / [Developer](Developer) / [AJAX Response](Client-AJAX-Response)
 
-###  How  to check **Client Side Ajax API Response** in Java Script Client Side Code. Code statement check for **response.error**, **response.error.message**, **response.data** and handle Response exception. Postman request/response examples for different types of API Request. 
+This demonstrates how to deal with a **Client Side Ajax API Response** and a response from Postman with request/response examples. There are three types of responses: **response.error**, **response.data** and **exception handling**. 
+
+
 
 ### Summary
-The PxStat APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This approach means that to use the API, we send the request and the parameters in a JSON structure and we will use a POST method for all actions (including create, update and delete). In return, the response will also be a JSON structure.
-The Client AJAX Response `response.data` will contain "data" or string with value "success" (`app.constant.js` = > `C_APP_API_SUCCESS`). The Client AJAX Response `response.error` will contain the `error` and `response.error.message` message in the case of error scenario.
+APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach.  This means the API sends the request and the parameters in a JSON structure by using POST or GET method for all actions (including create, update and delete). In return, the response will also be a JSON structure. There are three types of responses: **response.data**, **response.error** and exception handling. 
+The `response.data` will contain "data" or string with the value value "success". The  `response.error` will contain the `error` and `response.error.message`. The exception handling deals with any exceptions that may be thrown.
 
-### 1. For Client AJAX response, set check response.error as below:
-* #### Read Application java script method (API Read)
+## Examples
+* Check for a `response.error`using the JavaScript method (API Read).
 
-For reading data for display (API Read Method) add if statement `if (response.error)`. In case `response.error` return value display `response.error.message` message.
+Begin by checking `if(response.error)`. If this is true then display `response.error.message`.
 
 ```java script
 app.language.callback.read = function (response) {
@@ -29,8 +31,7 @@ app.language.callback.read = function (response) {
   else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
 };
 ```
-> ### Example `Request` object Delete (Scenario: delete non existent record)
-> For this example, we are attempting to find out the name of a Language based on the given ISO Code **"xxxxx"**. For this we must tell the application that we're attempting to execute the `Delete` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
+This is an example of a request to delete a language using a ISO code that does not exist. This is done by executing the `Delete` method of the `Language_API` class, under the namespace `PxStat.System.Settings` with one parameter by sending the following request:<p>
 
 ```json
 {
@@ -43,11 +44,9 @@ app.language.callback.read = function (response) {
 }
 ```
 
-> ### Example `Response` object Delete (Scenario: delete non existent record)
+**N.B.** The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
 
-> In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Delete` and there is one parameter `"LngIsoCode":"xxxxx"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
-
-> In this case scenario the call is unsuccessful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
+As the language does not exit the system will return an error. If you're doing this in Postman, use the Body tab in the Results data to view this:
 
 ```json
 {
@@ -59,12 +58,8 @@ app.language.callback.read = function (response) {
     "id": "2"
 }
 ```
-
-### 2. For Client AJAX response, set check response.data as below:
-* #### Read Application java script method (API Read)
-
-For reading data for display (API Read Method) add if statement `if (response.data !== undefined)`
-
+If no error is returned then use the AP Read method to check for data i.e. `if (response.data !== undefined)`. 
+ 
 ```java script
 app.language.callback.read = function (response) {
   if (response.error) {
