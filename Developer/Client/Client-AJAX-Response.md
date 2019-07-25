@@ -128,10 +128,8 @@ app.language.callback.readUpdate = function (response, idn) {
 };
 
 ```
-
-* #### Application java script method Scenario where the data return `success` (Example: API Create/Update/Delete)
-
-For reading data for update record (API  Create/Update/Delete Method) add if statement `if (response.data == C_APP_API_SUCCESS)`
+* This is an example of when the API Create/Update/Delete are used and the response is `success`.
+When the response statement is `success` replace the `if(response.data)` with `if (response.data == C_APP_API_SUCCESS)`
 
 ```java script
 app.language.callback.create = function (response, callbackParam) {
@@ -141,8 +139,6 @@ app.language.callback.create = function (response, callbackParam) {
 ```
 ```diff
 +  } else if (response.data == C_APP_API_SUCCESS) {
-+    $("#language-modal-create").modal("hide");
-+    api.modal.success(app.library.message.successCreate(callbackParam.LngIsoCode));
 ```
 ```java script
   } else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
