@@ -79,7 +79,7 @@
   * Client Tier
       * [Folder Structure](Client-Folder-Structure)
       * [Resources](Client-Resources)
-      * [Client Application Entity](Client-Application-Entity)
+      * [Application Entity Example](Client-Application-Entity-Example)
       * [Making an API Request](Client-Making-an-API-Request)
       * [AJAX Request](Client-AJAX-Request)
       * [AJAX Response](Client-AJAX-Response)
