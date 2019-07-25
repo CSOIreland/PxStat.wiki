@@ -187,6 +187,14 @@ More details about Client API Library Java Script at [Client API Library Java Sc
      <title>data.cso.ie</title>
   ```
 
+* `/index.html` - Icons, Colour
+
+For more detail visit Resources - App Documentation [Resources]()
+
+  ```html
+     <title>data.cso.ie</title>
+  ```
+
 
 
 
