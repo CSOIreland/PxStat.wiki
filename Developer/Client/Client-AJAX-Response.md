@@ -78,10 +78,7 @@ app.language.callback.read = function (response) {
 };
 ```
 
-> ### Example API Read (Postman)
-
-> ### Example `Request` object Method Read
-> For this example, we are attempting to find out the name of a Language based on the given ISO Code **"ga"**. For this we must tell the application that we're attempting to execute the `Read` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:<p>
+This is an example of how to use the Read API. To find the name for a language based on ISO Code **"ga"** execute the `Read` method for the `Language_API` class, using the  namespace `PxStat.System.Settings`.
 
 ```json
 {
@@ -94,11 +91,10 @@ app.language.callback.read = function (response) {
 }
 ```
 
-> ### Example `Response` object Method Read (Postman)
 
-> In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Read` and there is one parameter `"LngIsoCode":"ga"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
+The method used `PxStat.System.Settings.Language_API.Read` and there is one parameter `"LngIsoCode":"ga"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
 
-> If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
+For a successful call, the system will return the data. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
 ```json
 {
@@ -113,10 +109,7 @@ app.language.callback.read = function (response) {
 }
 ```
 
-
-* #### Read Application java script method (API Read) Scenario where the `data` might be not returned (Example: Update/Edit record)
-
-For reading data for update record (API Read Method) add if statement `if (response.data)`
+This example is an API Read us called but it might return no `data`, i.e. when a record is Updated or Edited. In this example the `if (response.data)` is replaced with `if(!response.data)` in the function checks.
 
 ```java script
 app.language.callback.readUpdate = function (response, idn) {
@@ -130,9 +123,7 @@ app.language.callback.readUpdate = function (response, idn) {
 +  }
 ```  
 ```java script
-    // Define Validation for Update/Edit
-    app.language.validation.update();
-  }
+
   else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
 };
 
