@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Configuration](Client-Configuration)
+[Home](Home) / [Developer](Developer) / [Resources](Client-Resources)
 
 ### 1. PxStat Application **Client Side Configuration**.
 
