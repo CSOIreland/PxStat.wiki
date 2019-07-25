@@ -5,11 +5,11 @@
 `index.html` is the entry page for application (https://domain.name/index.html#)
 The file contains entries for Client API Library Java Script listed as below:
 
-* api.constant.js
-* api.config.js
-* api.library.js
-* api.plugin.js
-* api.plugin.dragndrop.js
+* api.constant.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* api.config.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
+* api.library.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* api.plugin.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* api.plugin.dragndrop.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS)
 
@@ -64,3 +64,4 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 </head>
 
 ```
+### PxStat Application **Server Side Configuration**.
