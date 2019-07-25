@@ -16,6 +16,8 @@ The `NuGet Package Manager` ![RequiredOK](https://user-images.githubusercontent.
 
 For more detail see [Developer-Tools](https://github.com/CSOIreland/PxStat/wiki/Developer-Tools) section `NuGet Package Manager`
 
+### Content of \PxStat\packages.config file.
+
 ```html
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
@@ -52,6 +54,8 @@ More details about Server API Library Installation at [Server API Library Instal
 
 
 ### 3. Solution web.config - Configuration
+
+#### `\PxStat\Web.config` entries listed as below:
 
   * #### IIS - Compilation & Worker limit
 
