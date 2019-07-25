@@ -78,7 +78,7 @@ app.language.callback.read = function (response) {
 };
 ```
 
-* This is an example of how to use the Read API where the is data returned. To find the name for a language based on ISO Code **"ga"** execute the `Read` method for the `Language_API` class, using the  namespace `PxStat.System.Settings`.
+* This is an example of how to use the Read API where data is returned. To find the name for a language based on ISO Code **"ga"** execute the `Read` method for the `Language_API` class, using the  namespace `PxStat.System.Settings`.
 
 ```json
 {
@@ -144,9 +144,7 @@ app.language.callback.create = function (response, callbackParam) {
   } else api.modal.exception(C_APP_API_AJAX_EXCEPTION);
 };
 ```
-
-> ### Example `Request` object Create (Postman) - the data return `success`
-> For this example, we are attempting to find out the name of a Language based on the given ISO Code **"rr"**. For this we must tell the application that we're attempting to execute the `Create` method of the `Language_API` class, under the namespace `PxStat.System.Settings` by sending the following request:
+* This is an example of how to use the Create API where `success` returned. To create a language based on ISO Code **"rr"** execute the `Create` method for the Language_API class, using the namespace PxStat.System.Settings.
 
 ```json
 {
@@ -160,11 +158,11 @@ app.language.callback.create = function (response, callbackParam) {
 }
 ```
 
-> ### Example `Response` object Create (Postman)
 
-> In this case the fully qualified JSON-RPC method is `PxStat.System.Settings.Language_API.Create` and there is one parameter `"LngIsoCode":"rr"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
 
-> If the call is successful, the system will return the data as per the following example. If you're doing this on Postman, use the Body tab in the Results data to view this:
+The method used is `PxStat.System.Settings.Language_API.Create` and there is one parameter `"LngIsoCode":"rr"`. The `id` can be a pseudo-random value used by the client-code in order to ensure that request can be linked to response.
+
+For a successful call, the system will return `success`. If you're doing this on Postman, use the Body tab in the Results data to view this:
 
 ```json
 {
@@ -176,15 +174,9 @@ app.language.callback.create = function (response, callbackParam) {
 
 <hr>
 
-### 3. For Client AJAX response, handle exception as below:
-* #### Read Application java script method (API Read)
+* This is an example of what happens when an exception is thrown. To handle an exception the final else statement is used i.e. `api.modal.exception()` to which a message is added.
 
-For reading data for display (API Read Method) add else statement for handle exception. 
-In case of exception display model `api.modal.exception(C_APP_API_AJAX_EXCEPTION);` with `C_APP_API_AJAX_EXCEPTION` message.
-
-Configuration file `app.constant.js`:
-
-`const C_APP_API_AJAX_EXCEPTION = "An unexpected error has occurred. Please try again.";`
+For reuse an exception should be a constant. i.e.`const C_APP_API_AJAX_EXCEPTION = "An unexpected error has occurred. Please try again.";`
 
 ```java script
 app.language.callback.read = function (response) {
