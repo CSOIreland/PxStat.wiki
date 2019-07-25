@@ -12,6 +12,10 @@ More details about Server API Library Installation at [Server API Library Instal
 ### 2. Solution Package References
 The **Server API Library** Solution need to include Package References as listed below: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
+The `NuGet Package Manager` ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+
+For more detail see [Developer-Tools](https://github.com/CSOIreland/PxStat/wiki/Developer-Tools) section `NuGet Package Manager`
+
 ```html
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
