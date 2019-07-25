@@ -8,7 +8,7 @@ The file contains required `Resources` entries listed as below:
 More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS).
 
 
-### `Resources` entries sample entries at `index.html`. 
+### `Resources` entries sample entries at `/index.html`. ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
 
 ```html
 <!DOCTYPE html>
