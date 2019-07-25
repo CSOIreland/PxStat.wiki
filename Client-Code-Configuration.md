@@ -49,7 +49,14 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 ### 2. `/config.json` **configuration** file.
 
-`/config.json` store all Configuration variables listed as below:
+`/config.json` contains default configuration parameters and constants.
+
+**Each Deployment environment have specific version of `config.json` file:**
+* `config.json.live`
+* `config.json.td`
+* `config.json.uat`
+
+### Configuration entries at `/config.json` file.
 
 ```json
 {
