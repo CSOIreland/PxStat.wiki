@@ -86,8 +86,8 @@ api.ajax.jsonrpc.request = function (pAPI_URL,
 ```
 
 
-| Parameter | Value | Default | Description  |
-| :--- |:--|:--- | :--- | 
+| Parameter | Value | Default | Description |
+| :--- |:--- |:--- | :--- | 
 |`pAPI_URL`| app.config.url.api.private||Server API URL Access Point|
 |`pAPI_Method`| "PxStat.System.Settings.Language_API.Read"| |Server API Method Name |
 |`pAPI_Params`| Object| null | Request Parameter or Parameters or Object |
