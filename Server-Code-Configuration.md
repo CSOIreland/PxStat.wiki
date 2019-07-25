@@ -145,6 +145,7 @@ More details about Server API Library Installation at [Server API Library Instal
 ```
 
   * #### API - JSONRPC
+  More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
 
 ```c#
 <configuration>
@@ -161,6 +162,8 @@ More details about Server API Library Installation at [Server API Library Instal
 ```
 
   * #### API - Active Directory
+
+More details about API Library Active Directory at [API Library Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 
 ```c#
 <configuration>
