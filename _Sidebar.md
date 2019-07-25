@@ -12,14 +12,14 @@
 
  </details>
 
- <details>
+<details>
 
 <summary>Configuration</summary>  
+  
+  * [Client Code](Client-Code-Configuration)  
+  * [Server Code](Client-Server-Configuration)  
 
-      * [Configuration Client Code](Client-Code-Configuration)  
-      * [Configuration Server Code](Client-Server-Configuration)  
-
- </details>
+</details>
  
  <details>
  <summary>API</summary>
