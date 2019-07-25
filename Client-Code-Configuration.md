@@ -15,7 +15,7 @@ The file contains entries for Client API Library Java Script listed as below:
 More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS).
 
 
-### Configuration sample entries at `/index.html`.
+### Configuration entries at `/index.html`.
 
 ```html
 <!DOCTYPE html>
