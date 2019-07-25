@@ -192,6 +192,8 @@ More details about API Library Active Directory at [API Library Active Directory
 
   * #### API - ReCAPTCHA
 
+More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ReCAPTCHA)
+
 ```c#
 <configuration>
    ...
@@ -209,6 +211,8 @@ More details about API Library Active Directory at [API Library Active Directory
 ```
 
   * #### API - eMail
+
+More details about API Library eMail at [API Library eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
 
 ```c#
 <configuration>
@@ -244,6 +248,8 @@ More details about API Library Active Directory at [API Library Active Directory
 
   * #### API - ADO
 
+More details about API Library ADO at [API Library ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ADO)
+
 ```c#
 <configuration>
    ...
@@ -263,6 +269,8 @@ More details about API Library Active Directory at [API Library Active Directory
 ```
 
   * #### API - MemCacheD
+
+More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
 ```c#
 <configuration>
