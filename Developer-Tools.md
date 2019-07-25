@@ -76,6 +76,7 @@ Increase the power of Visual Studio Code through Extensions
 * Visual Studio IntelliCode 
 * CSS Peek
 * VSCODE-TODO-HIGHLIGHT
+* Document This
 > <a href="https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight" target="_blank">Download Visual Studio Code Extension</a>
 
 <hr>
