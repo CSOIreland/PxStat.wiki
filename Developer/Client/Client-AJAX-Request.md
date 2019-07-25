@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [AJAX Request](Client-AJAX-Request)
 
-This demonstrates how to make a Client Side Ajax API Request and a request using Postman with request/response example.
+This demonstrates how to make a Client Side Ajax API Request and a request using Postman with request/response examples.
 
 ### Summary
 APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach. This means the API sends the request and the parameters in a JSON structure by using  **POST** or **GET** method for all actions (including create, update and delete) against the `api.jsonrpc` endpoint as shown in the handler below. In return, the response will also have a JSON structure.
@@ -68,7 +68,7 @@ If the call is successful, the system will return the data as per the following 
 
 
 ### Client AJAX Request Calls to the API via java script application,
- The java script application makes Client AJAX Request Calls using method `request` from an application Library `api.ajax.jsonrpc`
+ The java script application makes Client AJAX Request Calls using the method `request` from an application Library `api.ajax.jsonrpc`
 
  Method Definition for a request : `api.ajax.jsonrpc.request` 
 
@@ -97,7 +97,10 @@ api.ajax.jsonrpc.request = function (pAPI_URL,
 |`callbackParams_onError` | null | null| Callback Params On Error pass to `callbackFunctionName_onError` Method |
 |`pAJAX_Params` | Boolean | true| False - Making  asynchronous call with simulation synchronous call with a spinner.  |
 
-Example java script code using `api.ajax.jsonrpc.request` method for making Client AJAX Request:
+
+## Examples
+
+ Example of JavaScript code using `api.ajax.jsonrpc.request` method to make Client AJAX Request:
 
 ```java script
 app.language.ajax.readUpdate = function (idn) {
@@ -111,8 +114,8 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-> ### 1.2.2  Set up Java Script Client AJAX Request:
-* create Java Script for example `app.language.ajax.readUpdate` Method for specific application using `api.ajax.jsonrpc.request` method 
+ ### Set up Java Script Client AJAX Request:
+* Java Script method `app.language.ajax.readUpdate`  for a specific application using `api.ajax.jsonrpc.request` method: 
 
 ```java script
 app.language.ajax.readUpdate = function (idn) {
@@ -126,8 +129,8 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-* Ensure that the correct URL is used at `api.ajax.jsonrpc.request` method pass to parameter `pAPI_URL`
-Use configuration `config.json` get `app.config.url.api.private` or `app.config.url.api.public` varible by deployment environment. 
+* Ensure that the correct URL is used in `api.ajax.jsonrpc.request` method to pass the parameter `pAPI_URL`
+Use `config.json`to get the `app.config.url.api.private` or `app.config.url.api.public` variable from the deployed environment. 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -157,7 +160,7 @@ app.language.ajax.readUpdate = function (idn) {
 ```
 
 
-* `pAPI_Method` include required API Service method name at `api.ajax.jsonrpc.request` method 
+* `pAPI_Method` includes required API Service method name in the `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -179,7 +182,7 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-* `pAPI_Params` include request parameters for API service method `PxStat.System.Settings.Language_API.Read`, at `api.ajax.jsonrpc.request` method 
+* `pAPI_Params` includes request parameters for API service method `PxStat.System.Settings.Language_API.Read`, in `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -201,11 +204,11 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-* `callbackFunctionName_onSuccess` include Application callback method name at `api.ajax.jsonrpc.request` method 
+* `callbackFunctionName_onSuccess` includes the Applications callback method name in `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`callbackFunctionName_onSuccess` | app.language.callback.readUpdate | | Client Side Callback Function Name Evoke On Success Request | 
+|`callbackFunctionName_onSuccess` | app.language.callback.readUpdate | | Client Side Callback Function Name is Evoked On Success Request | 
 
 ```java script
 app.language.ajax.readUpdate = function (idn) {
@@ -223,7 +226,7 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-* `callbackParams_onSuccess` include Application callback parameters (example: `idn`)  at `api.ajax.jsonrpc.request` method 
+* `callbackParams_onSuccess` includes the Applications callback parameters (example: `idn`)  in `api.ajax.jsonrpc.request` method 
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -248,8 +251,8 @@ app.language.ajax.readUpdate = function (idn) {
 };
 ```
 
-### 1.2.3  Client AJAX Request - Making  asynchronous call with simulation synchronous call with a spinner.
-Make sure we are using `{ async: false }` for CREATE, UPDATE, DELETE, exclude for read unless you want to simulate a spinner.
+###  Client AJAX Request - Make asynchronous call with simulation synchronous call with a spinner.
+Make sure to use`{ async: false }` for CREATE, UPDATE, DELETE, exclude for read unless you want to simulate a spinner.
 
 | Parameter | Value | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -274,7 +277,7 @@ api.ajax.jsonrpc.request = function (pAPI_URL,
 }
 ```
 
-Example Code:
+**Example Code :**
 
 ```java script
 app.create.language.ajax.create = function (apiParams) {
