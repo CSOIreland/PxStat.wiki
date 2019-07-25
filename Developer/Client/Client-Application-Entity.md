@@ -6,11 +6,10 @@ This is an example of one of the entities within the `Entity` folder showing the
 Specific Client Application HTML, CSS, java script code is defined under specific folder under root the `Entity` folder.
 
 ### Upload Application - `Upload`folder of `Root` folder - `Entity` (Example)
-<details>
-<summary>
+
 Upload Application -  <code>Upload</code> folder of <code>Root</code> folder - <code>Entity</code> - Details
 
-</summary>
+
 
 The "Upload" folder of "Root" folder contains HTML, CSS, java script code for the Upload Application
 
@@ -48,6 +47,6 @@ The `index.preview.html` HTML code for Preview file content is loaded via `api.c
 api.content.load("#upload-modal-preview .modal-body", "entity/upload/index.preview.html");
 ```
 
-![upload-modal-preview](https://user-images.githubusercontent.com/5030226/60433056-bce91800-9bfb-11e9-9a1b-4f30e32dfbc3.PNG )
+
 
 </details>
