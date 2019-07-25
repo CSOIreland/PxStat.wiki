@@ -11,7 +11,7 @@ More details about Server API Library Installation at [Server API Library Instal
 
 ### 2. Solution web.config - Configuration
 
-  * IIS - Compilation & Worker limit
+  * #### IIS - Compilation & Worker limit
 
 ```c#
 <configuration>
@@ -24,7 +24,7 @@ More details about Server API Library Installation at [Server API Library Instal
 </configuration>
 ```
 
-  * IIS - Request limit and handlers
+  * #### IIS - Request limit and handlers
 
 ```c#
 <configuration>
@@ -48,7 +48,7 @@ More details about Server API Library Installation at [Server API Library Instal
 </configuration>
 ```
 
-  * CORS - Cross-Origin Resource Sharing
+  * #### CORS - Cross-Origin Resource Sharing
 
 ```c#
 <configuration>
@@ -97,3 +97,47 @@ More details about Server API Library Installation at [Server API Library Instal
   ...
 </configuration>
 ```
+
+  * #### API - JSONRPC
+
+```c#
+<configuration>
+   ...
+   <appSettings>
+    <!-- JSONRPC - Success response (case sensitive) -->
+    <add key="API_JSONRPC_SUCCESS" value="success" />
+    <!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
+    <add key="API_JSONRPC_AUTHENTICATION_TYPE" value="ANY" />
+
+   </appSettings>
+  ...
+</configuration>
+```
+
+  * #### API - Active Directory
+
+```c#
+<configuration>
+   ...
+   <appSettings>
+     <!-- Active Directory - Domain -->
+    <add key="API_AD_DOMAIN" value="CSOCORK" />
+    <!-- Active Directory - Path -->
+    <add key="API_AD_PATH" value="" />
+    <!-- Active Directory - Username -->
+    <add key="API_AD_USERNAME" value="" />
+    <!-- Active Directory - Password -->
+    <add key="API_AD_PASSWORD" value="" />
+    <!-- Active Directory - Attribute for Username -->
+    <add key="API_AD_ATTRIBUTE_USERNAME" value="cn" />
+    <!-- Active Directory - Attribute for Email -->
+    <add key="API_AD_ATTRIBUTE_EMAIL" value="mail" />
+    <!-- Active Directory - Attribute for First Name -->
+    <add key="API_AD_ATTRIBUTE_FIRSTNAME" value="givenName" />
+    <!-- Active Directory - Attribute for Last Name -->
+    <add key="API_AD_ATTRIBUTE_LASTNAME" value="sn" />
+   </appSettings>
+  ...
+</configuration>
+```
+
