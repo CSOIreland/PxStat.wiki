@@ -17,7 +17,7 @@
 <summary>Configuration</summary>  
   
   * [Client Code](Client-Code-Configuration)  
-  * [Server Code](Client-Server-Configuration)  
+  * [Server Code](Server-Code-Configuration)  
 
 </details>
  
