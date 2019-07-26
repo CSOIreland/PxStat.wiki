@@ -145,3 +145,161 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 	...
       }
 ```
+
+>* ####  `datatable` configuration
+
+```json
+      {
+	"datatable": {
+		"separator": {
+			"thousand": {
+				"ajax": "",
+				"display": ","
+			},
+			"decimal": {
+				"ajax": ".",
+				"display": "."
+			}
+		}
+	},
+	...
+      }
+```
+
+>* ####  `entity` configuration specific for each application menu
+
+```json
+      {
+	"entity": {
+		"data": {
+			"datatable": {
+				"length": 100,
+				"null": ".."
+			},
+			"threshold": {
+				"soft": 1000,
+				"hard": 1000000
+			},
+			"pagination": 10
+		},
+		"upload": {
+			"threshold": {
+				"soft": 1048576,
+				"hard": 10485760
+			},
+			"timeout": 3600000
+		},
+		"build": {
+			"threshold": {
+				"soft": 1048576,
+				"hard": 10485760
+			},
+			"timeout": 3600000
+		},
+		"release": {
+			"comparison": {
+				"threshold": {
+					"soft": 1048576
+				}
+			}
+		},
+		"analytic": {
+			"dateRangePicker": 29
+		}
+	...
+      }
+```
+
+>* ####  `regex` configuration for regular expression validation input fields and sanitize.
+
+```json
+      {
+	"regex": {
+		"phone": {
+			"pattern": "\\(\\+\\d{1,3}\\)\\s\\d+\\s\\d+\\s\\d+",
+			"placeholder": "(+353) 21 452 2253"
+		}
+	},
+	...
+      }
+```
+
+>* ####  `plugin` configuration specific for plugin.
+
+```json
+      {
+	"plugin": {
+		"highcharts": {
+			"enabled": true
+		},
+		"tinymce": {
+			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
+			"apiKey": ""
+		}
+	}
+	...
+      }
+```
+
+>* ####  `xxx` configuration
+
+```json
+      {
+	xxx
+	...
+      }
+```
+
+>* ####  `xxx` configuration
+
+```json
+      {
+	xxx
+	...
+      }
+```
+
+>* ####  `xxx` configuration
+
+```json
+      {
+	xxx
+	...
+      }
+```
+
+>* ####  `xxx` configuration
+
+```json
+      {
+	xxx
+	...
+      }
+```
+
+>* ####  `xxx` configuration
+
+```json
+      {
+	xxx
+	...
+      }
+```
+
+>* ####  `xxx` configuration
+
+```json
+      {
+	xxx
+	...
+      }
+```
+
+>* ####  `xxx` configuration specific for 
+
+```json
+      {
+	xxx
+	...
+      }
+```
