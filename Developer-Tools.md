@@ -49,7 +49,9 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 Increase the power of Visual Studio Code through Extensions
 
 
-* Toggle Format on Save <a href="https://code.visualstudio.com/" target="_blank">Toggle Format on Save</a> : ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* Toggle Format on Save Install <a href="https://marketplace.visualstudio.com/items?itemName=cbrevik.toggle-format-on-save" target="_blank">Toggle Format on Save Install </a> : ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+
+* Live Sass Compiler Install [Live Sass Compiler Install](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
 
 ### Visual Studio Code Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
