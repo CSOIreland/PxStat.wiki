@@ -185,5 +185,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
     <script src="js/app.global.js"></script>
     <script src="js/app.plugin.js"></script>
     <script src="js/app.library.js"></script>
+    <script src="js/app.library.user.js"></script>
+    <script src="js/app.library.group.js"></script>
 </head>
 ```
