@@ -305,6 +305,8 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 
   * #### CACHE - MemCacheD - `enyim`
 
+More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
+
 ```c#
 <configuration>
    ...  
