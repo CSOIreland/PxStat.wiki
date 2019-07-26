@@ -62,6 +62,12 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 	...
       }
 ```
+Code useage: `app.config.url.api.private`
+
+```javascript
+api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Language_API.Read", { LngIsoCode: null }, "app.create.initiate.callback.readLanguages");
+```
+
 
 >* ####  `Footer` configuration
 
