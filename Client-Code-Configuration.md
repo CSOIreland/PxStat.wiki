@@ -10,9 +10,7 @@ The file contains entries for Client API Library Java Script listed as below:
 * api.plugin.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 * api.plugin.dragndrop.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
-
 More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS).
-
 
 ### Configuration entries at `/index.html` file.
 
@@ -44,12 +42,12 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 ### 2. `/config.json` **configuration** file.
 
-`/config.json` contains default configuration parameters and constants.
+`/config.json` contains development (debug) configuration parameters and constants.
 
 **Each Deployment environment have specific version of `config.json` file:**
-* `config.json.live`
-* `config.json.td`
+* `config.json.test`
 * `config.json.uat`
+* `config.json.live`
 
 >* ####  API end point URL configuration
 
@@ -57,8 +55,8 @@ More details about Client API Library Java Script at [Client API Library Java Sc
       {
 	"url": {
 		"api": {
-			"public": "https://test-incubator.cso.ie/ws.cso.ie/public/api.jsonrpc",
-			"private": "https://test-incubator.cso.ie/ws.cso.ie/private/api.jsonrpc"
+			"public": "https://dev-domain.extension/ws/public/api.jsonrpc",
+			"private": "https://dev-domain.extension/ws/private/api.jsonrpc"
 		},
 	},
 	...
@@ -72,24 +70,20 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 	"url": {
 		"footer": [
 			{
-				"text": "CSO.ie",
-				"href": "https://www.cso.ie/en/index.html"
+				"text": "Home",
+				"href": "https://domain.extension"
 			},
 			{
 				"text": "Contact Us",
-				"href": "https://www.cso.ie/en/aboutus/contactus"
+				"href": "https://domain.extension/contactus"
 			},
 			{
 				"text": "Privacy",
-				"href": "https://www.cso.ie/en/aboutus/lgdp/dataprotectiontransparency/websiteprivacystatement"
+				"href": "https://domain.extension/privacy"
 			},
 			{
 				"text": "Copyright",
-				"href": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy"
-			},
-			{
-				"text": "Freedom of Information",
-				"href": "https://www.cso.ie/en/freedomofinformation"
+				"href": "https://domain.extension/copyright"
 			}
 		]
 	},
