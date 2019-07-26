@@ -68,5 +68,57 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 </head>
 ```
 
+* ### `App - Dependency` ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
 
+```html
+<head>
+<!-- Roboto font -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i" rel="stylesheet">
 
+    <!-- Font-awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+</head>
+```
+
+* ### `Application` ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
+
+```html
+<head>
+ <!-- TinyMCE - https://www.tiny.cloud/ -->
+    <!-- Datatables - https://datatables.net -->
+    <!-- Datatables Bootstrap - https://datatables.net/examples/styling/bootstrap4 -->
+    <!-- Datatables Buttons - https://datatables.net -->
+    <!-- Datatables Responsive - https://datatables.net/extensions/responsive/ -->
+    <!-- MomentJS - https://momentjs.com -->
+    <!-- Datetime for Moment - https://datatables.net/plug-ins/sorting/datetime-moment -->
+    <!-- Date Range Picker - http://www.daterangepicker.com/ -->
+    <!-- JQuery Validate - https://jqueryvalidation.org/ -->
+    <!-- JSON-Stat - https://json-stat.com/ - https://github.com/badosa/JSON-stat -->
+    <!--JQuery-CSV - https://github.com/typeiii/jquery-csv-->
+    <!-- Bootstrap Toggle - http://www.bootstraptoggle.com/-->
+    <!-- ClipboardJS - https://clipboardjs.com/ -->
+    <!-- Select2 - https://select2.org/-->
+    <!-- xBBcode - https://www.npmjs.com/package/xbbcode-parser/ -->
+    <!-- PrismJS 1.16.0 - https://prismjs.com/download.html#themes=prism&languages=http+json+pcaxis&plugins=line-numbers -->
+</head>
+```
+
+* ### `App - Optional` ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
+
+```html
+<head>
+<!-- Add CSS resources as you need -->
+    <link rel="stylesheet" href="css/app.bootstrap.guideline.css">
+    <link rel="stylesheet" href="css/app.bootstrap.override.css">
+    <link rel="stylesheet" href="css/app.library.css">
+    <link rel="stylesheet" href="css/app.media.css">
+
+    <!-- Add JS resources as you need -->
+    <script src="js/app.constant.js"></script>
+    <script src="js/app.config.js"></script>
+    <script src="js/app.global.js"></script>
+    <script src="js/app.plugin.js"></script>
+    <script src="js/app.library.js"></script>
+</head>
+```
