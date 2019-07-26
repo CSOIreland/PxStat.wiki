@@ -1,10 +1,10 @@
 [Home](Home) / [Developer](Developer) / [3rd Party Libraries](Client-3rd-Party-Libraries)
 
-### List of Client Side use **3rd Party Libraries** with description. 
+This is a List of Client Side **3rd Party Libraries**. 
 
 * ### jQuery
 
-  jQuery is a JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers.
+  jQuery is a JavaScript library. 
 
   [JQuery 3.X](https://jquery.com/?target=_blank)
 
@@ -28,18 +28,18 @@
 
 * ### TinyMCE  
   
-  TinyMCE text editor that can be embedded in the user’s web application.
+  TinyMCE text editor that can be embedded in a web application.
 
   [TinyMCE](https://www.tiny.cloud/)
 
 * ### Font-awesome
 
-  Font Awesome's free icon set and toolkit are used to display icons on the application.
+  Font Awesome's free icon set and toolkit to display icons.
 
   [Font-awesome](https://fontawesome.com/)
 
 * ### Datatables
-  DataTables is a plug-in for the jQuery Javascript library. Following plugins for DataTables are also used:
+  DataTables is a plug-in for the jQuery Javascript library. The following plugins for DataTables are also used:
 
   Datatables Bootstrap - [Datatables Bootstrap](https://datatables.net/examples/styling/bootstrap4)
 
@@ -59,13 +59,13 @@
 
 * ### Datetime for Moment
 
-  This plug-in for DataTables for sorting date / time strings correctly.
+   Plug-in for DataTables for sorting date / time strings correctly.
 
    [Datetime for Moment](https://datatables.net/plug-ins/sorting/datetime-moment)
 
 * ### Bootstable
 
-  Dynamic Table Row Editing And Creation Plugin For Bootstrap 4 - Bootstable
+   Dynamic Table Row Editing And Creation Plugin For Bootstrap 4 - Bootstable
 
    [Bootstable](https://www.jqueryscript.net/table/table-editing-creation-bootstable.html)
 
@@ -89,19 +89,19 @@
 
 * ### Google Chart
 
-  Used to  display live data on the site. Google chart tools are free. 
+   To display live data on the site. Google chart tools are free. 
 
    [Google Charts](https://developers.google.com/chart/)
 
 * ### JQuery Validate
 
-  jQuery plugin used for clientside form validation.
+  jQuery plugin for clientside form validation.
 
   [JQuery Validate](https://jqueryvalidation.org/)
 
 * ### JSON-Stat
 
-  The JSON-stat format used for data dissemination.
+  The JSON-stat format for data dissemination.
 
   [JSON-Stat](https://json-stat.com/)
 
@@ -132,7 +132,7 @@
 
 * ### ClipboardJS
 
-  Used to copy text to clipboard.
+  To copy text to clipboard.
 
   [ClipboardJS](https://clipboardjs.com/)
 
