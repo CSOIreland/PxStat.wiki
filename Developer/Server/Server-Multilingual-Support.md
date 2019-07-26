@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Multilingual Support](Server-Multilingual-Support)
 
-### Walk through PxStat Application **Server Side Multilingual Support** include required steps to accommodate another language.
+PxStat Application **Server Side Multilingual Support** including required steps to accommodate another language.
 
 ### Summary
 PxStat may be extended to cater for languages other than English but may also be adapted to use multiple languages in the same implementation. Language support is a necessary feature of the following aspects of the application:
