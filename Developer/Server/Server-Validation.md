@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Validation](Server-Validation)
 
-### Description of **Server Side Validation**, use **Fluent Validation **as a validation framework with code example for Creating the Validator.
+Description of **Server Side Validation**, using **Fluent Validation **as a validation framework with code example for Creating the Validator.
 
 ## Summary
 PxStat uses FluentValidation as a validation framework. For details, please see https://fluentvalidation.net/. 
