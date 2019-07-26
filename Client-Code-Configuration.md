@@ -62,14 +62,14 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 	...
       }
 ```
-Code useage: `app.config.url.api.private`
+
+>**Code usage example: `app.config.url.api.private`**
 
 ```javascript
 api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Language_API.Read", { LngIsoCode: null }, "app.create.initiate.callback.readLanguages");
 ```
 
-
->* ####  `Footer` configuration
+>* ####  `Footer` links configuration
 
 ```json
       {
@@ -97,6 +97,12 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
+>**Code usage example: `app.config.url.footer.length`**
+
+```javascript
+    var numLinks = app.config.url.footer.length;
+```
+
 >* ####  `System language` configuration
 
 ```json
@@ -111,7 +117,14 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
->* ####  `embargo` configuration
+>**Code usage example: `app.config.language.iso.code`**
+
+```javascript
+   var systemLng = app.config.language.iso.code;
+```
+
+
+>* ####  `embargo` configuration time and day of the week
 
 ```json
       {
@@ -129,7 +142,13 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
->* ####  `mask` configuration
+>**Code usage example: `app.config.embargo.day`**
+
+```javascript
+   app.config.embargo.day
+```
+
+>* ####  `mask` configuration datetime/date mask for AJAX call, display, file, dateRangePicker and default
 
 ```json
       {
@@ -170,6 +189,13 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
 	},
 	...
       }
+```
+
+>**Code usage example: `app.config.mask.datetime.ajax`**
+
+```javascript
+   var start = moment(datePicker.startDate).format(app.config.mask.datetime.ajax);
+   var end = moment(datePicker.endDate).format(app.config.mask.datetime.ajax);
 ```
 
 >* ####  `entity` configuration specific for each application menu
@@ -216,6 +242,12 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
+>**Code usage example: `app.config.entity.data.pagination`**
+
+```javascript
+   var numPages = Math.ceil(filteredResults.length / app.config.entity.data.pagination);
+```
+
 >* ####  `regex` configuration for regular expression validation input fields and sanitize.
 
 ```json
@@ -228,6 +260,14 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
 	},
 	...
       }
+```
+
+>**Code usage example: `app.config.regex.phone.placeholder`**
+
+```javascript
+   $("#group-modal-create-group").find("[name = grp-contact-phone]").attr("placeholder", app.config.regex.phone.placeholder);
+    $("#group-form-update-group").find("[name = grp-contact-phone]").attr("placeholder", app.config.regex.phone.placeholder);
+
 ```
 
 >* ####  `plugin` configuration specific for plugin.
@@ -247,65 +287,9 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
->* ####  `xxx` configuration
+>**Code usage example: `app.config.plugin.tinymce.apiKey`**
 
-```json
-      {
-	xxx
-	...
-      }
-```
-
->* ####  `xxx` configuration
-
-```json
-      {
-	xxx
-	...
-      }
-```
-
->* ####  `xxx` configuration
-
-```json
-      {
-	xxx
-	...
-      }
-```
-
->* ####  `xxx` configuration
-
-```json
-      {
-	xxx
-	...
-      }
-```
-
->* ####  `xxx` configuration
-
-```json
-      {
-	xxx
-	...
-      }
-```
-
->* ####  `xxx` configuration
-
-```json
-      {
-	xxx
-	...
-      }
-```
-
->* ####  `xxx` configuration specific for 
-
-```json
-      {
-	xxx
-	...
-      }
+```javascript
+   var tinyMce = document.createElement('script');
+  tinyMce.src = app.config.plugin.tinymce.apiURL.sprintf(app.config.plugin.tinymce.apiKey);
 ```
