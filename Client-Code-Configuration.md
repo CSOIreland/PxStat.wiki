@@ -21,26 +21,22 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 <html lang="en">
 
 <head>
-    <meta charset="UTF-16">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width">
-
     <!-- API Constant -->
-    <script src="https://cdn.cso.ie/client/2.0.0/js/api.constant.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/js/api.constant.min.js"></script>
 
     <!-- API Configuration -->
-    <script src="https://cdn.cso.ie/client/2.0.0/js/api.config.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/js/api.config.min.js"></script>
 
     <!-- API Library -->
-    <script src="https://cdn.cso.ie/client/2.0.0/js/api.library.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/js/api.library.min.js"></script>
 
     <!-- API Plugin -->
-    <link rel="stylesheet" href="https://cdn.cso.ie/client/2.0.0/css/api.plugin.css">
-    <script src="https://cdn.cso.ie/client/2.0.0/js/api.plugin.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/css/api.plugin.min.css">
+    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/js/api.plugin.min.js"></script>
 
     <!-- API Plugin - Drag n Drop -->
-    <link rel="stylesheet" href="https://cdn.cso.ie/client/2.0.0/css/api.plugin.dragndrop.css">
-    <script src="https://cdn.cso.ie/client/2.0.0/js/api.plugin.dragndrop.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/css/api.plugin.dragndrop.min.css">
+    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library@3.0.0/src/js/api.plugin.dragndrop.min.js"></script>
    
 </head>
 
