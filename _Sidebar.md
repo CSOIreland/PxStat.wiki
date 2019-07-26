@@ -2,6 +2,7 @@
 <summary>Installation</summary>
 
   * [Home](https://github.com/PC-Axis/PxStat/wiki/Installation)
+
   * [Architecture](Architecture)
   * [Requirements](Installation-Requirements)
   * [Client Tier](Installation-of-Client-tier)
