@@ -169,7 +169,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 </head>
 ```
 
-* ### `App - Optional`
+* ### `App` ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
 
 ```html
 <head>
