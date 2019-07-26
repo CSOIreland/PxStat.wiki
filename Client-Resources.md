@@ -85,22 +85,87 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 ```html
 <head>
- <!-- TinyMCE - https://www.tiny.cloud/ -->
-    <!-- Datatables - https://datatables.net -->
+ <!-- Datatables - https://datatables.net -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.3/css/bootstrap.css" />
+    <script src="https://cdn.datatables.net/1.10.18/js/jquery.dataTables.min.js"></script>
+
     <!-- Datatables Bootstrap - https://datatables.net/examples/styling/bootstrap4 -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.19/css/dataTables.bootstrap4.min.css" />
+    <script src="https://cdn.datatables.net/1.10.19/js/dataTables.bootstrap4.min.js"></script>
+
     <!-- Datatables Buttons - https://datatables.net -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/1.5.1/css/buttons.dataTables.min.css" />
+    <script src="https://cdn.datatables.net/buttons/1.5.1/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/1.5.1/js/buttons.flash.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.32/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.32/vfs_fonts.js"></script>
+    <script src="https://cdn.datatables.net/buttons/1.5.1/js/buttons.html5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/1.5.1/js/buttons.print.min.js"></script>
+
     <!-- Datatables Responsive - https://datatables.net/extensions/responsive/ -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.2.3/css/responsive.dataTables.min.css">
+    <script src="https://cdn.datatables.net/responsive/2.2.3/js/dataTables.responsive.min.js"></script>
+    <script src="https://cdn.datatables.net/plug-ins/1.10.19/sorting/natural.js"></script>
+
     <!-- MomentJS - https://momentjs.com -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.19.1/moment-with-locales.min.js"></script>
+
     <!-- Datetime for Moment - https://datatables.net/plug-ins/sorting/datetime-moment -->
+    <script src="https://cdn.datatables.net/plug-ins/1.10.16/sorting/datetime-moment.js"></script>
+
+    <!-- Bootstable - https://www.jqueryscript.net/table/table-editing-creation-bootstable.html -->
+    <script src="js/app.bootstable.js"></script>
+
+    <!-- Editable-table - https://github.com/mindmup/editable-table -->
+    <script src="js/app.mindmup.editabletable.js"></script>
+
     <!-- Date Range Picker - http://www.daterangepicker.com/ -->
+    <script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+
+    <!--Highcharts-->
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/series-label.js"></script>
+    <script src="https://code.highcharts.com/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/export-data.js"></script>
+    <script src="https://code.highcharts.com/maps/modules/map.js"></script>
+
+    <!--Google Charts - https://developers.google.com/chart/-->
+    <script src="https://www.gstatic.com/charts/loader.js"></script>
+
     <!-- JQuery Validate - https://jqueryvalidation.org/ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.17.0/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.17.0/additional-methods.min.js"></script>
+
     <!-- JSON-Stat - https://json-stat.com/ - https://github.com/badosa/JSON-stat -->
+    <script src="https://cdn.jsdelivr.net/gh/badosa/JSON-stat@v0.13.3/json-stat.min.js"></script>
+
     <!--JQuery-CSV - https://github.com/typeiii/jquery-csv-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-csv/0.8.12/jquery.csv.min.js"></script>
+
     <!-- Bootstrap Toggle - http://www.bootstraptoggle.com/-->
+    <link href="https://gitcdn.github.io/bootstrap-toggle/2.2.2/css/bootstrap-toggle.min.css" rel="stylesheet">
+    <script src="https://gitcdn.github.io/bootstrap-toggle/2.2.2/js/bootstrap-toggle.min.js"></script>
+
+    <!-- Bootstrap Pagination - https://github.com/josecebe/twbs-pagination -->
+    <script src="js/app.twbs-pagination.min.js"></script>
+
     <!-- ClipboardJS - https://clipboardjs.com/ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.0/clipboard.min.js"></script>
+
     <!-- Select2 - https://select2.org/-->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.6-rc.0/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.6-rc.0/js/select2.min.js"></script>
+
     <!-- xBBcode - https://www.npmjs.com/package/xbbcode-parser/ -->
+    <link rel="stylesheet" href="css/app.xbbcode.css">
+    <script src="js/app.xbbcode.js"></script>
+
     <!-- PrismJS 1.16.0 - https://prismjs.com/download.html#themes=prism&languages=http+json+pcaxis&plugins=line-numbers -->
+    <link rel="stylesheet" href="css/app.prism.css">
+    <link rel="stylesheet" href="css/app.prism.override.css">
+    <script src="js/app.prism.js"></script>
 </head>
 ```
 
