@@ -13,6 +13,8 @@ APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)
 </handlers>
 ```
 
+More information about the ***Client API Library*** see [Client API Library](https://github.com/CSOIreland/Client-API-Library/wiki).
+
 More information about the ***Server API Library*** see [Server API Library](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library).
 
 ### Practicalities
