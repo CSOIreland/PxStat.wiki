@@ -13,6 +13,8 @@ APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)
 </handlers>
 ```
 
+More information about the ***Server API Library*** see [Server API Library](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library).
+
 ### Practicalities
 Calls to the API will typically be from a structured front-end. However, you may also need to test the API prior to integrating it in a project. For this, use a dedicated test application, e.g. [Postman](https://www.getpostman.com/) or [SoapUI](https://www.soapui.org/).
 
