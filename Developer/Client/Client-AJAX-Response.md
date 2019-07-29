@@ -8,6 +8,8 @@ This demonstrates how to deal with a **Client Side Ajax API Response** and a res
 APIs are structured using the [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC)  approach.  This means the API sends the request and the parameters in a JSON structure by using POST or GET method for all actions (including create, update and delete). In return, the response will also be a JSON structure. There are three types of responses: **response.data**, **response.error** and exception handling. 
 The `response.data` will contain "data" or string with the value value "success". The  `response.error` will contain the `error` and `response.error.message`. The exception handling deals with any exceptions that may be thrown.
 
+More information about the ***Server API Library*** see [Server API Library](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library).
+
 ## Examples
 * Check for a `response.error`using the JavaScript method (API Read).
 
