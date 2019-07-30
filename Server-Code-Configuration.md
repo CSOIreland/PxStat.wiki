@@ -18,7 +18,7 @@ For more detail see [Developer-Tools](https://github.com/CSOIreland/PxStat/wiki/
 
 ### Content of \PxStat\packages.config file.
 
-```html
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
   <package id="DeviceDetector.NET" version="3.11.6" targetFramework="net472" />
@@ -66,7 +66,7 @@ More details about Server API Library Installation at [Server API Library Instal
 
   * #### IIS - Compilation & Worker limit
 
-```c#
+```xml
 <configuration>
   <system.web>
     <compilation debug="true" targetFramework="4.7.2" />
@@ -79,7 +79,7 @@ More details about Server API Library Installation at [Server API Library Instal
 
   * #### IIS - Request limit and handlers
 
-```c#
+```xml
 <configuration>
   ...
   <system.webServer>
@@ -103,7 +103,7 @@ More details about Server API Library Installation at [Server API Library Instal
 
   * #### CORS - Cross-Origin Resource Sharing
 
-```c#
+```xml
 <configuration>
   ...
   <system.webServer>
@@ -154,7 +154,7 @@ More details about Server API Library Installation at [Server API Library Instal
   * #### API - JSONRPC
   More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
 
-```c#
+```xml
 <configuration>
    ...
    <appSettings>
@@ -172,7 +172,7 @@ More details about Server API Library Installation at [Server API Library Instal
 
 More details about API Library Active Directory at [API Library Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 
-```c#
+```xml
 <configuration>
    ...
    <appSettings>
@@ -201,7 +201,7 @@ More details about API Library Active Directory at [API Library Active Directory
 
 More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ReCAPTCHA)
 
-```c#
+```xml
 <configuration>
    ...
    <appSettings>
@@ -221,7 +221,7 @@ More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://gith
 
 More details about API Library eMail at [API Library eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
 
-```c#
+```xml
 <configuration>
    ...
    <appSettings>
@@ -257,7 +257,7 @@ More details about API Library eMail at [API Library eMail](https://github.com/C
 
 More details about API Library ADO at [API Library ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ADO)
 
-```c#
+```xml
 <configuration>
    ...
    <appSettings>
@@ -279,7 +279,7 @@ More details about API Library ADO at [API Library ADO](https://github.com/CSOIr
 
 More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
-```c#
+```xml
 <configuration>
    ...
    <appSettings>
@@ -298,7 +298,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 
   * #### DB - Connection Strings 
 
-```c#
+```xml
 <configuration>
    ...
    <connectionStrings>
@@ -314,7 +314,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 
 More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
-```c#
+```xml
 <configuration>
    ...  
     <enyim.com>
@@ -326,6 +326,128 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
       <socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
     </memcached>
   </enyim.com>
+   
+  ...
+</configuration>
+```
+
+  * #### LOGGING - Log4Net 
+
+More details about API Library MemCacheD at [API Library Logging]https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log)
+
+```xml
+<configuration>
+   ...  
+   <log4net>
+    <root>
+      <!-- Set the level to ERROR for Live/UAT and ALL for TD-->
+      <level value="ALL"/>
+
+      <appender-ref ref="FileAppender"/>
+      <appender-ref ref="SmtpAppender"/>
+      <appender-ref ref="AdoNetAppender"/>
+    </root>
+
+    <appender name="FileAppender" type="log4net.Appender.FileAppender">
+      <!-- Set threshold to ERROR for Live/UAT and ALL for TD-->
+      <threshold value="ALL"/>
+      <file type="log4net.Util.PatternString" value="Logs\Log4Net.[%processid].log"/>
+      <appendToFile value="true"/>
+      <layout type="log4net.Layout.PatternLayout">
+        <conversionPattern value="%date [%thread] %level %class.%method:%line - %message%newline"/>
+      </layout>
+      <lockingModel type="log4net.Appender.FileAppender+InterProcessLock" />
+    </appender>
+
+    <appender name="SmtpAppender" type="log4net.Appender.SmtpAppender">
+      <!-- Set threshold to ERROR for Live/UAT and OFF for TD-->
+      <threshold value="OFF" />
+      <!-- List of coma separated emails for the recipients -->
+      <to value="" />
+      <!-- Email of the sender -->
+      <from value="" />
+      <!-- Email's subject -->
+      <subject type="log4net.Util.PatternString" value="Domain [Environment] - Error log" />
+      <!-- SMTP IP address -->
+      <smtpHost value="" />
+      <!-- SMTP IP port -->
+      <port value="25" />
+      <authentication value="Basic" />
+      <bufferSize value="1" />
+      <lossy value="true" />
+      <layout type="log4net.Layout.PatternLayout">
+        <conversionPattern value="%date [%thread] %level %class.%method:%line - %message%newline"/>
+      </layout>
+    </appender>
+
+    <appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">
+      <!-- Set threshold to ERROR for Live/UAT and ALL for TD-->
+      <threshold value="ALL" />
+      <bufferSize value="1" />
+      <connectionType value="System.Data.SqlClient.SqlConnection, System.Data, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+      <connectionString value="Server=3.9.2.54;Initial Catalog=pxstat.td12;User ID=pxstat;Password=pxstat;Persist Security Info=False;Column Encryption Setting=enabled;" />
+      <commandText value="INSERT INTO TD_LOGGING ([LGG_DATETIME],[LGG_THREAD],[LGG_LEVEL],[LGG_CLASS],[LGG_METHOD],[LGG_LINE],[LGG_MESSAGE],[LGG_EXCEPTION]) VALUES (@Datetime,@Thread,@Level,@Class,@Method,@Line,@Message,@Exception)" />
+      <parameter>
+        <parameterName value="@Datetime" />
+        <dbType value="DateTime" />
+        <layout type="log4net.Layout.RawTimeStampLayout" />
+      </parameter>
+      <parameter>
+        <parameterName value="@Thread" />
+        <dbType value="String" />
+        <size value="8" />
+        <layout type="log4net.Layout.PatternLayout">
+          <conversionPattern value="%thread" />
+        </layout>
+      </parameter>
+      <parameter>
+        <parameterName value="@Level" />
+        <dbType value="String" />
+        <size value="8" />
+        <layout type="log4net.Layout.PatternLayout">
+          <conversionPattern value="%level" />
+        </layout>
+      </parameter>
+      <parameter>
+        <parameterName value="@Class" />
+        <dbType value="String" />
+        <size value="256" />
+        <layout type="log4net.Layout.PatternLayout">
+          <conversionPattern value="%class" />
+        </layout>
+      </parameter>
+      <parameter>
+        <parameterName value="@Method" />
+        <dbType value="String" />
+        <size value="256" />
+        <layout type="log4net.Layout.PatternLayout">
+          <conversionPattern value="%method" />
+        </layout>
+      </parameter>
+      <parameter>
+        <parameterName value="@Line" />
+        <dbType value="String" />
+        <size value="8" />
+        <layout type="log4net.Layout.PatternLayout">
+          <conversionPattern value="%line" />
+        </layout>
+      </parameter>
+      <parameter>
+        <parameterName value="@Message" />
+        <dbType value="String" />
+        <size value="-1" />
+        <layout type="log4net.Layout.PatternLayout">
+          <conversionPattern value="%message" />
+        </layout>
+      </parameter>
+      <parameter>
+        <parameterName value="@Exception" />
+        <dbType value="String" />
+        <size value="-1" />
+        <layout type="log4net.Layout.ExceptionLayout" />
+      </parameter>
+    </appender>
+  </log4net>
    
   ...
 </configuration>
