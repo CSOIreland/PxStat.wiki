@@ -63,9 +63,9 @@ Example:
 ```
 
 **Each Deployment environment have specific `config.json` file:**
-* `config.json.live`
-* `config.json.td`
-* `config.json.uat`
+* `config.live.json`
+* `config.test.json`
+* `config.uat.json`
 
 
 ***
