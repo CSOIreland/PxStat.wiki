@@ -55,6 +55,13 @@ More details about Server API Library Installation at [Server API Library Instal
 
 ### 3. Solution web.config - Configuration
 
+**Each Deployment environment have specific `Web.config` file:**
+* `Web.config` - Development environment  (Debug)
+* `Web.Live.config` - Production environment  (Live)
+* `Web.Test.config` - Test environment  (Test)
+* `Web.UATconfig` - UAT environment  (UAT)
+
+
 #### `\PxStat\Web.config` entries listed as below:
 
   * #### IIS - Compilation & Worker limit
