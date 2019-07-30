@@ -288,7 +288,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
     <!-- MemCacheD - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000) -->
     <add key="API_MEMCACHED_MAX_VALIDITY" value="2592000" />
     <!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
-    <add key="API_MEMCACHED_SALSA" value="test-incubator.cso.ie/ws.cso.ie/td10" />
+    <add key="API_MEMCACHED_SALSA" value="subdomain.domain.extension" />
 
 
    </appSettings>
