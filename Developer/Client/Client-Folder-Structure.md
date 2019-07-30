@@ -13,7 +13,7 @@ down to the following main files and folders:
 * template
 * `config.json`
 * `config.json.live`
-* `config.json.td`
+* `config.json.test`
 * `config.json.uat`
 * `index.html`
 * `index.js`
