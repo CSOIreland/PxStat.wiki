@@ -9,17 +9,18 @@
 *  `JSON`
 *  `GeoJSON`.
 
-<h3> JSON-stat format </h3>
-<p>The JSON-stat format is a simple lightweight JSON format best suited for data visualization, mobile
-    apps or open data initiatives, that has been designed for all kinds of disseminators. </p>
-<ul>
-    <li>For further information see: <a href="https://json-stat.org" target="_blank">JSON-stat</a></li>
-    <li>JSON-stat View: <a href="https://json-stat.org/format/viewer/" target="_blank">JSON-stat View</a></li>
-    <li>JSON-stat Explorer: <a href="http://json.parser.online.fr/" target="_blank">JSON-stat Explorer</a></li>
-    <li>JSON-stat Example: <a href="https://json-stat.org/samples/oecd.json" target="_blank">JSON-stat Example</a></li>
-    <li>JSON-stat CSO.ie StatBank Data: <a href="https://www.cso.ie/webserviceclient/datasets.aspx?sp=DB_EP&SPtext=2016%20Preliminary%20Results" target="_blank">JSON-stat CSO.ie StatBank Data</a></li>
-    <li>The JSON-stat Javascript Toolkit (JJT): <a href="https://github.com/badosa/JSON-stat" target="_blank">The JSON-stat Javascript Toolkit (JJT)</a></li>
-</ul>
+### JSON-stat format
+
+The JSON-stat format is a simple lightweight JSON format best suited for data visualization, mobile
+apps or open data initiatives, that has been designed for all kinds of disseminators. 
+
+* For further information see: <a href="https://json-stat.org" target="_blank">JSON-stat</a></li>
+* JSON-stat View: <a href="https://json-stat.org/format/viewer/" target="_blank">JSON-stat View</a></li>
+* JSON-stat Explorer: <a href="http://json.parser.online.fr/" target="_blank">JSON-stat Explorer</a></li>
+* JSON-stat Example: <a href="https://json-stat.org/samples/oecd.json" target="_blank">JSON-stat Example</a></li>
+* JSON-stat CSO.ie StatBank Data: <a href="https://www.cso.ie/webserviceclient/datasets.aspx?sp=DB_EP&SPtext=2016%20Preliminary%20Results" target="_blank">JSON-stat CSO.ie StatBank Data</a></li>
+* The JSON-stat Javascript Toolkit (JJT): <a href="https://github.com/badosa/JSON-stat" target="_blank">The JSON-stat Javascript Toolkit (JJT)</a></li>
+
 <h3> CSV File</h3>
 <p> CSV (Comma Seperated Values) is a simple file format used to store tabular data, such as a spreadsheet
     or database. </p>
