@@ -30,7 +30,8 @@ CSV (Comma Seperated Values) is a simple file format used to store tabular data,
 ### PX File format   
 Px is a standard format for statistical files used by a large number of statistical offices  
 
- * Px file format specification 2013 PDF: [Px file format specification 2013 PDF](entity\developer\data\px-file_format_specification_2013.pdf)  
+ * Px file format specification 2013 PDF: [px-file_format_specification_2013.pdf](https://github.com/CSOIreland/PxStat/files/3475849/px-file_format_specification_2013.pdf)
+
  * CSO.ie StatBank Data (Px, CSV): [CSO.ie StatBank Data (Px, CSV)](https://www.cso.ie/px/pxeirestat/Statire/SelectTable/Omrade0.asp?Planguage=0)  
 
 ### RDF Data Cube   
@@ -50,7 +51,7 @@ JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol encod
     and commands. JSON-RPC allows for notifications (data sent to the server that does not require a response) and for multiple calls to be sent to the server which may be answered out of order  
 
  * JSON-RPC: [JSON-RPC](https://www.jsonrpc.org/)  
- * JSON-RPC 2.0 Specification: [JSON-RPC 2.0 Specification] (https://www.jsonrpc.org/specification) 
+ * JSON-RPC 2.0 Specification: [JSON-RPC 2.0 Specification](https://www.jsonrpc.org/specification) 
  * JSON-RPC Wiki: [JSON-RPC Wiki](https://en.wikipedia.org/wiki/JSON-RPC)  
 
 ### JSON format   
@@ -65,5 +66,5 @@ JSON (JavaScript Object Notation) is a lightweight data-interchange format. It i
 GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on JSON, the JavaScript Object Notation.
     The features include points (addresses and locations), line strings (streets, highways and boundaries), polygons (countries, provinces, tracts of land), and multi-part collections of these types  
 
- * GeoJSON: [GeoJSON] (https://geojson.org/) 
- * GeoJSON Wiki: [GeoJSON Wiki] (https://en.wikipedia.org/wiki/GeoJSON) 
+ * GeoJSON: [GeoJSON](https://geojson.org/) 
+ * GeoJSON Wiki: [GeoJSON Wiki](https://en.wikipedia.org/wiki/GeoJSON) 
