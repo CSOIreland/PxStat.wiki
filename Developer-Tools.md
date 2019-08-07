@@ -6,23 +6,23 @@
 
 TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It doesn't require the Subversion command line client to run and is free to use, even in a commercial environment. 
 
-* Tortoise SVN <a href="https://tortoisesvn.net/" target="_blank">Tortoise SVN</a>
-* Tortoise SVN Download <a href="https://tortoisesvn.net/downloads.html" target="_blank">Tortoise SVN Download</a>
+* Tortoise SVN: [Tortoise SVN](https://tortoisesvn.net/)
+* Tortoise SVN Download: [Tortoise SVN Download](https://tortoisesvn.net/downloads.html)
 
 ### Tortoise Git 
 
 TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's open source and can fully be build with freely available software.
 
-* Tortoise Git <a href="https://tortoisegit.org/" target="_blank">Tortoise Git</a>
-* Tortoise Git Download <a href="https://tortoisegit.org/download/" target="_blank">Tortoise Git Download</a>
+* Tortoise Git: [Tortoise Git](https://tortoisegit.org/)
+* Tortoise Git Download: [Tortoise Git Download](https://tortoisegit.org/download/)
 
 <hr>
 
 ### Git
 Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces.
 
-* Download Git SCM to Windows <a href="https://gitforwindows.org/" target="_blank">Download GitHub SCM</a>
-* Download GitHub Desktop <a href="https://desktop.github.com/" target="_blank">Download GitHub Desktop</a>
+* Download Git SCM to Window:s [Download GitHub SCM](https://gitforwindows.org/)
+* Download GitHub Desktop: [Download GitHub Desktop](https://desktop.github.com/)
 
 <hr>
 
@@ -30,18 +30,18 @@ Git for Windows focuses on offering a lightweight, native set of tools that brin
 
 | Repository | Comment |
 | :--- | :--- | 
-| Git Hub PxStat repository | https://github.com/CSOIreland/PxStat.git |
+| Git Hub PxStat repository | `https://github.com/CSOIreland/PxStat.git` |
 | Git Hub PxStat repository clone command | `$ git clone https://github.com/CSOIreland/PxStat.git`  |
 
-  * For Cloning a repository see: <a href="https://help.github.com/en/articles/cloning-a-repository" target="_blank">How to clone a repository</a>
+  * For Cloning a repository see: [How to clone a repository](https://help.github.com/en/articles/cloning-a-repository)
 
 <hr>
 
 ### Visual Studio Code
 Visual Studio Code (VSCode) is a source code editor developed by Microsoft that can be run on Windows, macOS, and Linux. It is free, open-source, and provides support for debugging as well as built-in Git version control, syntax highlights, snippets, and so on.
 
-* Visual Studio Code <a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a>
-* Visual Studio Code Download <a href="https://code.visualstudio.com/download" target="_blank">Visual Studio Code Download</a>
+* Visual Studio Code: [Visual Studio Code](https://code.visualstudio.com/)
+* Visual Studio Code Download: [Visual Studio Code Download](https://code.visualstudio.com/download)
 
 <hr>
 
@@ -49,7 +49,7 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 Increase the power of Visual Studio Code through Extensions
 
 
-* Toggle Format on Save Install <a href="https://marketplace.visualstudio.com/items?itemName=cbrevik.toggle-format-on-save" target="_blank">Toggle Format on Save Install </a> : ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+* Toggle Format on Save Install: [Toggle Format on Save Install](https://marketplace.visualstudio.com/items?itemName=cbrevik.toggle-format-on-save)  ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 * Live Sass Compiler Install [Live Sass Compiler Install](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
 
@@ -68,18 +68,20 @@ Increase the power of Visual Studio Code through Extensions
 
 ### Extensions: ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
-* Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code 
-* Bracket Pair Colorizer
-* C# for Visual Studio Code (powered by OmniSharp)
-* Spelling Checker for Visual Studio Code
-* compareit
-* Icon Fonts for Visual Studio Code
-* IntelliSense for CSS class names in HTM
-* Visual Studio IntelliCode 
-* CSS Peek
-* VSCODE-TODO-HIGHLIGHT
-* Document This
-> <a href="https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight" target="_blank">Download Visual Studio Code Extension</a>
+* Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code : [Bootstrap 4](https://marketplace.visualstudio.com/items?itemName=eventyret.bootstrap-4-cdn-snippet)
+* Bracket Pair Colorizer: [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
+* C# for Visual Studio Code (powered by OmniSharp): [C# for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
+* Spelling Checker for Visual Studio Code: [Spelling Checker for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+* compareit: [compareit](https://marketplace.visualstudio.com/items?itemName=in4margaret.compareit)
+* Icon Fonts for Visual Studio Code: [Icon Fonts for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=idleberg.icon-fonts)
+* IntelliSense for CSS class names in HTML: [IntelliSense for CSS class names in HTML](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion)
+* Visual Studio IntelliCode: [Visual Studio IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode) 
+* CSS Peek: [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
+* VSCODE-TODO-HIGHLIGHT: [VSCODE-TODO-HIGHLIGHT](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
+* Document This: [Document This](https://marketplace.visualstudio.com/items?itemName=joelday.docthis)
+
+
+Visual Studio Code Extensions: [Visual Studio Code Extensions](https://marketplace.visualstudio.com/vscode)
 
 <hr>
 
@@ -108,47 +110,45 @@ Increase the power of Visual Studio through Extensions
 
 >  #### .NET Framework 4.7.2
 
-* .NET Framework 4.7.2 <a href="https://dotnet.microsoft.com/download/dotnet-framework/net472" target="_blank">.NET Framework 4.7.2</a>
+* .NET Framework 4.7.2: [.NET Framework 4.7.2](https://dotnet.microsoft.com/download/dotnet-framework/net472)
 
-* .NET Framework 4.7.2 Download <a href="https://dotnet.microsoft.com/download/thank-you/net472-developer-pack" target="_blank">Download SDK .NET Framework 4.7.2 </a>
-
-* .NET Framework 4.7.2 Download <a href="https://dotnet.microsoft.com/download/thank-you/net472-developer-pack" target="_blank">Download SDK .NET Framework 4.7.2 </a>
+* .NET Framework 4.7.2 Download: [Download SDK .NET Framework 4.7.2](https://dotnet.microsoft.com/download/thank-you/net472-developer-pack)
 
 ### NuGet Package Manager ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
 
-* NuGet Package Manager <a href="https://www.nuget.org/" target="_blank">NuGet Package Manager</a>
-* NuGet Package Manager Download <a href="https://www.nuget.org/downloads" target="_blank">Download NuGet Package Manager </a>
+* NuGet Package Manager: [NuGet Package Manager](https://www.nuget.org/)
+* NuGet Package Manager Download: [Download NuGet Package Manager](https://www.nuget.org/downloads)
 
 <hr>
 
 ### Microsoft SQL Server Management Studio (SSMS) 17.4
 SQL Server Management Studio (SSMS) is an integrated environment for managing any SQL infrastructure, from SQL Server to Azure SQL Database.
-* SQL Server Management Studio version 17.4 (14.0.17213.0) <a href="https://docs.microsoft.com/en-us/sql/ssms/release-notes-ssms?view=sql-server-2017#download-ssms-174" target="_blank">SQL Server Management Studio 17.4 (14.0.17213.0)</a>
+* SQL Server Management Studio version 17.4 (14.0.17213.0): [SQL Server Management Studio 17.4 (14.0.17213.0)](https://docs.microsoft.com/en-us/sql/ssms/release-notes-ssms?view=sql-server-2017#download-ssms-174)
 
 <hr>
 
 ### Postman ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
 Manage all of your organization's APIs in Postman.
-* Postman <a href="https://www.getpostman.com/" target="_blank">Postman</a>
-* Download Postman <a href="https://www.getpostman.com/downloads/" target="_blank">Download Postman </a>
+* Postman: [Postman](https://www.getpostman.com/)
+* Download Postman: [Download Postman](https://www.getpostman.com/downloads/)
 
 <hr>
 
 ### SoapUI
  A REST & SOAP Testing Tool.
-* SoapUI <a href="https://www.soapui.org/" target="_blank">SoapUI </a>
-* Download SoapUI <a href="https://www.soapui.org/downloads/soapui.html" target="_blank">Download SoapUI</a>
+* SoapUI: [SoapUI](https://www.soapui.org/)
+* Download SoapUI: [Download SoapUI](https://www.soapui.org/downloads/soapui.html)
 
 ### Selenium IDE 
 Open source record and playback test automation for the Web Site.
 
-* Selenium IDE <a href="https://www.seleniumhq.org/selenium-ide/" target="_blank">Selenium IDE</a>
-* Download Selenium IDE Chrome <a href="https://swagger.io/" target="_blank">Download Selenium IDE Chrome</a>
+* Selenium IDE: [Selenium IDE](https://www.seleniumhq.org/selenium-ide/)
+* Download Selenium IDE Chrome: [Download Selenium IDE Chrome](https://swagger.io/)
 
 ### Selenium WebDriver 
 Driving a browser natively as a user would either locally or on a remote machine using the Selenium Server it marks a leap forward in terms of browser automation. Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. 
 
-* Selenium WebDriver <a href="https://www.seleniumhq.org/docs/03_webdriver.jsp" target="_blank">Selenium WebDriver </a>
+* Selenium WebDriver: [Selenium WebDriver](https://www.seleniumhq.org/docs/03_webdriver.jsp)
