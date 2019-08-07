@@ -45,13 +45,13 @@ Visual Studio Code (VSCode) is a source code editor developed by Microsoft that 
 
 <hr>
 
-### Visual Studio Code - Extensions 
+### Visual Studio Code - Extensions ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 Increase the power of Visual Studio Code through Extensions
 
 
 * Toggle Format on Save Install: [Toggle Format on Save Install](https://marketplace.visualstudio.com/items?itemName=cbrevik.toggle-format-on-save)  ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
-* Live Sass Compiler Install [Live Sass Compiler Install](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
+* Live Sass Compiler Install [Live Sass Compiler Install](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
 ### Visual Studio Code Settings for GitHub commit: ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
@@ -66,7 +66,7 @@ Increase the power of Visual Studio Code through Extensions
     ...
 ```
 
-### Extensions: ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
+### Visual Studio Code - Extensions: ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
 * Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets for Visual Studio Code : [Bootstrap 4](https://marketplace.visualstudio.com/items?itemName=eventyret.bootstrap-4-cdn-snippet)
 * Bracket Pair Colorizer: [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
