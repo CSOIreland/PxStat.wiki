@@ -7,7 +7,7 @@
 The Root folder contains all files and folders that are needed to parse Data (Px File). They can be broken
 down to the following main files and folders:
 
-**root/**
+### **root/**
 * \PxParser\PxParser.csproj
 * \PxParser\app.config
 * \PxParser\NuGet.config
