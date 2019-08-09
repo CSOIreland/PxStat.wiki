@@ -87,14 +87,33 @@ down to the following main files and folders:
 * `\\PxStat\Web.UAT.git.config`
 
 ### `\\PxStat\PxStat.csproj`
+
+The PxStat Project file with Project configurations.
+
 ### `\\PxStat\NuGet.config`
+
+The PxStat Project file with Project NuGet Packages Manger configuration of location `packages.config`.
+
 ### `\\PxStat\packages.config`
+
+The PxStat Project file with Project NuGet Packages Manger configurations (Packages references list).
+
 ### `\\PxStat\Static.config`
+
+The PxStat Project file with Project
+
 ### `\\PxStat\Web.config`
-### `\\PxStat\Web.git.config`
+
+The PxStat Project file with Project Web application configurations for `Development` Environment.
+
 ### `\\PxStat\Web.Live.config`
-### `\\PxStat\Web.Live.git.config`
-### `\\PxStat\Web.Test.config`
-### `\\PxStat\Web.Test.git.config`
-### `\\PxStat\Web.UAT.config`
-### `\\PxStat\Web.UAT.git.config`
+
+The PxStat Project file with Project Web application configurations for `Live` Environment.
+
+###  `\\PxStat\Web.Test.config`
+
+The PxStat Project file with Project Web application configurations for `Test` Environment.
+
+###  `\\PxStat\Web.UAT.config`
+
+The PxStat Project file with Project Web application configurations for `UAT` Environment.
