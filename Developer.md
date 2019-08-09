@@ -31,6 +31,8 @@
       
 * ## Server Tier
 
+   * [Folder Structure](Server-Folder-Structure)
+
    * [Resources](Server-Resources)
 
    * [Custom Attributes](Server-Custom-Attributes)
