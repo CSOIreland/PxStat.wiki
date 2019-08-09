@@ -1,3 +1,5 @@
+[Home](Home) / [Developer](Developer) / [Resources](Server-Resources)
+
 ### 1. Solution Reference
 The **Server API Library** Solution need to be compile and use as reference at The PxStat Application C# Solution (PxStat Project). ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
