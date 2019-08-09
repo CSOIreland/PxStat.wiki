@@ -31,6 +31,8 @@
       
 * ## Server Tier
 
+   * [Resources](Server-Resources)
+
    * [Custom Attributes](Server-Custom-Attributes)
 
    * [Multilingual Support](Server-Multilingual-Support)
