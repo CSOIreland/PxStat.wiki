@@ -20,20 +20,48 @@ down to the following main files and folders:
 * \PxParser\PxParser.cs
 * \PxParser\PxValue.cs
 
-
 ***
 
-
 ### `\PxParser\PxParser.csproj`
+
+The PxParser Project definition file.
+
 ### `\PxParser\app.config`
+
+The PxParser Project file with Project configurations.
+
 ### `\PxParser\NuGet.config`
+
+The PxParser Project file with Project NuGet Packages Manger configuration of location `packages.config`.
+
 ### `\PxParser\packages.config`
+
+The PxParser Project file with Project NuGet Packages Manger configurations (Packages references list).
+
 ### `\PxParser\PxDocument.cs`
+
+The PxParser Project file with class definition. The PxDocument is composed by a sequence of keyword objects (minimum of one).
+
 ### `\PxParser\PxInterfaces.cs`
+
+The PxParser Project file with class definition. Contract for any element to be parsed by the Px Parser.
+
 ### `\PxParser\PxKey.cs`
+
+The PxParser Project file with class definition. Represents the key in a keyword object in a Px File.
+
 ### `\PxParser\PxKeyword.cs`
+
+The PxParser Project file with class definition. The Keyword is composed of an identifier with optional language and subkey and a value or a list of values. 
+
 ### `\PxParser\PxKeywordDictionary.cs`
+
+The PxParser Project file with class definition. The `PxKeyword` Dictionary.
+
 ### `\PxParser\PxParser.cs`
+
+The PxParser Project file with class definition. 
+
 ### `\PxParser\PxValue.cs`
 
-
+The PxParser Project file with class definition. 
