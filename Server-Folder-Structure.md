@@ -2,7 +2,7 @@
 
 ### PxStat Application **Server Side folders** and code files list, includes configuration and examples.
 
-1. PxParser Project
+### 1. PxParser Project
 
 The Root folder contains all files and folders that are needed to parse Data (Px File). They can be broken
 down to the following main files and folders:
@@ -65,3 +65,36 @@ The PxParser Project file with class definition.
 ### `\PxParser\PxValue.cs`
 
 The PxParser Project file with class definition. 
+
+### 2. PxStat Project
+
+The Root folder contains all files and folders that are needed to create service access point. They can be broken
+down to the following main files and folders:
+
+### **root/**
+
+* `\\PxStat\PxStat.csproj`
+* `\\PxStat\NuGet.config`
+* `\\PxStat\packages.config`
+* `\\PxStat\Static.config`
+* `\\PxStat\Web.config`
+* `\\PxStat\Web.git.config`
+* `\\PxStat\Web.Live.config`
+* `\\PxStat\Web.Live.git.config`
+* `\\PxStat\Web.Test.config`
+* `\\PxStat\Web.Test.git.config`
+* `\\PxStat\Web.UAT.config`
+* `\\PxStat\Web.UAT.git.config`
+
+### `\\PxStat\PxStat.csproj`
+### `\\PxStat\NuGet.config`
+### `\\PxStat\packages.config`
+### `\\PxStat\Static.config`
+### `\\PxStat\Web.config`
+### `\\PxStat\Web.git.config`
+### `\\PxStat\Web.Live.config`
+### `\\PxStat\Web.Live.git.config`
+### `\\PxStat\Web.Test.config`
+### `\\PxStat\Web.Test.git.config`
+### `\\PxStat\Web.UAT.config`
+### `\\PxStat\Web.UAT.git.config`
