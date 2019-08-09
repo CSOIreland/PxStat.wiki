@@ -2,11 +2,23 @@
 
 ### PxStat Application **Server Side folders** and code files list, includes configuration and examples.
 
-The Root folder contains all files and folders that are needed to display an application on screen. They can be broken
+1. PxParser Project
+
+The Root folder contains all files and folders that are needed to parse Data (Px File). They can be broken
 down to the following main files and folders:
 
 **root/**
-* css
+* \PxParser\PxParser.csproj
+* \PxParser\app.config
+* \PxParser\NuGet.config
+* \PxParser\packages.config
+* \PxParser\PxDocument.cs
+* \PxParser\PxInterfaces.cs
+* \PxParser\PxKey.cs
+* \PxParser\PxKeyword.cs
+* \PxParser\PxKeywordDictionary.cs
+* \PxParser\PxParser.cs
+* \PxParser\PxValue.cs
 
 ### `index.html` 
 This is the entry page for the application. The file contains all necessary CSS and JavaScript resources as well as the HTML structure to display the Client Side of the Application. 
