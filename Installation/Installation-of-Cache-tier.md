@@ -31,7 +31,7 @@ Change eventually the version number ot the one you downloaded (i.e. `1.5.15`)
 * Set the **Startup directory** to the parent folder of the above executable.
 * Set the **Arguments** (i.e. `-m 20480-I 128M`) to configure the MemCacheD environment:
 
-`-m` is the amount of RAM in MB, usually as much close as the total size of your disseminate Database (i.e. `-m 20480` for 20 GB)
+`-m` is the amount of RAM in MB, usually as much close as the total size of your disseminate Database (i.e. `-m 20480` for 20 GB). Remember not to set a value higher than your physical RAM and to leave enough RAM available for your OS and IIS to run.
 
 `-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB, usually as much closer to the largest data-set in your disseminate Database (i.e. `-I 128M` for 128 MB)
 
