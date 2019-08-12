@@ -38,33 +38,13 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879336-5ab29780-a239-11e9-815a-0a4bfd404cd7.png)
 
-## Check default documents
+## Check that `index.htm` and `index.html` are in the default documents
 
 ![image](https://user-images.githubusercontent.com/5030226/60879372-6b630d80-a239-11e9-9f8e-370f3190521f.png)
 
 ### Setup Logging
 
 ![image](https://user-images.githubusercontent.com/5030226/60879424-7f0e7400-a239-11e9-87d2-364e36792293.png)
-
-### Add HTTP to HTTPs rewrite rule (from web config)
-TO REMOVE BECAUSE EMBEDDED DIN WEB.CONFIG
-
-![image](https://user-images.githubusercontent.com/5030226/60879514-abc28b80-a239-11e9-99b2-8ad70b37c0a0.png)
-
-![rule1](https://user-images.githubusercontent.com/5030226/60879651-f0e6bd80-a239-11e9-824a-1ea7964061c1.png)
-
-![rule2](https://user-images.githubusercontent.com/5030226/60879660-f3491780-a239-11e9-8116-2adc2e3c6111.png)
-
-![rule3](https://user-images.githubusercontent.com/5030226/60879663-f512db00-a239-11e9-87ae-09a7d176f967.png)
-
-![rule4](https://user-images.githubusercontent.com/5030226/60879674-fb08bc00-a239-11e9-8adb-fe5e392847f5.png)
-
-
-
-
-
-
-
 
 
 
