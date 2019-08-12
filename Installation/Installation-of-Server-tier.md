@@ -95,11 +95,11 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![installiismodule5](https://user-images.githubusercontent.com/5030226/60880098-d5c87d80-a23a-11e9-8167-c97d1c45e47e.png)
 
-### Click on `OK` to continue.
+### Set **Extended Protection** to `Required` and select the **Enable Kernel-mode authentication**.
 
 ![installiismodule6](https://user-images.githubusercontent.com/5030226/60880109-dd882200-a23a-11e9-9b82-99e2d6c52944.png)
 
-### Click on `OK` to continue.
+### Set `NTLM `as the only **Enabled Provider**.
 
 ![installiismodule7](https://user-images.githubusercontent.com/5030226/60880120-e4af3000-a23a-11e9-9442-522dfe20edc8.png)
 
