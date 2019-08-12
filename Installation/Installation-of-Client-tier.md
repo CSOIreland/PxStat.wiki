@@ -34,7 +34,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879220-20e19100-a239-11e9-8d24-64193f1df49a.png)
 
-### Add HTTPS binding
+### Add HTTPS binding against your SSL Certificate
 
 ![image](https://user-images.githubusercontent.com/5030226/60879336-5ab29780-a239-11e9-815a-0a4bfd404cd7.png)
 
