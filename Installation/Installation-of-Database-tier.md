@@ -69,17 +69,21 @@ Use the Object Explorer to locate the database:
 ###  Encrypt the columns in the Database
 Encrypt the columns in the Database as `SYS_ADMIN_USER`.
 
-Apply the encryption settings to the column(s) by browsing the table and selecting the needed column(s) for encryption. 
+Apply the encryption settings to the columns `TD_MATRIX.MTR_INPUT` and `TD_DATA.TDT_VALUE` by browsing the table and selecting the needed column(s) for encryption.
+
+* Go to the table `TD_MATRIX`
 * Browse the Columns tab 
-* Right-click the column and select Encrypt Column . Repeat for the `TD_DATA/TDT_VALUE` column and `TD_MATRIX/MTR_INPUT` column
+* Right-click the column `MTR_INPUT `and select Encrypt Column
 
 ![encryptcolumn1](https://user-images.githubusercontent.com/5030226/60882184-407bb800-a23f-11e9-93db-d290c0817ecb.png)
 
-* Tick the box next to the column you are encrypting. 
-* Set the Encryption Type to **Deterministic** from the options. 
+* Tick the box next to the column you are encrypting
+* Set the **Encryption Type** to `Deterministic` (recommended over `Randomized`, unless you have a specific business case)
 * Use the drop-down, and select the relevant Column Encryption Key, which is already tied with the Column Master Key 
 
 ![mtr_input](https://user-images.githubusercontent.com/5030226/60882203-496c8980-a23f-11e9-8344-a00bf9f58c33.png)
+
+* Repeat the process above for `TD_DATA.TDT_VALUE`
 
 ![tdt_value](https://user-images.githubusercontent.com/5030226/60882220-538e8800-a23f-11e9-965f-0618f5da69d7.png)
 
