@@ -57,25 +57,32 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 
 ![OpenSSL4](https://user-images.githubusercontent.com/5030226/60882548-0ced5d80-a240-11e9-82ca-c0dc52626114.png)
 
-### Copy the `AlwaysEncrypted.pfx` to your database server having the SQL Server instance and double click on the file install the certificate. 
+### Copy the `AlwaysEncrypted.pfx` to your Servers and double-click to install.
+**N.B.** The Always Encrypted Certificate must be installed in both your **Database Tier** server and **Server Tier** servers. 
 
-### The `Certificate Import Wizard` will open. Select the option for `Local machine`.
+* The `Certificate Import Wizard` will open. Select the option for `Local machine`.
 
 ![InstallCert1](https://user-images.githubusercontent.com/5030226/60882678-4756fa80-a240-11e9-8bb3-0e638870f0ae.png)
 
-### Select the previously generated `AlwaysEncrypted.pfx` file to import.
+* Select the previously generated `AlwaysEncrypted.pfx` file to import.
 
 ![InstallCert2](https://user-images.githubusercontent.com/5030226/60882707-5342bc80-a240-11e9-87ee-3045dbc8df19.png)
 
-### Enter the `Password` previously chosen during the export process.
+* Enter the `Password` previously chosen during the export process.
 
 ![InstallCert3](https://user-images.githubusercontent.com/5030226/60882716-59389d80-a240-11e9-91bd-37d8d6491cfd.png)
 
-### Select the `Automatically select the certificate store based on type of certificate` option.
+* Select the `Automatically select the certificate store based on type of certificate` option.
 
 ![InstallCert4](https://user-images.githubusercontent.com/5030226/60882789-84bb8800-a240-11e9-87dd-71348353ff1e.png)
 
-### Click `Finish` to complete the installation of the Certificate.
+* Click `Finish` to complete the installation of the Certificate.
 
 ![InstallCert5](https://user-images.githubusercontent.com/5030226/60882807-8be29600-a240-11e9-9ccf-f33d8c02faca.png)
       
+### Grant IIS access to the private key
+* Log on the **Server Tier** server (only)
+* Go to the folder `%ALLUSERSPROFILE%\Microsoft\Crypto\RSA\MachineKeys` OR `C:\ProgramData\Microsoft\Crypto\RSA\MachineKeys`
+* Grant the `read `privilege to the `IUSR `user and `IIS_IUSRS` group
+
+![image](https://user-images.githubusercontent.com/53212047/62858374-14e26680-bcf2-11e9-9aed-4a32c0a5c7b3.png)
