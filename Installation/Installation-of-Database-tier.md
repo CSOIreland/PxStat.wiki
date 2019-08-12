@@ -6,15 +6,19 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ### Create a SysAdmin user (`DB_SYS_ADMIN`) with SQL Server Authentication.
 
+**N.B.** You can skip this step if you have already a SysAdmin user in your SQL Server instance.
+
 The items selected in blue are optional depending on your organisations password policy. 
 
 ![adminuser2](https://user-images.githubusercontent.com/5030226/60881864-884e0f80-a23e-11e9-96ce-99022886f3e5.png)
 
 ### Install the AlwaysEncrypted Certificate on the Server
 
-[[Installation-of-Always-Encrypted-Certificate]]
+Check out the [Installation of Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
-### Run **Windows PowerShell** script as Administrator. 
+### Run Windows PowerShell. 
+
+**N.B.** You must run Windows Powershell as **Administrator**
 
 ![runadmin](https://user-images.githubusercontent.com/5030226/60881940-bcc1cb80-a23e-11e9-88cc-475996baa5da.png)
 
@@ -24,8 +28,7 @@ This will create the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored
 
 ![rundeploy](https://user-images.githubusercontent.com/5030226/60881965-c51a0680-a23e-11e9-860f-8dc3d56e4248.png)
 
-### The above script created the application user `pxstat` with a default random password. 
-### Please change the password for the `pxstat` login using **SSMS**
+**N.B.** The above script created the application user `pxstat` with a random password for security reasons. Please change the password for the `pxstat` login using SSMS.
 
 ![image](https://user-images.githubusercontent.com/45821392/61066435-736baa80-a3fd-11e9-9308-0a72b0c7b422.png)
 
@@ -33,27 +36,29 @@ This will create the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored
 
 **N.B.** This should be done locally on the server. To add the encryption to the database you will need to be logged into the Sql Server box and run **SSMS** (SQL server Management Studio) as an  **Administrator**.
 
-The `TD_DATA/TDT_VALUE` and `TD_MATRIX/MTR_INPUT` columns need to be encrypted.
+The `TD_DATA.TDT_VALUE` and `TD_MATRIX.MTR_INPUT` columns need to be encrypted.
 
 Use the Object Explorer to locate the database:
 * Go to the Security tab and select the Always Encrypted Keys option 
-* Right-click and select New Column Master Key
+* Right-click and select `New Column Master Key...`
 
 ![encryption](https://user-images.githubusercontent.com/5030226/60882022-e67af280-a23e-11e9-948d-441982a5f855.png)
 
-* Enter the name of the Column Master Key (`CMK`) - Set the Key Store to` Local Machine`
+* Enter the name of the Column Master Key `CMK`
+* Set the **Key store** to `Windows Certificates Store - Local Machine` and then select your Always Encrypted SSL certificate from the list.
 
 ![masterkey](https://user-images.githubusercontent.com/5030226/60882036-f2ff4b00-a23e-11e9-811e-0021339379b6.png)
 
-* Specify Key store, (Windows Certificates Store in this case) for the local machine certificate store and then select your AlwaysEncrypted SSL certificate from the list
+* Right-click and select `New Column Encryption Key...`
 
 ![encryptionkey](https://user-images.githubusercontent.com/5030226/60882058-fb578600-a23e-11e9-9bc1-03e3efdd0844.png)
 
-* Select New Column Encryption Keys
-* Enter the name of the column encryption key (`CEK_MTR_INPUT`, `CEK_TDT_VALUE`)
-* Use the drop-down and select the Column Master Key (`CMK`)
+* Enter the name of the column encryption key `CEK_MTR_INPUT`
+* Use the drop-down and select the Column Master Key `CMK`
 
 ![enckey1](https://user-images.githubusercontent.com/5030226/60882114-1b874500-a23f-11e9-848d-a157e42b35fb.png)
+
+* Repeat the process above for the column encryption key `CEK_TDT_VALUE`
 
 ![enckey2](https://user-images.githubusercontent.com/5030226/60882138-2641da00-a23f-11e9-950a-9734b9c45998.png)
 
