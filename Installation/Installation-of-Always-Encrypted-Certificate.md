@@ -41,7 +41,7 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 
 ![OpenSSL1](https://user-images.githubusercontent.com/5030226/60882503-f34c1600-a23f-11e9-91ab-798759a8ae50.png)
 
-### The `AlwaysEncrypted.key` and `AlwaysEncrypted.pem` are created in the `OpenSSL-Win64\bin` directory.
+* The `AlwaysEncrypted.key` and `AlwaysEncrypted.pem` are created in the `OpenSSL-Win64\bin` directory.
 
 ![OpenSSL2](https://user-images.githubusercontent.com/5030226/60882515-fb0bba80-a23f-11e9-8f65-2881c3b594df.png)
 
@@ -53,7 +53,7 @@ Follow the onscreen instructions to install the `Win64OpenSSL_Light-1_1_0j.exe` 
 ### Enter and Verify the Export Password when prompted
 **N.B.** Store this Password in a safe place. You will need this Password to import the Certificate later on.
 
-### The `AlwaysEncrypted.pfx` file is created in your `OpenSSL-win64/bin` directory.
+* The `AlwaysEncrypted.pfx` file is created in your `OpenSSL-win64/bin` directory.
 
 ![OpenSSL4](https://user-images.githubusercontent.com/5030226/60882548-0ced5d80-a240-11e9-82ca-c0dc52626114.png)
 
