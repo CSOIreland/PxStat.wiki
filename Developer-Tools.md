@@ -2,14 +2,7 @@
 
 ### The PxStat Application - **Developer Tools** Recommendation, requirements and settings.
 
-### Tortoise SVN - ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
-
-TortoiseSVN is an Apache™ Subversion (SVN)® client, implemented as a Windows shell extension. It doesn't require the Subversion command line client to run and is free to use, even in a commercial environment. 
-
-* Tortoise SVN: [Tortoise SVN](https://tortoisesvn.net/)
-* Tortoise SVN Download: [Tortoise SVN Download](https://tortoisesvn.net/downloads.html)
-
-### Tortoise Git 
+### Tortoise Git - ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
 TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's open source and can fully be build with freely available software.
 
