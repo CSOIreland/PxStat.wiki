@@ -169,3 +169,37 @@ Reads an analytic report based on Referrers
 |`DateTo`            |Date     | End of the date range for Read                                    |
 |`MtrCode`           |Integer  | Matrix Code                                                       |
 |`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+
+<hr>
+
+## ReadLanguage
+
+Reads an analytic report based on Language
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator`  , `Power User`  
+
+**Method:** `PxStat.Security.Analytic_API.ReadLanguage`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
+|`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
+|`SbjCode`           |Integer  |         | Subject Code - optional                         |
+|`PrcCode`           |Integer  |         | Product Code - optional                         |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
+|`MtrCode`           |Integer  |         | Matrix Code - optional                         |
+|`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`DateFrom`          | Date    | Start of the date range for Read                                  |
+|`DateTo`            |Date     | End of the date range for Read                                    |
+|`MtrCode`           |Integer  | Matrix Code                                                       |
+|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+
