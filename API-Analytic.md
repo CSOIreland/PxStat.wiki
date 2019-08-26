@@ -188,8 +188,7 @@ Reads an analytic report based on Language
 | :--- | :--- | :--- | :--- | 
 |`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
 |`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
-|`SbjCode`           |Integer  |         | Subject Code - optional                         |
-|`PrcCode`           |Integer  |         | Product Code - optional                         |
+|`LngIsoCode`        |Integer  |Default Language ISO Code| Language ISO Code - optional              |                        |
 |`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`MtrCode`           |Integer  |         | Matrix Code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
@@ -198,8 +197,5 @@ Reads an analytic report based on Language
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`DateFrom`          | Date    | Start of the date range for Read                                  |
-|`DateTo`            |Date     | End of the date range for Read                                    |
-|`MtrCode`           |Integer  | Matrix Code                                                       |
-|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
-
+|`LngIsoCode         | String  | Language ISO Code                                 |
+|`LngCount`          |Date     | Count of analytics for the chosen language                                  |
