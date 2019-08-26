@@ -48,6 +48,7 @@ Creates a Reason Release
 | `RlsCode`|Int  | |Release Code |
 | `RsnCode`|String | |Reason Code |
 | `CmmValue`| String | |Comment Value |
+| `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
 
 **Return:** String with value of `success`
 
@@ -70,6 +71,7 @@ Updates a Reason Release
 | `RlsCode`|Int  | |Release Code |
 | `RsnCode`|String | |Reason Code |
 | `CmmValue`| String | |Comment Value |
+| `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
 
 **Return:** String with value of `success`
 
