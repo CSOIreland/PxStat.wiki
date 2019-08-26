@@ -139,6 +139,28 @@ Updates an Account
 
 <hr>
 
+## UpdateCurrent
+
+Updates a user's account to change email preferences for Workflow Notification. The username is taken automatically from the API call. 
+
+**Authentication:** `Windows` 
+
+**Privilege :** none 
+
+**Method:** `PxStat.Security.Account_API.Update`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`CcnNotificationFlag`| bool |true  |Flag to allow email notifications for Workflow|
+
+**Return:** String with value of `success`
+
+<hr>
+
+
+
 ## Delete
 
 Deletes an Account
