@@ -22,7 +22,7 @@ Check out the [Installation of Always Encrypted Certificate](Installation-of-Alw
 
 ![runadmin](https://user-images.githubusercontent.com/5030226/60881940-bcc1cb80-a23e-11e9-88cc-475996baa5da.png)
 
-### Open the `Deploy.ps1` script in **Windows PowerShell** and execute it.
+### Open the `src/db/deploy.ps1` script in **Windows PowerShell** and execute it.
 Follow the instruction on screen and provide the required information when prompted.
 This will create the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored Procedures`, `Jobs`.
 
