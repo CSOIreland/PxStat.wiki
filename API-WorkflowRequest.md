@@ -4,7 +4,7 @@
 
 ## Create
 
-Creates a Workflow Request 
+Creates a Workflow Request. Notification sent to Approvers' Group of the release. 
 
 **Authentication:** `Windows` 
 
