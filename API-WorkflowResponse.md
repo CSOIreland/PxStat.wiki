@@ -4,7 +4,7 @@
 
 ## Create
 
-Creates a Workflow Response 
+Creates a Workflow Response. On Approval, a Notification is sent to the Group  of the release and all Power Users. On Rejection, a Notification is sent to the Group of the release.
 
 **Authentication:** `Windows` 
 
