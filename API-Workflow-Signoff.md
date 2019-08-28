@@ -4,7 +4,7 @@
 
 ## Create
 
-Creates a Workflow Signoff.
+Creates a Workflow Signoff. On approval, a Notification is sent to the Group and Power Users of the release. On rejection, a Notification is sent to the Group of the release and all Power Users.
 
    Rules for Workflow Signoff:
      
