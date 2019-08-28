@@ -14,15 +14,13 @@ Sends a message to all members of the Groups passed in via the parameters. If no
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`GroupCodes` | String Array| null or empty| A code to describe the copyright owner of the statistical data |
+|`GroupCodes` | String Array| null or empty| A list of Group Codes which identify the Group Members to be emailed|
+|`Subject` | String| | The Email subject|
+|`Body` | String| | The Email Body|
 
-**Return:** `Array` [ `Object` ]
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CprCode`  | String  | A code to describe the Copyright owner of the statistical data  |
-|`CprValue` | String  | The name of the Copyright entity  |
-|`CprUrl`   | String  | The Url address of the Copyright entity |
-|`RlsCount`   | Int| The number of Releases using this Copyright |
+**Return:** String with value of `success`
 
 <hr>
+
+
