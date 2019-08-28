@@ -54,9 +54,8 @@
     * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
     * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
     * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)   
- * Notification
-   * Email
-    * [Temp](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
+  * Notification
+    * [Email](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
   * Settings
     * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
     * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
