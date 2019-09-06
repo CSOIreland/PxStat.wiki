@@ -118,7 +118,7 @@ Reads a list of Workflows that are in a state of Work In Progress
 
 **Privilege :** `Administrator` , `PowerUser`
 
-**Method:** `PxStat.Workflow.Workflow_API.WorkInProgress`
+**Method:** `PxStat.Workflow.Workflow_API.ReadWorkInProgress`
 
 **Parameters:**
 
