@@ -143,7 +143,7 @@ Validates a .px file
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | Signature|String  | |A validation token - returned if success |
-|FrqValue|String[]  | |An array of candidate dimensions |
+|FrqValue|String[]  | |An array of candidate dimensions. Returned if valid but no time dimension identified |
 
 ## Create
 
