@@ -142,7 +142,7 @@ Validates a .px file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| MtrInput|String  | |The contents of the px file (Base64) |
+| Signature|String  | |A validation token - returned if success |
 |GrpCode |String  | |The Group code |
 | Overwrite |Boolean| false |The Overwrite flag |
 
