@@ -144,15 +144,15 @@ Validates a .px file
 
 A descriptive error is returned when validation fails. 
 
-## Create
+## Validate
 
-Creates a matrix from the contents of a .px file
+Validates a .px file
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User`  
 
-**Method:** **Method:** `PxStat.Data.Matrix_API.Create`
+**Method:** **Method:** `PxStat.Data.Matrix_API.Validate`
 
 **Parameters:**
 
