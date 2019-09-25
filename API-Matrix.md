@@ -163,6 +163,7 @@ Creates a matrix from the contents of a .px file
 | :--- | :--- | :--- | :--- | 
 | MtrInput|String  | |The contents of the px file (Base64) |
 |GrpCode |String  | |The Group code |
+|FrqValue|String  | |The dimension value chosen as the time value where a TIMEVAL doesn't exist |
 | Overwrite |Boolean| false |The Overwrite flag |
 
 **Return:** String with value of `success`
