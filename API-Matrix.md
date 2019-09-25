@@ -140,6 +140,11 @@ Validates a .px file
 
 **Return:** String with value of `success`
 
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| MtrInput|String  | |The contents of the px file (Base64) |
+|GrpCode |String  | |The Group code |
+| Overwrite |Boolean| false |The Overwrite flag |
 
 ## Create
 
