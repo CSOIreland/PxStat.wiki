@@ -122,7 +122,8 @@ Returns the list of matrices base on the user profile
 
 ## Validate
 
-Validates a .px file
+Validates a .px file. If a validation error is identified then details are returned. 
+The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not specified then the user must choose which dimension is to serve as a time dimension. Therefore when this situation is identified, a list of candidate dimensions is returned to the user.
 
 **Authentication:** `Windows` 
 
