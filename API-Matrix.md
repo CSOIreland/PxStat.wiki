@@ -143,8 +143,7 @@ Validates a .px file
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | Signature|String  | |A validation token - returned if success |
-|GrpCode |String  | |The Group code |
-| Overwrite |Boolean| false |The Overwrite flag |
+|FrqValue|String[]  | |An array of candidate dimensions |
 
 ## Create
 
