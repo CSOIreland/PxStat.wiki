@@ -138,6 +138,7 @@ Validates a .px file
 |GrpCode |String  | |The Group code |
 
 **Return:** Object:
+
 | Name | Type | Default | Description  |
 | :--- | :--- |  :--- | 
 | Signature | String |  | A validation token - Sent when validation is a success | 
