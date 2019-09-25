@@ -36,7 +36,10 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
                         "href": "https://www.cso.ie"
                     },
                     "emergency": true,
-                    "language": "en",
+                    "language": {
+                          "code":"en",
+                          "name" : "English"
+                    },
                     "matrix": "LRM14"
                 },
                 "href": "https://data.cso.ie/data/LRM14",
