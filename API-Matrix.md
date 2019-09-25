@@ -144,8 +144,26 @@ Validates a .px file
 
 A descriptive error is returned when validation fails. 
 
+## Create
 
-<hr>
+Creates a matrix from the contents of a .px file
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
+
+**Method:** **Method:** `PxStat.Data.Matrix_API.Create`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| MtrInput|String  | |The contents of the px file (Base64) |
+|GrpCode |String  | |The Group code |
+| Overwrite |Boolean| false |The Overwrite flag |
+
+**Return:** String with value of `success`
+
 
 ## Create
 
