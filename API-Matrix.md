@@ -123,7 +123,7 @@ Returns the list of matrices base on the user profile
 ## Validate
 
 Validates a .px file. If a validation error is identified then details are returned. 
-The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not specified then the user must choose which dimension is to serve as a time dimension. Therefore when this situation is identified, a list of candidate dimensions is returned to the user.
+The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not specified then the user must choose which dimension is to serve as a time dimension. Therefore when this situation is identified, a list of candidate dimensions is returned to the user in the FrqValue array.
 
 **Authentication:** `Windows` 
 
@@ -137,6 +137,7 @@ The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not s
 | :--- | :--- | :--- | :--- | 
 | MtrInput|String  | |The contents of the px file (Base64) |
 |GrpCode |String  | |The Group code |
+|FrqValue |String  | |The chosen dimension to serve as a time value |
 | Overwrite |Boolean| false |The Overwrite flag |
 
 **Return:** String with value of `success`
