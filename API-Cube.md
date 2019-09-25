@@ -17,7 +17,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`language`  | String  | null or empty |ISO Language Code  |
-|`dateFrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
+|`datefrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
 
 **Return:** `json`
 
