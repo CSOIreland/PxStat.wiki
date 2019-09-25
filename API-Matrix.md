@@ -138,11 +138,9 @@ Validates a .px file
 |GrpCode |String  | |The Group code |
 
 **Return:** Object:
-
-| Name | Type | Default | Description|
-| :--- | :--- |  :--- | 
-| Signature | String |  | A validation token - Sent when validation is a success | 
-| FrqValue| String array |  | A list of candidate dimensions. The user will choose which one is the time dimension - Sent when validation is a success but no TIMEVAL is identified. |
+| Name | Type | Default | Description  |
+| MtrInput|String  | |The contents of the px file (Base64) |
+|GrpCode |String  | |The Group code |
 
 A descriptive error is returned when validation fails. 
 
