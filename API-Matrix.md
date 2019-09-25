@@ -119,30 +119,6 @@ Returns the list of matrices base on the user profile
 |`CcnUsername`     |String | Username |
 |`CreateDateTime`     |DateTime | Date and time of creation |
 
-<hr>
-
-## Validate
-
-Validates a .px file
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
-
-**Method:** `PxStat.Data.Matrix_API.Validate`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| MtrInput|String  | |The contents of the px file (Base64) |
-|GrpCode |String  | |The Group code |
-
-**Return:** Object:
-| Name | Type | Default | Description  |
-| MtrInput|String  | |The contents of the px file (Base64) |
-|GrpCode |String  | |The Group code |
-
-A descriptive error is returned when validation fails. 
 
 ## Validate
 
