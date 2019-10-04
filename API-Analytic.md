@@ -8,7 +8,7 @@ Read a summary of analytics
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Power User` 
+**Privilege :** `Administrator` , `Power User` , `Moderator` 
 
 **Method:** `PxStat.Security.Analytic_API.Read`
 
@@ -47,7 +47,7 @@ Reads an analytic report based on Browser
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Power User`  
+**Privilege :** `Administrator` , `Power User` , `Moderator` 
 
 **Method:** `PxStat.Security.Analytic_API.ReadBrowser`
 
@@ -79,7 +79,7 @@ Reads an analytic report based on Dates
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Power User`  
+**Privilege :** `Administrator` , `Power User` , `Moderator` 
 
 **Method:** `PxStat.Security.Analytic_API.ReadTimeline`
 
@@ -112,7 +112,7 @@ Read an analytic report based on Operating System
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Power User`  
+**Privilege :** `Administrator` , `Power User` , `Moderator` 
 
 **Method:** `PxStat.Security.Analytic_API.ReadOs`
 
@@ -145,7 +145,7 @@ Reads an analytic report based on Referrers
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator`  , `Power User`  
+**Privilege :** `Administrator` , `Power User` , `Moderator`  
 
 **Method:** `PxStat.Security.Analytic_API.ReadReferrer`
 
@@ -178,7 +178,7 @@ Reads an analytic report based on Language
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator`  , `Power User`  
+**Privilege :** `Administrator` , `Power User` , `Moderator` 
 
 **Method:** `PxStat.Security.Analytic_API.ReadLanguage`
 
