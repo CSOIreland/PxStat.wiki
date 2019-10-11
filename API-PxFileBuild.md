@@ -68,6 +68,13 @@ Create a PX-file
 |`FrqValue`  | String  | |Statistic Code |
 |`Period`  | Object Array| |List of Period objects (see below)|
 
+**Period:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrdCode`  | String  | |Period Code |
+|`PrdValue`  | String  | |Period Name|
+
 **Example Parameters:**
 <details>
 <summary>
