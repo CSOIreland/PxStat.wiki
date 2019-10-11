@@ -47,19 +47,19 @@ Example Parameters - Details
 
 
 
-## Validate Classification
+## Update
 <details>
 <summary>
-Validate Classification- Details
+Update- Details
 </summary>
 
-Validate Classification for Matrix Properties
+Update a px file
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Build.PxFileBuild_API.ValidateClassification`
+**Method:** `PxStat.Build.PxBuild_API.Update`
 
 **Parameters:**  [Object] (for each Language)
 
