@@ -21,7 +21,7 @@ Create a PX-file
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
 |`FrqCode`  | String  | | The Frequency |
 |`CprCode`  | String  || The Copyright Code |
-|`Dimension`  | Dimension|| Dimension object - see below |
+|`Dimension`  | Dimension|| Dimension object array - see below |
 
 **Dimension:**  [Object]
 
@@ -30,8 +30,8 @@ Create a PX-file
 |`LngIsoCode`  | String  | |Language ISO Code |
 |`MtrTitle`  | String  | |Matrix Title |
 |`MtrNote`  | String  | |Notes |
-|`Classification`  | Classification Object (see below)| |Classification object |
-|`Statistic`  | Statistic Object (see below)| |Statistic Object |
+|`Classification`  | Classification Object array (see below)| |Classification object |
+|`Statistic`  | Statistic Object array (see below)| |Statistic Object |
 |`Frequency`  | Frequency Object (see below)| |Frequency Object |
 |`StatisticLabel`  | String  | |Label for statistics |
 
@@ -39,7 +39,10 @@ Create a PX-file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LngIsoCode`  | String  | |Language ISO Code |
+|`ClsCode`  | String  | |Classification Code |
+|`ClsValue`  | String  | |Classification Value |
+|`ClsGeoUrl`  | String  | |Classification Geo url |
+|`Variable`  | Object array| |Variables (see below)|
 
 **Example Parameters:**
 <details>
