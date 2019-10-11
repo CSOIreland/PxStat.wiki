@@ -26,6 +26,13 @@ Create a PX-file
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`MtrCode`  | String  | |The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
+|`MtrCode`  | String  | |The Matrix Code |
+
 
 
 **Example Parameters:**
