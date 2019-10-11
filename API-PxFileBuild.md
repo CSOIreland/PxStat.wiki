@@ -23,6 +23,10 @@ Create a PX-file
 |`CprCode`  | String  || The Copyright Code |
 |`Dimension`  | Dimension|| Dimension object - see below |
 
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrCode`  | String  | |The Matrix Code |
+
 
 **Example Parameters:**
 <details>
