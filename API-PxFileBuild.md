@@ -168,7 +168,7 @@ Example Parameters - Details
 
 <hr>
 
-## Read Json Stat 
+## Read 
 <details>
 <summary>
  
