@@ -1,17 +1,17 @@
 
-## Validate Header
+## Create
 <details>
 <summary>
-Validate Header- Details
+Create- Details
 </summary>
 
-Validate Header of PX-file
+Create a PX-file
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Build.PxFileBuild_API.ValidateHeader`
+**Method:** `PxStat.Build.PxBuild_API.Create`
 
 **Parameters:**  [Object]
 
