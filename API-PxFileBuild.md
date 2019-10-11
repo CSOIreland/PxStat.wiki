@@ -44,12 +44,22 @@ Create a PX-file
 |`ClsGeoUrl`  | String  | |Classification Geo url |
 |`Variable`  | Object array| |Variables (see below)|
 
+
 **Variable:**  [Object]
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`VrbCode`  | String  | |Variable Code |
 |`VrbValue`  | String  | |Variable Value |
+
+**Statistic:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`SttCode`  | String  | |Statistic Code |
+|`SttValue`  | String  | |Statistic Name|
+|`SttUnit`  | String  | |Unit of measurement for the data point e.g number, percent, kg |
+|`SttDecimal`  | Integer| |Number of decimal places in the data point|
 
 
 **Example Parameters:**
