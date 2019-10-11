@@ -46,66 +46,6 @@ Example Parameters - Details
 <hr>
 
 
-## Validate Statistic
-<details>
-<summary>
-Validate Statistic- Details
-</summary>
-
-Validate Statistic for Matrix Properties
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
-
-**Method:** `PxStat.Build.PxFileBuild_API.ValidateStatistic`
-
-**Parameters:**  "Statistic" Array [Object] (for each Language)
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`SttCode`  | String  | |The Statistic Code|
-|`SttValue`  | String  || The Statistic Value |
-|`SttUnit`  | String  || The Statistic Unit |
-|`SttDecimal`  | String  || The Statistic Decimal|
-
-**Example Parameters:**
-<details>
-<summary>
-Example Parameters - Details
-</summary>
-
-```json
-{
-    "Statistic": [
-        {
-            "SttCode": "0001",
-            "SttValue": "Number of persons",
-            "SttUnit": "Number",
-            "SttDecimal": "1"
-        },
-        {
-            "SttCode": "0002",
-            "SttValue": "Percentage of persons",
-            "SttUnit": "%",
-            "SttDecimal": "6"
-        },
-        {
-            "SttCode": "0003",
-            "SttValue": "Percentage of area",
-            "SttUnit": "%",
-            "SttDecimal": "4"
-        }
-    ]
-}
-```
-</details>
-
-**Return:** String with value of `success`
-
-</details>
-
-<hr>
 
 ## Validate Classification
 <details>
