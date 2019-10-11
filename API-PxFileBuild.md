@@ -146,10 +146,11 @@ Return: PX-File - Details
 </details>
 
 <hr>
-## Read Json Stat 
+## Read
+
 <details>
 <summary>
-Read Json Stat  - Details
+Read  - Details
 </summary>
 
 Return Json Stat object from specivic PX-file
