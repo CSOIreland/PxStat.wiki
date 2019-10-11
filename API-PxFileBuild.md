@@ -45,57 +45,6 @@ Example Parameters - Details
 
 <hr>
 
-## Validate Dimension
-<details>
-<summary>
-Validate Dimension- Details
-</summary>
-
-Validate Dimension for Matrix Properties
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
-
-**Method:** `PxStat.Build.PxFileBuild_API.ValidateDimension`
-
-**Parameters:**  [Object]
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`MtrTitle`  | String  | |The Title |
-|`StatisticLabel`  | String  || The Statistic Label |
-|`CprValue`  | String  || The Copyright Value |
-|`FrqCode`  | String  || The Frequency Code |
-|`FrqValue`  | String  || The Frequency Value |
-|`MtrNote`  | String  || The Matrix Note |
-|`LngIsoCode`  | String  |`en*`| The LngIsoCode e.g. "en"|
-
-*This default may vary depending on API configuration
-**Example Parameters:**
-<details>
-<summary>
-Example Parameters - Details
-</summary>
-
-```json
-{
-    "CprValue": "Central Statistics Office, Ireland",
-    "FrqCode": "TLIST(A1)",
-    "FrqValue": "MatrixFrequencyValue",
-    "LngIsoCode": "en",
-    "MtrTitle": "MatrixTitle",
-    "MtrNote": "MatrixFrequencyNote",
-    "StatisticLabel": "MatrixLabel"
-}
-```
-</details>
-
-**Return:** String with value of `success`
-
-</details>
-
-<hr>
 
 ## Validate Statistic
 <details>
