@@ -113,7 +113,7 @@ Example Parameters - Details
 
 <hr>
 
-## Validate Period
+## ReadTemplate
 <details>
 <summary>
 Validate Period- Details
@@ -125,7 +125,7 @@ Validate Period for Matrix Properties
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Build.PxFileBuild_API.ValidatePeriod`
+**Method:** `PxStat.Build.PxBuild_API.Read`
 
 **Parameters:**  List of Period's
 
