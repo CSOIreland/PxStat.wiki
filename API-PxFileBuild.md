@@ -141,7 +141,6 @@ Return: PX-File - Details
 `".." ".." ".." `
 `".." ".." "..";`
 `"
-</details>
 
 </details>
 
