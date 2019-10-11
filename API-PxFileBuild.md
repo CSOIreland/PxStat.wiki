@@ -25,13 +25,13 @@ Create a PX-file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LngIsoCode`  | String  | |The Matrix Code |
-|`MtrTitle`  | String  | |The Matrix Code |
-|`MtrNote`  | String  | |The Matrix Code |
-|`Classification`  | String  | |The Matrix Code |
-|`Statistic`  | String  | |The Matrix Code |
-|`Frequency`  | String  | |The Matrix Code |
-|`StatisicLabel`  | String  | |The Matrix Code |
+|`LngIsoCode`  | String  | |Language ISO Code |
+|`MtrTitle`  | String  | |Matrix Title |
+|`MtrNote`  | String  | |Notes |
+|`Classification`  | Classification Object (see below)| |Classification object |
+|`Statistic`  | Statistic Object (see below)| |Statistic Object |
+|`Frequency`  | Frequency Object (see below)| |Frequency Object |
+|`StatisticLabel`  | String  | |Label for statistics |
 
 
 
