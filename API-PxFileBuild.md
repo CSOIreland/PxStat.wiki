@@ -23,6 +23,8 @@ Create a PX-file
 |`CprCode`  | String  || The Copyright Code |
 |`Dimension`  | Dimension|| Dimension object - see below |
 
+**Dimension:**  [Object]
+
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`LngIsoCode`  | String  | |Language ISO Code |
