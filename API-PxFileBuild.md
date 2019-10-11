@@ -19,10 +19,10 @@ Validate Header of PX-file
 | :--- | :--- | :--- | :--- | 
 |`MtrCode`  | String  | |The Matrix Code |
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
-|`LngIsoCode`  | String  |`en*` | The LngIsoCode e.g. "en" |
-|`format`  | String  |`px*`| The Frequency Code |
+|`FrqCode`  | String  | | The Frequency |
+|`CprCode`  | String  || The Copyright Code |
 
-*This default may vary depending on API configuration
+
 **Example Parameters:**
 <details>
 <summary>
