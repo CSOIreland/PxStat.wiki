@@ -35,7 +35,11 @@ Create a PX-file
 |`Frequency`  | Frequency Object (see below)| |Frequency Object |
 |`StatisticLabel`  | String  | |Label for statistics |
 
+**Classification:**  [Object]
 
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode`  | String  | |Language ISO Code |
 
 **Example Parameters:**
 <details>
