@@ -61,6 +61,12 @@ Create a PX-file
 |`SttUnit`  | String  | |Unit of measurement for the data point e.g number, percent, kg |
 |`SttDecimal`  | Integer| |Number of decimal places in the data point|
 
+**Frequency:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`FrqValue`  | String  | |Statistic Code |
+|`Period`  | Object Array| |List of Period objects (see below)|
 
 **Example Parameters:**
 <details>
