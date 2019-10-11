@@ -83,15 +83,70 @@ Example Parameters - Details
 
 ```json
 {
-    "MtrCode": "DX16",
-    "MtrOfficialFlag": true,
-    "LngIsoCode": "en",
-    "format": "px"
+    "jsonrpc": "2.0",
+    "method": "PxStat.Build.PxBuild_API.Create",
+    "params": {
+        "MtrCode": "TEST",
+        "MtrOfficialFlag": true,
+        "FrqCode": "TLIST(A1)",
+        "CprCode": "CSO",
+        "Dimension": [
+            {
+                "LngIsoCode": "en",
+                "MtrTitle": "test title",
+                "MtrNote": "My note",
+                "Classification": [
+                    {
+                        "ClsCode": "C02196V04140",
+                        "ClsValue": "Region",
+                        "ClsGeoUrl": "https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json",
+                        "Variable": [
+                            {
+                                "VrbCode": "IE04",
+                                "VrbValue": "Northern and Western"
+                            },
+                            {
+                                "VrbCode": "IE05",
+                                "VrbValue": "Southern"
+                            },
+                            {
+                                "VrbCode": "IE06",
+                                "VrbValue": "Eastern and Midland"
+                            }
+                        ]
+                    }
+                ],
+                "Statistic": [
+                    {
+                        "SttCode": "001",
+                        "SttValue": "My stat",
+                        "SttUnit": "%",
+                        "SttDecimal": "0"
+                    }
+                ],
+                "Frequency": {
+                    "FrqValue": "FVAL",
+                    "Period": [
+                        {
+                            "PrdCode": "2018",
+                            "PrdValue": "2018"
+                        },
+                        {
+                            "PrdCode": "2019",
+                            "PrdValue": "2019"
+                        }
+                    ]
+                },
+                "StatisticLabel": "Statistic"
+            }
+        ]
+    },
+    "id": "2"
 }
 ```
 </details>
 
-**Return:** String with value of `success` 
+**Return:** Px File
 
 </details>
 
