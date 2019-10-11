@@ -1,31 +1,3 @@
-Skip to content
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- 
-@neilfromcork 
-Learn Git and GitHub without any code!
-Using the Hello World guide, you’ll start a branch, write comments, and open a pull request.
-
-
-3
-41CSOIreland/PxStat
- Code Issues 0 Pull requests 0 Wiki Security Insights
-Compare: API PxFileBuild
-Showing  with 1,806 additions and 1,666 deletions.
- 285  API-PxFileBuild.md 
-@@ -140,295 +140,12 @@ Return: PX-File - Details
-`".." ".." ".." `
-`".." ".." ".." `
-`".." ".." "..";`
-`","CsvTemplate":""MATRIXTITLE CODE","MATRIXFREQUENCYVALUE(TLIST(A1)) CODE","CLASSIFICATIONSDX13VALUE(CLASSIFICATIONSDX13CODE) CODE"," VALUE""}`
-`"
-</details>
-</details>
-<hr>
 
 ## Validate Header
 <details>
