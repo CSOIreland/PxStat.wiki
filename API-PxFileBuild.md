@@ -160,7 +160,7 @@ Example Parameters - Details
 Update- Details
 </summary>
 
-Update a px file
+Update a px file. New data for a period(s) may be added or data for existing periods may be updated. Other properties may be updated as outlined below.
 
 **Authentication:** `Windows` 
 
@@ -200,7 +200,7 @@ Update a px file
 |`FrqValue`  | String  | |Statistic Code |
 |`Period`  | Object Array| |List of Period objects (see below)|
 
-**Period:**  [Object]
+**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
