@@ -402,16 +402,14 @@ Example Parameters - Details
 ## Read
 <details>
 <summary>
-Reads a CSV template to allow the front end to create an array of Data objects (see Update)
+Reads a px file as an array of json-stat objects. There will be one json-stat object for each language in the px file. 
 </summary>
-
-Validate Period for Matrix Properties
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Build.PxBuild_API.ReadTemplate`
+**Method:** `PxStat.Build.PxBuild_API.Read`
 
 **Parameters:**  
 
@@ -437,7 +435,7 @@ Example Parameters - Details
 ```
 </details>
 
-**Return:**  CSV Template object
+**Return:**  json-stat array corresponding to the px file
 
 </details>
 
