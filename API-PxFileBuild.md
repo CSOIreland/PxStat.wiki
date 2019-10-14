@@ -399,7 +399,7 @@ Example Parameters - Details
 
 <hr>
 
-## ReadTemplate
+## Read
 <details>
 <summary>
 Reads a CSV template to allow the front end to create an array of Data objects (see Update)
