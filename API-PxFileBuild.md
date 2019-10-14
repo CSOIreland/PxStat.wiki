@@ -168,13 +168,16 @@ Update a px file
 
 **Method:** `PxStat.Build.PxBuild_API.Update`
 
-**Parameters:**  [Object] (for each Language)
+**Parameters:**  [Object] 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`ClsCode`  | String  | |The Classification Code|
-|`ClsValue`  | String  || The Classification Value |
-|`ClsGeoUrl`  | String  || The Classification Geo Url|
+|`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
+|`format`  | String  || "px" or "json"|
+|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conforTIm to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Variable`  | Array [Object] || The Classification Variable's list|
+|`Variable`  | Array [Object] || The Classification Variable's list|
 |`Variable`  | Array [Object] || The Classification Variable's list|
 
 `Variable`
