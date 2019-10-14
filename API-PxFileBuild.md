@@ -192,13 +192,35 @@ Update a px file
 |`Frequency`  | Frequency Object | |Frequency Object(see below) |
 |`StatisticLabel`  | String  | |Label for statistics |
 
-`Variable`
+
+**Frequency:**  [Object]
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`VrbCode`  | String  | |The Variable Code|
-|`VrbValue`  | String  || The Variable Value |
+|`FrqValue`  | String  | |Statistic Code |
+|`Period`  | Object Array| |List of Period objects (see below)|
 
+**Period:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrdCode`  | String  | |Period Code |
+|`PrdValue`  | String  | |Period Name|
+
+**Classification:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`ClsCode`  | String  | |Classification Code |
+|`ClsGeoUrl`  | String  | |Classification Geo url |
+
+**Data:**  [Object array] Note - Each item represents an individual data point that is being added/amended. Each data point will have one statistic and one time period and one or more classifications. The number of items in the object will therefore depend on the number of classifications in the matrix. 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`_Statistic Code_`  | String  | |The value corresponding to _Statistic Code_ |
+|`_Frequency Code_`  | String  | |The value corresponding to _Frequency Code_|
+|`_Classification Code_`  | String  | |The variable value corresponding to _Classification Code_ for this data point|
 
 **Example Parameters:**
 <details>
