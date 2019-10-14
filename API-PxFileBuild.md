@@ -218,9 +218,9 @@ Update a px file
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`_Statistic Code_`  | String  | |The value corresponding to _Statistic Code_ |
-|`_Frequency Code_`  | String  | |The value corresponding to _Frequency Code_|
-|`_Classification Code_`  | String  | |The variable value corresponding to _Classification Code_ for this data point|
+| _Statistic Code_  | String  | |The value corresponding to _Statistic Code_ |
+| _Frequency Code_  | String  | |The value corresponding to _Frequency Code_|
+| _Classification Code_  | String  | |The variable value corresponding to _Classification Code_ for this data point|
 
 **Example Parameters:**
 <details>
