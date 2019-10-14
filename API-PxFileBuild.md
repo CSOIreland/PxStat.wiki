@@ -222,6 +222,8 @@ Update a px file
 | _Frequency Code_  | String  | |The value corresponding to _Frequency Code_|
 | _Classification Code_  | String  | |The variable value corresponding to _Classification Code_ for this data point|
 
+The Classification Code entry will be repeated for each Classification in the Matrix
+
 **Example Parameters:**
 <details>
 <summary>
@@ -229,25 +231,121 @@ Example Parameters - Details
 </summary>
 
 ```json
-{
-    "ClsCode": "ClassificationsCode",
-    "ClsValue": "ClassificationsValue",
-    "ClsGeoUrl": "",
-    "Variable": [
-        {
-            "VrbCode": "01",
-            "VrbValue": "State"
-        },
-        {
-            "VrbCode": "02",
-            "VrbValue": "Dublin"
-        },
-        {
-            "VrbCode": "03",
-            "VrbValue": "Cork"
-        }
-    ]
-}
+ {
+        "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkxMDA5IDE1OjQ1IjsNCk9GRklDSUFMLVNUQVRJU1RJQ1M9Ik5PIjsNCkRFQ0lNQUxTPTE7DQpNQVRSSVg9IlNQUTIzIjsNClNVQkpFQ1QtQVJFQT0ibi9hIjsNClNVQkpFQ1QtQ09ERT0iTkEiOw0KREVTQ1JJUFRJT049IlRoaXMgaXMgdGhlIGFtZW5kZWQgdGl0bGUiOw0KVElUTEU9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSAoVHlwZSBvZiBTcG9ydCxQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzKSI7DQpDT05URU5UUz0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwgYWN0aXZpdHkgKCUpIjsNClVOSVRTPSIlIjsNClNUVUI9IlF1YXJ0ZXIiOw0KSEVBRElORz0iVHlwZSBvZiBTcG9ydCIsIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiOw0KVkFMVUVTKCJRdWFydGVyIik9IjIwMTNRMiIsIjIwMTNRM2VuIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpUSU1FVkFMKCJRdWFydGVyIik9VExJU1QoUTEpLCIyMDEzUTIiLCIyMDEzUTMiOw0KQ09ERVMoIlR5cGUgb2YgU3BvcnQiKT0iMDIiLCIwMyIsIjA0IjsNCkNPREVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IjEiLCIyIiwiMyI7DQpET01BSU4oIlR5cGUgb2YgU3BvcnQiKT0iU1BTUE9SVCI7DQpET01BSU4oIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiKT0iQ05KT0JTIjsNCk1BUCgiVHlwZSBvZiBTcG9ydCIpPSJodHRwczovL2Nkbi5jc28uaWUvY2xpZW50LzIuMC4wL21hcC9lbi9pZV9udXRzMi5qc29uIjsNClNPVVJDRT0iQ2VudHJhbCBTdGF0aXN0aWNzIE9mZmljZSwgSXJlbGFuZCI7DQpOT1RFWD0iVGhpcyBpcyBhIG5ldyB0ZXN0IG5vdGUiOw0KREFUQT0NCjExLjMgMTIuNyA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA3Ny4zIA0KMTEuMSAxLjEgMy4zIDQuNCA1LjUgNi42IDcuNyA3LjggNzcuOTs=",
+        "format": "px",
+        "FrqValueTimeval": "Quarter",
+        "FrqCodeTimeval": "TLIST(Q1)",
+        "MtrOfficialFlag": true,
+        "CprCode":"CSO",
+        "MtrCode":"SPQ23x",
+        "Dimension": [
+            {
+                "LngIsoCode": "en",
+                "MtrTitle": "This is the amended title",
+                "MtrNote": "This is a new test note",
+                "StatisticLabel": "StatisticXXX",
+                "Frequency": {
+                    "FrqValue": "3month",
+                    "Period": [
+                        {
+                            "PrdCode": "2013Q3",
+                            "PrdValue": "2013Q3en"
+                        }
+                    ]
+                },
+                "Classification": [
+                    {
+                        "ClsCode": "SPSPORT",
+                        "ClsGeoUrl": "https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json"
+                    },
+                    {
+                        "ClsCode": "CNJOBS",
+                        "ClsGeoUrl": null
+                    }
+                ]
+            }
+        ],
+        "Data": [
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "2",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "02",
+                "VALUE": "1.1"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "02",
+                "VALUE": "3.3"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "03",
+                "VALUE": "4.4"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "2",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "03",
+                "VALUE": "5.5"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "03",
+                "VALUE": "6.6"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "04",
+                "VALUE": "7.7"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "2",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "04",
+                "VALUE": "7.8"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "02",
+                "VALUE": "11.1"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "04",
+                "VALUE": "77.9"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q2",
+                "SPSPORT": "02",
+                "VALUE": "11.3"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q2",
+                "SPSPORT": "04",
+                "VALUE": "77.3"
+            }
+        ]
+    }
 ```
 </details>
 
