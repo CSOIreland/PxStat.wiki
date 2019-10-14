@@ -175,10 +175,22 @@ Update a px file
 |`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
 |`format`  | String  || "px" or "json"|
 |`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
-|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conforTIm to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
-|`Variable`  | Array [Object] || The Classification Variable's list|
-|`Variable`  | Array [Object] || The Classification Variable's list|
-|`Variable`  | Array [Object] || The Classification Variable's list|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`MtrOfficialFlag`  | boolean || Indicates if this is an Official Statistic|
+|`CprCode`  | String || Copyright code (where it needs to be amended)|
+|`MtrCode`  | String|| Matrix code (where it needs to be amended)|
+|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
+
+**Dimension:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode`  | String  | |Language ISO Code |
+|`MtrTitle`  | String  | |Matrix Title |
+|`MtrNote`  | String  | |Notes |
+|`Classification`  | Classification Object array | |Classification objects (see below)|
+|`Frequency`  | Frequency Object | |Frequency Object(see below) |
+|`StatisticLabel`  | String  | |Label for statistics |
 
 `Variable`
 
