@@ -70,8 +70,22 @@ The _look & feel_ of the front-end interface can be easily changed via **Bootstr
 The system behavior can be tailored to the most stringent and different business requirements.
 
 ### Security
-The system supports and includes several Security layers: **SSL Connection**, **Access Control**, **Confidential Computing** (Encryption) and **Data Anonymization**.
-* 
- 
-Security of a SaaS application has to be looked as a comprehensive integrated engine that connects the subscription, tenant level security, usage restrictions, data restrictions, encryptions, user and role level privileges. Taking a holistic view of all these aspects in the design of security architecture is the key step for a successful SaaS application. Having this consolidated as a unified engine not only helps in manageability of the system but also facilitates changes in a systematic manner.
+The system supports and includes several Security layers: **SSL Connection**, **Access Control**, **Encryption (Confidential Computing)** and **Data Anonymization**.
+
+#### SSL Connection
+Both the **Client tier** and the **Server tier** support the adoption of the **HTTPS** protocol.
+**N.B.** It is highly recommended to implement SSL over HTTPS.
+
+#### Access Control
+Access to the system is provided either trough an **Anonymous** or **Authenticated** connection.
+* Anonymous (aka _Public_) connections  have limited access only to fully **Public APIs**.
+* Authenticated (aka _Private_) connections have access to both fully public APIs and a sub-set of **Private APIs** depending on the User's privileges (_Administrator_, _Power User_, _Moderator_).
+
+#### Encryption (Confidential Computing)
+Encryption is a core feature of the system to guarantee the confidentiality of the data.
+PxStat uses the most advanced type of Encryption called [Always Encrypted](https://docs.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-2016), also known as _Confidential Computing_. This offers high performance combined with top security during the entire process.
+
+**Data Anonymization**
+Where applicable, data is aggregated and anonimised follwoing the [GDPR](https://eugdpr.org) directives.
+An example are the PII (_Personally identifiable information_) collected and elaborated by the **Analitics **engine.
 
