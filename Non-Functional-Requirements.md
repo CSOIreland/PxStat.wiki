@@ -88,7 +88,7 @@ Where applicable, data is aggregated and anonymised following the [GDPR](https:/
 An example are the PII (_Personally identifiable information_) collected and elaborated by the **Analitics** engine.
 
 ### Extendability
-PxStat can be used out of the box and has the distinct advantage to be distributed under the **Open Source** [MIT Licence](https://opensource.org/licenses/MIT). This allows anybody inspecting, reviewing and assessing the code, as well as to amending, fixing, extending and ever re-distributing the product.
+PxStat can be used out of the box and has the distinct advantage to be distributed under the **Open Source** [MIT Licence](https://github.com/CSOIreland/PxStat/blob/master/LICENSE). This allows anybody inspecting, reviewing and assessing the code, as well as to amending, fixing, extending and ever re-distributing the product.
 
 The system is based on **Modular Components** that can be easily enabled/disabled simply trough configuration.
 Modularity allows the system to be extended minimizing the risk of compromising any of the existing features.
