@@ -65,5 +65,16 @@ PxStat allows to manage and disseminate statistical data-sets coming from differ
 This allows to run PxStat as a Multi-Tenancy solution, by hosting and attributing data-sets to different sources (Copyrights). For example, this allow a NSI (National Statistical Institute) to publish data-sets on behalf of different Government Departments against each relevant Source. 
 
 ### Configurability
+PxStat comes as a **White-Label** product fully configurable and customisable.
+The _look & feel_ of the front-end interface can be easily changed via **Bootstrap** and the system configuration is achieved via JSON & XML.
+The system behavior can be tailored to the most stringent and different business requirements.
 
+### Security
+The system supports and includes several Security layers: **SSL Connection**, **Access Control**, **Confidential Computing** (Encryption) and **Data Anonymization**.
+
+ 
+Security of a SaaS application has to be looked as a comprehensive integrated engine that connects the subscription, tenant level security, usage restrictions, data restrictions, encryptions, user and role level privileges. Taking a holistic view of all these aspects in the design of security architecture is the key step for a successful SaaS application. Having this consolidated as a unified engine not only helps in manageability of the system but also facilitates changes in a systematic manner.
+
+
+The configuration around the Server 
 SaaS model of delivering applications inherently brings in the complexity of addressing multiple, (sometimes) conflicting requirements. Many SaaS applications continue to remain in single tenant/hosted model due to this reason. However, when carefully analyzed and designed, each layer of the SaaS application can be built with sufficient configurable options, which can help in achieving the customer specific requirements through configurability instead of hardcoding. The standard layers that have to be considered for configurability are UI, Branding, Authentication, Role/Privileges, business rules, business processes, integration and database.
