@@ -35,8 +35,8 @@ Each solution has its own Pros & Cons, some highlighted here:
 * VMs are considered a suitable option to distribute resources and optimize costs. However, consider that VMs may require software licenses.
 
 #### Performance
-
-This factor should be considered if your organization works with a large amount of data which needs to be constantly processed. Physical servers are far more powerful and efficient than VMs, due to the fact that VMs are prone to performance issues as a result of an overflow of virtual servers in a physical machine. Thus, a physical machine and a virtual machine, both having the same hardware and software resources and capabilities, cannot perform on the same level. If your organization runs operations which require the use of computing resources to the fullest extent, a physical server is the optimal choice.
+* Generally speaking PMs are usually more powerful than VMs, but also more inefficient.
+* Performance can be easily tuned in VMs, achieving optimum results based on the business needs, while PMs are hard to enhance.
 
 ### Client tier
 The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and it technically requires a low power to run because it serves only static content. 
