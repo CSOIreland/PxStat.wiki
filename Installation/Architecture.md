@@ -1,6 +1,6 @@
-[Home](Home) / [Installation](Installation) / [Architecture](Architecture)
+[Home](Home) / [Requirements](Requirements) / [Architecture](Architecture)
 
-### The PxStat Application `Architecture` Server, Client, Cache, Data Base Architecture, Infrastructure and Configuration.
+Here you can find information about the **Multi-Tier Architecture** of PxStat.
 
 ### Multi-Tier Architecture
 
