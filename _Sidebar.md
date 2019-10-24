@@ -3,8 +3,8 @@
 
   * [Home](Requirements)
   * [Architecture](Architecture)
-  * [Hardware Requirements](Hardware-Requirements)
-  * [Software Requirements](Software-Requirements)
+  * [Hardware](Hardware-Requirements)
+  * [Software](Software-Requirements)
  </details>
 
  <details>
