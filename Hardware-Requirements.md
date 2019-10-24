@@ -1,7 +1,11 @@
 [Home](Home) / [Requirements](Requirements) / [Hardware-Requirements](Hardware-Requirements)
 
-The hardware requirements vary for each Tier, depending on the expected workload and OS (Operating System). 
-The recommendations are based on the following requirements:
+The hardware requirements vary for each Tier, depending on the chosen Architecture, Infrastructure and OS (Operating System). These recommendations are based on the [Architecture](Architecture) in **Configuration (B)** and they are intended for general understanding only. 
+
+Please raise a new [Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) as **General Query** in GitHub to inquiry about your specific requirements, based on:
+* Size and number of your data-sets
+* Number of `Administrators`/`Power Users`/`Moderators` managing the system
+* Expected Web traffic, preferably broken down by Users and M2M (_Machine To Machine_)
 
 <details>
 <summary>Minimum Requirements</summary>
@@ -17,15 +21,6 @@ The recommendations are based on the following requirements:
 * Hosting data-sets of any size, up to few million data cells each. (Please note the number of data-sets is almost irrelevant)
 * Having hundreds of `Administrators`/`Power Users`/`Moderators` managing the system
 * Expecting a moderate/intense Web traffic coming from both Users and M2M (_Machine To Machine_) queries
-</details>
-
-<details>
-<summary>Custom Requirements</summary>
-
-Please raise a new [Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) as **General Query** in GitHub to inquiry about your custom requirements, based on:
-* Size and number of your data-sets
-* Number of `Administrators`/`Power Users`/`Moderators` managing the system
-* Expected Web traffic, preferably broken down by Users and M2M (_Machine To Machine_)
 </details>
 
 ### Physical Vs Virtual Machines
@@ -87,48 +82,48 @@ Each solution has its own Pros & Cons, please find below some general informatio
 * Performance can be easily tuned in VMs, achieving optimum results based on the business needs, while PMs are hard to enhance.
 </details>
 
+![image](https://user-images.githubusercontent.com/53212047/67475598-6726f880-f64e-11e9-878d-a75ff598209d.png)
+
 ### Client tier
-The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and the hardware requirements are generally low because it serves only static content. 
-Both p
- run on any Operating System and Web Server. The present documentation is based on a Microsoft environment:
+The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and the hardware requirements are within the **low-level** because it serves only static content. 
 
-* **Windows Server 2012 R2 Standard** (or higher)
-* **IIS 8.5 - Internet Information Services** (or higher)
+#### Minimum Requirements
+* **CPU**: 1
+* **RAM**: 4 GB
+* **HDD**: 50 GB
 
-**N.B.** It is recommended to have an **SSL Certificate** for the system to run over **HTTPS**.
- 
-### Server tier
+#### Standard Requirements
+* **CPU**: 2
+* **RAM**: 8 GB
+* **HDD**: 50 GB
 
-The Server tier requires a .NET Framework which is Microsoft native.
-The good news is that the .NET Framework is available on Linux too, please check out the [Mono-Project](https://www.mono-project.com).
-The present documentation is based on a Microsoft environment:
+### Server + Cache tier
+The Server tier runs C# code over the Microsoft .NET Framework having hardware requirements of **medium-level** because it process server-side code. The Cache tier is based on the [MemCacheD](https://en.wikipedia.org/wiki/Memcached) module and the requirements are mainly around Memory/RAM.
 
-* **Windows Server 2012 R2 Standard** (or higher)
-* **IIS 8.5 - Internet Information Services** (or higher)
-* **.NET Framework 4.7.2 Runtime**
+**N.B.** The amount of RAM depends on the number and size of data-sets to store in Cache.
 
-**N.B.** It is recommended to have an **SSL Certificate** for the system to run over **HTTPS**.
+#### Minimum Requirements
+* **CPU**: 2
+* **RAM**: 8 GB
+* **HDD**: 50 GB
 
-### Cache tier (optional)
-
-The Cache tier is based on the popular [MemCacheD](https://memcached.org) solution. 
-This is a free & open source, high-performance, distributed memory object caching system.
-
-The latest stable version for Unix environments can be found on the Official MemCacheD website.
-The present documentation is based on a Microsoft environment and you can find the latest Windows binaries at https://github.com/nono303/memcached
-
-The present documentation is based on:
-* **MemCacheD 1.5.15** (or higher)
-* **NSSM 2.24** (Non-Sucking Service Manager) (or higher) 
-
-**N.B.** The NSSM is recommended in order to run MemCacheD as a Service
+#### Standard Requirements
+* **CPU**: 4
+* **RAM**: 32 GB
+* **HDD**: 50 GB
 
 ### DB tier 
+The Database tier is based on the **Microsoft SQL Server** with hardware requirements of **high-level**.
+Please add into the equation also any backup requirements.
 
-The Database tier is based on the **SQL server** solution and the present documentation is based on a Microsoft environment:
-* **SQL Server 2016 (Standard Edition)** (or higher) 
-* **SQL Server Management Studio v.17.4** (or higher).
+**N.B.** The HDD/SDD volume depends on the number and size of data-sets to store in the database.
 
-**N.B.** The version **2016 (Standard Edition)** (or higher) is required in order to avail of the **Always Encrypted** feature.
+#### Minimum Requirements
+* **CPU**: 4
+* **RAM**: 32 GB
+* **HDD**: 60 GB
 
-If you look for running SQL Server on Linux, then you can check out the [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-2017)
+#### Standard Requirements
+* **CPU**: 8
+* **RAM**: 64 GB
+* **HDD**: 120 GB (SDD preferably)
