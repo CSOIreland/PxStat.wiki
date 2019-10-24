@@ -1,10 +1,16 @@
  <details>
+<summary>Requirements</summary>
+
+  * [Home](Requirements)
+  * [Architecture](Architecture)
+  * [Hardware Requirements](Hardware-Requirements)
+  * [Software Requirements](Software-Requirements)
+ </details>
+
+ <details>
 <summary>Installation</summary>
 
-  * [Home](https://github.com/PC-Axis/PxStat/wiki/Installation)
-
-  * [Architecture](Architecture)
-  * [Requirements](Installation-Requirements)
+  * [Home](Installation)
   * [Client Tier](Installation-of-Client-tier)
   * [Server Tier](Installation-of-Server-tier)
   * [Cache Tier](Installation-of-Cache-tier)
