@@ -11,7 +11,7 @@ Non Functional Requirements (NFR) cut across the software functionality, spannin
 Data Dissemination is an _on-demand business model_ where it's difficult to predict the load on the system. 
 PxStat is designed to work also on **Virtual Environments** (self or cloud hosted), taking  advantage of the on-demand resource consumption model, in order to scale up and down resources efficiently and quickly.
 
-The system is also based on **Modular Components**. It is possible to enable/disable modules according to business needs as well as integrate new modules easily to future proof and extend the life-cycle of the system.
+The system is also based on **Modular Components**. It is possible to enable/disable modules according to business needs as well as to integrate new modules easily to future proof and extend the life-cycle of the system.
 
 ### Performance
 PxStat keeps up with the constant increase of internet speed and variety of devices available by offering a full _responsive_ and _lightweight_ interface based on the popular [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)) framework.
@@ -40,10 +40,10 @@ PxStat provides auditing and monitoring across different tools: **Logging**, **T
 
 #### Logging
 All events are automatically logged depending on the selected threshold: **INFO**, **DEBUG**, **ERROR**, **FATAL**. 
-The logs are stored in the **Database** and they are available to the **Administrators** (only) via a friendly Web interface.
+The logs are stored in the **Database** and they are available to the **Administrators** (only) via a web interface.
 
 #### Tracing
-All user activities are automatically traced and recorded in the **Database** providing a full spectrum view of the system utilization. The following information are available to the **Administrators** (only) via a friendly Web interface:
+All user activities are automatically traced and recorded in the **Database** providing a full spectrum view of the system utilization. The following information are available to the **Administrators** (only) via a web interface:
 * Date/Time
 * User details
 * User privilege
@@ -52,7 +52,7 @@ All user activities are automatically traced and recorded in the **Database** pr
 * API Request (Method and Parameters)
 
 #### Analytics
-The system automatically collects the following analytical information about the consumption of data-sets by the general public:
+The system automatically collects the following analytical information about the consumption of data-sets by the general public. The following information are available to all authenticated users **Administrators**, **Power Users** and **Moderators** via a web interface:
 * Hits over time by Users, Bots (Search Engines), M2M (Machine to Machine)
 * Referrer
 * Browser
@@ -62,7 +62,7 @@ The system automatically collects the following analytical information about the
 ### Multi-Tenancy
 PxStat allows to manage and disseminate statistical data-sets coming from different sources.
 
-This allows to run PxStat as a Multi-Tenancy solution, by hosting and attributing data-sets to different sources (Copyrights). For example, this allow a NSI (National Statistical Institute) to publish data-sets on behalf of different Government Departments against each relevant Source. 
+This allows to run PxStat as a Multi-Tenancy solution, by hosting and attributing data-sets to different sources (Copyrights). For example, this allows a NSI (National Statistical Institute) to publish data-sets on behalf of different Government Departments and attributing Copyrights against the relevant Sources. 
 
 ### Configurability
 PxStat comes as a **White-Label** product fully configurable and customisable.
@@ -70,11 +70,12 @@ The _look & feel_ of the front-end interface can be easily changed via **Bootstr
 The system behavior can be configure to different business requirements.
 
 ### Security
-The system supports and includes several Security layers: **SSL Connection**, **Access Control**, **Encryption (Confidential Computing)** and **Data Anonymization**.
+The system supports and includes several Security layers: **SSL Connection**, **Access Control**, **Encryption (Confidential Computing)** and **Data Anonymisation**.
 
 #### SSL Connection
 Both the **Client tier** and the **Server tier** support the adoption of the **HTTPS** protocol.
-**N.B.** It is highly recommended to implement SSL over HTTPS.
+
+**N.B.** SSL over HTTPS is highly recommended.
 
 #### Access Control
 Access to the system is provided either trough an **Anonymous** or **Authenticated** connection.
@@ -83,14 +84,14 @@ Access to the system is provided either trough an **Anonymous** or **Authenticat
 
 #### Encryption (Confidential Computing)
 Encryption is a core feature of the system to guarantee the confidentiality of the data.
-PxStat uses the most advanced type of Encryption called [Always Encrypted](https://docs.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-2016), also known as _Confidential Computing_. This offers high performance combined with top security during the entire process.
+PxStat uses one of the most advanced type of Encryption called [Always Encrypted](https://docs.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-2016), also known as _Confidential Computing_. This offers high performance combined with top security during the entire process.
 
-**Data Anonymization**
-Where applicable, data is aggregated and anonimised follwoing the [GDPR](https://eugdpr.org) directives.
+#### Data Anonymisation
+Where applicable, data is aggregated and anonymised following the [GDPR](https://eugdpr.org) directives.
 An example are the PII (_Personally identifiable information_) collected and elaborated by the **Analitics** engine.
 
 ### Extendability
-PxStat can be used out of the box and has the distinct advantage is that it's distributed under the **Open Source** [MIT Licence](https://opensource.org/licenses/MIT). This allows the community to amend, fix, extend and ever re-distribute the product.
+PxStat can be used out of the box and has the distinct advantage to be distributed under the **Open Source** [MIT Licence](https://opensource.org/licenses/MIT). This allows anybody inspecting, reviewing and assessing the code, as well as to amending, fixing, extending and ever re-distributing the product.
 
 The system is based on **Modular Components** that can be easily enabled/disabled simply trough configuration.
 Modularity allows the system to be extended minimizing the risk of compromising any of the existing features.
