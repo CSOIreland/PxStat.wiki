@@ -1,8 +1,6 @@
-[Home](Home) / [Installation](Installation) / [Requirements](Installation-Requirements)
+[Home](Home) / [Requirements](Requirements) / [Software Requirements](Software-Requirements)
 
-### The PxStat Application Server, Client, Cache, Data Base Requirements.
-
-The following are the minimum requirements for each Tier.
+The following are the minimum software requirements for each Tier.
 
 ### Client tier
 The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and can technically run on any Operating System and Web Server. The present documentation is based on a Microsoft environment:
