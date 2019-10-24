@@ -2,11 +2,6 @@
 
 The hardware requirements vary for each Tier, depending on the chosen Architecture, Infrastructure and OS (Operating System). These recommendations are based on the [Architecture](Architecture) in **Configuration (B)** and they are intended for general understanding only. 
 
-Please raise a new [Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) as **General Query** in GitHub to inquiry about your specific requirements, based on:
-* Size and number of your data-sets
-* Number of `Administrators`/`Power Users`/`Moderators` managing the system
-* Expected Web traffic, preferably broken down by Users and M2M (_Machine To Machine_)
-
 <details>
 <summary>Minimum Requirements</summary>
 
@@ -21,6 +16,15 @@ Please raise a new [Issue](https://github.com/CSOIreland/PxStat/issues/new/choos
 * Hosting data-sets of any size, up to few million data cells each. (Please note the number of data-sets is almost irrelevant)
 * Having hundreds of `Administrators`/`Power Users`/`Moderators` managing the system
 * Expecting a moderate/intense Web traffic coming from both Users and M2M (_Machine To Machine_) queries
+</details>
+
+<details>
+<summary>Custom Requirements</summary>
+
+Please raise a new [Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) as **General Query** in GitHub to inquiry about your specific requirements, based on:
+* Size and number of your data-sets
+* Number of `Administrators`/`Power Users`/`Moderators` managing the system
+* Expected Web traffic, preferably broken down by Users and M2M (_Machine To Machine_)
 </details>
 
 ### Physical Vs Virtual Machines
