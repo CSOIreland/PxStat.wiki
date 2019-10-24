@@ -1,4 +1,4 @@
-[Home](Home) / [Requirements](Requirements) / [Hardware-Requirements](Hardware-Requirements)
+[Home](Home) / [Requirements](Requirements) / [Hardware Requirements](Hardware-Requirements)
 
 The hardware requirements vary for each Tier, depending on the chosen Architecture, Infrastructure and OS (Operating System). These recommendations are based on the [Architecture](Architecture) in **Configuration (B)** and they are intended for general understanding only. 
 
