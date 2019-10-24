@@ -4,10 +4,10 @@
 
 ### Multi-Tier Architecture
 
-The core-system is based on a Three-Tier architecture with an optional Tier for the Caching:
+The core-system is based on a Four-Tier architecture:
 1. **Client**
 2. **Server**
-3. **Cache** (optional)
+3. **Cache**
 4. **DB**
 
 ![image](https://user-images.githubusercontent.com/5030226/60878652-ffcc7080-a237-11e9-8ddc-e15f973b14b2.png)
@@ -21,8 +21,8 @@ The coding language adopted is [C#](https://en.wikipedia.org/wiki/C_Sharp_(progr
 
 _If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)_
 
-### Cache (optional)
-The Cache tier is optional and it enables the server-side caching, to speed up Web-Service requests against the Server tier, reduce the network traffic between the Server / DB tiers and scale down the workload on the DB tier.
+### Cache
+The Cache tier enables the server-side caching, to speed up Web-Service requests against the Server tier, reduce the network traffic between the Server / DB tiers and scale down the workload on the DB tier.
 The technology behind is [MemCacheD](https://en.wikipedia.org/wiki/Memcached), available for both Linux and Windows.
 
 ### DB
