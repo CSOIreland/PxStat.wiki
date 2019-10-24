@@ -1,6 +1,6 @@
 [Home](Home) / [Requirements](Requirements) / [Architecture](Architecture)
 
-Here you can find information about the **Multi-Tier Architecture** of PxStat.
+Here you can find information about the PxStat **Architecture**.
 
 ### Multi-Tier Architecture
 
