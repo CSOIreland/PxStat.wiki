@@ -3,6 +3,7 @@
 
   * [Home](Requirements)
   * [Architecture](Architecture)
+  * [Non Functional](Non-Functional-Requirements) 
   * [Hardware](Hardware-Requirements)
   * [Software](Software-Requirements)
  </details>
