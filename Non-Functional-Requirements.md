@@ -35,15 +35,15 @@ The APIs (Web-Services) are based on the [JSON-RPC 2.0](https://www.jsonrpc.org/
 
 Integration is never ending and the evaluation of integrating with [RDF](https://www.w3.org/RDF/) (Semantic Web), [Tableau](https://www.tableau.com/) and [Power BI](https://powerbi.microsoft.com) has already started.
 
-### Auditing
-PxStat provides auditing across 3 tools: **Logging**, **Tracing**, **Analytics**. The information collected can then be used for monitoring, collecting analytical information, address issues, resolve conflicts and to ensure that all the user and system actions are thoroughly recorded and stored properly so that it’s easy to trace and identify the exact sequence of events that happened in the system.
+### Auditing & Monitoring
+PxStat provides auditing and monitoring across different tools: **Logging**, **Tracing**, **Analytics**. The information collected can then be used for monitoring, collecting analytical information, address issues, resolve conflicts and to ensure that all the user and system actions are thoroughly recorded and stored properly so that it’s easy to trace and identify the exact sequence of events that happened in the system.
 
 #### Logging
 All events are automatically logged depending on the selected threshold: **INFO**, **DEBUG**, **ERROR**, **FATAL**. 
-The logs are available to the **Administrators** (only) and can be stored in the **Database**, **File system** and sent via **Email**. 
+The logs are stored in the **Database** and they are available to the **Administrators** (only) via a friendly Web interface.
 
 #### Tracing
-All user activities are automatically traced and recorded in the **Database** providing a full spectrum view of the system utilization. The following information are available to the **Administrators** (only):
+All user activities are automatically traced and recorded in the **Database** providing a full spectrum view of the system utilization. The following information are available to the **Administrators** (only) via a friendly Web interface:
 * Date/Time
 * User details
 * User privilege
@@ -90,11 +90,7 @@ Where applicable, data is aggregated and anonimised follwoing the [GDPR](https:/
 An example are the PII (_Personally identifiable information_) collected and elaborated by the **Analitics** engine.
 
 ### Extendability
-PxStat can be used out of the box and has the distinct advantage is that it's distributed under the **Open Source - MIT Licence**. This allows the community to amend, fix, extend and ever re-distribute the product.
+PxStat can be used out of the box and has the distinct advantage is that it's distributed under the **Open Source** [MIT Licence](https://opensource.org/licenses/MIT). This allows the community to amend, fix, extend and ever re-distribute the product.
 
 The system is based on **Modular Components** that can be easily enabled/disabled simply trough configuration.
 Modularity allows the system to be extended minimizing the risk of compromising any of the existing features.
-
-### Monitoring
-
-Pro-active monitoring of SaaS application’s health can go a long way in ensuring the availability of the system and tackle any unexpected scenarios in production. There are multiple levels of monitoring including application layer monitoring, database layer monitoring, application usage monitoring, error monitoring, trial monitoring, event monitoring and alert monitoring. It’s important to design the architecture in a way the data points required for the above mentioned monitoring are easily available. It’s also important to track this information at a tenant level so that responses to customers can be expedited.
