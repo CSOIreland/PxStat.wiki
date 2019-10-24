@@ -8,7 +8,7 @@ Here you can find information about the **Non Functional Requirements**.
 Non Functional Requirements (NFR) cut across the software functionality, spanning across all the modules and features. These requirements go deep in to the **Architecture**.
 
 ### Scalability
-Data Dissemination is an _on-demand business model_ where it's extremely difficult to predict the load on the system. 
+Data Dissemination is an _on-demand business model_ where it's difficult to predict the load on the system. 
 PxStat is designed to work also on **Virtual Environments** (self or cloud hosted), taking  advantage of the on-demand resource consumption model, in order to scale up and down resources efficiently and quickly.
 
 The system is also based on **Modular Components**. It is possible to enable/disable modules according to business needs as well as integrate new modules easily to future proof and extend the life-cycle of the system.
