@@ -67,7 +67,7 @@ This allows to run PxStat as a Multi-Tenancy solution, by hosting and attributin
 ### Configurability
 PxStat comes as a **White-Label** product fully configurable and customisable.
 The _look & feel_ of the front-end interface can be easily changed via **Bootstrap** and the system configuration is achieved via JSON & XML.
-The system behavior can be tailored to the most stringent and different business requirements.
+The system behavior can be configure to different business requirements.
 
 ### Security
 The system supports and includes several Security layers: **SSL Connection**, **Access Control**, **Encryption (Confidential Computing)** and **Data Anonymization**.
@@ -87,5 +87,14 @@ PxStat uses the most advanced type of Encryption called [Always Encrypted](https
 
 **Data Anonymization**
 Where applicable, data is aggregated and anonimised follwoing the [GDPR](https://eugdpr.org) directives.
-An example are the PII (_Personally identifiable information_) collected and elaborated by the **Analitics **engine.
+An example are the PII (_Personally identifiable information_) collected and elaborated by the **Analitics** engine.
 
+### Extendability
+PxStat can be used out of the box and has the distinct advantage is that it's distributed under the **Open Source - MIT Licence**. This allows the community to amend, fix, extend and ever re-distribute the product.
+
+The system is based on **Modular Components** that can be easily enabled/disabled simply trough configuration.
+Modularity allows the system to be extended minimizing the risk of compromising any of the existing features.
+
+### Monitoring
+
+Pro-active monitoring of SaaS application’s health can go a long way in ensuring the availability of the system and tackle any unexpected scenarios in production. There are multiple levels of monitoring including application layer monitoring, database layer monitoring, application usage monitoring, error monitoring, trial monitoring, event monitoring and alert monitoring. It’s important to design the architecture in a way the data points required for the above mentioned monitoring are easily available. It’s also important to track this information at a tenant level so that responses to customers can be expedited.
