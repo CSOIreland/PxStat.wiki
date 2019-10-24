@@ -1,6 +1,7 @@
 Welcome to the **PxStat Wiki** in GitHub.  
 Here you can find the following information about the system:
 
+* [Requirements](Requirements)
 * [Installation](Installation)
 * [Configuration](Configuration)
 * [API](API)
