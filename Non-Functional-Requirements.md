@@ -31,7 +31,7 @@ Full Availability can be achieved for the **DB tier** by running the **SQL Serve
 ### Integration
 The World is highly connected today (IoT - _Internet of Things_) and PxStat integrates and provides both concepts of **Open Data** and **Open Source** to maximize integration.
 
-The APIs (Web-Services) are based on the [JSON-RPC 2.0](https://www.jsonrpc.org/specification) protocol with a variety of outputs such as [JSON-Stat 2.0](https://json-stat.org/format/), [Geo-JSON](https://geojson.org/), PX and CSV which are all widely recognized, integrated and supported.
+The APIs (Web-Services) are based on the [JSON-RPC 2.0](https://www.jsonrpc.org/specification) protocol with a variety of outputs such as [JSON-Stat 2.0](https://json-stat.org/format/), [Geo-JSON](https://geojson.org/), **PX** and **CSV** which are all widely recognized, integrated and supported.
 
 Integration is never ending and the evaluation of integrating with [RDF](https://www.w3.org/RDF/) (Semantic Web), [Tableau](https://www.tableau.com/) and [Power BI](https://powerbi.microsoft.com) has already started.
 
