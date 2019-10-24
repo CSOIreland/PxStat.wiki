@@ -35,3 +35,24 @@ The APIs (Web-Services) are based on the [JSON-RPC 2.0](https://www.jsonrpc.org/
 
 Integration is never ending and the evaluation of integrating with [RDF](https://www.w3.org/RDF/) (Semantic Web), [Tableau](https://www.tableau.com/) and [Power BI](https://powerbi.microsoft.com) has already started.
 
+### Auditing
+PxStat provides a wide range of auditing tools. The information collected can then be used for monitoring, collecting analytical information, address issues, resolve conflicts and to ensure that all the user and system actions are thoroughly recorded and stored properly so that it’s easy to trace and identify the exact sequence of events that happened in the system.
+
+#### Logging
+All events are automatically logged depending on the selected threshold: **INFO**, **DEBUG**, **ERROR**, **FATAL**. 
+The logs are available to the **Administrators** (only) and can be stored in the **Database**, **File system** and sent via **Email**. 
+
+#### Tracing
+All user activities are automatically traced and recorded in the **Database** providing a full spectrum view of the system utilization. The following information are available to the **Administrators** (only):
+* Date/Time
+* User details
+* User privilege
+* IP address
+* User-Agent
+* API Request (Method and Parameters)
+
+#### Analytics
+The system automatically collects all analytical information about the consumption of data-sets.
+
+
+From a Software provider perspective, the ownership of the system and its functioning is with the provider. Therefore, it’s the responsibility of the software provider to implement the appropriate measures to track the usage of the system and the events happening within it. This information will be critical for both diagnosis purposes as well as resolving conflicts with customers. Auditing design should ensure that all the user and system actions are thoroughly recorded and stored properly so that it’s easy to trace and identify the exact sequence of events that happened in the system. It’s also important to store the data change (old data vs. new data) along with the timestamp and user details that induced the change.
