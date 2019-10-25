@@ -111,12 +111,11 @@ This is a List of Client Side **3rd Party Libraries**.
 
    [JSON-Stat Javascript Toolkit (JJT) GitHub](https://github.com/badosa/JSON-stat)
 
-* ### JQuery-CSV
+* ### Papa Parse
 
-  jQuery-csv is a CSV parsers.
+  Javascript CSV parser.
 
-
-  [JQuery-CSV](https://github.com/typeiii/jquery-csv)
+  [Papa Parse](https://www.papaparse.com/)
 
 * ### Bootstrap Toggle
 
