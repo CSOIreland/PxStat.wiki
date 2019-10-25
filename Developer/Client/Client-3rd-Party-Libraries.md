@@ -143,12 +143,6 @@ This is a List of Client Side **3rd Party Libraries**.
 
   [Select2](https://select2.org/)
 
-* ### xBBcode
-
-  This is an extendible BBCode parser for JavaScript.
-
-  [xBBcode](https://www.npmjs.com/package/xbbcode-parser/)
-
 * ### PrismJS
 
   Prism is a lightweight, extensible syntax highlighter. 
