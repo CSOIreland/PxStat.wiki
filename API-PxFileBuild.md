@@ -418,6 +418,8 @@ Reads a px file as an array of json-stat objects. There will be one json-stat ob
 |`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
 |`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
 |`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
+
 
 
 **Example Parameters:**
