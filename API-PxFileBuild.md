@@ -480,10 +480,10 @@ Example Parameters - Details
 </details>
 
 **Return:** 
-| Name | Type | Default | Description  |
+| Name | Type | Default | Description |
 | :--- | :--- | :--- | :--- | 
 |`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
-|`FrqValueCandidate`  | String[]  | |A list of possible Time Values based on the dimensions of the table|
+|`FrqValueCandidate`  | String array  | |A list of possible Time Values based on the dimensions of the table|
 
 
 </details>
