@@ -464,6 +464,13 @@ Validates a px file and returns a signature to be used as a validation token for
 
 
 
+**Return:**
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrCode`  | String  | |The Matrix Code |
+
+
+
 **Example Parameters:**
 <details>
 <summary>
@@ -477,13 +484,6 @@ Example Parameters - Details
         "FrqCodeTimeval": "TLIST(Q1)"
     }
 ```
-
-
-**Return:**
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`MtrCode`  | String  | |The Matrix Code |
-
 
 </details>
 
