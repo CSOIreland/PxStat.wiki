@@ -1,10 +1,10 @@
 [Home](Home) / [Developer](Developer) / [Data Formats](Data-Formats)
 
 ### Data Formats used to develop the application:
-* `JSON-stat`
-*  `CSV File`
-*  `PX File`
-*  `RDF Data Cube`
+* `JSON-Stat`
+*  `CSV`
+*  `PX`
+*  `RDF`
 *  `JSON-RPC`
 *  `JSON`
 *  `GeoJSON`.
