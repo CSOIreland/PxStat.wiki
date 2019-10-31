@@ -180,6 +180,7 @@ Update a px file. New data for a period(s) may be added or data for existing per
 |`CprCode`  | String || Copyright code (where it needs to be amended)|
 |`MtrCode`  | String|| Matrix code (where it needs to be amended)|
 |`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
 
 **Dimension:**  [Object]
 
@@ -221,6 +222,7 @@ Update a px file. New data for a period(s) may be added or data for existing per
 | _Statistic Code_  | String  | |The value corresponding to _Statistic Code_ |
 | _Frequency Code_  | String  | |The value corresponding to _Frequency Code_|
 | _Classification Code_  | String  | |The variable value corresponding to _Classification Code_ for this data point|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
 
 The Classification Code entry will be repeated for each Classification in the Matrix
 
@@ -376,6 +378,7 @@ Validate Period for Matrix Properties
 |`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
 |`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
 |`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
 
 
 **Example Parameters:**
@@ -465,7 +468,7 @@ Validates a px file and returns a signature to be used as a validation token for
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
+|`Signature`  | String  | |Token to indicate that validation was successful|
 |`FrqValueCandidate`  | String[]  || List of candidate dimensions that could serve as a time dimension. The user will choose from this list in the next step||
 
 
