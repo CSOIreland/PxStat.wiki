@@ -465,9 +465,8 @@ Validates a px file and returns a signature to be used as a validation token for
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
-|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
-|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.PxBuild_API.Validate|
+|`FrqValueCandidate`  | String[]  || List of candidate dimensions that could serve as a time dimension. The user will choose from this list in the next step||
 
 
 
