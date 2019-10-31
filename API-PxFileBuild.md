@@ -477,7 +477,7 @@ Example Parameters - Details
         "FrqCodeTimeval": "TLIST(Q1)"
     }
 ```
-</details>
+
 
 **Return:**
 | Name | Type | Default | Description  |
