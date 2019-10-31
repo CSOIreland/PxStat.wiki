@@ -480,7 +480,8 @@ Example Parameters - Details
 </details>
 
 **Return:** 
- |Name | Type | Default | Description |
+
+|Name | Type | Default | Description |
 
 
 
