@@ -479,10 +479,10 @@ Example Parameters - Details
 ```
 </details>
 
-**Return:** 
-
-|Name | Type | Default | Description |
-
+**Return:**
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrCode`  | String  | |The Matrix Code |
 
 
 </details>
