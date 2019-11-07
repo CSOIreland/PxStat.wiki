@@ -85,7 +85,7 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 |matrix | String| | Matrix Code|
 |release|Int|null|Release Code|
 |language|String|`en*`|LngIsoCode e.g. "en"|
-|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|format|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
@@ -107,7 +107,7 @@ An example request call with the parameter:
 }
 ```
 
-**Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
+**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
 
 <hr>
 
@@ -127,7 +127,7 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix Code|
 |release|Int|null|Release Number|
-|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|format|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
@@ -150,7 +150,7 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 }
 ```
 
-**Return:** Metadata in JSON-stat format. (`json-stat` or `px` or `csv`)
+**Return:** Metadata in JSON-stat format. (`JSON-stat` or `PX` or `csv`)
 
 <hr>
 
@@ -169,7 +169,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |release|Int|null|Release Code|
-|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|format|String|`JSON-stat*`|`json-stat` or `PX` or `csv`|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
@@ -185,7 +185,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
     "params": {
         "release": "4",
         "language": "en",
-        "format": "json-stat",
+        "format": "JSON-stat",
         "role": {
             "time": [
                 "TLIST(M1)"
@@ -218,7 +218,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 }
 ```
 
-**Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
+**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
 
 <hr>
 
@@ -237,7 +237,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
-|format|String|`json-stat*`|`json-stat` or `px` or `csv`|
+|format|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
 |release|Int|null|Release Number|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
@@ -261,4 +261,4 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 }
 ```
 
-**Return:** `json-stat` or `px` or `csv` depending on the chosen `format` input parameter
+**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
