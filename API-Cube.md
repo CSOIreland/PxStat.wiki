@@ -173,6 +173,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
+|m2m|boolean|true|m2m |
 
 *These defaults may vary depending on API configuration
 
