@@ -2,7 +2,7 @@
 
 ### Cube APIs are used for reading data and metadata. The API Cube Methods list with Parameters, Return examples.
 
-## Read Collection
+## ReadCollection
 
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -68,7 +68,7 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 ```
 <hr>
 
-## Read Dataset
+## ReadDataset
 
 Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -111,7 +111,7 @@ An example request call with the parameter:
 
 <hr>
 
-## Read Metadata
+## ReadMetadata
 
 Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -154,7 +154,7 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 
 <hr>
 
-## Read Pre Dataset
+## ReadPreDataset
 
 Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -222,7 +222,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 
 <hr>
 
-## Read Pre Metadata
+## ReadPreMetadata
 
  Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
