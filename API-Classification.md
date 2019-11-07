@@ -1,6 +1,7 @@
 [Home](Home) / [API](API) / [Classification](API-Classification)
 
-### The API **Classification** These APIs are used for reading and search for Classifications. Methods list with Parameters and  Return examples.
+###  **Classification** 
+These APIs are used for reading and search for Classifications. 
 
 ## Search
 
@@ -17,6 +18,8 @@ Searches for Classifications based on a search string. The API searches for matc
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `Search`|String |  | The search string|
+| `LngIsoCode`|String |null  | The ISO language code. This restricts the search to matrices in this language only|
+
 
 **Return:** `Array` [ `Object` ]
 
