@@ -140,7 +140,7 @@ The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not s
 |FrqValue |String  | |The chosen dimension to serve as a time value |
 | Overwrite |Boolean| false |The Overwrite flag |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success` - Alternatively, an array of validation errors
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
