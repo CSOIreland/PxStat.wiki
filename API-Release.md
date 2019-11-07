@@ -17,8 +17,7 @@ Reads a Release. The view is restricted based on User Group membership.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release Code |
-|language|String|`en*`|LngIsoCode e.g. "en"|
-|CcnUsername |String  | System User  |System User |
+
 
 *This default may vary depending on API configuration
 
