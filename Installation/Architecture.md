@@ -31,6 +31,10 @@ This version (or higher) come shipped with the [Always Encrypted](https://docs.m
 
 _If you look for running SQL Server on Linux, then you can check out the [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-2017)_
 
+Please refer to the `XML` **Data Model** [/root/db/datamodel.xml](https://github.com/CSOIreland/PxStat/blob/master/db/datamodel.xml) that can be freely opened, viewed and edited using the **Open Platform** [Draw.io](https://draw.io)
+
+![datamodel](https://user-images.githubusercontent.com/53212047/68433143-c425c100-01ad-11ea-9cb5-08a8a02f8528.png)
+
 # Infrastructure
 
 The nature of the Tiers can be based on either `physical `or `virtual ` Servers. They can also work in single-mode or as part of a [Cluster](https://en.wikipedia.org/wiki/Computer_cluster) or attached to a [Load-Balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing)) for redundancy and performance:
