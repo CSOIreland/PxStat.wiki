@@ -33,7 +33,7 @@ _If you look for running SQL Server on Linux, then you can check out the [Instal
 
 Please refer to the `XML` **Data Model** [/root/db/datamodel.xml](https://github.com/CSOIreland/PxStat/blob/master/db/datamodel.xml) that can be freely opened, viewed and edited using the **Open Platform** [Draw.io](https://draw.io)
 
-![datamodel](https://user-images.githubusercontent.com/53212047/68433143-c425c100-01ad-11ea-9cb5-08a8a02f8528.png)
+![datamodel](https://github.com/CSOIreland/PxStat/blob/master/db/datamodel.png)
 
 # Infrastructure
 
