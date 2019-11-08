@@ -18,7 +18,7 @@ Reads data to the supplied Release Code. Data include "Corrected flag" ("status"
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release Code |
-|language|String|`en*`|LngIsoCode e.g. "en"|
+|LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
 
@@ -41,7 +41,7 @@ Reads data to the supplied Release Code. Data include "Added flag" ("status") fo
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release Code |
-|language|String|`en*`|LngIsoCode e.g. "en"|
+|LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
 
@@ -64,7 +64,7 @@ Reads data to the supplied Release Code. Data include "Deleted flag" ("status") 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release Code |
-|language|String|`en*`|LngIsoCode e.g. "en"|
+|LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
 
@@ -87,7 +87,7 @@ Reads the Previous Release Code to the supplied Release code.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release Code |
-|language|String|`en*`|LngIsoCode e.g. "en"|
+|LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
 *This default may vary depending on API configuration
 
