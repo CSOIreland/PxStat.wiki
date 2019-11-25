@@ -29,7 +29,7 @@ Change eventually the version number ot the one you downloaded (i.e. `1.5.15`)
 ### Configure the MemCacheD service 
 * Set the **Path **to the memcached.exe file you downloaded.stored 
 * Set the **Startup directory** to the parent folder of the above executable.
-* Set the **Arguments** (i.e. `-m 20480-I 128M`) to configure the MemCacheD environment:
+* Set the **Arguments** (i.e. `-m 20480 -I 128M`) to configure the MemCacheD environment:
 
 `-m` is the amount of RAM in MB, usually as much close as the total size of your disseminate Database (i.e. `-m 20480` for 20 GB). Remember not to set a value higher than your physical RAM and to leave enough RAM available for your OS and IIS to run.
 
