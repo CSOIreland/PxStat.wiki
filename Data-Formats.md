@@ -15,11 +15,10 @@ The JSON-stat format is a simple lightweight JSON format best suited for data vi
 apps or open data initiatives, that has been designed for all kinds of disseminators. 
 
 * For further information see: [JSON-stat](https://json-stat.org)  
-* JSON-stat View: [JSON-stat View](https://json-stat.org/format/viewer/)  
+* JSON-stat Viewer: [JSON-stat View](https://json-stat.org/format/viewer/)  
 * JSON-stat Explorer: [JSON-stat Explorer](href="http://json.parser.online.fr/)
-* JSON-stat Example: [JSON-stat Example](https://json-stat.org/samples/oecd.json)  
-* JSON-stat CSO.ie StatBank Data: [JSON-stat CSO.ie StatBank Data](https://www.cso.ie/webserviceclient/datasets.aspx?sp=DB_EP&SPtext=2016%20Preliminary%20Results)  
-* The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT)](https://github.com/badosa/JSON-stat)  
+* The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT)](https://github.com/badosa/JSON-stat)
+* JSON-stat Example: [JSON-stat Example](https://json-stat.org/samples/oecd.json)    
 
 ### CSV File  
 CSV (Comma Seperated Values) is a simple file format used to store tabular data, such as a spreadsheet
@@ -31,8 +30,6 @@ CSV (Comma Seperated Values) is a simple file format used to store tabular data,
 Px is a standard format for statistical files used by a large number of statistical offices  
 
  * Px file format specification 2013 PDF: [px-file_format_specification_2013.pdf](https://github.com/CSOIreland/PxStat/files/3475849/px-file_format_specification_2013.pdf)
-
- * CSO.ie StatBank Data (Px, CSV): [CSO.ie StatBank Data (Px, CSV)](https://www.cso.ie/px/pxeirestat/Statire/SelectTable/Omrade0.asp?Planguage=0)  
 
 ### RDF Data Cube (in progress)   
 
