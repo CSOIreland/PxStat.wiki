@@ -4,7 +4,7 @@
 * `JSON-Stat`
 *  `CSV`
 *  `PX`
-*  `RDF`
+*  `RDF`(in progress)
 *  `JSON-RPC`
 *  `JSON`
 *  `GeoJSON`.
@@ -34,7 +34,7 @@ Px is a standard format for statistical files used by a large number of statisti
 
  * CSO.ie StatBank Data (Px, CSV): [CSO.ie StatBank Data (Px, CSV)](https://www.cso.ie/px/pxeirestat/Statire/SelectTable/Omrade0.asp?Planguage=0)  
 
-### RDF Data Cube   
+### RDF Data Cube (in progress)   
 
     The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model. It has come to be used as a general method for conceptual description or
     modeling of information that is implemented in web resources, using a variety of syntax notations and data serialization formats. It is also used in knowledge management applications.
