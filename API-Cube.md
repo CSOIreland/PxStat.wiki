@@ -158,7 +158,7 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 
 Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
-**Authentication:** `Anonymous` 
+**Authentication:** `Windows` 
 
 **Privilege :** `N/A` 
 
