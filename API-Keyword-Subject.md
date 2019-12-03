@@ -28,7 +28,8 @@ Reads a subject keyword. If no parameters are sent then all Keyword Subjects wil
 |`KsbValue` | String| Keywrod Subject Value |
 |`KsbMandatoryFlag` | Boolean| Indicates if the keyword is mandatory |
 |`SbjCode` | Integer  | Subject Code |
-
+|`KsbSingularisedFlag` | Boolean| Flag to indicate the word has been singularised* |
+*This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 <hr>
 
 ## Create
