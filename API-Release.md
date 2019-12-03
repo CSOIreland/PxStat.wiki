@@ -53,7 +53,7 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 
 ## ReadList
 
- Returns the list of releases for a given Matrix Code. The view is restricted based on User Group membership.
+ Returns the list of releases for a given Matrix Code. The view is restricted based on User Group membership. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 **Authentication:** `Windows` 
 
@@ -66,6 +66,8 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`MtrCode` | String |  | Code of the Matrix associated with this Release|
+|`LngIsoCode` | String|  |Iso Language Code |
+
 
 **Return:** `Array` [ `Object` ]
 
@@ -84,6 +86,13 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
 |`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
+|`MtrTitle` | String| Matrix title|
+|`RqsCode` | String| Request Code|
+|`RqsValue` | String| Request Value|
+|`RspCode` | String| Response Code|
+|`RspValue` | String| Response Value|
+|`SgnCode` | String| Signoff Code|
+|`SgnValue` | String| Signoff Value|
 
 <hr>
 
