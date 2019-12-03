@@ -91,7 +91,31 @@ Returns a list of matrix codes that are associated with the supplied product cod
 
 <hr>
 
+## ReadCodeList
 
+Returns the list of matrices base on the user profile. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.Matrix_API.ReadCodeList`
+
+**Parameters:**
+
+| Name | Type | Default | Description|
+ :--- | :--- |   :--- |   :--- | 
+|`LngIsoCode`| String | Default language| Iso Language Code |
+
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |   Description  |
+| :--- | :--- |   :--- | 
+|`MtrCode` | String | Matrix Code |
+|`MtrTitle` | String | Matrix Title|
+
+<hr>
 
 ## ReadHistory
 Reads a release history of datasets. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
