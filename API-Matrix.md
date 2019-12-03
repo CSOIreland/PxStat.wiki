@@ -91,6 +91,7 @@ Returns the list of matrices base on the user profile. If a version of the matri
 <hr>
 
 ## ReadHistory
+Reads a release history of datasets. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 **Authentication:** `Windows` 
 
@@ -102,6 +103,7 @@ Returns the list of matrices base on the user profile. If a version of the matri
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+| LngIsoCode|  |  | Language IsoCode |
 | DateFrom| Date ('YYYY-MM-DD') |  | Date From|
 | DateTo| Date ('YYYY-MM-DD') |  |Date To |
 
@@ -118,6 +120,7 @@ Returns the list of matrices base on the user profile. If a version of the matri
 |`GrpName`     |String |Group name |
 |`CcnUsername`     |String | Username |
 |`CreateDateTime`     |DateTime | Date and time of creation |
+|`MtrTitle`     |String|Matrix title |
 
 
 ## Validate
