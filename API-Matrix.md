@@ -16,7 +16,7 @@ Returns the Matrix for a given release code and language
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LngIsoCode` | String  |  | |
+|`LngIsoCode` | String  |System Default Language  | |
 |`RlsCode`    | Integer |  | |
 
 **Return:** `Array` [ `Object` ]
