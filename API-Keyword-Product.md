@@ -52,6 +52,9 @@ Creates a non-mandatory product keyword
 | :--- | :--- | :--- | :--- | 
 |`KprValue` | String  |  | Keyword Product Code|
 |`PrcCode`  | Integer |  | Product Code |
+|`KprMandatoryFlag`  | boolean| false | Product Code |
+|`LngIsoCode`  | string| Default LngIsoCode | Product Code |
+
 
 **Return:** String with value of `success`
 
@@ -73,6 +76,7 @@ Updates a product keyword.
 | :--- | :--- | :--- | :--- | 
 |`KprValue` | String |  | KeywordProduct Value|
 |`KprCode`  | Integer |  | KeywordProduct Code |
+|`LngIsoCode`  | string| Default LngIsoCode | Product Code |
 
 **Return:** String with value of `success`
 
