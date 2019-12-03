@@ -30,8 +30,10 @@ Reads product keywords. If all parameters are sent then all Keyword Products are
 |`KprValue` | String| Keyword Product Value|
 |`KprMandatoryFlag` | Boolean| Denotes if this is a Mandatory Keyword |
 |`SbjCode` | Integer  | Subject Code|
-|`PrcCode` | Integer| Product Value|
+|`SbjValue` | Integer| Subject Value|
+|`KprSingularisedFlag` | Bit| Indicates if the keyword has been singularised*|
 
+*Generally speaking, this refers to acronyms etc which are not singularised as part of the search process.
 <hr>
 
 ## Create
