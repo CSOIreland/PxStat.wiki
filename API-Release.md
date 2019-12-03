@@ -96,35 +96,6 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 
 <hr>
 
-## ReadListByProduct
-
-Reads a list of Releases that are associated with a given Product
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Power User`
-
-**Method:** `Pxstat.Data.Release_API.ReadListByProduct`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`PrcCode`| Int |  | Code to identify the Product  |
-
-
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`MtrCode`|String  |Code of the Matrix associated with this Release |
-|`RlsCode`|Int  | Release Code|
-|`RlsRevision`|Int  |Release Revision |
-|`RlsVersion`|Int |Release Version  |
-
-<hr>
-
 ## UpdateAnalyticalFlag
 
 Updates the value of the Release Analytical flag
