@@ -27,7 +27,8 @@ Reads a Keyword Release. If no parameters are sent then all Keyword Releases wil
 |`KrlValue`  | String| Keyword Release Value  |
 |`KrlMandatoryFlag`  | Boolean| Indicates if it is a Mandatory Keyword  |
 |`RlsCode`  | Integer  | Release Code  |
-
+|`KrlSingularisedFlag`  | Boolean| Indicates if this keyword is to be singularised*  |
+*This usually applies to words, e.g. acronyms, that will not be singularised as part of the search
 <hr>
 
 ## Create
