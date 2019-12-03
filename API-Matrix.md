@@ -68,7 +68,7 @@ Returns the Matrix for a given release code and language
 
 ## ReadCodeList
 
-Returns the list of matrices base on the user profile
+Returns the list of matrices base on the user profile. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 **Authentication:** `Windows` 
 
@@ -79,14 +79,14 @@ Returns the list of matrices base on the user profile
 **Parameters:**
 
 | Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|None|
+|`LngIsoCode` | String  |System Default Language  | |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |   Description  |
 | :--- | :--- |   :--- | 
 |`MtrCode` | String | Matrix Code |
+|`MtrTitle` | String | Matrix Title|
 
 <hr>
 
