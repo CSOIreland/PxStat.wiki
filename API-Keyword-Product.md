@@ -53,8 +53,8 @@ Creates a non-mandatory product keyword
 |`KprValue` | String  |  | Keyword Product Code|
 |`PrcCode`  | Integer |  | Product Code |
 |`KprMandatoryFlag`  | boolean| false | Product Code |
-|`LngIsoCode`  | string| Default LngIsoCode | Product Code |
-
+|`LngIsoCode`  | string|  | Language ISO Code* |
+*This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 
 **Return:** String with value of `success`
 
