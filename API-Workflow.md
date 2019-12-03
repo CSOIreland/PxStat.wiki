@@ -77,6 +77,41 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 |`CmmResponseValue` | String | Comment for the Workflow Response  |
 
+
+
+<hr>
+
+## ReadLive
+
+Read Workflows for which there are no approvals yet
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `PowerUser`
+
+**Method:** `PxStat.Workflow.Workflow_API.ReadLive`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|LngIsoCode|String  |  |Language ISO Code |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`RlsCode` | Int | Release Code |
+|`MtrCode` | String | Matrix Code |
+|`GrpCode` | String | Code of the Group to which the Release is assigned |
+|`GrpName` | String | Name of the Group to which the Release is assigned |
+|`CcnUsername` | String |  Workflow Request Code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
+|`RlsReservationFlag` | String | Indicates Reservation |
+|`RlsArchiveFlag` | String | Indicates Archive |
+|`MtrOfficialFlag` | String | Indicates Official |
+|`RlsLiveDatimeFrom` | String | Start time and date the release |
+|`MtrTitle` | String | Title of Matrix*  |
+*If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 <hr>
 
 ## ReadAwaitingResponse
