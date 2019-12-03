@@ -66,6 +66,31 @@ Returns the Matrix for a given release code and language
 
 <hr>
 
+
+## ReadByProduct
+
+Returns a list of matrix codes that are associated with the supplied product code
+
+**Authentication:** `Windows` 
+
+**Privilege :**  `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.Matrix_API.ReadByProduct`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrcCode` | String  |  | Product Code|
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`MtrCode`|String | Matrix Identifier |
+
+<hr>
+
 ## ReadCodeList
 
 Returns the list of matrices base on the user profile. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
