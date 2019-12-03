@@ -70,8 +70,11 @@ Updates a subject keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KsbValue`| String  |  | Keyword Subject Value |
-|`KsbCode` | Integer |  | Subject Code |
+|`KsbValue` | String |  | Keyword Subject Value |
+|`SbjCode`  | Integer|  | Subject Code |
+|`KsbMandatoryFlag`  | Boolean| null | Indicates a mandatory keyword |
+|`LngIsoCode`  | string|  | ISO Language code* |
+*This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 
 **Return:** String with value of `success`
 
