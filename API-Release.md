@@ -4,7 +4,7 @@
 
 ## Read
 
-Reads a Release. The view is restricted based on User Group membership.
+Reads a Release. The view is restricted based on User Group membership. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 **Authentication:** `Windows` 
 
@@ -17,6 +17,7 @@ Reads a Release. The view is restricted based on User Group membership.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`RlsCode` | Integer  |  |Release Code |
+|`LngIsoCode` | String|  |Iso Language Code |
 
 
 *This default may vary depending on API configuration
