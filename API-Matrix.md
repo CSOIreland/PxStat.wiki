@@ -104,7 +104,7 @@ Returns the list of matrices base on the user profile. If a version of the matri
 **Parameters:**
 
 | Name | Type | Default | Description  |
-|`LngIsoCode` | String  |System Default Language  | |
+|`LngIsoCode` | String  |System Default Language  |ISO Language Code |
 
 **Return:** `Array` [ `Object` ]
 
