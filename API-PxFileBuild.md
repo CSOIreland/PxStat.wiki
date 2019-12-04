@@ -1,6 +1,6 @@
 
 ## Create
-<details>
+
 
 Create- Details
 
@@ -76,10 +76,10 @@ Create a PX-file
 |`PrdValue`  | String  | |Period Name|
 
 **Example Parameters:**
-<details>
-<summary>
+
+
 Example Parameters - Details
-</summary>
+
 
 ```json
 {
@@ -144,21 +144,21 @@ Example Parameters - Details
     "id": "2"
 }
 ```
-</details>
+
 
 **Return:** Px File
 
-</details>
+
 
 <hr>
 
 
 
 ## Update
-<details>
-<summary>
+
+
 Update- Details
-</summary>
+
 
 Update a px file. New data for a period(s) may be added or data for existing periods may be updated. Other properties may be updated as outlined below.
 
@@ -227,10 +227,10 @@ Update a px file. New data for a period(s) may be added or data for existing per
 The Classification Code entry will be repeated for each Classification in the Matrix
 
 **Example Parameters:**
-<details>
-<summary>
+
+
 Example Parameters - Details
-</summary>
+
 
 ```json
  {
@@ -349,19 +349,19 @@ Example Parameters - Details
         ]
     }
 ```
-</details>
+
 
 **Return:** String with value of `success`
 
-</details>
+
 
 <hr>
 
 ## ReadTemplate
-<details>
-<summary>
+
+
 Reads a CSV template to allow the front end to create an array of Data objects (see Update)
-</summary>
+
 
 Validate Period for Matrix Properties
 
@@ -382,10 +382,10 @@ Validate Period for Matrix Properties
 
 
 **Example Parameters:**
-<details>
-<summary>
+
+
 Example Parameters - Details
-</summary>
+
 
 ```json
 {
@@ -394,19 +394,19 @@ Example Parameters - Details
         "FrqCodeTimeval": "TLIST(Q1)"
     }
 ```
-</details>
+
 
 **Return:**  CSV Template object
 
-</details>
+
 
 <hr>
 
 ## Read
-<details>
-<summary>
+
+
 Reads a px file as an array of json-stat objects. There will be one json-stat object for each language in the px file. 
-</summary>
+
 
 **Authentication:** `Windows` 
 
@@ -426,10 +426,10 @@ Reads a px file as an array of json-stat objects. There will be one json-stat ob
 
 
 **Example Parameters:**
-<details>
-<summary>
+
+
 Example Parameters - Details
-</summary>
+
 
 ```json
 {
@@ -438,17 +438,17 @@ Example Parameters - Details
         "FrqCodeTimeval": "TLIST(Q1)"
     }
 ```
-</details>
+
 
 **Return:**  json-stat array corresponding to the px file
 
-</details>
+
 
 ## Validate
-<details>
-<summary>
+
+
 Validates a px file and returns a signature to be used as a validation token for other operations. If the time dimension is not specified in the px file (i.e. in a TIMEVAL), a list of candidate dimension names is returned and the user will choose which of them is to represent the time dimension.
-</summary>
+
 
 **Authentication:** `Windows` 
 
@@ -477,10 +477,10 @@ Validates a px file and returns a signature to be used as a validation token for
 
 
 **Example Parameters:**
-<details>
-<summary>
+
+
 Example Parameters - Details
-</summary>
+
 
 ```json
 {
@@ -490,7 +490,7 @@ Example Parameters - Details
     }
 ```
 
-</details>
+
 
 
 <hr>
