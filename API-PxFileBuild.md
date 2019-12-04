@@ -1,9 +1,9 @@
 
 ## Create
 <details>
-<summary>
+
 Create- Details
-</summary>
+
 
 Create a PX-file
 
