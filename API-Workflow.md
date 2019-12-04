@@ -62,7 +62,7 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release Code |
-|CcnUsername |String  | System User  |System User |
+|LngIsoCode|String  |  |Iso Code of requested langauge|
 
 **Return:** `Array` [ `Object` ]
 
@@ -76,8 +76,12 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 |`RqsValue` | String | Description of the Workflow Request Yype |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
 |`CmmResponseValue` | String | Comment for the Workflow Response  |
-
-
+|`RlsEmergencyFlag` | Boolean| Emergency Release Flag  |
+|`WrqDatetime` | Datetime| Requested start date/time of release  |
+|`DhtDatetime` | Datetime| Date/time request was made  |
+|`CcnUsername` | String | User id of the user who created the request  |
+|`MtrTitle` | String | Matrix Title*  |
+*If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 <hr>
 
@@ -129,7 +133,7 @@ Reads a list of Workflows that are in a state of Awaiting Response
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release Code |
-|CcnUsername |String   | System User |System User |
+|LngIsoCode|String  |  |Iso Code of requested langauge|
 
 **Return:** `Array` [ `Object` ]
 
@@ -142,7 +146,12 @@ Reads a list of Workflows that are in a state of Awaiting Response
 |`RqsCode` | String |  Workflow Request Code, e.g. one of "PUBLISH","FLAG","ROLLBACK","DELETE" |
 |`RqsValue` | String | Description of the Workflow Request Type |
 |`CmmRequestValue` | String | Comment for the Workflow Request |
-
+|`RlsEmergencyFlag` | Boolean| Emergency Release Flag  |
+|`WrqDatetime` | Datetime| Requested start date/time of release  |
+|`DhtDatetime` | Datetime| Date/time request was made  |
+|`CcnUsername` | String | User id of the user who created the request  |
+|`MtrTitle` | String | Matrix Title*  |
+*If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 <hr>
 
 ## ReadWorkInProgress
@@ -160,7 +169,7 @@ Reads a list of Workflows that are in a state of Work In Progress
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release code |
-|CcnUsername |String  | System User |System User |
+|LngIsoCode|String  |  |Iso Code of requested langauge|
 
 **Return:** `Array` [ `Object` ]
 
@@ -170,6 +179,11 @@ Reads a list of Workflows that are in a state of Work In Progress
 |`MtrCode` | String | Matrix Code |
 |`GrpCode` | String | Code of the Group to which the Release is assigned |
 |`GrpName` | String | Name of the Group to which the Release is assigned |
+|`RqsValue` | String | Type of Request |
+|`CcnUsername` | String | User who created the request |
+|`DhtDatetime` | String | Date/time request was created |
+|`MtrTitle` | String | Matrix Title*  |
+*If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 <hr>
 
@@ -188,7 +202,7 @@ Reads a Workflow History
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |RlsCode |Int  |0 or empty  |Release Code |
-|CcnUsername |String  | System User |System User |
+|LngIsoCode|String  |  |Iso Code of requested langauge|
 
 **Return:** `Array` [ `Object` ]
 
@@ -212,6 +226,6 @@ Reads a Workflow History
 | `WrsDtgCreateDateTime`| Datetime|Time and Date of Workflow Response creation |
 | `SgnCode`| String |Workflow Signoff code, e.g. one of "APPROVED","REJECTED" |
 | `SgnValue`| String |Description of the Workflow Signoff|
-| `SgnCmmValue`| String |Comment for Workflow Signoff|
-| `SgnDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
-| `SgnDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
+| `WsgCmmValue`| String |Comment for Workflow Signoff|
+| `WsgDtgCreateCcnUsername`| String |AD username of the account that created the Signoff|
+| `WsgDtgCreateDateTime`| Datetime| Time and Date of Workflow Signoff creation|
