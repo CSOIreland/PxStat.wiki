@@ -147,8 +147,14 @@ Reads a release history of datasets. If a version of the matrix exists in the Ln
 |`GrpName`     |String |Group name |
 |`CcnUsername`     |String | Username |
 |`CreateDateTime`     |DateTime | Date and time of creation |
-|`MtrTitle`     |String|Matrix title |
-
+|`MtrTitle`     |String|Matrix title* |
+|`RqsValue`     |String|Request Value |
+|`RqsCode`     |String|Request Code |
+|`RspValue`     |String|Response Value |
+|`RspCode`     |String|Response Code |
+|`SgnValue`     |String|Signoff Value |
+|`SgnCode`     |String|Signoff Code |
+*If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 ## Validate
 
