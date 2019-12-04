@@ -21,6 +21,8 @@ Create a PX-file
 |`MtrOfficialFlag`  | String  || The Matrix Official Flag Code |
 |`FrqCode`  | String  | | The Frequency |
 |`CprCode`  | String  || The Copyright Code |
+|`FrmType`  | String  || The Format Type required, e.g. PX, JSON-stat |
+|`FrmVersion`  | String  || The Format Version |
 |`Dimension`  | Dimension|| Dimension object array (see below) |
 
 **Dimension:**  [Object]
