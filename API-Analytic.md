@@ -165,10 +165,9 @@ Reads an analytic report based on Referrers
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`DateFrom`          | Date    | Start of the date range for Read                                  |
-|`DateTo`            |Date     | End of the date range for Read                                    |
-|`MtrCode`           |Integer  | Matrix Code                                                       |
-|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+|`url`          | String| Url of Referrer                                 |
+|`NlsCount`            |Int| Count of entries for this url                                   |
+
 
 <hr>
 
