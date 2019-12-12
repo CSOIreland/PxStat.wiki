@@ -197,5 +197,5 @@ Reads an analytic report based on Language
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`LngIsoCode         | String  | Language ISO Code                                 |
+|`LngIsoName`       | String  | Language ISO Name|
 |`LngCount`          |Date     | Count of analytics for the chosen language                                  |
