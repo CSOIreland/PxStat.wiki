@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Analytic](API-Analytic)
 
-### Analytics provide data regarding web activity to the site. Methods list with Parameters and Return examples.
+### Analytics provide data regarding web activity to the site. Methods list with Parameters and Return examples. Only requests with the [Analytic] attribute in the API method call will be stored as analytic data.
 
 ## Read
 
@@ -66,10 +66,8 @@ Reads an analytic report based on Browser
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`DateFrom`          | Date    | Start of the date range for Read                                  |
-|`DateTo`            |Date     | End of the date range for Read                                    |
-|`MtrCode`           |Integer  | Matrix Code                                                        |
-|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+|`Browser`          | String| Browser name                                 |
+|`NltCount`            |Int| Number of calls by each browser                                    |
 
 <hr>
 
@@ -99,11 +97,11 @@ Reads an analytic report based on Dates
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`DateFrom`          | Date    | Start of the date range for Read                                  |
-|`DateTo`            |Date     | End of the date range for Read                                    |
-|`MtrCode`           |Integer  | Matrix Code                                                       |
-|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
-
+|`Date`          | Date    | Date of entry|
+|`NltBot`            |Integer| Number of actions by bot|
+|`NltUser`           |Integer  |Number of actions by users|
+|`NltM2m`  |Integer| Number of Machine to Machine calls|
+|`Total`  |Integer    | total number of calls |
 <hr>
 
 ## ReadOs
@@ -132,10 +130,9 @@ Read an analytic report based on Operating System
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`DateFrom`          | Date    | Start of the date range for Read                                  |
-|`DateTo`            |Date     | End of the date range for Read                                    |
-|`MtrCode`           |Integer  | Matrix Code                                                       |
-|`InternalNetworks`  |Table    | Security_Analytic_InternalNetworks - user defined type            |
+|`Os`          | String| Operating System |
+|`NltCount`            |Int     | Count of entries using the Os|
+
 
 <hr>
 
@@ -166,7 +163,7 @@ Reads an analytic report based on Referrers
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`url`          | String| Url of Referrer                                 |
-|`NlsCount`            |Int| Count of entries for this url                                   |
+|`NltCount`            |Int| Count of entries for this url                                   |
 
 
 <hr>
