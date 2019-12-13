@@ -206,7 +206,7 @@ Read an analytic report based on Formats
 
 **Privilege :** `Administrator` , `Power User` , `Moderator` 
 
-**Method:** `PxStat.Security.Analytic_API.Format`
+**Method:** `PxStat.Security.Analytic_API.ReadFormat`
 
 **Parameters:**
 
