@@ -195,3 +195,37 @@ Reads an analytic report based on Language
 | :--- | :--- |  :--- | 
 |`LngIsoName`       | String  | Language ISO Name|
 |`LngCount`          |Date     | Count of analytics for the chosen language                                  |
+
+<hr>
+
+## ReadFormat
+
+Read an analytic report based on Formats
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Power User` , `Moderator` 
+
+**Method:** `PxStat.Security.Analytic_API.Format`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`DateFrom`          |Date  ('YYYY-MM-DD')   |         | Start of the date range for Read               |
+|`DateTo`            |Date  ('YYYY-MM-DD')   |         | End of the date range for Read                 |
+|`SbjCode`           |Integer  |         | Subject Code - optional                         |
+|`PrcCode`           |Integer  |         | Product Code - optional                         |
+|`MtrCode`           |Integer  |     null    | Matrix Code - optional                         |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
+|`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`Format`          | String| Format type plus version|
+|`NltCount`            |Int     | Count of entries using the Format type/version combination|
+
+
+<hr>
