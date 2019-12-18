@@ -500,7 +500,7 @@ Example Parameters - Details
 ## ReadDatasetByAllPeriods
 
 
-Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the new periods with empty data. This enables users to fill in the template with the required values prior to update. 
+Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods (with their values) and new periods (with empty data). This enables users to fill in the template with the required values prior to update. 
 
 
 Validate Period for Matrix Properties
@@ -580,3 +580,167 @@ Example Parameters - Details
 <hr>
 
  
+## ReadDatasetByNewPeriods
+
+
+Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the new periods with empty data. This enables users to fill in the template with the required values prior to update. 
+
+
+Validate Period for Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.Build_API.ReadDatasetByNewPeriods`
+
+**Parameters:**  
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
+|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
+|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
+
+
+**Dimension:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode`  | String  | |Language ISO Code |
+|`Frequency`  | Frequency Object | |Frequency Object(see below) |
+
+**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrdCode`  | String  | |Period Code |
+|`PrdValue`  | String  | |Period Name|
+
+
+**Example Parameters:**
+
+
+Example Parameters - Details
+
+
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.Build.Build_API.Read",
+    "params": {
+        "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkxMDA5IDE1OjQ1IjsNCk9GRklDSUFMLVNUQVRJU1RJQ1M9Ik5PIjsNCkRFQ0lNQUxTPTE7DQpNQVRSSVg9IlNQUTIzIjsNClNVQkpFQ1QtQVJFQT0ibi9hIjsNClNVQkpFQ1QtQ09ERT0iTkEiOw0KREVTQ1JJUFRJT049IlRoaXMgaXMgdGhlIGFtZW5kZWQgdGl0bGUiOw0KVElUTEU9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSAoVHlwZSBvZiBTcG9ydCxQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzKSI7DQpDT05URU5UUz0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwgYWN0aXZpdHkgKCUpIjsNClVOSVRTPSIlIjsNClNUVUI9IlF1YXJ0ZXIiOw0KSEVBRElORz0iVHlwZSBvZiBTcG9ydCIsIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiOw0KVkFMVUVTKCJRdWFydGVyIik9IjIwMTNRMiIsIjIwMTNRM2VuIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpUSU1FVkFMKCJRdWFydGVyIik9VExJU1QoUTEpLCIyMDEzUTIiLCIyMDEzUTMiOw0KQ09ERVMoIlR5cGUgb2YgU3BvcnQiKT0iMDIiLCIwMyIsIjA0IjsNCkNPREVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IjEiLCIyIiwiMyI7DQpET01BSU4oIlR5cGUgb2YgU3BvcnQiKT0iU1BTUE9SVCI7DQpET01BSU4oIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiKT0iQ05KT0JTIjsNCk1BUCgiVHlwZSBvZiBTcG9ydCIpPSJodHRwczovL2Nkbi5jc28uaWUvY2xpZW50LzIuMC4wL21hcC9lbi9pZV9udXRzMi5qc29uIjsNClNPVVJDRT0iQ2VudHJhbCBTdGF0aXN0aWNzIE9mZmljZSwgSXJlbGFuZCI7DQpOT1RFWD0iVGhpcyBpcyBhIG5ldyB0ZXN0IG5vdGUiOw0KREFUQT0NCjExLjMgMTIuNyA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA3Ny4zIA0KMTEuMSAxLjEgMy4zIDQuNCA1LjUgNi42IDcuNyA3LjggNzcuOTs=",
+        "FrqValueTimeval": "Quarter",
+        "FrqCodeTimeval": "TLIST(Q1)",
+        
+        "Signature": "9644d37c8588e901241345eabac16458",
+        "Dimension": [
+            {
+                "LngIsoCode": "en",
+                "Frequency": {
+                    
+                    "Period": [
+                        
+                        {
+                            "PrdCode": "2018Q1",
+                            "PrdValue": "2018Q1en"
+                        }
+                    ]
+                }
+            }
+            
+        ]
+    },
+    "id": "2"
+}
+
+**Return:**  CSV Template object
+
+
+
+<hr>
+
+
+## ReadDatasetByExistingPeriods
+
+
+Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods along with their values. 
+
+
+Validate Period for Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.Build_API.ReadDatasetByExistingPeriods`
+
+**Parameters:**  
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
+|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
+|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
+
+
+**Dimension:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode`  | String  | |Language ISO Code |
+|`Frequency`  | Frequency Object | |Frequency Object(see below) |
+
+**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrdCode`  | String  | |Period Code |
+|`PrdValue`  | String  | |Period Name|
+
+
+**Example Parameters:**
+
+
+Example Parameters - Details
+
+
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "PxStat.Build.Build_API.Read",
+    "params": {
+        "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkxMDA5IDE1OjQ1IjsNCk9GRklDSUFMLVNUQVRJU1RJQ1M9Ik5PIjsNCkRFQ0lNQUxTPTE7DQpNQVRSSVg9IlNQUTIzIjsNClNVQkpFQ1QtQVJFQT0ibi9hIjsNClNVQkpFQ1QtQ09ERT0iTkEiOw0KREVTQ1JJUFRJT049IlRoaXMgaXMgdGhlIGFtZW5kZWQgdGl0bGUiOw0KVElUTEU9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSAoVHlwZSBvZiBTcG9ydCxQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzKSI7DQpDT05URU5UUz0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwgYWN0aXZpdHkgKCUpIjsNClVOSVRTPSIlIjsNClNUVUI9IlF1YXJ0ZXIiOw0KSEVBRElORz0iVHlwZSBvZiBTcG9ydCIsIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiOw0KVkFMVUVTKCJRdWFydGVyIik9IjIwMTNRMiIsIjIwMTNRM2VuIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpUSU1FVkFMKCJRdWFydGVyIik9VExJU1QoUTEpLCIyMDEzUTIiLCIyMDEzUTMiOw0KQ09ERVMoIlR5cGUgb2YgU3BvcnQiKT0iMDIiLCIwMyIsIjA0IjsNCkNPREVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IjEiLCIyIiwiMyI7DQpET01BSU4oIlR5cGUgb2YgU3BvcnQiKT0iU1BTUE9SVCI7DQpET01BSU4oIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiKT0iQ05KT0JTIjsNCk1BUCgiVHlwZSBvZiBTcG9ydCIpPSJodHRwczovL2Nkbi5jc28uaWUvY2xpZW50LzIuMC4wL21hcC9lbi9pZV9udXRzMi5qc29uIjsNClNPVVJDRT0iQ2VudHJhbCBTdGF0aXN0aWNzIE9mZmljZSwgSXJlbGFuZCI7DQpOT1RFWD0iVGhpcyBpcyBhIG5ldyB0ZXN0IG5vdGUiOw0KREFUQT0NCjExLjMgMTIuNyA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA3Ny4zIA0KMTEuMSAxLjEgMy4zIDQuNCA1LjUgNi42IDcuNyA3LjggNzcuOTs=",
+        "FrqValueTimeval": "Quarter",
+        "FrqCodeTimeval": "TLIST(Q1)",
+        
+        "Signature": "9644d37c8588e901241345eabac16458",
+        "Dimension": [
+            {
+                "LngIsoCode": "en",
+                "Frequency": {
+                    
+                    "Period": [
+                        
+                        {
+                            "PrdCode": "2018Q1",
+                            "PrdValue": "2018Q1en"
+                        }
+                    ]
+                }
+            }
+            
+        ]
+    },
+    "id": "2"
+}
+
+**Return:**  CSV Template object
+
+
+
+<hr>
