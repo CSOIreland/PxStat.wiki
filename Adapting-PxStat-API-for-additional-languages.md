@@ -164,8 +164,8 @@ namespace PxStat.Resources
  public class Keyword_xx : IKeywordExtractor
  {
  readonly Keyword keyword;
- readonly Dictionary&lt;string, string&gt; nounDictionary;
- public List&lt;Synonym&gt; SynonymList { get; set; }
+ readonly Dictionary <string, string> nounDictionary;
+ public List<Synonym> SynonymList { get; set; }
 
 
  public string LngIsoCode { get; set; }
@@ -177,25 +177,25 @@ namespace PxStat.Resources
  public Keyword_xx()
  {
 
-LngIsoCode = //insert language iso code here. You may wish to use a config item
- keyword = new Keyword(LngIsoCode);
+       LngIsoCode = //insert language iso code here. You may wish to use a config item
+       keyword = new Keyword(LngIsoCode);
 
- nounDictionary = Keyword_BSO_ResourceFactory.GetMorphology(LngIsoCode);
+       nounDictionary = Keyword_BSO_ResourceFactory.GetMorphology(LngIsoCode);
 
- this.SynonymList = Keyword_BSO_ResourceFactory.GetSynonyms(LngIsoCode);
+       this.SynonymList = Keyword_BSO_ResourceFactory.GetSynonyms(LngIsoCode);
 
 
  }
 
  public string Sanitize(string words)
  {
- return Regex.Replace(words, keyword.Get("excluded.regex"), " ");
+      return Regex.Replace(words, keyword.Get("excluded.regex"), " ");
  }
 
 
  public List &lt; string &gt; ExtractSplit(string readString)
  {
- return readString.Split(' ').ToList &lt; string &gt;();
+      return readString.Split(' ').ToList &lt; string &gt;();
  }
 
 
@@ -203,30 +203,31 @@ LngIsoCode = //insert language iso code here. You may wish to use a config item
 
  public bool IsDoNotAmend(string word)
  {
- return false;
+     return false;
  }
 
 
  public string Pluralize(string word)
  {
- throw new NotImplementedException();
+     throw new NotImplementedException();
  }
 
 
 
  public bool IsPlural(string word)
  {
- throw new NotImplementedException();
+     throw new NotImplementedException();
  }
 
  public bool IsSingular(string word)
  {
- throw new NotImplementedException();
+     throw new NotImplementedException();
  }
 
  public string Singularize(string word)
  {
- //Insert code to return a standard version of a given word for all //variations on that word. This includes plurals and other inflections.
+     //Insert code to return a standard version of a given word for all //variations on that word. This includes plurals 
+    and other inflections.
  }
  }
 }
