@@ -153,7 +153,7 @@ This is a list of synonyms. They are shown as a list of match:lemma pairs:
 In the example above, the first five entries will resolve to &ldquo;person&rdquo; while the last three will resolve to &ldquo;whole&rdquo;.
 To construct a list of synonyms for a language, a good approach is to use the appropriate WordNet. This process is described later in this document.
 ### keyword_[iso].cs
-You must write the language specific code to enable keywords to function in the target language.
+You must write the language specific code to enable keywords to function in the target language. Replace 'xx' with the iso code of the language you are adding.
 &nbsp;
 
 
