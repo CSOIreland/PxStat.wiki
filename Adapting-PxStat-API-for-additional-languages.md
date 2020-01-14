@@ -193,7 +193,7 @@ namespace PxStat.Resources
  }
 
 
- public List &lt; string &gt; ExtractSplit(string readString)
+ public List <string> ExtractSplit(string readString)
  {
       return readString.Split(' ').ToList &lt; string &gt;();
  }
@@ -226,8 +226,8 @@ namespace PxStat.Resources
 
  public string Singularize(string word)
  {
-     //Insert code to return a standard version of a given word for all //variations on that word. This includes plurals 
-    and other inflections.
+     //Insert code to return a standard version of a given word for all variations on that word. This includes plurals 
+     //and other inflections.
  }
  }
 }
