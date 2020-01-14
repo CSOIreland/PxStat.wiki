@@ -58,3 +58,5 @@
    * [Error Handling and Logging](Server-Error-handling-and-Logging) 
 
    * [Security](Server-Security)
+
+   * [Addding Languages](https://github.com/CSOIreland/PxStat/wiki/Adapting-PxStat-API-for-additional-languages)
