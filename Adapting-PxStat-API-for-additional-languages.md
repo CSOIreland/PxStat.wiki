@@ -177,7 +177,7 @@ namespace PxStat.Resources
  public Keyword_xx()
  {
 
-       LngIsoCode = "xx" //insert language iso code here. You may wish to use a config item
+       LngIsoCode = "xx"; //insert language iso code here. You may wish to use a config item
        keyword = new Keyword(LngIsoCode);
 
        nounDictionary = Keyword_BSO_ResourceFactory.GetMorphology(LngIsoCode);
