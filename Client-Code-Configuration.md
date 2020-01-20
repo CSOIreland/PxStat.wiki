@@ -52,21 +52,40 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 >* ####  API end point URL configuration
 
 ```json
+
+{
+	"url": {
+		"Title": [
+			{
+				"text": "title",
+				"href": "https://data.domain.extension"
+			},
+
+
       {
 	"url": {
+                "application": "https://data.domain.extension/",
 		"api": {
-			"public": "https://dev-domain.extension/ws/public/api.jsonrpc",
-			"private": "https://dev-domain.extension/ws/private/api.jsonrpc"
+			"public": "https://ws.domain.extension/public/api.jsonrpc",
+			"private": "https://ws.domain.extension/private/api.jsonrpc"
 		},
 	},
 	...
       }
 ```
+>* ####  `Header` links configuration
 
->**Code usage example: `app.config.url.api.private`**
-
-```javascript
-api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Language_API.Read", { LngIsoCode: null }, "app.create.initiate.callback.readLanguages");
+```json
+      {
+	"url": {
+		"header": [
+			{
+				"alt": "ORGANISATION NAME",
+				"src": "image/logo.png"
+			},
+                },
+	        ...
+              }
 ```
 
 >* ####  `Footer` links configuration
@@ -76,31 +95,14 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
 	"url": {
 		"footer": [
 			{
-				"text": "Home",
-				"href": "https://domain.extension"
+				"text": "WEBSITE NAME",
+				"href": "https://www.domain.extension"
 			},
-			{
-				"text": "Contact Us",
-				"href": "https://domain.extension/contactus"
-			},
-			{
-				"text": "Privacy",
-				"href": "https://domain.extension/privacy"
-			},
-			{
-				"text": "Copyright",
-				"href": "https://domain.extension/copyright"
-			}
+			
 		]
 	},
 	...
       }
-```
-
->**Code usage example: `app.config.url.footer.length`**
-
-```javascript
-    var numLinks = app.config.url.footer.length;
 ```
 
 >* ####  `System language` configuration
@@ -115,12 +117,6 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
 	},
 	...
       }
-```
-
->**Code usage example: `app.config.language.iso.code`**
-
-```javascript
-   var systemLng = app.config.language.iso.code;
 ```
 
 
@@ -140,12 +136,6 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
 	},
 	...
       }
-```
-
->**Code usage example: `app.config.embargo.day`**
-
-```javascript
-   app.config.embargo.day
 ```
 
 >* ####  `mask` configuration datetime/date mask for AJAX call, display, file, dateRangePicker and default
@@ -171,81 +161,20 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
->* ####  `datatable` configuration
+>* ####  `build` configuration specific for each application menu
 
 ```json
       {
-	"datatable": {
-		"separator": {
-			"thousand": {
-				"ajax": "",
-				"display": ","
+	"url": {
+		"build": [
+                        {
+				
+				"href": "https://geojson.domain.extension"
 			},
-			"decimal": {
-				"ajax": ".",
-				"display": "."
-			}
-		}
-	},
-	...
-      }
-```
-
->**Code usage example: `app.config.mask.datetime.ajax`**
-
-```javascript
-   var start = moment(datePicker.startDate).format(app.config.mask.datetime.ajax);
-   var end = moment(datePicker.endDate).format(app.config.mask.datetime.ajax);
-```
-
->* ####  `entity` configuration specific for each application menu
-
-```json
-      {
-	"entity": {
-		"data": {
-			"datatable": {
-				"length": 100,
-				"null": ".."
-			},
-			"threshold": {
-				"soft": 1000,
-				"hard": 1000000
-			},
-			"pagination": 10
-		},
-		"upload": {
-			"threshold": {
-				"soft": 1048576,
-				"hard": 10485760
-			},
-			"timeout": 3600000
-		},
-		"build": {
-			"threshold": {
-				"soft": 1048576,
-				"hard": 10485760
-			},
-			"timeout": 3600000
-		},
-		"release": {
-			"comparison": {
-				"threshold": {
-					"soft": 1048576
-				}
-			}
-		},
-		"analytic": {
-			"dateRangePicker": 29
+			
 		}
 	...
       }
-```
-
->**Code usage example: `app.config.entity.data.pagination`**
-
-```javascript
-   var numPages = Math.ceil(filteredResults.length / app.config.entity.data.pagination);
 ```
 
 >* ####  `regex` configuration for regular expression validation input fields and sanitize.
@@ -262,21 +191,14 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
->**Code usage example: `app.config.regex.phone.placeholder`**
-
-```javascript
-   $("#group-modal-create-group").find("[name = grp-contact-phone]").attr("placeholder", app.config.regex.phone.placeholder);
-    $("#group-form-update-group").find("[name = grp-contact-phone]").attr("placeholder", app.config.regex.phone.placeholder);
-
-```
-
 >* ####  `plugin` configuration specific for plugin.
 
 ```json
       {
 	"plugin": {
-		"highcharts": {
-			"enabled": true
+		"sharethis": {
+			"enabled": false
+                        "apiURL": ""https://platform-api.sharethis.com/js/sharethis.js#property={0}&product=inline-share-buttons"
 		},
 		"tinymce": {
 			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
@@ -287,9 +209,3 @@ api.ajax.jsonrpc.request(app.config.url.api.private, "PxStat.System.Settings.Lan
       }
 ```
 
->**Code usage example: `app.config.plugin.tinymce.apiKey`**
-
-```javascript
-   var tinyMce = document.createElement('script');
-  tinyMce.src = app.config.plugin.tinymce.apiURL.sprintf(app.config.plugin.tinymce.apiKey);
-```
