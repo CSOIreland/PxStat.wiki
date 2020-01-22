@@ -110,10 +110,10 @@ These instructions must be followed for any *.json file that is to be added to t
 You must complete the following steps to implement a new language
 
 * Add the new language to the system (this can be done via the front-end)
-* Create a set of system messages in that language. This is stored as \Resources\Internationalisation\[iso].json.
+* Create a translated set of system messages in that language. This is stored as \Resources\Internationalisation\[iso].json.
 * Create a dictionary of synonyms for that language. This is stored as \Resources\Internationalisation\[synonym_[iso].json
 * Create a json configuration to store additional information about keywords. This is stored as \Resources\Internationalisation\keyword\keyword_[iso].json.
-* Create a dictionary of word equivalence for singularization, stored as dictionary_[iso].json in \Resources\Internationalisation. This will be used in cases where singularization needs to search for equivalents. Where another singularization method is used (e.g. in the case of English), you must still create an empty version of this file.
+* Create a dictionary of word equivalence for singularization (i.e. a morphology database), stored as dictionary_[iso].json in \Resources\Internationalisation. This will be used in cases where singularization needs to search for equivalents. Where another singularization method is used (e.g. in the case of English), you must still create an empty version of this file.
 * Write a class called Keyword_[iso]. This must implement the IKeywordExtractor interface. While you must implement the functions of the interface, the workings of each function must depend on the rules of the specific language.
 
 &nbsp;
