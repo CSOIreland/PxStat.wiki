@@ -4,7 +4,7 @@
 
 **N.B.** Before doing any update, it is recommended that you take a full backup of your database.
 
-Updating the Database is very straight forward. The process is fully automated by running only one **PowerShell **script.
+Updating the Database is very straight forward. The process is fully automated by running only one **PowerShell** script.
 
 ### Open Windows PowerShell. 
 
