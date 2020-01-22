@@ -76,7 +76,7 @@ The search process is summarised as follows:
 
 The process for running the search is:
 
-* After cleansing, any dataset to be returned from a search must hold all the search words.
+* Any dataset to be returned from a search must hold all the search words (apart from those removed by cleansing).
 * In the case of synonyms, either the original word or the synonym is sufficient for a match.
 * In the case of keywords that are flagged as acronyms, the existence of the keyword is optional.
 
