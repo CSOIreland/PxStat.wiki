@@ -4,7 +4,7 @@
 
 **N.B.** Before doing any update, it is recommended that you take a backup of your code and data.
 
-In order to update the Client Code, you must first ensure that your configuration and customization are retained.
+Updating the Client Code is very straight forward but you must first ensure that your configuration and customization are retained.
 Compare the following files and merge any difference against the new downloaded code:
 
 * `\client\config\config.json`
