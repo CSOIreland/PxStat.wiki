@@ -19,6 +19,15 @@
   * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
  </details>
 
+ <details>
+<summary>Update</summary>
+
+  * [Home](Update)
+  * [Client Tier](Update-Client-code)
+  * [Server Tier](Update-Server-code)
+  * [Database Tier](Update-Database)
+ </details>
+
 <details>
 <summary>Configuration</summary>  
 
