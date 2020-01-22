@@ -6,6 +6,7 @@
 
 Updating the Database is very straight forward. The process is fully automated by running only one **PowerShell** script.
 
+### Log into your Database Server.
 ### Open Windows PowerShell. 
 
 **N.B.** You must run Windows Powershell as **Administrator**
@@ -14,6 +15,6 @@ Updating the Database is very straight forward. The process is fully automated b
 
 ### Open the `/db/update.ps1` script in **Windows PowerShell** and execute it.
 Follow the instruction on screen and provide the required information when prompted.
-This will run all the cumulative scripts form your current version up to the latest one, in order to synch the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored Procedures`, `Jobs`.
+This will run all the cumulative scripts from your current version up to the latest one, in order to synch the `Data Model`, `Users`, `Types`, `Views`, `Stored Procedures`, `Jobs` and `Data`.
 
 If any issue arise, just roll-back the environment using your backup and log an [Issue](https://github.com/CSOIreland/PxStat/issues) describing the problem.
