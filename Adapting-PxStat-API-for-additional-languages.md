@@ -254,7 +254,7 @@ This assumes that we are (a) only interested in nouns, (b) accepting of hypernym
 * Remove any duplicates
 * Output this dataset to a json file as described above.
 
-## Retrieving synonyms from specific Wordnets
+## Retrieving synonyms and creating the synonym_[iso] file from specific Wordnets
 &nbsp;
 ## English 
 An English language Wordnet is found at https://wordnet.princeton.edu/ . You have a number of options regarding the physical representation of this data. A useful strategy, for users with database experience is to download a Sqlite database version of the data. You may do this at https://sourceforge.net/p/wnsql/activity/?page=0&limit=100#572012f15fcbc95c29dadd6d.
@@ -303,6 +303,10 @@ on s2.wordid=d2.wordid
 where d2.lemma not like '% %'
 and d1.lemma not like '% %'
 ```
+
+Once this query is run, you have enough information to create a synonym_en.json file. If you are using https://sqliteonline.com/, you may do this easily by running the query and then selecting the "Export".."Json" option.
+
+Once this file has been created, you may place in the PxStat\Resources\Internationalisation\keyword folder.
 
 &nbsp;
 ## Other character sets
