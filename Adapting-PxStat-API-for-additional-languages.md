@@ -256,7 +256,8 @@ This assumes that we are (a) only interested in nouns, (b) accepting of hypernym
 
 ## Retrieving synonyms and creating the synonym_[iso] file from specific Wordnets
 &nbsp;
-## English 
+&nbsp;
+### English 
 An English language Wordnet is found at https://wordnet.princeton.edu/ . You have a number of options regarding the physical representation of this data. A useful strategy, for users with database experience is to download a Sqlite database version of the data. You may do this at https://sourceforge.net/p/wnsql/activity/?page=0&limit=100#572012f15fcbc95c29dadd6d.
 
 If you don't have (or don't want to have) a Sqlite data browser, you may use an online version. An example can be found at https://sqliteonline.com/. 
