@@ -254,6 +254,56 @@ This assumes that we are (a) only interested in nouns, (b) accepting of hypernym
 * Remove any duplicates
 * Output this dataset to a json file as described above.
 
+## Retrieving synonyms from specific Wordnets
+&nbsp;
+## English 
+An English language Wordnet is found at https://wordnet.princeton.edu/ . You have a number of options regarding the physical representation of this data. A useful strategy, for users with database experience is to download a Sqlite database version of the data. You may do this at https://sourceforge.net/p/wnsql/activity/?page=0&limit=100#572012f15fcbc95c29dadd6d.
+
+If you don't have (or don't want to have) a Sqlite data browser, you may use an online version. An example can be found at https://sqliteonline.com/. 
+
+We assume that:
+*  We are interested in not just the synonyms but in all logical relationships between words
+*  We are not interested in phrases or compound words. Hyphenated words are allowed.
+
+If we need to reduce the types of relationships, this can be done by specifying them when querying the LINKTYPES table.
+
+For a full set, run the following query:
+```sql
+SELECT distinct w1.lemma,w2.lemma as [Match]  FROM lexlinks ll
+inner join words w1
+on ll.word1id=w1.wordid
+inner join words w2
+on ll.word2id=w2.wordid
+inner join linktypes lt
+on ll.linkid=lt.linkid
+where w1.lemma not like '% %'
+and w2.lemma not like '% %'
+UNION
+
+select distinct d1.lemma as [match], d2.lemma as lemma
+from words d1
+inner join senses s1
+on d1.wordid=s1.wordid
+inner join senses s2
+on s1.synsetid=s2.synsetid
+inner join words d2
+on s2.wordid=d2.wordid
+where d2.lemma not like '% %'
+and d1.lemma not like '% %'
+
+UNION
+select distinct d2.lemma as [match], d1.lemma as lemma
+from words d1
+inner join senses s1
+on d1.wordid=s1.wordid
+inner join senses s2
+on s1.synsetid=s2.synsetid
+inner join words d2
+on s2.wordid=d2.wordid
+where d2.lemma not like '% %'
+and d1.lemma not like '% %'
+```
+
 &nbsp;
 ## Other character sets
 PxStat is can store and use any character as UTF-8. This means that all characters and alphabets are permissible in the system. No further configuration of the system is required for this.
