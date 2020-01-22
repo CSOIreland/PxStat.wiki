@@ -3,6 +3,7 @@ Here you can find the following information about the system:
 
 * [Requirements](Requirements)
 * [Installation](Installation)
+* [Update](Update)
 * [Configuration](Configuration)
 * [API](API)
 * [Developer](Developer)
