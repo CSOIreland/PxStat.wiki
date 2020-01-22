@@ -253,9 +253,9 @@ This assumes that we are (a) only interested in nouns, (b) accepting of hypernym
 * Run through the entire dataset like this until we have entries for as many words as possible
 * Remove any duplicates
 * Output this dataset to a json file as described above.
-
-## Retrieving synonyms and creating the synonym_[iso] file from specific Wordnets
 &nbsp;
+&nbsp;
+## Retrieving synonyms and creating the synonym_[iso] file from specific Wordnets
 &nbsp;
 ### English 
 An English language Wordnet is found at https://wordnet.princeton.edu/ . You have a number of options regarding the physical representation of this data. A useful strategy, for users with database experience is to download a Sqlite database version of the data. You may do this at https://sourceforge.net/p/wnsql/activity/?page=0&limit=100#572012f15fcbc95c29dadd6d.
