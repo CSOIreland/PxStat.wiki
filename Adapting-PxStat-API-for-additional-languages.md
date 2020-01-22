@@ -242,7 +242,7 @@ namespace PxStat.Resources
 At minimum, all you need to do is to complete the Singularize method and insert the language iso code where it&rsquo;s required in the constructor. You are free to create private methods, etc as you see fit.
 &nbsp;
 ## Creating a list of synonyms via Wordnet
-Wordnet is described at [https://wordnet.princeton.edu/](https://wordnet.princeton.edu/). It&rsquo;s a set of tables that outline relationships among words. These relationships include synonyms.
+Wordnet is described at [https://wordnet.princeton.edu/](https://wordnet.princeton.edu/). It&rsquo;s a set of tables that outline relationships among words. These relationships include synonyms, hypernyms, meronyms, etc.
 Many languages have their own Wordnet database. A comprehensive list is found at [http://globalwordnet.org/resources/wordnets-in-the-world/](http://globalwordnet.org/resources/wordnets-in-the-world/). Note that while many sets are free of charge, others are licenced and require payment.
 Wordnets usually consist of XML datasets. They may also be published as databases; typically, SqlLite or MySql.
 &nbsp;
