@@ -87,9 +87,13 @@ Each language in the system must have a configuration file. This is to internati
 Each language will have [iso].json file where [iso] is the ISO language name. So, for example, if a system is to include English and Irish, there must be an en.json and a ga.json file. These are in \Resources\Internationalisation\. If you are implementing a specific language, please copy the default language version and supply translations for each item in your new file.
 ### Keywords
 Keywords are important from the point of view of searching. However, for nouns in particular, there may be considerable variation in how a word is spelt, depending on context, singular/plural etc.&nbsp; A keyword_[iso].json file is used for each language in order to store settings for keyword variation.
+
 Additionally, it will be necessary to develop a keyword_[iso] class for each language. This conforms to a specific interface and will apply the word changing rules for the language.
+
 Searches should also be sensitive to synonyms, that is, words that effectively mean the same thing. For example, a search for &ldquo;Car&rdquo; should be equivalent to a search for &ldquo;Vehicle&rdquo;. For this reason, there is a synonym list for each language, i.e. synonym_[iso].json.
+
 Some languages are more highly inflected than others. So, for example in English, nouns will typically only change depending on whether they are singular or plural. This means that we can use a Singularize dll for switching between versions of words. However, the more inflected languages may need to create a dictionary of the various inflexions. The different versions of these words will be held in dictionary_[iso].js.
+
 The keyword_[iso].json files, dictionary_[iso].json and the keyword_[iso].cs files will be held in the \Resources\Internationalisation\keyword\ folder.
 ## Adding a json file to the project
 These instructions must be followed for any *.json file that is to be added to the application.
