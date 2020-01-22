@@ -271,7 +271,7 @@ We assume that:
 *  We are interested in not just the synonyms but in all logical relationships between words
 *  We are not interested in phrases or compound words. Hyphenated words are allowed.
 
-If we need to reduce the types of relationships, this can be done by specifying them when querying the LINKTYPES table.
+If we need to reduce the types of relationships, this can be done by specifying them in the join conditions when querying the LINKTYPES table.
 
 For a full set, run the following query:
 ```sql
