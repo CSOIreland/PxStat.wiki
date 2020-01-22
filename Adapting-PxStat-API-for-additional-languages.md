@@ -50,6 +50,7 @@ In PxStat, searching is optimised by applying keywords to the following entities
 * Subject
 * Product
 
+Keywords are used to optimise the search process. A set of keywords are associated with a particular matrix and finding those keywords in a search means that the reference matrices are returned.
 Mandatory keywords are created when these entities are created (and deleted when corresponding entities are deleted).
 The process is summarized as follows:
 
