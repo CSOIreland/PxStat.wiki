@@ -16,7 +16,7 @@ The items selected in blue are optional depending on your organisations password
 
 Check out the [Installation of Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
 
-### Run Windows PowerShell. 
+### Open Windows PowerShell. 
 
 **N.B.** You must run Windows Powershell as **Administrator**
 
