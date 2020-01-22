@@ -18,4 +18,5 @@ It is recommended to delete first the old code and then paste the new one in ord
 If any issue arise, just roll-back the environment using your backup and log an [Issue](https://github.com/CSOIreland/PxStat/issues) describing the problem.
 
 FYI, you can double check the successful update of the Client Code by verifying the Version number at the bottom-right of your application's footer.
+![image](https://user-images.githubusercontent.com/53212047/72918813-3a15df00-3d3e-11ea-8a24-8ec12c939574.png)
 
