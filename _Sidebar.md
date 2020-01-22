@@ -23,9 +23,9 @@
 <summary>Update</summary>
 
   * [Home](Update)
-  * [Client Tier](Update-Client-code)
-  * [Server Tier](Update-Server-code)
-  * [Database Tier](Update-Database)
+  * [Client Code](Update-Client-code)
+  * [Server Code](Update-Server-code)
+  * [Database](Update-Database)
  </details>
 
 <details>
