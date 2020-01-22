@@ -1,6 +1,6 @@
 [Home](Home) / [Update](Update) / [Client Code](Update-Server-code)
 
-### How to update the ServerCode to the [Latest Release](https://github.com/CSOIreland/PxStat/releases).
+### How to update the Server Code to the [Latest Release](https://github.com/CSOIreland/PxStat/releases).
 
 **N.B.** Before doing any update, it is recommended that you take a backup of your code and data.
 
