@@ -40,7 +40,7 @@ In PX files, there can be multiple language versions of the metadata for the sam
 ### Data retrieval - General Approach
 The general approach to languages in the API can be summarised as &ldquo;Give me the data in my preferred language, but if it&rsquo;s not available in my preferred language then give me the data in the default language&rdquo;. This applies to searches, reads, etc.
 ### Singularization
-This means that all variations of a word are represented as a single word when we are creating keywords or generating them for a search.
+This means that all variations of a word are represented as a single word when we are creating keywords or generating them for a search. In English, this typically means representing a noun in the singular form.
 &nbsp;
 ### Keywords
 #### Creation of keywords
