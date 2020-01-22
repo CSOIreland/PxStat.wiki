@@ -17,24 +17,20 @@
   * [Cache Tier](Installation-of-Cache-tier)
   * [Database Tier](Installation-of-Database-tier)
   * [Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
-
  </details>
 
 <details>
-
 <summary>Configuration</summary>  
 
   * [Home](https://github.com/PC-Axis/PxStat/wiki/Configuration)
   * [Client Code](Client-Code-Configuration)  
   * [Server Code](Server-Code-Configuration)  
-
 </details>
  
  <details>
  <summary>API</summary>
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/API)
-
 * Data
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
@@ -74,7 +70,6 @@
     * [Workflow Sign Off](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
     * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
     * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
-
 * Px Build
   * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
 
