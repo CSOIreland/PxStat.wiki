@@ -13,12 +13,13 @@ The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and can tec
 ### Server tier
 
 The Server tier requires a .NET Framework which is Microsoft native.
-The good news is that the .NET Framework is available on Linux too, please check out the [Mono-Project](https://www.mono-project.com).
+The .NET Framework is available on Linux too, please check out the [Mono-Project](https://www.mono-project.com).
 The present documentation is based on a Microsoft environment:
 
 * **Windows Server 2012 R2 Standard** (or higher)
 * **IIS 8.5 - Internet Information Services** (or higher)
 * **.NET Framework 4.7.2 Runtime**
+* **Visual Studio 2019 - Community**
 
 **N.B.** It is recommended to have an **SSL Certificate** for the system to run over **HTTPS**.
 
