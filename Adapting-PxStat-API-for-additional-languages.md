@@ -37,7 +37,7 @@ A PxStat implementation must have a default language. This sets the following ru
 An unlimited number of secondary languages can be supported in the API along with the default language. This will require some additional configuration and some language specific development. This additional development is described further on in this document.
 ### Top Language
 In PX files, there can be multiple language versions of the metadata for the same data. The first language on the file, which typically does not have a language label on its metadata tags, is known as the Top Language. This may or may not be the same as the system&rsquo;s Default Language.
-### General Approach
+### Data retrieval - General Approach
 The general approach to languages in the API can be summarised as &ldquo;Give me the data in my preferred language, but if it&rsquo;s not available in my preferred language then give me the data in the default language&rdquo;. This applies to searches, reads, etc.
 ### Singularization
 This means that all variations of a word are represented as a single word when we are creating keywords or generating them for a search.
