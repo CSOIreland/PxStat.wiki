@@ -2,7 +2,7 @@
 
 ### The PxStat Application Client Tier Installation and set up of Open IIS.
 
-Please read the [Requirements](Installation-Requirements) first.
+Please read the [Requirements](Requirements) first.
 
 ### Create the `inetpub/pxstat/client` folder where to copy the source code of the Client tier
 
@@ -46,6 +46,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879424-7f0e7400-a239-11e9-87d2-364e36792293.png)
 
+### Add the HTTP_COOKIE Server Variable
 
 
 
