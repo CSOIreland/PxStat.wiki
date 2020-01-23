@@ -4,6 +4,8 @@
 
 Please read the [Requirements](Requirements) first.
 
+### Download and install the [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) module for IIS
+
 ### Create the `inetpub/pxstat/client` folder where to copy the source code of the Client tier
 
 ![image](https://user-images.githubusercontent.com/5030226/60878935-9dc03b00-a238-11e9-821a-172a03692841.png)
