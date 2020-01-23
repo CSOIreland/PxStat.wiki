@@ -172,7 +172,8 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 |matrix | String| | Matrix Code|
 |release|Int|null|Release Code|
 |language|String|`en*`|LngIsoCode e.g. "en"|
-|format|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmVersion|String|x.y|Version of the format, e.g 2.0|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
@@ -187,7 +188,8 @@ An example request call with the parameter:
     "params": {
         "matrix": "LRM14",
         "language": "en",
-        "format": "json-stat",
+        "FrmType": "JSON-stat",
+        "FrmVersion": "2.0",
         "m2m": false
     },
     "id": "2"
