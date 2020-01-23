@@ -216,7 +216,8 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix Code|
 |release|Int|null|Release Number|
-|format|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmVersion|String|x.y|Version of the format, e.g 2.0|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
@@ -231,10 +232,12 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
     "jsonrpc": "2.0",
     "method": "PxStat.Data.Cube_API.ReadDataset",
     "params": {
-        "matrix": "LRM14",
-        "language": "en",
-        "m2m": false
-    },
+       "matrix": "CPA05",
+       "FrmType": "JSON-stat",
+       "FrmVersion": "2.0",
+       "language": "en",
+       "m2m": false
+},
     "id": "2"
 }
 ```
@@ -258,7 +261,8 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |release|Int|null|Release Code|
-|format|String|`JSON-stat*`|`json-stat` or `PX` or `csv`|
+|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmVersion|String|x.y|Version of the format, e.g 2.0|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
@@ -275,7 +279,8 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
     "params": {
         "release": "4",
         "language": "en",
-        "format": "JSON-stat",
+        "FrmType": "JSON-stat",
+        "FrmVersion": "2.0",
         "role": {
             "time": [
                 "TLIST(M1)"
@@ -327,7 +332,8 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
-|format|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|FrmVersion|String|x.y|Version of the format, e.g 2.0|
 |release|Int|null|Release Number|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
@@ -341,12 +347,14 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 ```json
 {
     "jsonrpc": "2.0",
-    "method": "PxStat.Data.Cube_API.ReadDataset",
+    "method": "PxStat.Data.Cube_API.ReadPreMetadata",
     "params": {
-        "release": "2",
-        "language": "en",
-        "m2m": false
-    },
+        "release": "3",
+       "FrmType": "JSON-stat",
+       "FrmVersion": "2.0",
+       "language": "en",
+       "m2m": false
+},
     "id": "2"
 }
 ```
