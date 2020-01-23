@@ -48,7 +48,14 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879424-7f0e7400-a239-11e9-87d2-364e36792293.png)
 
-### Add the HTTP_COOKIE Server Variable
+### Add the HTTP_COOKIE Server Variable in order to handle shortcuts
+* Open the **URL Rewrite** module
+* Click on **View Server Variables...**
+* Click on **Add...** and type the Server variable name of **HTTP_COOKIE**
+
+![image](https://user-images.githubusercontent.com/53212047/73007293-3a78ad80-3e04-11ea-9421-98f5726cdcbe.png)
+
+![image](https://user-images.githubusercontent.com/53212047/73007627-bf63c700-3e04-11ea-8298-9ac896a728fe.png)
 
 
 
