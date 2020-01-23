@@ -25,45 +25,132 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 
 ```json
 {
-    "class": "collection",
-    "link": {
-        "item": [
-            {
-                "class": "dataset",
-                "extension": {
-                    "copyright": {
-                        "label": "Central Statistics Office, Ireland",
-                        "href": "https://www.cso.ie"
+    "jsonrpc": "2.0",
+    "data": {
+        "class": "collection",
+        "link": {
+            "item": [
+                {
+                    "dimension": {
+                        "STATISTIC": {
+                            "category": {},
+                            "label": "STATISTIC"
+                        },
+                        "TLIST(A1)": {
+                            "category": {
+                                "index": [
+                                    "2011",
+                                    "2016"
+                                ],
+                                "label": {
+                                    "2011": "2011",
+                                    "2016": "2016"
+                                }
+                            },
+                            "label": "Census Year"
+                        },
+                        "C01": {
+                            "category": {},
+                            "label": "Electoral Division"
+                        },
+                        "C02": {
+                            "category": {},
+                            "label": "Age of youngest child"
+                        }
                     },
-                    "emergency": true,
-                    "language": {
-                          "code":"en",
-                          "name" : "English"
+                    "extension": {
+                        "copyright": {
+                            "name": "Central Statistics Office, Ireland",
+                            "code": "CSO",
+                            "href": "https://www.cso.ie"
+                        },
+                        "emergency": true,
+                        "language": {
+                            "code": "en",
+                            "name": "English"
+                        },
+                        "matrix": "SAPTHM4TBL4"
                     },
-                    "matrix": "LRM14"
+                    "href": "https://dev-data.cso.ie/table/SAPTHM4TBL4",
+                    "id": [
+                        "TLIST(A1)"
+                    ],
+                    "label": "Families by age of youngest child",
+                    "role": {
+                        "metric": [
+                            "STATISTIC"
+                        ],
+                        "time": [
+                            "TLIST(A1)"
+                        ]
+                    },
+                    "size": [],
+                    "updated": "2020-01-22T14:54:39.680Z"
                 },
-                "href": "https://data.cso.ie/data/LRM14",
-                "label": "Live Register Activation Programmes (Number)",
-                "updated": "2019-06-18T14:54:35Z"
-            },
-            {
-                "class": "dataset",
-                "extension": {
-                    "copyright": {
-                        "label": "Central Statistics Office, Ireland",
-                        "href": "https://www.cso.ie"
+                {
+                    "dimension": {
+                        "STATISTIC": {
+                            "category": {},
+                            "label": "STATISTIC"
+                        },
+                        "TLIST(A1)": {
+                            "category": {
+                                "index": [
+                                    
+                                    "2015",
+                                    "2016",
+                                    "2017",
+                                    "2018"
+                                ],
+                                "label": {
+                                    
+                                    "2015": "2015",
+                                    "2016": "2016",
+                                    "2017": "2017",
+                                    "2018": "2018"
+                                }
+                            },
+                            "label": "Year"
+                        },
+                        "C02196V02652": {
+                            "category": {},
+                            "label": "State"
+                        }
                     },
-                    "emergency": true,
-                    "language": "en",
-                    "matrix": "NQQ36"
-                },
-                "href": "https://data.cso.ie/data/NQQ36",
-                "label": "Gross Domestic Product and Gross National Product",
-                "updated": "2019-06-20T13:31:36Z"
-            }
-        ]
+                    "extension": {
+                        "copyright": {
+                            "name": "Central Statistics Office, Ireland",
+                            "code": "CSO",
+                            "href": "https://www.cso.ie"
+                        },
+                        "emergency": true,
+                        "language": {
+                            "code": "en",
+                            "name": "English"
+                        },
+                        "matrix": "CPA05"
+                    },
+                    "href": "https://dev-data.cso.ie/table/CPA05",
+                    "id": [
+                        "TLIST(A1)"
+                    ],
+                    "label": "Purchasing Power",
+                    "role": {
+                        "metric": [
+                            "STATISTIC"
+                        ],
+                        "time": [
+                            "TLIST(A1)"
+                        ]
+                    },
+                    "size": [],
+                    "updated": "2020-01-22T16:28:38.937Z"
+                }
+            ]
+        },
+        "version": "2.0"
     },
-    "version": "2.0"
+    "id": "2"
 }
 ```
 <hr>
