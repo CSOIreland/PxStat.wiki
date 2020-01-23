@@ -7,6 +7,7 @@ The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and can tec
 
 * **Windows Server 2012 R2 Standard** (or higher)
 * **IIS 8.5 - Internet Information Services** (or higher)
+* **URL Rewrite 2.1** - IIS Module (or higher)
 
 **N.B.** It is recommended to have an **SSL Certificate** for the system to run over **HTTPS**.
  
