@@ -50,82 +50,54 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * `config.json.live`
 
 >* ####  API end point URL configuration
+     
 
-```json
-
-{
 	"url": {
-		"Title": [
-			{
-				"text": "title",
-				"href": "https://data.domain.extension"
-			},
+		"application": "https://data.domain.extension/"
+		}
 
-
-      {
 	"url": {
-                "application": "https://data.domain.extension/",
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
 			"private": "https://ws.domain.extension/private/api.jsonrpc"
-		},
-	},
-	...
-      }
-```
->* ####  `Header` links configuration
+		}
+	}
 
-```json
-      {
+	
 	"url": {
-		"header": [
-			{
+		
+		"header": {
+			"logo": {
 				"alt": "ORGANISATION NAME",
 				"src": "image/logo.png"
-			},
-                },
-	        ...
-              }
-```
 
->* ####  `Footer` links configuration
-
-```json
-      {
-	"url": {
-		"footer": [
-			{
-				"text": "WEBSITE NAME",
-				"href": "https://www.domain.extension"
-			},
-			
+			}
 		]
-	},
-	...
-      }
-```
+	}
 
->* ####  `System language` configuration
+	"url": {
+			"footer": [
+			{
+				"text": "WEBSITE NAME"
+				"href": "https://www.domain.extension/"
+			}
+		]
+	}
 
-```json
-      {
+		
 	"language": {
 		"iso": {
 			"code": "en",
-			"value": "English"
+			"name": "English"
 		}
-	},
-	...
-      }
-```
+	}
 
-
->* ####  `embargo` configuration time and day of the week
-
-```json
-      {
 	"embargo": {
-		"time": "11:00:00",
+		"time": "11:00:00"
+		
+	}
+
+	"embargo": {
 		"day": [
 			1,
 			2,
@@ -133,15 +105,8 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			4,
 			5
 		]
-	},
-	...
-      }
-```
+	}
 
->* ####  `mask` configuration datetime/date mask for AJAX call, display, file, dateRangePicker and default
-
-```json
-      {
 	"mask": {
 		"datetime": {
 			"ajax": "YYYY-MM-DDTHH:mm:ss",
@@ -149,63 +114,151 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"file": "YYYYMMDDTHHMMss",
 			"dateRangePicker": "DD/MM/YYYY HH:mm",
 			"default": "0001-01-01T0:00:00.000Z"
-		},
+		}
+
+	"mask": {
+		
 		"date": {
 			"ajax": "YYYY-MM-DD",
 			"display": "DD/MM/YYYY"
-		},
+		}
+
+	"mask": {
 		"time": {
 			"display": "HH:mm:ss"
 		}
-	...
-      }
-```
+	}
 
->* ####  `build` configuration specific for each application menu
-
-```json
-      {
-	"url": {
-		"build": [
-                        {
-				
-				"href": "https://geojson.domain.extension"
-			},
-			
+	"separator": {
+		"thousand": {
+			"ajax": "",
+			"display": ","
 		}
-	...
-      }
-```
+		}
+	}
 
->* ####  `regex` configuration for regular expression validation input fields and sanitize.
+	"separator": {
+		"decimal": {
+			"ajax": ".",
+			"display": "."
+		}
+	}
 
-```json
-      {
+	"upload": {
+		"threshold": {
+			"soft": 1048576,
+			"hard": 104857600
+		}
+
+	"upload": {
+		"unitsPerSecond": {
+			"read": 250000,
+			"validate": 500000,
+			"upload": 70000,
+			"update": 40000
+		}
+
+	"upload": {
+		"timeout": 3600000
+	}
+
 	"regex": {
 		"phone": {
 			"pattern": "\\(\\+\\d{1,3}\\)\\s\\d+\\s\\d+\\s\\d+",
 			"placeholder": "(+353) 21 452 2253"
 		}
-	},
-	...
-      }
-```
+	}
 
->* ####  `plugin` configuration specific for plugin.
+	"entity": {
+		"data": {
+			"datatable": {
+				"length": 100,
+				"null": ".."
+			},
+			"threshold": {
+				"soft": 1000,
+				"hard": 1000000
+			},
+			"pagination": 10
+		},
+		
+		}
+	}
 
-```json
-      {
+	"entity": {
+		"build": {
+			"officialStatistics": true,
+			"geoJsonLookup": {
+				"enabled": true,
+				"href": "https://geojson.doamin.extension/"
+			}
+		}
+
+	"entity": {
+		"release": {
+			"comparison": {
+				"threshold": {
+					"soft": 1048576
+				},
+				"differenceClass": "table-danger"
+			}
+		}
+
+	"entity": {
+		"analytic": {
+			"dateRangePicker": 29
+		}
+	}
+
 	"plugin": {
 		"sharethis": {
-			"enabled": false
-                        "apiURL": ""https://platform-api.sharethis.com/js/sharethis.js#property={0}&product=inline-share-buttons"
+			"enabled": false,
+			"apiURL": "https://platform-api.sharethis.com/js/sharethis.js#property={0}&product=inline-share-buttons",
+			"apiKey": ""
 		},
+		
+		}
+	}
+
+
+	"plugin": {
+		"highcharts": {
+			"enabled": true
+		},
+		
+		}
+	}
+
+	"plugin": {
+		
+		"highmaps": {
+			"featureIdentifier": "AREA_ID",
+			"featureName": "AREA_NAME",
+			"minColor": "#FFFF00",
+			"maxColor": "#990041",
+			"useHTML": "true"
+		},
+		
+		}
+	}
+
+	"plugin": {
 		"tinymce": {
 			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
 			"apiKey": ""
+		},
+		
 		}
 	}
-	...
-      }
-```
 
+	"plugin": {
+		"jscookie": {
+			"path": "/",
+			"secure": "true",
+			"expires": 365
+		},
+
+		}
+	}
+
+		
