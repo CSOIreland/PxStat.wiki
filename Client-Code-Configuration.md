@@ -261,4 +261,48 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
+	"plugin": {
+		"datatable": {
+			"lengthMenu": [
+				[
+					10,
+					25,
+					50,
+					100,
+					-1
+				],
+				[
+					10,
+					25,
+					50,
+					100,
+					"All"
+				]
+			],
+			"responsive": true,
+			"fixedHeader": true,
+			"dom": "fltip",
+			"deferRender": true
+		},
+
+
+	"plugin": {
+		"cookieConsent": {
+			"palette": {
+				"popup": {
+					"background": "#45c1c0",
+					"text": "#ffffff"
+				},
+				"button": {
+					"background": "#006f74",
+					"text": "#ffffff"
+				}
+			},
+			"position": "top",
+			"static": true,
+			"content": {}
+		}
+	}
+
+		
 		
