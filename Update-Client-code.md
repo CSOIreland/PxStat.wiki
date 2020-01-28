@@ -15,7 +15,7 @@ FYI, you can use the free comparison tool by **TortoiseGit** referenced in the [
 
 #### \client\config\config.json
 
-Compare the configuration file and merge any difference against the new downloaded one. Please leave in place any new entry and accept any removal.
+Compare the configuration file and merge any differences against the new downloaded one. Please leave in place any new entry and accept any removal.
 
 #### \client\internationalisation\label\\*.json
 
