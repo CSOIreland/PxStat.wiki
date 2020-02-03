@@ -52,16 +52,11 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 >* ####  API end point URL configuration
      
 >* ####  URL Application
-	
-	
 		"url": {
-			"application": "https://data.domain.extension/"
-			
+			"application": "https://data.domain.extension/"	
 		}
 	
 >* ####  URL API
-
-       
 	"url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
@@ -70,30 +65,24 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 	}
 
 >* ####  URL Header
-
-       
 	"url": {
-		
 		"header": [
 			"logo": {
 				"alt": "ORGANISATION NAME",
 				"src": "image/logo.png"
-
 			}
 		]
 	}
 
 >* ####  URL Footer
-
-       
 	"url": {
 		"footer": {
 				"text": "WEBSITE NAME"
 				"href": "https://www.domain.extension/"
 			}
-	}
->* ####  Language ISO
+            }
 
+>* ####  Language ISO
 	"language": {
 		"iso": {
 			"code": "en",
@@ -104,8 +93,8 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 >* ####  Embargo Time
          "embargo": {
 		"time": "11:00:00"
-		
 	}
+
 >* ####  Embargo Day
          "embargo": {
 		"day": [
@@ -116,6 +105,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			5
 		]
 	}
+
 >* ####  Mask Datetime
          "mask": {
 		"datetime": {
@@ -149,6 +139,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"display": ","
 		}
 	}
+
 >* ####  Separator Decimal
          "separator": {
 		"decimal": {
@@ -156,6 +147,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"display": "."
 		}
 	}
+
 >* ####  Upload Threshold
          "upload": {
 		"threshold": {
@@ -163,7 +155,8 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"hard": 104857600
 		}
         }
->* ####  Upload Units Per Second
+
+>* ####  Upload UnitsPerSecond
          "upload": {
 		"unitsPerSecond": {
 			"read": 250000,
@@ -172,10 +165,12 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"update": 40000
 		}
         }
+
 >* ####  Upload Timeout
          "upload": {
 		"timeout": 3600000
 	}
+
 >* ####  Regex phone
          "regex": {
 		"phone": {
@@ -183,6 +178,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"placeholder": "(+353) 21 452 2253"
 		}
 	}
+
 >* ####  Entity Data
          "entity": {
 		"data": {
@@ -196,7 +192,6 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			}
 			"pagination": 10
 		}
-		
 	}
 	
 >* ####  Entity Build
@@ -219,13 +214,15 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 				"differenceClass": "table-danger"
 			}
 		}
-         }
+      }
+
 >* ####  Entity Analytic
          "entity": {
 		"analytic": {
 			"dateRangePicker": 29
 		}
 	}
+
 >* ####  Plugin Sharethis
          "plugin": {
 		"sharethis": {
@@ -234,6 +231,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"apiKey": ""
 		}
 	}
+
 >* ####  Plugin Highmaps
          "plugin": {
 		
@@ -246,6 +244,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 		
 	}
+
 >* ####  Plugin Tinymce
          "plugin": {
 		"tinymce": {
@@ -253,6 +252,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"apiKey": ""
 		}
 	}
+
 >* ####  Plugin JSCookie
          "plugin": {
 		"jscookie": {
@@ -261,6 +261,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"expires": 365
 		}
 	}
+
 >* ####  Plugin Datatable
          "plugin": {
 		"datatable": {
@@ -286,6 +287,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"deferRender": true
 		}
          }
+
 >* ####  Plugin Cookie Consent
          "plugin": {
 		"cookieConsent": {
