@@ -51,26 +51,172 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 >* ####  API end point URL configuration
      
->* ####  data.domain.extension
+>* ####  URL Application
 	
-	<configuration>
-	```
+	
 		"url": {
 			"application": "https://data.domain.extension/"
 			
 		}
-	```
-	</configuration>
+	
+>* ####  URL API
 
->* ####  API Config 
-
-        <configuration>
-	```
+       
 	"url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
 			"private": "https://ws.domain.extension/private/api.jsonrpc
 		}
 	}
-	```
-	</configuration>
+
+>* ####  URL Header
+
+       
+	"url": {
+		
+		"header": [
+			"logo": {
+				"alt": "ORGANISATION NAME",
+				"src": "image/logo.png"
+
+			}
+		]
+	}
+
+>* ####  URL Footer
+
+       
+	"url": {
+		"footer": {
+				"text": "WEBSITE NAME"
+				"href": "https://www.domain.extension/"
+			}
+	}
+>* ####  Language ISO
+
+	"language": {
+		"iso": {
+			"code": "en",
+			"name": "English"
+		}
+	}
+
+>* ####  Embargo Time
+         "embargo": {
+		"time": "11:00:00"
+		
+	}
+>* ####  Embargo Day
+         "embargo": {
+		"day": [
+			1,
+			2,
+			3,
+			4,
+			5
+		]
+	}
+>* ####  Mask Datetime
+         "mask": {
+		"datetime": {
+			"ajax": "YYYY-MM-DDTHH:mm:ss",
+			"display": "DD/MM/YYYY HH:mm:ss",
+			"file": "YYYYMMDDTHHMMss",
+			"dateRangePicker": "DD/MM/YYYY HH:mm",
+			"default": "0001-01-01T0:00:00.000Z"
+		}
+         } 
+
+>* ####  Mask Date
+         "mask": {
+		"date": {
+			"ajax": "YYYY-MM-DD",
+			"display": "DD/MM/YYYY"
+		}
+        }
+
+>* ####  Mask Time
+         "mask": {
+		"time": {
+			"display": "HH:mm:ss"
+		}
+	}
+
+>* ####  Separator Thousand
+         "separator": {
+		"thousand": {
+			"ajax": "",
+			"display": ","
+		}
+	}
+>* ####  Separator Decimal
+         "separator": {
+		"decimal": {
+			"ajax": ".",
+			"display": "."
+		}
+	}
+>* ####  Upload Threshold
+         "upload": {
+		"threshold": {
+			"soft": 1048576,
+			"hard": 104857600
+		}
+        }
+>* ####  Upload Units Per Second
+         "upload": {
+		"unitsPerSecond": {
+			"read": 250000,
+			"validate": 500000,
+			"upload": 70000,
+			"update": 40000
+		}
+        }
+>* ####  Upload Timeout
+         "upload": {
+		"timeout": 3600000
+	}
+>* ####  Regex phone
+         "regex": {
+		"phone": {
+			"pattern": "\\(\\+\\d{1,3}\\)\\s\\d+\\s\\d+\\s\\d+",
+			"placeholder": "(+353) 21 452 2253"
+		}
+	}
+>* ####  Entity Data
+         "entity": {
+		"data": {
+			"datatable": {
+				"length": 100,
+				"null": ".."
+			},
+			"threshold": {
+				"soft": 1000,
+				"hard": 1000000
+			}
+			"pagination": 10
+		}
+		
+	}
+	
+>* ####  Entity Build
+         "entity": {
+		"build": {
+			"officialStatistics": true,
+			"geoJsonLookup": {
+				"enabled": true,
+				"href": "https://geojson.doamin.extension/"
+			}
+		}
+
+>* ####  Entity Release
+         "entity": {
+		"release": {
+			"comparison": {
+				"threshold": {
+					"soft": 1048576
+				}
+				"differenceClass": "table-danger"
+			}
+		}
+
