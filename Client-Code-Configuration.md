@@ -219,4 +219,45 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 				"differenceClass": "table-danger"
 			}
 		}
-
+         }
+>* ####  Entity Analytic
+         "entity": {
+		"analytic": {
+			"dateRangePicker": 29
+		}
+	}
+>* ####  Plugin Sharethis
+         "plugin": {
+		"sharethis": {
+			"enabled": false,
+			"apiURL": "https://platform-api.sharethis.com/js/sharethis.js#property={0}&product=inline-share-buttons",
+			"apiKey": ""
+		}
+	}
+>* ####  Plugin Highmaps
+         "plugin": {
+		
+		"highmaps": {
+			"featureIdentifier": "AREA_ID",
+			"featureName": "AREA_NAME",
+			"minColor": "#FFFF00",
+			"maxColor": "#990041",
+			"useHTML": "true"
+		}
+		
+	}
+>* ####  Plugin Tinymce
+         "plugin": {
+		"tinymce": {
+			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
+			"apiKey": ""
+		}
+	}
+>* ####  Plugin JSCookie
+         "plugin": {
+		"jscookie": {
+			"path": "/",
+			"secure": "true",
+			"expires": 365
+		}
+	}
