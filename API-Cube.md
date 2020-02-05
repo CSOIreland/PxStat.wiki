@@ -382,7 +382,7 @@ Format object:
        "format": {
        "type": "JSON-stat",
        "version": "2.0"
-      }
+      },
        "language": "en",
        "m2m": false
 },
