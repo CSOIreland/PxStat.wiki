@@ -1,5 +1,4 @@
-## Checklist for performing a Release
-**N.B.** Retain this post as `draft` for future reference.
+## Checklist to perform a Release
 
 ### Step 1. SVN
 - [ ] Merge the Branch into the Trunk
