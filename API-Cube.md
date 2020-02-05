@@ -172,11 +172,17 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 |matrix | String| | Matrix Code|
 |release|Int|null|Release Code|
 |language|String|`en*`|LngIsoCode e.g. "en"|
-|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
-|FrmVersion|String|x.y|Version of the format, e.g 2.0|
+|format|format object |null|(see below)|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
+
+Format object:
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|version|String|x.y|Version of the format, e.g 2.0|
 
 These defaults may vary depending on API configuration.
 
@@ -188,8 +194,10 @@ An example request call with the parameter:
     "params": {
         "matrix": "LRM14",
         "language": "en",
-        "FrmType": "JSON-stat",
-        "FrmVersion": "2.0",
+        "format": {
+       "type": "JSON-stat",
+       "version": "2.0"
+      },
         "m2m": false
     },
     "id": "2"
@@ -216,13 +224,18 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix Code|
 |release|Int|null|Release Number|
-|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
-|FrmVersion|String|x.y|Version of the format, e.g 2.0|
+|format|format object |null|(see below)|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
 
+Format object:
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|version|String|x.y|Version of the format, e.g 2.0|
 *This default may vary depending on API configuration
 
 **An example request call with the parameter:**
@@ -233,8 +246,10 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
     "method": "PxStat.Data.Cube_API.ReadDataset",
     "params": {
        "matrix": "CPA05",
-       "FrmType": "JSON-stat",
-       "FrmVersion": "2.0",
+       "format": {
+       "type": "JSON-stat",
+       "version": "2.0"
+      },
        "language": "en",
        "m2m": false
 },
@@ -261,12 +276,18 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |release|Int|null|Release Code|
-|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
-|FrmVersion|String|x.y|Version of the format, e.g 2.0|
+|format|format object |null|(see below)|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
+
+Format object:
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|version|String|x.y|Version of the format, e.g 2.0|
 
 *These defaults may vary depending on API configuration
 
@@ -279,8 +300,10 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
     "params": {
         "release": "4",
         "language": "en",
-        "FrmType": "JSON-stat",
-        "FrmVersion": "2.0",
+        "format": {
+       "type": "JSON-stat",
+       "version": "2.0"
+      },
         "role": {
             "time": [
                 "TLIST(M1)"
@@ -332,13 +355,19 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix | String| | Matrix code|
-|FrmType|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
-|FrmVersion|String|x.y|Version of the format, e.g 2.0|
+|format|format object |null|(see below)|
 |release|Int|null|Release Number|
 |language|String|`en*`|LngIsoCode e.g. "en"|
 |role|JSON-stat role|null|See JSON-stat documentation|
 |dimension|JSON-stat dimension|null| See JSON-stat documentation|
 |m2m|boolean|true|m2m |
+
+Format object:
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
+|version|String|x.y|Version of the format, e.g 2.0|
 
 *This default may vary depending on API configuration
 
@@ -350,8 +379,10 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
     "method": "PxStat.Data.Cube_API.ReadPreMetadata",
     "params": {
         "release": "3",
-       "FrmType": "JSON-stat",
-       "FrmVersion": "2.0",
+       "format": {
+       "type": "JSON-stat",
+       "version": "2.0"
+      }
        "language": "en",
        "m2m": false
 },
