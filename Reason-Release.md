@@ -49,7 +49,7 @@ Creates a Reason Release
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`|Int  | |Release Code |
 | `RsnCode`|String | |Reason Code |
-| `CmmValue`| String | |Comment Value |
+| `CmmValue`| String | null|Comment Value |
 | `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
 
 **Return:** String with value of `success`
@@ -58,7 +58,7 @@ Creates a Reason Release
 
 ## Update
 
-Updates a Reason Release
+Updates a Reason Release Comment
 
 **Authentication:** `Windows` 
 
@@ -72,7 +72,7 @@ Updates a Reason Release
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`|Int  | |Release Code |
 | `RsnCode`|String | |Reason Code |
-| `CmmValue`| String | |Comment Value |
+| `CmmValue`| String ||Comment Value |
 
 **Return:** String with value of `success`
 
