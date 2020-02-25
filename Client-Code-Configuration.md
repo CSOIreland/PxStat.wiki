@@ -57,9 +57,11 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 
 * ####  URL Api
-		"url": {
+```json
+"url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
-			"private": "https://ws.domain.extension/private/api.jsonrpc
+			"private": "https://ws.domain.extension/private/api.jsonrpc"
 		}
-	
+	}
+```
