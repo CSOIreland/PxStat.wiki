@@ -60,7 +60,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 	"url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
-			"private": "https://ws.domain.extension/private/api.jsonrpc"
+			"private": "https://ws.domain.extension/private/api.jsonrpc
 		}
 	}
 
@@ -171,15 +171,15 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		"timeout": 3600000
 	}
 
-* ####  Regex phone
+>* ####  Regex phone
          "regex": {
 		"phone": {
 			"pattern": "\\(\\+\\d{1,3}\\)\\s\\d+\\s\\d+\\s\\d+",
 			"placeholder": "(+353) 21 452 2253"
 		}
-	
+	}
 
-* ####  Entity Data
+>* ####  Entity Data
          "entity": {
 		"data": {
 			"datatable": {
@@ -192,9 +192,9 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			}
 			"pagination": 10
 		}
+	}
 	
-	
-* ####  Entity Build
+>* ####  Entity Build
          "entity": {
 		"build": {
 			"officialStatistics": true,
@@ -204,7 +204,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			}
 		}
 
-* ####  Entity Release
+>* ####  Entity Release
          "entity": {
 		"release": {
 			"comparison": {
@@ -216,23 +216,23 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
       }
 
-* ####  Entity Analytic
+>* ####  Entity Analytic
          "entity": {
 		"analytic": {
 			"dateRangePicker": 29
 		}
-	
+	}
 
-* ####  Plugin Sharethis
+>* ####  Plugin Sharethis
          "plugin": {
 		"sharethis": {
 			"enabled": false,
 			"apiURL": "https://platform-api.sharethis.com/js/sharethis.js#property={0}&product=inline-share-buttons",
 			"apiKey": ""
 		}
-	
+	}
 
-* ####  Plugin Highmaps
+>* ####  Plugin Highmaps
          "plugin": {
 		
 		"highmaps": {
@@ -243,26 +243,26 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"useHTML": "true"
 		}
 		
-	
+	}
 
-* ####  Plugin Tinymce
+>* ####  Plugin Tinymce
          "plugin": {
 		"tinymce": {
 			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
 			"apiKey": ""
 		}
-	
+	}
 
-* ####  Plugin JSCookie
+>* ####  Plugin JSCookie
          "plugin": {
 		"jscookie": {
 			"path": "/",
 			"secure": "true",
 			"expires": 365
 		}
-	
+	}
 
-* ####  Plugin Datatable
+>* ####  Plugin Datatable
          "plugin": {
 		"datatable": {
 			"lengthMenu": [
@@ -288,7 +288,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
          }
 
-* ####  Plugin Cookie Consent
+>* ####  Plugin Cookie Consent
          "plugin": {
 		"cookieConsent": {
 			"palette": {
@@ -305,4 +305,4 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			"static": true,
 			"content": {}
 		}
-	
+	}
