@@ -79,7 +79,63 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 ```
+
 * ####  URL Footer
-
-
-
+```json
+"url": {
+		
+			"footer": [
+			{
+				"text": "WEBSITE NAME",
+				"href": "https://www.domain.extension/"
+			}
+		]
+```
+* ####  Language ISO
+```json
+"language": {
+		"iso": {
+			"code": "en",
+			"name": "English"
+		}
+	}
+```
+* ####  Embargo Time
+```json
+"embargo": {
+		"time": "11:00:00"
+	}
+```
+* ####  Embargo Day
+```json
+"embargo": {
+		"day": [
+			1,
+			2,
+			3,
+			4,
+			5
+		]
+	}
+```
+* ####  Mask Datetime
+```json
+"mask": {
+		"datetime": {
+			"ajax": "YYYY-MM-DDTHH:mm:ss",
+			"display": "DD/MM/YYYY HH:mm:ss",
+			"file": "YYYYMMDDTHHMMss",
+			"dateRangePicker": "DD/MM/YYYY HH:mm",
+			"default": "0001-01-01T0:00:00.000Z"
+		}
+	}
+```
+* ####  Mask Date
+```json
+"mask": {
+		"date": {
+			"ajax": "YYYY-MM-DD",
+			"display": "DD/MM/YYYY"
+		}
+	}
+```
