@@ -264,4 +264,90 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 }
 ```
-
+* ####  Plugin Highcharts
+```json
+"plugin": {
+		"highcharts": {
+			"enabled": true
+		}	
+}
+```
+* ####  Plugin Highmaps
+```json
+"plugin": {
+		"highmaps": {
+			"featureIdentifier": "AREA_ID",
+			"featureName": "AREA_NAME",
+			"minColor": "#FFFF00",
+			"maxColor": "#990041",
+			"useHTML": "true"
+		}	
+}
+```
+* ####  Plugin Tinymce
+```json
+"plugin": {
+		"tinymce": {
+			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
+			"apiKey": ""
+		}
+}
+```
+* ####  Plugin jscookie
+```json
+"plugin": {
+		"jscookie": {
+			"path": "/",
+			"secure": "true",
+			"expires": 365
+		}
+}
+```
+* ####  Plugin Datatable
+```json
+"plugin": {
+		"datatable": {
+			"lengthMenu": [
+				[
+					10,
+					25,
+					50,
+					100,
+					-1
+				],
+				[
+					10,
+					25,
+					50,
+					100,
+					"All"
+				]
+			],
+			"responsive": true,
+			"fixedHeader": true,
+			"dom": "fltip",
+			"deferRender": true
+		}
+}
+```
+* ####  Plugin CookieConsent
+```json
+"plugin": {
+		"cookieConsent": {
+			"palette": {
+				"popup": {
+					"background": "#45c1c0",
+					"text": "#ffffff"
+				},
+				"button": {
+					"background": "#006f74",
+					"text": "#ffffff"
+				}
+			},
+			"position": "top",
+			"static": true,
+			"content": {}
+		}
+	}
+}
+```
