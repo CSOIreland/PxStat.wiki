@@ -52,9 +52,11 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * ####  API end point URL configuration
 
 * ####  URL Application
+```json
 		"url": {
 			"application": "https://data.domain.extension/"	
 		}
+```
 
 * ####  URL Api
 ```json
