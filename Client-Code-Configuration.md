@@ -216,3 +216,52 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 ```
+* ####  Entity Build
+```json
+"entity": {
+		"build": {
+			"officialStatistics": true,
+			"geoJsonLookup": {
+				"enabled": true,
+				"href": "https://geojson.doamin.extension/"
+			}
+		}
+		
+		
+```
+* ####  Entity Release
+```json
+ "entity": {
+		
+		"release": {
+			"comparison": {
+				"threshold": {
+					"soft": 1048576
+				},
+				"differenceClass": "table-danger"
+			}
+		}
+		
+		}
+			
+```
+* ####  Entity Analytic
+```json
+"entity": {
+		
+		"analytic": {
+			"dateRangePicker": 29
+		}
+	}
+```
+* ####  Plugin Sharethis
+```json
+"plugin": {
+		"sharethis": {
+			"enabled": false,
+			"apiURL": "https://platform-api.sharethis.com/js/sharethis.js#property={0}&product=inline-share-buttons",
+			"apiKey": ""
+		}
+}
+```
+
