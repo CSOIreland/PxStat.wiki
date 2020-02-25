@@ -139,3 +139,80 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 ```
+* ####  Mask Time
+```json
+"mask": {
+		"time": {
+			"display": "HH:mm:ss"
+		}
+	}
+```
+* ####  Separator Thousand
+```json
+"separator": {
+		"thousand": {
+			"ajax": "",
+			"display": ","
+		}
+	}
+```
+* ####  Separator Decimal
+```json
+"separator": {
+		"decimal": {
+			"ajax": ".",
+			"display": "."
+		}
+	}
+```
+* ####  Upload Threshold
+```json
+"upload": {
+		"threshold": {
+			"soft": 1048576,
+			"hard": 104857600
+		}
+	}
+```
+* ####  Upload unitsPerSecond
+```json
+"upload": {
+		"unitsPerSecond": {
+			"read": 250000,
+			"validate": 500000,
+			"upload": 70000,
+			"update": 40000
+		}
+	}
+```
+* ####  Upload Timeout
+```json
+"upload": {
+		"timeout": 3600000
+	}
+```
+* ####  Regex Phone
+```json
+"regex": {
+		"phone": {
+			"pattern": "\\(\\+\\d{1,3}\\)\\s\\d+\\s\\d+\\s\\d+",
+			"placeholder": "(+353) 21 452 2253"
+		}
+	}
+```
+* ####  Entity Data
+```json
+"entity": {
+		"data": {
+			"datatable": {
+				"length": 100,
+				"null": ".."
+			},
+			"threshold": {
+				"soft": 1000,
+				"hard": 1000000
+			},
+			"pagination": 10
+		}
+	}
+```
