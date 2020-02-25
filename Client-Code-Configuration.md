@@ -67,3 +67,19 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 ```
+
+* ####  URL Header
+```json
+"url": {
+		"header": {
+			"logo": {
+				"alt": "ORGANISATION NAME",
+				"src": "image/logo.png"
+			}
+		}
+	}
+```
+* ####  URL Footer
+
+
+
