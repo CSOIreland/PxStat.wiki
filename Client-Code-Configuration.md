@@ -49,29 +49,29 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * `config.json.uat`
 * `config.json.live`
 
->* ####  API end point URL configuration
+* ####  API end point URL configuration
      
->* ####  URL Application
+* ####  URL Application
 		"url": {
 			"application": "https://data.domain.extension/"	
 		}
 	
->* ####  URL API
+* ####  URL API
 	"url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
-			"private": "https://ws.domain.extension/private/api.jsonrpc
+			"private": "https://ws.domain.extension/private/api.jsonrpc"
 		}
 	}
 
 >* ####  URL Header
 	"url": {
-		"header": [
+		"header": {
 			"logo": {
 				"alt": "ORGANISATION NAME",
 				"src": "image/logo.png"
 			}
-		]
+		}
 	}
 
 >* ####  URL Footer
