@@ -49,32 +49,32 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * `config.json.uat`
 * `config.json.live`
 
-* ####  API end point URL configuration
+>* ####  API end point URL configuration
      
-* ####  URL Application
+>* ####  URL Application
 		"url": {
 			"application": "https://data.domain.extension/"	
 		}
 	
-* ####  URL API
+>* ####  URL API
 	"url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
-			"private": "https://ws.domain.extension/private/api.jsonrpc"
+			"private": "https://ws.domain.extension/private/api.jsonrpc
 		}
 	}
 
-* ####  URL Header
+>* ####  URL Header
 	"url": {
-		"header": {
+		"header": [
 			"logo": {
 				"alt": "ORGANISATION NAME",
 				"src": "image/logo.png"
 			}
-		}
+		]
 	}
 
-* ####  URL Footer
+>* ####  URL Footer
 	"url": {
 		"footer": {
 				"text": "WEBSITE NAME"
@@ -82,7 +82,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			}
             }
 
-* ####  Language ISO
+>* ####  Language ISO
 	"language": {
 		"iso": {
 			"code": "en",
@@ -90,12 +90,12 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Embargo Time
+>* ####  Embargo Time
          "embargo": {
 		"time": "11:00:00"
 	}
 
-* ####  Embargo Day
+>* ####  Embargo Day
          "embargo": {
 		"day": [
 			1,
@@ -106,7 +106,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		]
 	}
 
-* ####  Mask Datetime
+>* ####  Mask Datetime
          "mask": {
 		"datetime": {
 			"ajax": "YYYY-MM-DDTHH:mm:ss",
@@ -117,7 +117,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
          } 
 
-* ####  Mask Date
+>* ####  Mask Date
          "mask": {
 		"date": {
 			"ajax": "YYYY-MM-DD",
@@ -125,14 +125,14 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
         }
 
-* ####  Mask Time
+>* ####  Mask Time
          "mask": {
 		"time": {
 			"display": "HH:mm:ss"
 		}
 	}
 
-* ####  Separator Thousand
+>* ####  Separator Thousand
          "separator": {
 		"thousand": {
 			"ajax": "",
@@ -140,7 +140,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Separator Decimal
+>* ####  Separator Decimal
          "separator": {
 		"decimal": {
 			"ajax": ".",
@@ -148,7 +148,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Upload Threshold
+>* ####  Upload Threshold
          "upload": {
 		"threshold": {
 			"soft": 1048576,
@@ -156,7 +156,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
         }
 
-* ####  Upload UnitsPerSecond
+>* ####  Upload UnitsPerSecond
          "upload": {
 		"unitsPerSecond": {
 			"read": 250000,
@@ -166,12 +166,12 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
         }
 
-* ####  Upload Timeout
+>* ####  Upload Timeout
          "upload": {
 		"timeout": 3600000
 	}
 
-* ####  Regex phone
+>* ####  Regex phone
          "regex": {
 		"phone": {
 			"pattern": "\\(\\+\\d{1,3}\\)\\s\\d+\\s\\d+\\s\\d+",
@@ -179,7 +179,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Entity Data
+>* ####  Entity Data
          "entity": {
 		"data": {
 			"datatable": {
@@ -194,7 +194,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 	
-* ####  Entity Build
+>* ####  Entity Build
          "entity": {
 		"build": {
 			"officialStatistics": true,
@@ -204,7 +204,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 			}
 		}
 
-* ####  Entity Release
+>* ####  Entity Release
          "entity": {
 		"release": {
 			"comparison": {
@@ -216,14 +216,14 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
       }
 
-* ####  Entity Analytic
+>* ####  Entity Analytic
          "entity": {
 		"analytic": {
 			"dateRangePicker": 29
 		}
 	}
 
-* ####  Plugin Sharethis
+>* ####  Plugin Sharethis
          "plugin": {
 		"sharethis": {
 			"enabled": false,
@@ -232,7 +232,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Plugin Highmaps
+>* ####  Plugin Highmaps
          "plugin": {
 		
 		"highmaps": {
@@ -245,7 +245,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		
 	}
 
-* ####  Plugin Tinymce
+>* ####  Plugin Tinymce
          "plugin": {
 		"tinymce": {
 			"apiURL": "https://cdn.tiny.cloud/1/{0}/tinymce/5/tinymce.min.js",
@@ -253,7 +253,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Plugin JSCookie
+>* ####  Plugin JSCookie
          "plugin": {
 		"jscookie": {
 			"path": "/",
@@ -262,7 +262,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 
-* ####  Plugin Datatable
+>* ####  Plugin Datatable
          "plugin": {
 		"datatable": {
 			"lengthMenu": [
@@ -288,7 +288,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
          }
 
-* ####  Plugin Cookie Consent
+>* ####  Plugin Cookie Consent
          "plugin": {
 		"cookieConsent": {
 			"palette": {
