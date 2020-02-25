@@ -288,7 +288,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
          }
 
->* ####  Plugin Cookie Consent
+* ####  Plugin Cookie Consent
          "plugin": {
 		"cookieConsent": {
 			"palette": {
