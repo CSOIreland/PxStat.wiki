@@ -1,6 +1,6 @@
 [Home](Home) / [Configuration](Configuration) / [Client Code](Client-Code-Configuration)
 
-### 1. `/index.html` **Configuration** file.
+### `/index.html` **Configuration** file.
 `/index.html` is the entry page for application (https://domain.name/index.html#)
 The file contains entries for Client API Library Java Script listed as below:
 
@@ -40,7 +40,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 
 ```
 
-### 2. `/config.json` **configuration** file.
+### `/config.json` **configuration** file.
 
 `/config.json` contains development (debug) configuration parameters and constants.
 
@@ -49,19 +49,20 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * `config.json.uat`
 * `config.json.live`
 
-* ####  API end point URL configuration
+###  URL configuration
+* `url.application`
+The base URL of the application with trailing slash
 
-* ####  URL Application
-The base URL of the spplication
 ```json
-		"url": {
-			"application": "https://data.domain.extension/"	
-		}
+	"url": {
+		"application": "https://dev-data.cso.ie/"
+	}
 ```
 
-* ####  URL Api
-Public: The public API endpoints used for Ajax-JSON-RPC requests
-Private: The private and private API endpoints used for Ajax-JSON-RPC requests
+* `url.api.public`
+The public API endpoints used for Ajax-JSON-RPC requests used for anonymous authentication.
+* `url.api.private`
+The private API endpoints used for Ajax-JSON-RPC requests used for windows authentication.
 ```json
 "url": {
 		"api": {
