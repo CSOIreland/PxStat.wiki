@@ -117,7 +117,7 @@ Name of default language.
 		}
 	}
 ```
-###  Embargo
+###  Embargo 
 * `embargo.time`
 The time of day to set as the publish time of embargo releases.
 ```json
@@ -138,7 +138,24 @@ An array of days of the week by number (Monday=1) to allow publishing of embargo
 		]
 	}
 ```
-* ####  Mask Datetime
+###  Mask Datetime - Remove Default 
+How to format datetimes
+* `Mask.datetime.ajax`
+Datatime format used in Ajax-JSON-RPC requests.
+* `Mask.datetime.display`
+Datatime format used for display in the browser.
+* `Mask.datetime.file`
+Datatime format used for download file names.
+* `Mask.daterangepicker`
+Datatime format used in the date range picker.
+* `Mask.date`
+How to format dates.
+* `Mask.date`
+How to format dates.
+* `Mask.date.ajax`
+Date format used in Ajax-JSON-RPC requests.
+* `Mask.date.display`
+Date format .
 ```json
 "mask": {
 		"datetime": {
