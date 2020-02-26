@@ -72,7 +72,6 @@ The private API endpoints used for Ajax-JSON-RPC requests used for windows authe
 	}
 ```
 
-* ####  URL Header
 * `url.header.alt`
 The alternative text attached to the header logo.
 * `url.header.src`
@@ -89,7 +88,12 @@ The path to the image file used in the header.
 	}
 ```
 
-* ####  URL Footer
+* `url.footer.fixed code`
+An array of objects used as links in the footer.
+* `url.footer.text`
+The text to be displayed in the link.
+* `url.footer.href`
+The URL of the page the link goes to.
 ```json
 "url": {
 		
@@ -99,7 +103,12 @@ The path to the image file used in the header.
 		}
 	}
 ```
-* ####  Language ISO
+* `url.language`
+The default client side language.
+* `url.language.iso`
+ISO code of default language.
+* `url.language.name`
+Name of default language.
 ```json
 "language": {
 		"iso": {
