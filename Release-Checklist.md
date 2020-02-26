@@ -2,6 +2,7 @@
 
 ### Step 1. SVN
 - [ ] Merge the Branch into the Trunk
+- [ ] Right-click the `TortoiseSVN` >> `Check for modifications` against the SVN Trunk to list all changes
 - [ ] Diff (merge where appropriate) the **Client** configuration files `client\config\*.json`
 - [ ] Diff (merge where appropriate) the **Server** configuration files in the `server\PxStat\Web.*.config`
 - [ ] Update the **Client** version **X.Y.Z** in the file `client\js\app.constant.js`:
@@ -40,14 +41,18 @@ const C_APP_VERSION = "X.Y.Z";
 ### Step 4. GitHub
 - [ ] Delete the content of the `client`, `server`, `db` folder in the GitHub repository
 - [ ] Export the content of the `client`, `server`, `db` folder from SVN Tag in the GitHub repository
+- [ ] Right-click `TortoiseGit` >> `Check for modifications` against the GitHub repository to list all changes
 - [ ] Diff (merge where appropriate) the following **Client** files:
  * `client\config\config.json`
+ * `client\index.html` (Pay attention to retain the _white label_ Favicons)
  * `client\js\constant.js`
- * `client\index.html`
  * `client\Web.config`
 - [ ] Diff (merge where appropriate) the following **Server** files:
+ * `server\Static.config`
  * `server\Web.config`
- * `server\static.config`
-- [ ] Delete / Add any relevant file where appropriate across the `client`, `server`, `db` folder
-- [ ] Commit the GitHub changes and list the Issues into the Comment, followed by a Push
+ * `server\Web.Live.config`
+ * `server\Web.Test.config`
+ * `server\Web.UAT.config`
+- [ ] Add / Delete any relevant file where appropriate across the `client`, `server`, `db` folder
+- [ ] Commit the GitHub changes and list the Issues into the commit message, followed by a Push
 - [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant Milestone. Group the Issues by their type for better visibility: **Enhancement**, **Bug**, **Security Vulnerability** if any are present.
