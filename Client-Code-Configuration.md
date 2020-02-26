@@ -60,8 +60,8 @@ The base URL of the spplication
 ```
 
 * ####  URL Api
-Public: The public API endpoints used for Ajax -JSON-RPC requests
-Private: The private and private API endpoints used for Ajax - JSON-RPC requests
+Public: The public API endpoints used for Ajax-JSON-RPC requests
+Private: The private and private API endpoints used for Ajax-JSON-RPC requests
 ```json
 "url": {
 		"api": {
