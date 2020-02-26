@@ -84,12 +84,11 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 ```json
 "url": {
 		
-			"footer": [
-			{
+			"footer": {
 				"text": "WEBSITE NAME",
 				"href": "https://www.domain.extension/"
-			}
-		]
+		}
+	}
 ```
 * ####  Language ISO
 ```json
