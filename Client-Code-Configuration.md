@@ -72,6 +72,8 @@ Private: The private and private API endpoints used for Ajax-JSON-RPC requests
 ```
 
 * ####  URL Header
+alt: The alternative text attached to the header logo.
+src: The path to the image file used in the header.
 ```json
 "url": {
 		"header": {
