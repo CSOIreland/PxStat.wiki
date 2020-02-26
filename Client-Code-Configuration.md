@@ -73,8 +73,11 @@ The private API endpoints used for Ajax-JSON-RPC requests used for windows authe
 ```
 
 * ####  URL Header
+* `url.header`
 alt: The alternative text attached to the header logo.
+* `url.header`
 src: The path to the image file used in the header.
+
 ```json
 "url": {
 		"header": {
