@@ -3,7 +3,7 @@
 ### Step 1. SVN
 - [ ] Merge the Branch into the Trunk
 - [ ] Diff (merge where appropriate) the **Client** configuration files `client\config\*.json`
-- [ ] Diff (merge where appropriate) the **Server** configuration files in the `server\Web.*.config`
+- [ ] Diff (merge where appropriate) the **Server** configuration files in the `server\PxStat\Web.*.config`
 - [ ] Update the **Client** version **X.Y.Z** in the file `client\js/constant/app.constant.js`:
 ````json
 const C_APP_VERSION = "X.Y.Z";
