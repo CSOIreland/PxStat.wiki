@@ -117,13 +117,16 @@ Name of default language.
 		}
 	}
 ```
-* ####  Embargo Time
+###  Embargo
+* `embargo.time`
+The time of day to set as the publish time of embargo releases.
 ```json
 "embargo": {
 		"time": "11:00:00"
 	}
 ```
-* ####  Embargo Day
+* `embargo.day`
+An array of days of the week by number (Monday=1) to allow publishing of embargo releases.
 ```json
 "embargo": {
 		"day": [
