@@ -186,7 +186,12 @@ Date format used for display in the browser.
 		}
 	}
 ```
-* ####  Separator Thousand
+###  Saparator 
+* `separator.thousand
+Remove ajax.
+* `separator.thousand.display`
+Thousand separator used for display on browser.
+
 ```json
 "separator": {
 		"thousand": {
@@ -195,7 +200,10 @@ Date format used for display in the browser.
 		}
 	}
 ```
-* ####  Separator Decimal
+* `separator.decimal
+Remove ajax.
+* `separator.decimal.display`
+Decimal separator used for display on browser.
 ```json
 "separator": {
 		"decimal": {
