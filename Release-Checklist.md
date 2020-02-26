@@ -22,14 +22,14 @@ const C_APP_VERSION = "X.Y.Z";
 
   #### Client Code
   - [ ] Delete the source code in the relevant environment
-  - [ ] Export the `client` source code from the SVN Trunk in the relevant environment
+  - [ ] Export the `client` source code from the SVN Tag in the relevant environment
   - [ ] Replace the `config\config.json` file with the configuration file associate to the relevant environment  and delete the other configuration files that are not relevant
 
   #### Server Code
-  - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Trunk in the relevant environment
+  - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Tag in the relevant environment
 
   #### Database
-  - [ ] Log into the database server and copy the `db` folder from SVN Trunk anywhere in the Server.
+  - [ ] Log into the database server and copy the `db` folder from SVN Tag anywhere in the Server.
   - [ ] Run the **PowerShell** script `update.ps1` as Administrator
   - [ ] Follow the instruction against the relevant environment
 
@@ -39,7 +39,7 @@ const C_APP_VERSION = "X.Y.Z";
 
 ### Step 4. GitHub
 - [ ] Delete the content of the `client`, `server`, `db` folder in the GitHub repository
-- [ ] Export the content of the `client`, `server`, `db` folder from SVN Trunk in each relevant GitHub repository
+- [ ] Export the content of the `client`, `server`, `db` folder from SVN Tag in each relevant GitHub repository
 - [ ] Diff (merge where appropriate) the following **Client** files:
  * `client\config\config.json`
  * `client\js\constant.js`
@@ -50,7 +50,4 @@ const C_APP_VERSION = "X.Y.Z";
  * `server\static.config`
 - [ ] Delete / Add any relevant file where appropriate across the `client`, `server`, `db` folder
 - [ ] Commit the GitHub changes and list the Issues into the Comment, followed by a Push
-- [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant Milestone. Group the Issues by their type for better visibility: **Enhancement**, **Bug**, **Security Vulnerability** if any are present
-
-### Step 5. SVN
-- [ ] Create a new Tag from Trunk named according to the version.
+- [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant Milestone. Group the Issues by their type for better visibility: **Enhancement**, **Bug**, **Security Vulnerability** if any are present.
