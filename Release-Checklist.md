@@ -39,7 +39,7 @@ const C_APP_VERSION = "X.Y.Z";
 
 ### Step 4. GitHub
 - [ ] Delete the content of the `client`, `server`, `db` folder in the GitHub repository
-- [ ] Export the content of the `client`, `server`, `db` folder from SVN Tag in each relevant GitHub repository
+- [ ] Export the content of the `client`, `server`, `db` folder from SVN Tag in the GitHub repository
 - [ ] Diff (merge where appropriate) the following **Client** files:
  * `client\config\config.json`
  * `client\js\constant.js`
