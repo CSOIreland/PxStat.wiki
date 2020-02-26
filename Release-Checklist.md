@@ -15,6 +15,7 @@ const C_APP_VERSION = "X.Y.Z";
 ````
 - [ ] Commit any above change into Trunk
 - [ ] Create a Tag against the relevant version
+- [ ] Create a Branch against the **next** relevant version
 
 ### Step 2. Deployment
 **N.B.** The following procedure must be repeated for every environment, starting from `UAT` and `Test`. If successful, then proceed with the `Live` one.
