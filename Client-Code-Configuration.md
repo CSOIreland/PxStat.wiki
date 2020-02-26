@@ -103,11 +103,11 @@ The URL of the page the link goes to.
 		}
 	}
 ```
-* `url.language`
+###  Language
 The default client side language.
-* `url.language.iso`
+* `language.iso`
 ISO code of default language.
-* `url.language.name`
+* `language.name`
 Name of default language.
 ```json
 "language": {
@@ -148,14 +148,7 @@ Datatime format used for display in the browser.
 Datatime format used for download file names.
 * `Mask.daterangepicker`
 Datatime format used in the date range picker.
-* `Mask.date`
-How to format dates.
-* `Mask.date`
-How to format dates.
-* `Mask.date.ajax`
-Date format used in Ajax-JSON-RPC requests.
-* `Mask.date.display`
-Date format .
+
 ```json
 "mask": {
 		"datetime": {
@@ -167,7 +160,13 @@ Date format .
 		}
 	}
 ```
-* ####  Mask Date
+
+* `Mask.date`
+How to format dates.
+* `Mask.date.ajax`
+Date format used in Ajax-JSON-RPC requests.
+* `Mask.date.display`
+Date format used for display in the browser.
 ```json
 "mask": {
 		"date": {
@@ -176,7 +175,10 @@ Date format .
 		}
 	}
 ```
-* ####  Mask Time
+* `Mask.time`
+How to format times.
+* `Mask.time.display`
+Date format used for display in the browser.
 ```json
 "mask": {
 		"time": {
