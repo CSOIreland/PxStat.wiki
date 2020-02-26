@@ -173,7 +173,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 	}
 ```
-* ####  Upload unitsPerSecond
+* ####  Upload UnitsPerSecond
 ```json
 "upload": {
 		"unitsPerSecond": {
@@ -292,7 +292,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 		}
 }
 ```
-* ####  Plugin jscookie
+* ####  Plugin JScookie
 ```json
 "plugin": {
 		"jscookie": {
