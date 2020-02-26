@@ -52,6 +52,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * ####  API end point URL configuration
 
 * ####  URL Application
+The base URL of the spplication
 ```json
 		"url": {
 			"application": "https://data.domain.extension/"	
@@ -59,6 +60,8 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 ```
 
 * ####  URL Api
+Public: The public API endpoints used for Ajax -JSON-RPC requests
+Private: The private and private API endpoints used for Ajax - JSON-RPC requests
 ```json
 "url": {
 		"api": {
