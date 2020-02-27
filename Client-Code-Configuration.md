@@ -107,9 +107,9 @@ The URL of the page the link goes to.
 ```
 ###  Language
 The default client side language.
-* `language.iso`
+* `language.iso.code`
 ISO code of default language.
-* `language.name`
+* `language.iso.name`
 Name of default language.
 ```json
 "language": {
