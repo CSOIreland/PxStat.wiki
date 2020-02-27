@@ -28,7 +28,7 @@ Compare the CSS file and if the Bootstrap version **HAS NOT** changed then overw
 Otherwise, you must recompile a new version of the CSS file by using the latest Bootstrap version available for download at the [Client API Library](https://github.com/CSOIreland/Client-API-Library/releases).
 Please refer to the documentation about customising and compiling the Bootstrap CSS available at the [Client API Lirary - Bootstrap](https://github.com/CSOIreland/Client-API-Library/wiki/Bootstrap).
 
-#### \client\config\index.htlm
+#### \client\config\index.html
 
 Compare the configuration file and merge any differences against the new downloaded one. Please leave in place any new entry and accept any removal.
 
