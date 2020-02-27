@@ -199,14 +199,12 @@ Thousand separator used for display on browser.
 		}
 	}
 ```
-* `separator.decimal
-Remove ajax.
+
 * `separator.decimal.display`
 Decimal separator used for display on browser.
 ```json
 "separator": {
 		"decimal": {
-			"ajax": ".",
 			"display": "."
 		}
 	}
