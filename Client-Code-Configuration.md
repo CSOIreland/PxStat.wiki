@@ -140,7 +140,7 @@ An array of days of the week by number (Monday=1) to allow publishing of embargo
 		]
 	}
 ```
-###  Mask Datetime - Remove Default 
+###  Mask Datetime 
 How to format datetimes
 * `Mask.datetime.ajax`
 Datatime format used in Ajax-JSON-RPC requests.
@@ -158,7 +158,6 @@ Datatime format used in the date range picker.
 			"display": "DD/MM/YYYY HH:mm:ss",
 			"file": "YYYYMMDDTHHMMss",
 			"dateRangePicker": "DD/MM/YYYY HH:mm",
-			"default": "0001-01-01T0:00:00.000Z"
 		}
 	}
 ```
