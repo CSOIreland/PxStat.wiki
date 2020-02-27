@@ -186,7 +186,7 @@ Date format used for display in the browser.
 		}
 	}
 ```
-###  Saparator 
+###  Separator 
 * `separator.thousand
 Remove ajax.
 * `separator.thousand.display`
@@ -212,7 +212,11 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* ####  Upload Threshold
+###  Upload Threshold
+Limits on upload file sizes.
+* `Upload.treshold.soft: Filesize threshold that will display warning alert to user before upload.`
+* `Upload.treshold.hard: Filesize threshold that will prevent user to upload.`
+
 ```json
 "upload": {
 		"threshold": {
