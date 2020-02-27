@@ -97,10 +97,12 @@ The URL of the page the link goes to.
 ```json
 "url": {
 		
-			"footer": {
+			"footer": [
+			{
 				"text": "WEBSITE NAME",
 				"href": "https://www.domain.extension/"
-		}
+			}
+		]
 	}
 ```
 ###  Language
