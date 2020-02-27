@@ -188,15 +188,13 @@ Date format used for display in the browser.
 	}
 ```
 ###  Separator 
-* `separator.thousand
-Remove ajax.
+
 * `separator.thousand.display`
 Thousand separator used for display on browser.
 
 ```json
 "separator": {
 		"thousand": {
-			"ajax": "",
 			"display": ","
 		}
 	}
