@@ -9,6 +9,7 @@ Updating the Client Code is very straight forward but you must first ensure that
 * `\client\config\config.json`
 * `\client\internationalisation\label\*.json`
 * `\client\css\app.bootstrap.guideline.css`
+* `\client\index.html`
 * `\client\image\*`
 
 FYI, you can use the free comparison tool by **TortoiseGit** referenced in the [Developer Tools](https://github.com/CSOIreland/PxStat/wiki/Developer-Tools) Wiki page.
