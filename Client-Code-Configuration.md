@@ -49,7 +49,7 @@ More details about Client API Library Java Script at [Client API Library Java Sc
 * `config.json.uat`
 * `config.json.live`
 
-###  URL configuration
+###  URL 
 * `url.application`
 The base URL of the application with trailing slash
 
@@ -72,9 +72,9 @@ The private API endpoints used for Ajax-JSON-RPC requests used for windows authe
 	}
 ```
 
-* `url.header.alt`
+* `url.header.logo.alt`
 The alternative text attached to the header logo.
-* `url.header.src`
+* `url.header.logo.src`
 The path to the image file used in the header.
 
 ```json
@@ -88,7 +88,7 @@ The path to the image file used in the header.
 	}
 ```
 
-* `url.footer.fixed code`
+* `url.footer
 An array of objects used as links in the footer.
 * `url.footer.text`
 The text to be displayed in the link.
