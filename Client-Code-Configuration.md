@@ -106,6 +106,7 @@ The URL of the page the link goes to.
 	}
 ```
 ###  Language
+* `language.iso`
 The default client side language.
 * `language.iso.code`
 ISO code of default language.
@@ -163,6 +164,8 @@ Datatime format used in the date range picker.
 ```
 
 * `Mask.date`
+* `Mask.date`
+Date format used in Ajax-JSON-RPC requests.
 How to format dates.
 * `Mask.date.ajax`
 Date format used in Ajax-JSON-RPC requests.
