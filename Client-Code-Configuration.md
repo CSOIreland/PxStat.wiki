@@ -332,7 +332,12 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* ####  Plugin Sharethis
+###  Plugin
+* `Plugin.sharethis: Setting for share this plugin.`
+* `Plugin.sharethis.enabled: Whether or not to enable sharethis.`
+* `Plugin.sharethis.apiURL: URL to sharethis library with api key replaced with (0).`
+* `Plugin.sharethis.apiKey: Your unique sharethis api key.`
+
 ```json
 "plugin": {
 		"sharethis": {
@@ -371,7 +376,7 @@ Decimal separator used for display on browser.
 		}
 }
 ```
-* ####  Plugin JScookie
+* `Plugin.jscookie: Setting for jsCookie plugin.`
 ```json
 "plugin": {
 		"jscookie": {
