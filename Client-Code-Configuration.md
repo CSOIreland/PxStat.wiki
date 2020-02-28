@@ -142,7 +142,8 @@ An array of days of the week by number (Monday=1) to allow publishing of embargo
 	}
 ```
 ###  Mask Datetime 
-How to format datetimes
+* `Mask.datetime`
+How to format datetimes.
 * `Mask.datetime.ajax`
 Datatime format used in Ajax-JSON-RPC requests.
 * `Mask.datetime.display`
