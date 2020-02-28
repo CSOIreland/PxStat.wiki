@@ -305,7 +305,7 @@ Decimal separator used for display on browser.
 		
 		
 ```
-* `Entity.release.comparisonthreshold.soft: Threshold before warning user about size of comparison.`
+* `Entity.release.comparison.threshold.soft: Threshold before warning user about size of comparison.`
 * `Entity.release.comparison.differentclass: Bootstrap class to highlight differences in comparison report.`
 
 ```json
