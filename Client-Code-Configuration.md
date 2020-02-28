@@ -241,7 +241,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* ####  Upload Timeout
+* `Upload.Timeout: Time in milliseconds to abort upload request.`
 ```json
 "upload": {
 		"timeout": 3600000
