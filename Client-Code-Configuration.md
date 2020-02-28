@@ -260,7 +260,10 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* ####  Entity Data
+###  Entity Data
+* `Entity.data.datatable: Datatable settings for data entity.`
+* `Entity.data.datatable.length: Default length of datatable.`
+* `Entity.data.datatable.null: What string to display in datatable when value is null.`
 ```json
 "entity": {
 		"data": {
