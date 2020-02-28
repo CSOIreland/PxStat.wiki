@@ -247,7 +247,11 @@ Decimal separator used for display on browser.
 		"timeout": 3600000
 	}
 ```
-* ####  Regex Phone
+###  Regex Phone
+* `Regex.phone.pattern: Regex of local phone pattern to validate phone numbers against.`
+* `Regex.phone.Placeholder: Placeholder to display as an example of a valid phone number.`
+
+
 ```json
 "regex": {
 		"phone": {
