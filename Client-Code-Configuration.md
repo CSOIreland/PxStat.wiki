@@ -141,7 +141,7 @@ An array of days of the week by number (Monday=1) to allow publishing of embargo
 		]
 	}
 ```
-###  Mask Datetime 
+###  Mask 
 * `Mask.datetime`
 How to format datetimes.
 * `Mask.datetime.ajax`
@@ -247,7 +247,7 @@ Decimal separator used for display on browser.
 		"timeout": 3600000
 	}
 ```
-###  Regex Phone
+###  Regex 
 * `Regex.phone.pattern: Regex of local phone pattern to validate phone numbers against.`
 * `Regex.phone.Placeholder: Placeholder to display as an example of a valid phone number.`
 
@@ -260,7 +260,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Entity Data
+###  Entity 
 * `Entity.data.datatable: Datatable settings for data entity.`
 * `Entity.data.datatable.length: Default length of datatable.`
 * `Entity.data.datatable.null: What string to display in datatable when value is null.`
@@ -286,7 +286,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Entity Build
+
 * `Entity.build.officialstatistics: Default setting for official statistics in create.`
 
 * `Entity.build.geojsonlookup: Setting for searching for geoJSON files to include in px files.`
