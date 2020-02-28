@@ -260,7 +260,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Entity Data
+###  Entity 
 * `Entity.data.datatable: Datatable settings for data entity.`
 * `Entity.data.datatable.length: Default length of datatable.`
 * `Entity.data.datatable.null: What string to display in datatable when value is null.`
@@ -279,7 +279,9 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* ####  Entity Build
+* `Entity.data.threshold: Threshold for displaying data results.`
+* `Entity.data.threshold.soft: Number of records before warning is displayed when viewing data.`
+* `Entity.data.threshold.hard: Number of records before viewing data is not allowed.`
 ```json
 "entity": {
 		"build": {
