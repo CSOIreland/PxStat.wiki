@@ -213,7 +213,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Upload Threshold
+###  Upload 
 * `Upload.treshold: Limits on upload file sizes.`
 * `Upload.treshold.soft: Filesize threshold that will display warning alert to user before upload.`
 * `Upload.treshold.hard: Filesize threshold that will prevent user to upload.`
