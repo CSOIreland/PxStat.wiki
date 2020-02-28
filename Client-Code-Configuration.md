@@ -226,7 +226,11 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* ####  Upload UnitsPerSecond
+* `Upload.UnitsPerSeconds: Settings for estimating upload progress bar in units per second.`
+* `Upload.UnitsPerSeconds.read: Estimate for server read speed.`
+* `Upload.UnitsPerSeconds.validate: Estimate for server validation speed.`
+* `Upload.UnitsPerSeconds.upload: Estimate for server upload speed.`
+* `Upload.UnitsPerSeconds.update: Estimate for server uupdate speed.`
 ```json
 "upload": {
 		"unitsPerSecond": {
