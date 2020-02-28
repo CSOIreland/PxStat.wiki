@@ -260,10 +260,17 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Entity 
+###  Entity Data
 * `Entity.data.datatable: Datatable settings for data entity.`
 * `Entity.data.datatable.length: Default length of datatable.`
 * `Entity.data.datatable.null: What string to display in datatable when value is null.`
+
+* `Entity.data.threshold: Threshold for displaying data results.`
+* `Entity.data.threshold.soft: Number of records before warning is displayed when viewing data.`
+* `Entity.data.threshold.hard: Number of records before viewing data is not allowed.`
+
+* `Entity.data.pagination: Number of search result to display per page.`
+
 ```json
 "entity": {
 		"data": {
@@ -279,9 +286,9 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-* `Entity.data.threshold: Threshold for displaying data results.`
-* `Entity.data.threshold.soft: Number of records before warning is displayed when viewing data.`
-* `Entity.data.threshold.hard: Number of records before viewing data is not allowed.`
+###  Entity Build
+* `Entity.build.officialstatistics: Default setting for official statistics in create.`
+
 ```json
 "entity": {
 		"build": {
@@ -294,7 +301,7 @@ Decimal separator used for display on browser.
 		
 		
 ```
-* ####  Entity Release
+* `Entity.data.threshold.soft: Number of records before warning is displayed when viewing data.`
 ```json
  "entity": {
 		
