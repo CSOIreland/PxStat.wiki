@@ -289,6 +289,10 @@ Decimal separator used for display on browser.
 ###  Entity Build
 * `Entity.build.officialstatistics: Default setting for official statistics in create.`
 
+* `Entity.build.geojsonlookup: Setting for searching for geoJSON files to include in px files.`
+* `Entity.build.geojsonlookup.enabled: Whether to include geoJSON lookup or not.`
+* `Entity.build.geojsonlookup.href: URL of geoJSON lookup resource.`
+
 ```json
 "entity": {
 		"build": {
@@ -301,7 +305,9 @@ Decimal separator used for display on browser.
 		
 		
 ```
-* `Entity.data.threshold.soft: Number of records before warning is displayed when viewing data.`
+* `Entity.release.comparisonthreshold.soft: Threshold before warning user about size of comparison.`
+* `Entity.release.comparison.differentclass: Bootstrap class to highlight differences in comparison report.`
+
 ```json
  "entity": {
 		
@@ -317,7 +323,7 @@ Decimal separator used for display on browser.
 		}
 			
 ```
-* ####  Entity Analytic
+* `Entity.Analytics.datarangepicker: Default date from date in number of days previous for data range picker.`
 ```json
 "entity": {
 		
