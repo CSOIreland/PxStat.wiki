@@ -347,7 +347,7 @@ Decimal separator used for display on browser.
 		}
 }
 ```
-* ####  Plugin Highcharts
+* `Plugin.highcharts: The default option for rendering highcharts.`
 ```json
 "plugin": {
 		"highcharts": {
@@ -355,7 +355,7 @@ Decimal separator used for display on browser.
 		}	
 }
 ```
-* ####  Plugin Highmaps
+* `Plugin.highmaps: The default option for rendering highmaps.`
 ```json
 "plugin": {
 		"highmaps": {
@@ -367,7 +367,7 @@ Decimal separator used for display on browser.
 		}	
 }
 ```
-* ####  Plugin Tinymce
+* `Plugin.tinymce: The default option for initiating the tinymce text editor.`
 ```json
 "plugin": {
 		"tinymce": {
@@ -376,7 +376,7 @@ Decimal separator used for display on browser.
 		}
 }
 ```
-* `Plugin.jscookie: Setting for jsCookie plugin.`
+* `Plugin.jscookie: The default settings for the jscookie plugin.`
 ```json
 "plugin": {
 		"jscookie": {
@@ -386,7 +386,7 @@ Decimal separator used for display on browser.
 		}
 }
 ```
-* ####  Plugin Datatable
+* `Plugin.datatable: Default datatable options that all datatables inherit.  Can be overwritten by local options when initiating datatable.`
 ```json
 "plugin": {
 		"datatable": {
@@ -413,7 +413,7 @@ Decimal separator used for display on browser.
 		}
 }
 ```
-* ####  Plugin CookieConsent
+* `Plugin.cookieConsent: Default settings for Cookie Consent options.`
 ```json
 "plugin": {
 		"cookieConsent": {
