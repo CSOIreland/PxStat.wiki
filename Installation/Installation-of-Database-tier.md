@@ -22,11 +22,11 @@ Check out the [Installation of Always Encrypted Certificate](Installation-of-Alw
 
 ![runadmin](https://user-images.githubusercontent.com/5030226/60881940-bcc1cb80-a23e-11e9-88cc-475996baa5da.png)
 
-### Open the `/db/deploy.ps1` script in **Windows PowerShell** and execute it.
+### Open the `/db/install.ps1` script in **Windows PowerShell** and execute it.
 Follow the instruction on screen and provide the required information when prompted.
 This will create the `Database`, `Data Model`, `User`, `Types`, `Views`, `Stored Procedures`, `Jobs`.
 
-![rundeploy](https://user-images.githubusercontent.com/5030226/60881965-c51a0680-a23e-11e9-860f-8dc3d56e4248.png)
+![image](https://user-images.githubusercontent.com/53212047/75798708-ddf79f00-5d6e-11ea-87ae-437ea2ffc229.png)
 
 **N.B.** The above script created the application user `pxstat` with a random password for security reasons. Please change the password for the `pxstat` login using SSMS.
 
