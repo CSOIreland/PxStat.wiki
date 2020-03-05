@@ -55,4 +55,5 @@ const C_APP_VERSION = "X.Y.Z";
  * `server\Web.UAT.config`
 - [ ] Add / Delete any relevant file where appropriate across the `client`, `server`, `db` folder
 - [ ] Commit the GitHub changes and list the Issues into the commit message, followed by a Push
-- [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant Milestone. Group the Issues by their type for better visibility: **Enhancement**, **Bug**, **Security Vulnerability** if any are present.
+- [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant Milestone. 
+ * Group the Issues by their type for better visibility: **Enhancement**, **Bug**, **Security Vulnerability** if any are present.
