@@ -14,5 +14,11 @@ Information and user interface components must be presentable to users in ways t
 #### 1.2.1 Audio-only and Video-only (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
 #### 1.2.2 Captions (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
 
+LEGEND (TBD)
+✔️ `COMPLIANT`
+❌ `NOT COMPLIANT`
+❔ `UNDER EVALUATION`
+⛔ `NOT APPLICABLE`
+
 
 
