@@ -4,6 +4,7 @@
   * [Home](Requirements)
   * [Architecture](Architecture)
   * [Non Functional](Non-Functional-Requirements) 
+  * [Accessibility WCAG 2.1](Accessibility-WCAG-2.1)
   * [Hardware](Hardware-Requirements)
   * [Software](Software-Requirements)
  </details>
