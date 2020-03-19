@@ -5,7 +5,7 @@
 
 The Root folder contains all files and folders that are needed to create service access point. The higher level folders are:
 
-### **PxStat/**
+### **\\PxStat**
 
 * Entities - This contains the core folders for the PxStat application and is discussed in more detail below.
 * Logs - This folder is included as a placeholder for Log4Net logging files. The folder should be part of the project, however it is not necessary to insert any files here during development. After deployment, any Log4Net files will be deposited in this folder.
