@@ -17,7 +17,11 @@ The Root folder contains all files and folders that are needed to create service
 ### `\\PxStat\Entities`
 The Entities folder contains the files for the core operations of PxStat. These files are contained in folders separated by function. 
 Generally speaking, a functional area folder in Entities is structured as follows:
-``
+
 * A BSO folder called "BSO". This contains the BSO (Business Object) files, with one file for each corresponding API function. So, for example, and API that enables Create, Read, Update and Delete will have a single BSO file for each of these functions.
+* A DTO (Data Transfer Object) file. This file should be used to define DTOs.
+* A VLD (Validation) file. This file should be used to contain the specific validations for the API
+* An API file. This file is used to expose the API methods to the JSON-RPC calls.
+
 The sub folders in Entities are:
 
