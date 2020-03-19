@@ -17,14 +17,19 @@ The `NuGet Package Manager` ![RequiredOK](https://user-images.githubusercontent.
 For more detail see [Developer-Tools](https://github.com/CSOIreland/PxStat/wiki/Developer-Tools) section `NuGet Package Manager`
 
 ### External Resource List.
-API.Library.4.0.1
-CodeKicker.BBCode.5.0.0.0
-DeviceDetector.NET.3.11.6
-DocumentFormat.OpenXml.2.10.0
-EnyimMemcached.2.16.0
-FluentValidation.8.4.0
-log4net.2.0.8
-
+* API.Library.4.0.1 - The CSO API library - [Server API Library Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
+* CodeKicker.BBCode.5.0.0.0
+* DeviceDetector.NET.3.11.6
+* DocumentFormat.OpenXml.2.10.0
+* EnyimMemcached.2.16.0
+* FluentValidation.8.4.0
+* log4net.2.0.8
+* Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1
+* Microsoft.Net.Compilers.2.10.0
+* Newtonsoft.Json.12.0.2
+* Pidgin.2.2.0
+* YamlDotNet.6.0.0
+* YamlDotNet.Signed.6.0.0
 
 ### Content of \PxStat\packages.config file.
 
