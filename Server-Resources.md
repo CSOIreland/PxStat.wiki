@@ -36,28 +36,26 @@ For more detail see [Developer-Tools](https://github.com/CSOIreland/PxStat/wiki/
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
+  <package id="CodeKicker.BBCode" version="5.0.0.0" targetFramework="net472" />
   <package id="DeviceDetector.NET" version="3.11.6" targetFramework="net472" />
+  <package id="DocumentFormat.OpenXml" version="2.10.0" targetFramework="net472" />
   <package id="EnyimMemcached" version="2.16.0" targetFramework="net472" />
   <package id="FluentValidation" version="8.4.0" targetFramework="net472" />
-  <package id="HtmlAgilityPack" version="1.11.7" targetFramework="net472" />
   <package id="log4net" version="2.0.8" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights" version="2.10.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.Agent.Intercept" version="2.4.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.DependencyCollector" version="2.9.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.JavaScript" version="0.22.9-build00167" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.Log4NetAppender" version="2.10.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.PerfCounterCollector" version="2.9.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.Web" version="2.9.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.WindowsServer" version="2.9.0" targetFramework="net472" />
-  <package id="Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel" version="2.9.0" targetFramework="net472" />
-  <package id="Microsoft.AspNet.TelemetryCorrelation" version="1.0.5" targetFramework="net472" />
   <package id="Microsoft.CodeDom.Providers.DotNetCompilerPlatform" version="2.0.1" targetFramework="net472" />
   <package id="Microsoft.Net.Compilers" version="2.10.0" targetFramework="net472" developmentDependency="true" />
   <package id="Newtonsoft.Json" version="12.0.2" targetFramework="net472" />
+  <package id="Pidgin" version="2.2.0" targetFramework="net472" />
+  <package id="System.Buffers" version="4.4.0" targetFramework="net472" />
   <package id="System.Collections.Concurrent" version="4.3.0" targetFramework="net472" />
+  <package id="System.Collections.Immutable" version="1.4.0" targetFramework="net472" />
   <package id="System.ComponentModel.Annotations" version="4.5.0" targetFramework="net472" />
   <package id="System.ComponentModel.Primitives" version="4.3.0" targetFramework="net472" />
-  <package id="System.Diagnostics.DiagnosticSource" version="4.5.0" targetFramework="net472" />
+  <package id="System.IO.FileSystem.Primitives" version="4.3.0" targetFramework="net472" />
+  <package id="System.IO.Packaging" version="4.7.0" targetFramework="net472" />
+  <package id="System.Memory" version="4.5.1" targetFramework="net472" />
+  <package id="System.Numerics.Vectors" version="4.4.0" targetFramework="net472" />
+  <package id="System.Runtime.CompilerServices.Unsafe" version="4.5.0" targetFramework="net472" />
   <package id="System.ValueTuple" version="4.4.0" targetFramework="net472" />
   <package id="YamlDotNet" version="6.0.0" targetFramework="net472" />
   <package id="YamlDotNet.Signed" version="6.0.0" targetFramework="net472" />
