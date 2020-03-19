@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Folder Structure](Server-Folder-Structure)
 
-### PxStat Application **Server Side folders** .
+### PxStat Application **Server Side folders** 
 
 
 ## 1. PxStat Project
@@ -50,6 +50,26 @@ Sub folders:
 * Logging - It is possible for Log4Net to store its logs on the database. When this option is enabled, these functions are used for reading the logging data
 * Privilege - Functions to read and amend user privilege
 * Trace - Functions to record user interaction with the system
+
+### `\\PxStat\Entities\System`
+Sub Folders:
+* Navigation - A set of folders for functions that aid user navigation, search etc
+* Notification - Functions for user communication
+* Settings - Functions that enable a client to manage user and system settings
+
+### `\\PxStat\Entities\System\Navigation`
+Sub Folders:
+* Alert - Creation and delivery of client alert messages
+* AlertLanguage - Creates or updates a language alternative version of an alert
+* Keyword - General functions for creating search keywords
+* Keyword_Product - Functions for managing the keywords for Products
+* Keyword_Release - Functions for managing the keywords for Releases
+* Keyword_Subject - Functions for managing the keywords for Subjects
+* Navigation - 
+* Product
+* ProductLanguage
+* Subject
+* SubjectLanguage
 
 
 
