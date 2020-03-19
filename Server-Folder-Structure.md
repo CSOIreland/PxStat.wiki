@@ -40,6 +40,19 @@ The sub folders in Data are:
 * ReasonRelease - Used for associated notes for a Release
 * Release - Used to associate a dataset with its publication status
 
+### `\\PxStat\Entities\Security`
+Sub folders:
+* Account - An Account defines a PxStat user. These functions create, read and modify user account details
+* ActiveDirectory - For a PxStat installation, it is expected that user verification occurs in the Windows environment via Active Directory. These functions enable the application to check that this has occurred, and is also used to obtain general user details, e.g. email address, full name etc.
+* Analytic - The Analytic functions gather and present statistics regarding user access, e.g. ip addresses, browser type etc
+* Group - Functions for user groups. These may be defined by privileged users.
+* GroupAccount - Functions for user membership of groups
+* Logging - It is possible for Log4Net to store its logs on the database. When this option is enabled, these functions are used for reading the logging data
+* Privilege - Functions to read and amend user privilege
+* Trace - Functions to record user interaction with the system
+
+
+
 
 
 
