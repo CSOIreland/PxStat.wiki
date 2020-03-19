@@ -77,6 +77,20 @@ Sub Folders:
 
 ### `\\PxStat\Entities\System\Settings`
 Sub Folders:
+* Copyright - Functions for managing Copyright data
+* Format - Functions for managing Format (i.e. format of output data, etc)
+* Frequency - Functions for retrieving the list of allowed Frequency from their configured value
+* Language - Functions for managing Language settings
+* Reason - Functions for managing Reason settings
+
+### `\\PxStat\Entities\Workflow
+Sub Folders:
+* Comment - Functions for managing Workflow Comments
+* Request - Function for reading Requests
+* Workflow - General functions for reading Workflow information
+* WorkflowRequest - Functions for managing Workflow Request
+* WorkflowResponse - Functions for managing Workflow Responses
+* WorkflowSignoff - Functions for managing Workflow Signoffs
 
 
 
