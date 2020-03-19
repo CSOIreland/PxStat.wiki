@@ -24,4 +24,23 @@ Generally speaking, a functional area folder in Entities is structured as follow
 * An API file. This file is used to expose the API methods to the JSON-RPC calls.
 
 The sub folders in Entities are:
+* Build - used for creation and modification of Px and JSON-stat files
+* Data - Contains a number of sub folders for data creation, retrieval and modification. These folders are described in their own sections
+* Security - Contains a number of sub folders for Security functions. See under own section.
+* System - Contains a number of sub folders for support functions. See under own section
+* Template - Files for supporting the base functions for the BSO structure
+* Workflow - Contains a number of sub folders for the Workflow process. See under own section.
+
+### `\\PxStat\Entities\Data`
+The sub folders in Data are:
+* Classification - Used for reading and searching for Classifications (A Classification is defined as a non-time, non-statistic dimension of a statistical dataset)
+* Compare - Used for the comparison of successive versions of datasets
+* Cube - Used for reading dataset data and metadata
+* Matrix - Used for uploading data and associated helper functions
+* ReasonRelease - Used for associated notes for a Release
+* Release - Used to associate a dataset with its publication status
+
+
+
+
 
