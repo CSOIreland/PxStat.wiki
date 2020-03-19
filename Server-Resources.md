@@ -20,16 +20,16 @@ For more detail see [Developer-Tools](https://github.com/CSOIreland/PxStat/wiki/
 * API.Library.4.0.1 - [The CSO API library](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 * CodeKicker.BBCode.5.0.0.0 - Library for BBCode functions. [BBCode](https://github.com/CSOIreland/PxStat/tree/master/server/packages/CodeKicker.BBCode.5.0.0.0/lib/net35)
 * DeviceDetector.NET.3.11.6 - Detection of calling devices. [DeviceDetector](https://www.nuget.org/packages/DeviceDetector.NET/)
-* DocumentFormat.OpenXml.2.10.0
-* EnyimMemcached.2.16.0
-* FluentValidation.8.4.0
-* log4net.2.0.8
-* Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1
-* Microsoft.Net.Compilers.2.10.0
-* Newtonsoft.Json.12.0.2
-* Pidgin.2.2.0
-* YamlDotNet.6.0.0
-* YamlDotNet.Signed.6.0.0
+* DocumentFormat.OpenXml.2.10.0 - Used for creating XLSX files. [OpenXml](https://www.nuget.org/packages/DocumentFormat.OpenXml/2.10.0)
+* EnyimMemcached.2.16.0 - Used for the MemcacheD caching platform [EnyimMemcached](https://www.nuget.org/packages/EnyimMemcached/)
+* FluentValidation.8.4.0 - Validation library. [FluentValidation](https://www.nuget.org/packages/FluentValidation/8.4.0)
+* log4net.2.0.8 - Logging library. [log4net](https://www.nuget.org/packages/log4net/)
+* Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1 - Roslyn compiler package [DotNetCompilerPlatform](https://www.nuget.org/packages/Microsoft.CodeDom.Providers.DotNetCompilerPlatform)
+* Microsoft.Net.Compilers.2.10.0 - Compiler [Microsoft.Net.Compilers](https://www.nuget.org/packages/Microsoft.Net.Compilers/2.10.0)
+* Newtonsoft.Json.12.0.2 - Json helper library [Newtonsoft](https://www.nuget.org/packages/Newtonsoft.Json/)
+* Pidgin.2.2.0 - Parser library used for parsing Px files [Pidgin](https://www.nuget.org/packages/Pidgin/2.2.0)
+* YamlDotNet.6.0.0 - Helper library for DeviceDetector [YamlDotNet](https://www.nuget.org/packages/YamlDotNet/6.0.0)
+
 
 ### Content of \PxStat\packages.config file.
 
