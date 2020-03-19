@@ -65,12 +65,18 @@ Sub Folders:
 * Keyword_Product - Functions for managing the keywords for Products
 * Keyword_Release - Functions for managing the keywords for Releases
 * Keyword_Subject - Functions for managing the keywords for Subjects
-* Navigation - 
-* Product
-* ProductLanguage
-* Subject
-* SubjectLanguage
+* Navigation - Functions for delivering client default views
+* Product - Functions for managing PxStat Products
+* ProductLanguage - Functions to manage language alternate versions of PxStat Products
+* Subject - Functions for managing PxStat Subjects
+* SubjectLanguage - Functions to manage language alternate versions of PxStat Subjects
 
+### `\\PxStat\Entities\System\Notification`
+Sub Folders:
+* Email - Functions for creating and sending emails
+
+### `\\PxStat\Entities\System\Settings`
+Sub Folders:
 
 
 
