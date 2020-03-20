@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Database](Database-Summary)
+[Home](Home) / [Developer](Developer) / [Database Summary](Database-Summary)
 
 **Database** PxStat Database Tier.
 
