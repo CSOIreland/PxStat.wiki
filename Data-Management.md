@@ -26,5 +26,10 @@ In PxStat, the transactions are set with Snapshot Isolation level. Snapshot isol
 Indexing is used widely on all data tables in order to prioritise the retrieval of data. Indexes are set in the DDL as part of table creation.
 
 ## Always Encrypted
+PxStat uses Always Encrypted to hide specific data. For an overview of how Always Encrypted works, click on the following link: https://www.red-gate.com/simple-talk/sql/database-administration/sql-server-encryption-always-encrypted/
 
+The following columns are encrypted in PxStat:
+* TD_DATA.TDT_VALUE
+* TD_MATRIX.MTR_INPUT
 
+Generally speaking, you will be able read to and write from these columns from an external source on which the certificate is loaded. This applies to the application, the development environment and SSMS. You can not join these columns as part of a query because the database itself does not have the certificate installed.
