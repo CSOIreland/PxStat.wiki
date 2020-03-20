@@ -1,12 +1,12 @@
 [Home](Home) / [Developer](Developer) / [Database](Database-Summary)
 
-**Database** PxStat Database Layer.
+**Database** PxStat Database Tier.
 
 ## Summary
-DTOs are used as a simple Data Transfer Object in order to hold an object corresponding to the Json parameters in the API call.  Typically there is one DTO for each parameter set, however it is useful in some cases to re-use DTOs if the parameters of various API calls are similar. Where appropriate, DTO properties may be decorated with custom attributes.
-The constructor is used in order to populate the DTO properties with the Request parameters.
+PxStat uses SQL Server 2016 as a database layer. All data is persisted in the database, however frequently used datasets may be cached in the server layer (see under caching section).
 
-## Next item
+## General Methods
+All database interactions are mediated via the server layer, i.e. there is no access to the database other than via the application. Methods to Create, Read, Update and Delete data are implemented via stored procedures which are called from the server layer. ORM is not implemented in PxStat.
 
-
-In this case, the DTO has two properties and the constructor is used to populate the properties from the parameters. Also note that the  LngIsoCode property takes the [LowerCase] custom attribute.
+## Connecting from the Server Layer to the Database Layer
+Database connection from the Server Layer is mediated via the [Server API Library](Server-API-Library)
