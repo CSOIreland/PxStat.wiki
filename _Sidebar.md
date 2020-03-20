@@ -116,8 +116,10 @@
       * [Cache](Server-Cache)
       * [Error Handling and Logging](Server-Error-handling-and-Logging)
       * [Security](Server-Security)
-* Database Tier
+
+ * Database Tier
       * [Folder Structure](Client-Folder-Structure)
+
 </details>
  
 <details>
