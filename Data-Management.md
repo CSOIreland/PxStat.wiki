@@ -1,8 +1,27 @@
-[Home](Home) / [Developer](Developer) / [Page Title](Page-Title)
+[Home](Home) / [Developer](Developer) / [Data Management](Data-Management)
 
-**Page Title** Explanation and summary.
+**Data Management**.
 
 ## Summary
+This page describes some aspects of how data is structured and managed in the PxStat database
+
+## Delete Policy
+Generally speaking, in the interests of referential integrity, data in PxStat is soft-deleted rather than hard-deleted. Most tables contain a DELETE_FLAG column which is normally set to '0'. If a row is to be soft-deleted, this flag is set to '1'. All stored procedures are amended to take this into account when reading data.
+There are a number of exceptions to this where data is hard-deleted (i.e. completely removed):
+* Statistics data in the TD_DATA and TM_DATA_CELL tables
+* Keywords in the TD_KEYWORD_PRODUCT, TD_KEYWORD_SUBJECT and TD_KEYWORD_RELEASE tables
+
+## Foreign Key constraints
+Foreign keys are, generally speaking, enforced via foreign key constraints. Exceptions to this is where (a) a hard delete is employed, and (b) the foreign key constraint would result in a deep search of a large table. In these cases, the foreign key, while it exists, is not asserted via a constraint.
+
+## Transactions
+Transactions enable a complex operation to be atomic, i.e. either it is completed in its entirety or not at all.
+Transactions are not initiated in any stored procedures in PxStat. This is because it common for single API calls to require many calls to different stored procedures. For this reason, transactions are initiated and controlled only by the server layer.
+The transaction setting process is handled by the (Server API Library)[https://github.com/CSOIreland/Server-API-Library]. In PxStat, the transactions are set with Snapshot Isolation level. Snapshot isolation means that all queries in the transaction see the same version, or snapshot, of the database, based on the state of the database at the moment in time when the transaction begins. No locks are acquired on the underlying data rows. 
+
+## Indexing
+Indexing is used widely on all data tables in order to prioritise the retrieval of data. Indexes are set in the DDL as part of table creation.
+
+## Always Encrypted
 
 
-## Something else
