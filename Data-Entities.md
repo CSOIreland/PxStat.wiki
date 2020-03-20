@@ -11,3 +11,13 @@ Tables are created via the DDL. See datamodel.sql
 
 ## Views
 Views are created via DDL but are also scripted individually and held in their own files in the \db\Views folder.
+
+## User Defined Datatypes
+These are created via DDL but are also scripted individually and held in their own files in the \db\Types folder.
+
+## Stored Procedures
+These are created via DDL but are also scripted individually and held in their own files in the \db\StoredProcedures folder.
+
+## Sql Server jobs
+In PxStat, one Sql Server job exists, i.e. DataMatrixDeleteEntities__databaseName_. Because jobs exist at a server rather than at a database level, the name will depend on the database it applies to. So, for example, if this job is to run on a database called 'pxstat', the job will be called 'DataMatrixDeleteEntities_pxstat'.
+The purpose of this job is to check if any matrix has been soft deleted and, if so, hard delete any data associated with the matrix entry. This typically runs after data has been uploaded, because uploading will frequently upgrade existing datasets and make the associated data redundant.
