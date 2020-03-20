@@ -33,3 +33,5 @@ The following columns are encrypted in PxStat:
 * TD_MATRIX.MTR_INPUT
 
 Generally speaking, you will be able read to and write from these columns from an external source on which the certificate is loaded. This applies to the application, the development environment and SSMS. You can not join these columns as part of a query because the database itself does not have the certificate installed.
+
+For details of how Always Encrypted is installed, click [here](Installation-of-Always-Encrypted-Certificate)
