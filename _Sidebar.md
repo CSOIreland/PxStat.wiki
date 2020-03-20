@@ -119,6 +119,7 @@
 
  * Database Tier
       * [Database Summary](Database-Summary)
+      * [Data Management](Data-Management)
 
 </details>
  
