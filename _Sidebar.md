@@ -118,7 +118,7 @@
       * [Security](Server-Security)
 
  * Database Tier
-      * [Folder Structure](Client-Folder-Structure)
+      * [Database Summary](Database-Summary)
 
 </details>
  
