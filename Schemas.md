@@ -7,3 +7,7 @@
 The Query Schema defines how data may be queried.
 
 # Structure
+
+```json
+{}
+```
