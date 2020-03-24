@@ -48,6 +48,8 @@
   * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
   * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
   * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
+* Schemas
+  * [Schemas](Schemas)
 * Security
   * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
   * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
