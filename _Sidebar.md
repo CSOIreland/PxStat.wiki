@@ -51,46 +51,46 @@
 * Schemas
   * [Schemas](Schemas)
 * Security
-  * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
-  * [Active Directory](https://github.com/PC-Axis/PXStat/wiki/API-Active-Directory)
-  * [Analytic](https://github.com/PC-Axis/PXStat/wiki/API-Analytic)
-  * [Group](https://github.com/PC-Axis/PXStat/wiki/API-Group)
-  * [Group Account](https://github.com/PC-Axis/PXStat/wiki/API-Group-Account)
-  * [Logging](https://github.com/PC-Axis/PXStat/wiki/API-Logging)
-  * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
-  * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
+  * [Account](API-Account)
+  * [Active Directory](API-Active-Directory)
+  * [Analytic](API-Analytic)
+  * [Group](API-Group)
+  * [Group Account](API-Group-Account)
+  * [Logging](API-Logging)
+  * [Privilege](API-Privilege)
+  * [Trace](API-Trace)
 * System
   * Navigation
-    * [Alert](https://github.com/PC-Axis/PXStat/wiki/API-Alert)
-    * [Keyword  Product](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Product)
-    * [Keyword  Release](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Release)
-    * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
-    * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)
-    * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
-    * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)   
+    * [Alert](API-Alert)
+    * [Keyword  Product](API-Keyword-Product)
+    * [Keyword  Release](API-Keyword-Release)
+    * [Keyword  Subject](API-Keyword-Subject)
+    * [Product](API-Product)
+    * [Subject](API-Subject)
+    * [Navigation](API-Navigation)   
   * Notification
-    * [Email](https://github.com/PC-Axis/PXStat/wiki/API-Email)
+    * [Email](API-Email)
   * Settings
-    * [Copyright](https://github.com/PC-Axis/PXStat/wiki/API-Copyright)
-    * [Format](https://github.com/PC-Axis/PXStat/wiki/API-Format)
-    * [Language](https://github.com/PC-Axis/PXStat/wiki/API-Language)
-    * [Reason](https://github.com/PC-Axis/PXStat/wiki/API-Reason)
-    * [Frequency](https://github.com/PC-Axis/PXStat/wiki/API-Frequency)
+    * [Copyright](API-Copyright)
+    * [Format](API-Format)
+    * [Language](API-Language)
+    * [Reason](API-Reason)
+    * [Frequency](API-Frequency)
   * Workflow
-    * [Request](https://github.com/PC-Axis/PXStat/wiki/API-Workflow-Request)
-    * [Workflow](https://github.com/PC-Axis/PXStat/wiki/API-Workflow)
-    * [Workflow Sign Off](https://github.com/PC-Axis/PxStat/wiki/API-Workflow-Signoff)
-    * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
-    * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
+    * [Request](API-Workflow-Request)
+    * [Workflow](API-Workflow)
+    * [Workflow Sign Off](API-Workflow-Signoff)
+    * [Workflow Request](API-WorkflowRequest)
+    * [Workflow Response](API-WorkflowResponse)
 * Px Build
-  * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
+  * [Px File Build](API-PxFileBuild)
 
 </details>
  
 <details>
 <summary>Developer</summary>
 
-  * [Home](https://github.com/PC-Axis/PXStat/wiki/Developer)
+  * [Home](Developer)
   * [Data Formats](Data-Formats)
   * [Open Source Code](https://github.com/CSOIreland/PxStat)
   * [Developer Tools](Developer-Tools)
@@ -130,32 +130,32 @@
 <details>
 <summary>End User Guide</summary>
 
-   * [Home](https://github.com/PC-Axis/PXStat/wiki/End-User-Guide)   
-   * [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
-   * [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data)
-   * [Upload](https://github.com/PC-Axis/PXStat/wiki/EUG-Upload)
-   * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Releases)
+   * [Home](End-User-Guide)   
+   * [General Navigation](General-Navigation)
+   * [Data](EUG-Data)
+   * [Upload](EUG-Upload)
+   * [Releases](EUG-Releases)
 
    * Manage
-      * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users)
-      * [Groups](https://github.com/PC-Axis/PXStat/wiki/EUG-Groups)
-      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Subjects)
-      * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Products) 
-      * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)    
-      * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
-      * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing)
-      * [Logging](https://github.com/PC-Axis/PXStat/wiki/EUG-Logging)
+      * [Users](EUG-Manage-Users)
+      * [Groups](EUG-Groups)
+      * [Subjects](EUG-Subjects)
+      * [Products](EUG-Products) 
+      * [Alerts](EUG-Alerts)    
+      * [Analytics](EUG-Analytics)
+      * [Tracing](EUG-Tracing)
+      * [Logging](EUG-Logging)
 
    * Configuration
-      * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages)
-      * [Formats](https://github.com/PC-Axis/PXStat/wiki/EUG-Formats)
-      * [Copyrights](https://github.com/PC-Axis/PXStat/wiki/EUG-Copyrights)
-      * [Reasons](https://github.com/PC-Axis/PXStat/wiki/EUG-Reasons) 
+      * [Languages](EUG-Languages)
+      * [Formats](EUG-Formats)
+      * [Copyrights](EUG-Copyrights)
+      * [Reasons](EUG-Reasons) 
 
    * Keywords
-      * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Subject)
-      * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Product)
-      * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Release) 
+      * [Subjects](EUG-Keyword-Subject)
+      * [Products](EUG-Keyword-Product)
+      * [Releases](EUG-Keyword-Release) 
 
  </details>
 
