@@ -60,3 +60,11 @@
    * [Security](Server-Security)
 
    * [Addding Languages](https://github.com/CSOIreland/PxStat/wiki/Adapting-PxStat-API-for-additional-languages)
+
+<hr>
+
+* ## Database Tier
+   
+  * [Folder Structure](Client-Folder-Structure)
+
+  * [Resources](Client-Resources)
