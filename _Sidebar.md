@@ -40,14 +40,14 @@
  <details>
  <summary>API</summary>
 
-  * [Home](https://github.com/PC-Axis/PXStat/wiki/API)
+  * [Home](API)
 * Data
-  * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
-  * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)
-  * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
-  * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
-  * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
-  * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
+  * [Cube](API-Cube)
+  * [Matrix](API-Matrix)
+  * [Release](API-Release)
+  * [Reason Release](Reason-Release)
+  * [Classification](API-Classification)
+  * [Compare](API-Compare)
 * Schemas
   * [Schemas](Schemas)
 * Security
