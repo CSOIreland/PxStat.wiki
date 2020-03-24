@@ -5,7 +5,7 @@
 ## JSON-stat Schema
 
 This schema defines JSON-stat as a schema for data transfer and representation
-Please view the [JSON-stat schema](https://json-stat.org/schema/)
+Please view the [JSON-stat schema](https://json-stat.org/format/schema/2.0/)
 
 ## Query Schema
 
