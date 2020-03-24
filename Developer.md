@@ -65,6 +65,10 @@
 
 * ## Database Tier
    
-  * [Folder Structure](Client-Folder-Structure)
+  * [Database Summary](Database-Summary)
 
-  * [Resources](Client-Resources)
+  * [Data Management](Data-Management)
+
+  * [Data Entities](Data-Entities)
+
+  * [Resources](Database-Resources)
