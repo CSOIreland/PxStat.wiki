@@ -2,6 +2,11 @@
 
 ### A number of Json schemas are applied in the application
 
+## JSON-stat Schema
+
+This schema defines JSON-stat as a schema for data transfer and representation
+Please view the [JSON-stat schema](https://json-stat.org/schema/)
+
 ## Query Schema
 
 The Query Schema defines how data may be queried.
