@@ -61,6 +61,11 @@ User interface components and navigation must be operable.
 #### 2.2.5 Re-authenticating - Level AAA ❔ `UNDER EVALUATION`
 #### 2.2.6 Timeouts - Level AAA ❔ `UNDER EVALUATION`
 
+### Guideline 2.3 Seizures and Physical Reactions
+#### 2.3.1 Three Flashes or Below Threshold - Level A ✔️ `COMPLIANT`
+#### 2.3.2 Three Flashes - Level AAA ✔️ `COMPLIANT`
+#### 2.3.3 Animation from Interactions - Level AAA ❔ `UNDER EVALUATION`
+
 LEGEND (TBD)
 ✔️ `COMPLIANT`
 ❌ `NOT COMPLIANT`
