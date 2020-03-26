@@ -21,7 +21,30 @@ Information and user interface components must be presentable to users in ways t
 #### 1.2.8 Media Alternative (Prerecorded) - Level AAA ❔ `UNDER EVALUATION`
 #### 1.2.9 Audio-only (Live) - Level AAA ❔ `UNDER EVALUATION`
 
-### Guideline 1.3 Adaptable
+### Guideline 1.3 - Adaptable
+#### 1.3.1 Info and Relationships - Level A ❔ `UNDER EVALUATION`
+#### 1.3.2 Meaningful Sequence - Level A ❔ `UNDER EVALUATION`
+#### 1.3.3 Sensory Characteristics - Level A ❔ `UNDER EVALUATION`
+#### 1.3.4 Orientation - Level AA ❔ `UNDER EVALUATION`
+#### 1.3.5 Identify Input Purpose Level AA ❔ `UNDER EVALUATION`
+#### 1.3.6 Identify Purpose Level AAA ❔ `UNDER EVALUATION`
+
+### Guideline 1.4 - Distinguishable
+#### 1.4.1 Use of Color - Level A ❔ `UNDER EVALUATION`
+#### 1.4.2 Audio Control - Level A ❔ `UNDER EVALUATION`
+#### 1.4.3 Contrast (Minimum) - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.4 Resize text - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.5 Images of Text - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.6 Contrast (Enhanced) - Level AAA ❔ `UNDER EVALUATION`
+#### 1.4.7 Low or No Background Audio - Level AAA ❔ `UNDER EVALUATION`
+#### 1.4.8 Visual Presentation - Level AAA ❔ `UNDER EVALUATION`
+#### 1.4.9 Images of Text (No Exception) - Level AAA ❔ `UNDER EVALUATION`
+#### 1.4.10 Reflow - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.11 Non-text Contrast - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.12 Text Spacing - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.13 Content on Hover or Focus - Level AA ❔ `UNDER EVALUATION`
+
+
 LEGEND (TBD)
 ✔️ `COMPLIANT`
 ❌ `NOT COMPLIANT`
