@@ -112,6 +112,18 @@ Information and the operation of user interface must be understandable.
 #### 3.3.5 Help - Level AAA ❔ `UNDER EVALUATION`
 #### 3.3.6 Error Prevention (All) - Level AAA ❔ `UNDER EVALUATION`
 
+## Principle 4 – Robust
+Content must be robust enough that it can be interpreted by by a wide variety of user agents, including assistive technologies.
+
+### Guideline 4.1 - Compatible
+#### 4.1.1 Parsing - Level A ❔ `UNDER EVALUATION`
+#### 4.1.2 Name, Role, Value - Level A ❔ `UNDER EVALUATION`
+#### 4.1.3 Status Messages - Level AA ❔ `UNDER EVALUATION`
+`
+
+
+
+
 
 LEGEND (TBD)
 ✔️ `COMPLIANT`
