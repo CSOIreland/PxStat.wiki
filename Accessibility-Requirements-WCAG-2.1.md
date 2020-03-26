@@ -104,6 +104,14 @@ Information and the operation of user interface must be understandable.
 #### 3.2.4 Consistent Identification - Level AA ❔ `UNDER EVALUATION`
 #### 3.2.5 Change on Request - Level AAA ❔ `UNDER EVALUATION`
 
+### Guideline 3.3 - Input Assistance
+#### 3.3.1 Error Identification - Level A ❔ `UNDER EVALUATION`
+#### 3.3.2 Labels or Instructions - Level A ❔ `UNDER EVALUATION`
+#### 3.3.3 Error Suggestion - Level AA ❔ `UNDER EVALUATION`
+#### 3.3.4 Error Prevention (Legal, Financial, Data) - Level AA ❔ `UNDER EVALUATION`
+#### 3.3.5 Help - Level AAA ❔ `UNDER EVALUATION`
+#### 3.3.6 Error Prevention (All) - Level AAA ❔ `UNDER EVALUATION`
+
 
 LEGEND (TBD)
 ✔️ `COMPLIANT`
