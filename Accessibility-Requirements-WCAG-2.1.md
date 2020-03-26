@@ -78,6 +78,33 @@ User interface components and navigation must be operable.
 #### 2.4.9 Link Purpose (Link Only) - Level AAA ❔ `UNDER EVALUATION`
 #### 2.4.10 Section Headings - Level AAA ❔ `UNDER EVALUATION`
 
+### Guideline 2.5 - Input Modalities
+#### 2.5.1 Pointer Gestures - Level A ❔ `UNDER EVALUATION`
+#### 2.5.2 Pointer Cancellation - Level A ❔ `UNDER EVALUATION`
+#### 2.5.3 Label in Name - Level A ❔ `UNDER EVALUATION`
+#### 2.5.4 Motion Actuation - Level A ❔ `UNDER EVALUATION`
+#### 2.5.5 Target Size - Level AAA ❔ `UNDER EVALUATION`
+#### 2.5.6 Concurrent Input Mechanisms - Level AAA ❔ `UNDER EVALUATION`
+
+## Principle 3 – Understandable
+Information and the operation of user interface must be understandable.
+
+### Guideline 3.1 - Readable
+#### 3.1.1 Language of Page - Level A ❔ `UNDER EVALUATION`
+#### 3.1.2 Language of Parts - Level AA ❔ `UNDER EVALUATION`
+#### 3.1.3 Unusual Words - Level AAA ❔ `UNDER EVALUATION`
+#### 3.1.4 Abbreviations - Level AAA ❔ `UNDER EVALUATION`
+#### 3.1.5 Reading Level - Level AAA ❔ `UNDER EVALUATION`
+#### 3.1.6 Pronunciation - Level AAA ❔ `UNDER EVALUATION`
+
+### Guideline 3.2 - Predictable
+#### 3.2.1 On Focus - Level A ❔ `UNDER EVALUATION`
+#### 3.2.2 On Input - Level A ❔ `UNDER EVALUATION`
+#### 3.2.3 Consistent Navigation - Level AA ❔ `UNDER EVALUATION`
+#### 3.2.4 Consistent Identification - Level AA ❔ `UNDER EVALUATION`
+#### 3.2.5 Change on Request - Level AAA ❔ `UNDER EVALUATION`
+
+
 LEGEND (TBD)
 ✔️ `COMPLIANT`
 ❌ `NOT COMPLIANT`
