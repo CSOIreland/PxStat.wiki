@@ -48,18 +48,18 @@ Information and user interface components must be presentable to users in ways t
 User interface components and navigation must be operable.
 
 ### Guideline 2.1 - Keyboard Accessible
-#### 2.1.1 Keyboard - Level A ❔ `UNDER EVALUATION
-#### 2.1.2 No Keyboard Trap - Level A ❔ `UNDER EVALUATION
-#### 2.1.3 Keyboard (No Exception) - Level AAA ❔ `UNDER EVALUATION
-#### 2.1.4 Character Key Shortcuts - Level A ❔ `UNDER EVALUATION
+#### 2.1.1 Keyboard - Level A ❔ `UNDER EVALUATION`
+#### 2.1.2 No Keyboard Trap - Level A ❔ `UNDER EVALUATION`
+#### 2.1.3 Keyboard (No Exception) - Level AAA ❔ `UNDER EVALUATION`
+#### 2.1.4 Character Key Shortcuts - Level A ❔ `UNDER EVALUATION`
 
 ### Guideline 2.2 Enough Time
-#### 2.2.1 Timing Adjustable - Level A ❔ `UNDER EVALUATION
-#### 2.2.2 Pause, Stop, Hide - Level A ❔ `UNDER EVALUATION
-#### 2.2.3 No Timing - Level AAA ❔ `UNDER EVALUATION
-#### 2.2.4 Interruptions - Level AAA ❔ `UNDER EVALUATION
-#### 2.2.5 Re-authenticating - Level AAA ❔ `UNDER EVALUATION
-#### 2.2.6 Timeouts - Level AAA ❔ `UNDER EVALUATION
+#### 2.2.1 Timing Adjustable - Level A ❔ `UNDER EVALUATION`
+#### 2.2.2 Pause, Stop, Hide - Level A ❔ `UNDER EVALUATION`
+#### 2.2.3 No Timing - Level AAA ❔ `UNDER EVALUATION`
+#### 2.2.4 Interruptions - Level AAA ❔ `UNDER EVALUATION`
+#### 2.2.5 Re-authenticating - Level AAA ❔ `UNDER EVALUATION`
+#### 2.2.6 Timeouts - Level AAA ❔ `UNDER EVALUATION`
 
 LEGEND (TBD)
 ✔️ `COMPLIANT`
