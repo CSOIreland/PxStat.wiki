@@ -173,8 +173,20 @@ Additionally PxStat requires the following structure in the extension object
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |matrix|string||matrix code of the dataset being queried|
-|language|Object||See language object below|
-|format|Object||See format object below|
+|language|Object||Preferred language and culture of returned data. See language object below|
+|format|Object||Format of returned data. See format object below|
+
+Language:
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|code|string||ISO Language code|
+|culture|string|null|culture code e.g. en-IE|
+
+Format:
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|type|string||e.g. PX, JSON-stat, XLSX, CSV|
+|version|string||version of the type|
 
 An example request call with the parameter:
 ```json
