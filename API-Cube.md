@@ -303,66 +303,75 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 
 **Parameters:**
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|release|Int|null|Release Code|
-|format|format object |null|(see below)|
-|language|String|`en*`|LngIsoCode e.g. "en"|
-|role|JSON-stat role|null|See JSON-stat documentation|
-|dimension|JSON-stat dimension|null| See JSON-stat documentation|
-|m2m|boolean|true|m2m |
-
-Format object:
+Parameters must conform to the JSON-stat query schema. See [query schema](Schemas)
+Additionally PxStat requires the following structure in the extension object
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
-|version|String|x.y|Version of the format, e.g 2.0|
+|release|string||Release code of the dataset being queried|
+|language|Object||Preferred language and culture of returned data. See language object below|
+|format|Object||Format of returned data. See format object below|
 
-*These defaults may vary depending on API configuration
+Language:
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|code|string||ISO Language code|
+|culture|string|null|culture code e.g. en-IE|
+
+Format:
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|type|string||e.g. PX, JSON-stat, XLSX, CSV|
+|version|string||version of the type|
 
 **An example request call with the parameter:**
 
 ```json
 {
-    "jsonrpc": "2.0",
-    "method": "PxStat.Data.Cube_API.ReadPreDataset",
-    "params": {
-        "release": "4",
-        "language": "en",
-        "format": {
-       "type": "JSON-stat",
-       "version": "2.0"
-      },
-        "role": {
-            "time": [
-                "TLIST(M1)"
-            ],
-            "metric": [
-                "Statistic"
-            ]
-        },
-        "dimension": [
-            {
-                "id": "TLIST(M1)",
-                "category": {
-                    "index": [
-                        "201403"
-                    ]
-                }
-            },
-            {
-                "id": "C03056V03691",
-                "category": {
-                    "index": [
-                        "03"
-                    ]
-                }
-            }
-        ],
-        "m2m": false
+"jsonrpc": "2.0",
+	"method": "PxStat.Data.Cube_API.ReadPreDataset",
+	"params": {
+  "class": "query",
+"id": [ "STATISTIC", "TLIST(A1)", "C02484V03007", "C02199V02655" ],
+  "dimension": {
+    
+    "TLIST(A1)": {
+      "category": {
+        "index": [
+          "2018",
+          "2017",
+          "2016"
+        ]
+      }
     },
-    "id": "2"
+    "C02484V03007": {
+      "category": {
+        "index": [
+          "01",
+          "02",
+          "03"
+        ]
+      }
+    },
+    "C02199V02655": {
+      "category": {
+        "index": [ "1",
+          "2" ]
+      }
+    }
+  },
+  "extension": {
+    "release": "79",
+    "language": {
+      "code": "en",
+      "culture": "fr-CH"
+    },
+    "format": {
+      "type": "XLSX",
+      "version": "2007"
+    }
+  },
+  "version": "2.0"
 }
 ```
 
