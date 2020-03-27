@@ -167,40 +167,58 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 
 **Parameters:**
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|matrix | String| | Matrix Code|
-|release|Int|null|Release Code|
-|language|String|`en*`|LngIsoCode e.g. "en"|
-|format|format object |null|(see below)|
-|role|JSON-stat role|null|See JSON-stat documentation|
-|dimension|JSON-stat dimension|null| See JSON-stat documentation|
-|m2m|boolean|true|m2m |
-
-Format object:
+Parameters must conform to the JSON-stat query schema. See [query schema](Schemas)
+Additionally PxStat requires the following structure in the extension object
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
-|version|String|x.y|Version of the format, e.g 2.0|
-
-These defaults may vary depending on API configuration.
+|matrix|string||matrix code of the dataset being queried|
+|language|Object||See language object below|
+|format|Object||See format object below|
 
 An example request call with the parameter:
 ```json
 {
-    "jsonrpc": "2.0",
-    "method": "PxStat.Data.Cube_API.ReadDataset",
-    "params": {
-        "matrix": "LRM14",
-        "language": "en",
-        "format": {
-       "type": "JSON-stat",
-       "version": "2.0"
-      },
-        "m2m": false
+	"jsonrpc": "2.0",
+	"method": "PxStat.Data.Cube_API.ReadDataset",
+	"params": {
+  "class": "query",
+  "id": [ "STATISTIC", "TLIST(A1)", "C02199V02655", "C02466V02984" ],
+  "dimension": {
+    "STATISTIC": {
+      "category": {
+        "index": [ "752c208d80db697b2dc8fd2463a0c137" ]
+      }
     },
-    "id": "2"
+    "TLIST(A1)": {
+      "category": {
+        "index": [ "2047", "2048", "2049", "2050", "2051" ]
+      }
+    },
+    "C02199V02655": {
+      "category": {
+        "index": [ "1", "2" ]
+      }
+    },
+    "C02466V02984": {
+      "category": {
+        "index": [ "03", "04", "05" ]
+      }
+    }
+  },
+  "extension": {
+    "matrix": "LIAMTESTPEC18",
+    "language": {
+      "code": "en",
+      "culture": "fr-CH"
+    },
+    "format": {
+      "type": "XLSX",
+      "version": "2007"
+    }
+  },
+  "version": "2.0"
+}
 }
 ```
 
