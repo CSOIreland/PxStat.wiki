@@ -11,9 +11,9 @@ Information and user interface components must be presentable to users in ways t
 #### 1.1.1 Non-text Content - Level A ✔️ `COMPLIANT`
 
 ### Guideline 1.2 – Time-based Media
-#### 1.2.1 Audio-only and Video-only (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
-#### 1.2.2 Captions (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
-#### 1.2.3 Audio Description or Media Alternative (Prerecorded) - Level A ❔ `UNDER EVALUATION`
+#### 1.2.1 Audio-only and Video-only (Prerecorded) - Level A ✔️ `COMPLIANT`
+#### 1.2.2 Captions (Prerecorded) - Level A ✔️ `COMPLIANT`
+#### 1.2.3 Audio Description or Media Alternative (Prerecorded) - Level A ✔️ `COMPLIANT`
 #### 1.2.4 Captions (Live) - Level AA ❔ `UNDER EVALUATION`
 #### 1.2.5 Audio Description (Prerecorded) - Level AA ❔ `UNDER EVALUATION`
 #### 1.2.6 Sign Language (Prerecorded) - Level AAA ❔ `UNDER EVALUATION`
