@@ -30,7 +30,7 @@ Information and user interface components must be presentable to users in ways t
 #### 1.3.6 Identify Purpose Level AAA ❔ `UNDER EVALUATION`
 
 ### Guideline 1.4 - Distinguishable
-#### 1.4.1 Use of Color - Level A ❔ `UNDER EVALUATION`
+#### 1.4.1 Use of Color - Level A ❌ `NOT COMPLIANT`
 #### 1.4.2 Audio Control - Level A ❔ `UNDER EVALUATION`
 #### 1.4.3 Contrast (Minimum) - Level AA ❔ `UNDER EVALUATION`
 #### 1.4.4 Resize text - Level AA ❔ `UNDER EVALUATION`
