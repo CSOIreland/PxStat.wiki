@@ -146,7 +146,157 @@ Example Parameters - Details
     "id": "2"
 }
 ```
-
+Example creating a PX file with two languages:
+```json
+{
+	"jsonrpc": "2.0",
+	"method": "PxStat.Build.Build_API.Create",
+	"params": {
+  "MtrCode": "TESTTABLE",
+  "MtrOfficialFlag": true,
+  "FrqCode": "TLIST(A1)",
+  "CprCode": "CSO",
+  "FrmType": "PX",
+  "FrmVersion": "2013",
+  "Dimension": [
+    {
+      "LngIsoCode": "en",
+      "MtrTitle": "asdf",
+      "FrqCode": null,
+      "MtrNote": "",
+      "Classification": [
+        {
+          "ClsCode": "c01",
+          "ClsValue": "cls one",
+          "ClsGeoUrl": "https://cdn.cso.ie/static/map/en/Dublin_Rest_of_Leinster,_Munster_Connacht_and_Ulster_(part_of).json",
+          "Variable": [
+            {
+              "VrbCode": "v01",
+              "VrbValue": "vrb one"
+            },
+            {
+              "VrbCode": "v02",
+              "VrbValue": "vrb two"
+            }
+          ]
+        },
+        {
+          "ClsCode": "c02",
+          "ClsValue": "cls two",
+          "ClsGeoUrl": "https://cdn.cso.ie/static/map/en/Dublin_Rest_of_Leinster,_Munster_Connacht_and_Ulster_(part_of).json",
+          "Variable": [
+            {
+              "VrbCode": "v01",
+              "VrbValue": "vrb one"
+            },
+            {
+              "VrbCode": "v02",
+              "VrbValue": "vrb two"
+            }
+          ]
+        }
+      ],
+      "Statistic": [
+        {
+          "SttCode": "s01",
+          "SttValue": "stat1",
+          "SttUnit": "number",
+          "SttDecimal": "2"
+        },
+        {
+          "SttCode": "s02",
+          "SttValue": "stat2",
+          "SttUnit": "number",
+          "SttDecimal": "2"
+        }
+      ],
+      "Frequency": {
+        "FrqValue": "Annual",
+        "Period": [
+          {
+            "PrdCode": "2016",
+            "PrdValue": "2016"
+          },
+          {
+            "PrdCode": "2017",
+            "PrdValue": "2017"
+          }
+          
+        ]
+      },
+      "StatisticLabel": "statistic"
+    },
+    {
+      "LngIsoCode": "ga",
+      "MtrTitle": "Teidal",
+      "FrqCode": null,
+      "MtrNote": "",
+      "Classification": [
+        {
+          "ClsCode": "c01",
+          "ClsValue": "cls1",
+          "ClsGeoUrl": "https://cdn.cso.ie/static/map/en/Dublin_Rest_of_Leinster,_Munster_Connacht_and_Ulster_(part_of).json",
+          "Variable": [
+            {
+              "VrbCode": "v01",
+              "VrbValue": "vrb one"
+            },
+            {
+              "VrbCode": "v02",
+              "VrbValue": "vrb two"
+            }
+          ]
+        },
+        {
+          "ClsCode": "c02",
+          "ClsValue": "cls two",
+          "ClsGeoUrl": "https://cdn.cso.ie/static/map/en/Dublin_Rest_of_Leinster,_Munster_Connacht_and_Ulster_(part_of).json",
+          "Variable": [
+            {
+              "VrbCode": "v01",
+              "VrbValue": "vrb one"
+            },
+            {
+              "VrbCode": "v02",
+              "VrbValue": "vrb two"
+            }
+          ]
+        }
+        
+      ],
+      "Statistic": [
+        {
+          "SttCode": "s01",
+          "SttValue": "stat1",
+          "SttUnit": "uimhir",
+          "SttDecimal": "2"
+        },
+        {
+          "SttCode": "s02",
+          "SttValue": "stat2",
+          "SttUnit": "uimhir",
+          "SttDecimal": "2"
+        }
+      ],
+      "Frequency": {
+        "FrqValue": "bliantúil",
+        "Period": [
+          {
+            "PrdCode": "2016",
+            "PrdValue": "2016"
+          },
+          {
+            "PrdCode": "2017",
+            "PrdValue": "2017"
+          }
+        ]
+      },
+      "StatisticLabel": "statistic"
+    }
+  ]
+}
+}
+```
 
 **Return:** Px File
 
