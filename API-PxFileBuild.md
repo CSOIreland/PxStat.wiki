@@ -161,6 +161,7 @@ If multiple languages are used in the build then the following must hold true:
 * The default language of the system must be represented in the request
 * Any chosen language must have already been setup in the system
 * A format must be supplied and the chosen format and version must be represented in the system.
+* The number of data cells required by these dimensions does not exceed the configured maximum
 
 Within each language parameter set:
 * Statistic label must not be the same as the Frequency Value
