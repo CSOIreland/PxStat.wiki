@@ -150,6 +150,31 @@ Example Parameters - Details
 
 **Return:** Px File
 
+**Validation Rules** 
+If multiple languages are used in the build then the following must hold true:
+* All dimensions are in the same order for each language
+* Classification codes are the same for each classification in each language
+* Within each classification, variable codes are the same for each language and are in the same order in each language
+* Individual statistics in the statistic dimension have the same statistic code and are in the same order in each language
+* Individual periods within the time dimension have the same period code and are in the same order in each language
+* Any language may only be represented once in the request
+* The default language of the system must be represented in the request
+* Any chosen language must have already been setup in the system
+* A format must be supplied and the chosen format and version must be represented in the system.
+
+Within each language parameter set:
+* Statistic label must not be the same as the Frequency Value
+* Any statistic code must be unique
+* Any statistic value must be unique
+* Any statistic value must not be same as the statistic label 
+* There must be at least one statistic
+* Any classification code must be unique
+* Any classification value must be unique
+* You must have at least one classification
+* A geo-code in a classification must be a valid url
+* Any variables in the classification must be unique
+* There must be at least one period
+* Any dimension codes must not equal "value" or "unit"
 
 
 <hr>
