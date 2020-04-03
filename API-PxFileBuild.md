@@ -531,8 +531,22 @@ Example Parameters - Details
 
 **Return:** String with value of `success`
 
+**Validation Rules**
 
+* Period codes must not be duplicated
+* Languages must be unique in each dimension parameter
+* Requested format must be a valid format configured in the system
+* Any dimension codes must not equal "value" or "unit"
+* The signature field must correspond to the signature returned for a validation of the same px file
 
+Validations for Data array:
+
+* Each data object must contain a value
+* Each data object must contain a statistic
+* Each data object must contain a period
+* Each data object must contain a variable for each classification 
+
+Note - These validations will not result in the request being refused. Invalid items in the data array will be ignored and the response report will show them as not updated.
 <hr>
 
 ## ReadTemplate
