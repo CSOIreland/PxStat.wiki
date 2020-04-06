@@ -83,7 +83,7 @@
     * [Workflow Request](API-WorkflowRequest)
     * [Workflow Response](API-WorkflowResponse)
 * Px Build
-  * [Px File Build](API-PxFileBuild)
+  * [Build](API-PxFileBuild)
 
 </details>
  
