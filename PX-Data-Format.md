@@ -10,5 +10,6 @@ This document outlines the format of the PX file with specific reference to how 
 | :--- | :--- | :--- | :--- | :--- |  :--- | :--- | 
 |`CHARSET` | String  | Y |ANSI| The character set used in the file|  No |  None|
 |`AXIS-VERSION` | Integer  | Y |2013 | The version of PX|  No |  None|
+|`LANGUAGE` | String  | Y |en| The main language of the file|  No | No requirement for user. This is configured in the system|
 
 
