@@ -162,11 +162,11 @@
 <details>
 <summary>Data Formats</summary>
 
-   * Formats
-     * [PX](Px-Data-Format)  
+  * [PX](Px-Data-Format)  
 
  </details>
 
+ <details>
 
 
 
