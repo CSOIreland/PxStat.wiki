@@ -12,5 +12,6 @@ This document outlines the format of the PX file with specific reference to how 
 |`AXIS-VERSION` | Y |2013 | The version of PX|  No |  None| |
 |`LANGUAGE` | Y |en| The main language of the file|  No | No requirement for user. This is configured in the system| |
 |`LANGUAGES` | N || All languages used in the file|  No | Required only if more than one language is used in the file. The user must setup a version of the metadata for each language | "en","ga" |
+|`CREATION-DATE` | Y |[current date]| The date the PX file was created|  No |  Set by the PX Build module|"20200406 10:00"|
 
 
