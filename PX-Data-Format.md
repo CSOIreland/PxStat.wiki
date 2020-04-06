@@ -15,7 +15,9 @@ This document outlines the format of the PX file with specific reference to how 
 |`CREATION-DATE` | Y |[current date]| The date the PX file was created|  No |  Set by the PX Build module|"20200406 10:00"|
 |`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No |  Set by user| 2 |
 |`MATRIX` | Y |None| The code to identify the dataset|  No | Set by the user| "HPM08"|
-|`SUBJECT-AREA` | Y |n/a| The Subject Area of the dataset|  No | Default value is set. This value is only chosen at upload time| "|
+|`SUBJECT-AREA` | Y |n/a| The Subject Area of the dataset|  No | Default value is set. This value is only chosen at upload time| |
 |`SUBJECT-CODE` | Y |NA| The Subject Code of the dataset|  No | Default value is set. This value is only chosen at upload time| |
 |`DESCRIPTION` |N |None| The description the dataset|  Yes | Set by the user| "Structural business statistics by NACE Rev 2 Sector"|
 |`TITLE` |Y |None| The title of the dataset| Yes | Set by the user| "Population per Member of Dáil Éireann and Percentage Change 2011 to 2016"|
+|`CONTENTS` |Y |None| The contents of the dataset| Yes |Derived from the matrix title| "Persons on the Live Register (Number)"|
+|`UNITS` |Y |None| The default unit of measurement for the data. Also set for each statistic dimension at a dimension level| Yes |Set by the user for each statistic| "Number"|
