@@ -15,5 +15,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`CREATION-DATE` | Y |[current date]| The date the PX file was created|  No |  Set by the PX Build module|"20200406 10:00"|
 |`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No |  Set by user| 2 |
 |`MATRIX` | Y |None| The code to identify the dataset|  No | Set by the user| "HPM08"|
-
+|`SUBJECT-AREA` | Y |n/a| The Subject Area of the dataset|  No | Default value is set. This value is only chosen at upload time| "|
+|`SUBJECT-CODE` | Y |NA| The Subject Code of the dataset|  No | Default value is set. This value is only chosen at upload time| |
+|`DESCRIPTION` |N |None| The description the dataset|  Yes | Set by the user| "Structural business statistics by NACE Rev 2 Sector"|
 
