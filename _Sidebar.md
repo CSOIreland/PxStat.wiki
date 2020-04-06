@@ -161,8 +161,8 @@
 
 <details>
 <summary>Data Formats</summary>
-
-     * [PX](PX-Data-Format)  
+   * Formats
+     * [PX](Px-Data-Format)  
 
  </details>
 
