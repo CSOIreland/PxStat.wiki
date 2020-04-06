@@ -18,4 +18,4 @@ This document outlines the format of the PX file with specific reference to how 
 |`SUBJECT-AREA` | Y |n/a| The Subject Area of the dataset|  No | Default value is set. This value is only chosen at upload time| "|
 |`SUBJECT-CODE` | Y |NA| The Subject Code of the dataset|  No | Default value is set. This value is only chosen at upload time| |
 |`DESCRIPTION` |N |None| The description the dataset|  Yes | Set by the user| "Structural business statistics by NACE Rev 2 Sector"|
-
+|`TITLE` |Y |None| The title of the dataset| Yes | Set by the user| "Population per Member of Dáil Éireann and Percentage Change 2011 to 2016"|
