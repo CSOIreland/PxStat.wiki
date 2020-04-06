@@ -13,6 +13,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`LANGUAGE` | Y |en| The main language of the file|  No | No requirement for user. This is configured in the system| |
 |`LANGUAGES` | N || All languages used in the file|  No | Required only if more than one language is used in the file. The user must setup a version of the metadata for each language | "en","ga" |
 |`CREATION-DATE` | Y |[current date]| The date the PX file was created|  No |  Set by the PX Build module|"20200406 10:00"|
-|`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the PRECISION value for it|  No |  Set by user| |
+|`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No |  Set by user| 2 |
+|`MATRIX` | Y |None| The code to identify the dataset|  No | Set by the user| "HPM08"|
 
 
