@@ -27,3 +27,11 @@ This document outlines the format of the PX file with specific reference to how 
 |`CODES` | N |None|Multiple entries. The code of each dimension and of each item in that dimension |  Yes| Set by the user| CODES("Sex")="-","1","2";|
 |`VALUES` | Y |None|The value of each dimension and of each item in that dimension|  Yes| Set by the user| VALUES("Sex")="Both sexes","Male","Female";|
 |`TIMEVAL` | N |None| The code to identify the time dimension and each item|Yes | Chosen by the user| TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
+|`DOMAIN` | N |None| The codes for the classifications| Yes| Set by the user|DOMAIN("Region")="C02196V04140";|
+|`UNITS` | N |None| The units for a specific dimension|Yes | Set by the user| UNITS("Exports")="Millions";|
+|`REFPERIOD` |N |None| Additional data for periods|  Yes | Not interpreted by PxStat|  |
+|`BASEPERIOD` | N |None| Additional data for periods|  Yes | Not interpreted by PxStat | |
+|`SOURCE` | N |None| The copyright source of the data|  Yes | Required by PxStat| "Central Statistics Office, Ireland"|
+|`NOTEX` | N|None| Notes to describe the dataset| Yes| Can be multiple lines. Each line no more than 256 chars| |
+|`PRECISION` | N |None| The number of decimal places applied specifically to each statistic|Yes | Set by the user| PRECISION("STATISTIC","Growth rate")=2;|
+|`DATA` | Y |None| The data point values in row-major order of the dimensions|  No | Defaulted to ".." when no data is suppplied||
