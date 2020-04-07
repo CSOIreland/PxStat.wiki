@@ -19,8 +19,9 @@ This document outlines the format of the PX file with specific reference to how 
 |`LANGUAGE` | Y |en| The main language of the file|  No | No requirement for user. This is configured in the system| |
 |`LANGUAGES` | N || All languages used in the file|  No | Required only if more than one language is used in the file. The user must setup a version of the metadata for each language | "en","ga" |
 |`CREATION-DATE` | Y |[current date]| The date the PX file was created|  No |  Set by the PX Build module|"20200406 10:00"|
-|`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No |  Set by user| 2 |
 |`MATRIX` | Y |None| The code to identify the dataset|  No | Set by the user| "HPM08"|
+|`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No |  Set by user| 2 |
+|`OFFICIAL-STATISTICS` | "NO" || Indicates if the dataset contains official statistics|  No | Set by the user|"YES" or "NO"|
 |`SUBJECT-AREA` | Y |n/a| The Subject Area of the dataset|  No | Default value is set. This value is only chosen at upload time| |
 |`SUBJECT-CODE` | Y |NA| The Subject Code of the dataset|  No | Default value is set. This value is only chosen at upload time| |
 |`DESCRIPTION` |N |None| The description the dataset|  Yes | Set by the user| "Structural business statistics by NACE Rev 2 Sector"|
@@ -30,6 +31,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`STUB` | Y |None| The list of dimensions that make up the Y axis in the DATA array |  Yes | Not interpreted by PxStat. Required by other applications| "Month","Region"|
 |`HEADING` | Y |None| The list of dimensions that make up the X axis in the DATA array|  Yes| Not interpreted by PxStat. Required by other applications| "Age Group"|
 |`CONTVARIABLE` | N |None| The code to used to identify the set of statistics. Title used if this is not set|  Yes| Always set by PxStat Build| "Statistic"|
+|`MAP` | N |None| Mapping data associated with a dimension| Yes| Set by the user| MAP("Region")="https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json";|
 |`CODES` | N |None|Multiple entries. The code of each dimension and of each item in that dimension |  Yes| Set by the user| CODES("Sex")="-","1","2";|
 |`VALUES` | Y |None|The value of each dimension and of each item in that dimension|  Yes| Set by the user| VALUES("Sex")="Both sexes","Male","Female";|
 |`TIMEVAL` | N |None| The code to identify the time dimension and each item|Yes | Chosen by the user| TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
