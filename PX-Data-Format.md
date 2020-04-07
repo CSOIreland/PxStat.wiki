@@ -21,3 +21,9 @@ This document outlines the format of the PX file with specific reference to how 
 |`TITLE` |Y |None| The title of the dataset| Yes | Set by the user| "Population per Member of Dáil Éireann and Percentage Change 2011 to 2016"|
 |`CONTENTS` |Y |None| The contents of the dataset| Yes |Derived from the matrix title| "Persons on the Live Register (Number)"|
 |`UNITS` |Y |None| The default unit of measurement for the data. Also set for each statistic dimension at a dimension level| Yes |Set by the user for each statistic| "Number"|
+|`STUB` | Y |None| The list of dimensions that make up the Y axis in the DATA array |  Yes | Not interpreted by PxStat. Required by other applications| "Month","Region"|
+|`HEADING` | Y |None| The list of dimensions that make up the X axis in the DATA array|  Yes| Not interpreted by PxStat. Required by other applications| "Age Group"|
+|`CONTVARIABLE` | N |None| The code to used to identify the set of statistics. Title used if this is not set|  Yes| Always set by PxStat Build| "Statistic"|
+|`CODES` | N |None|Multiple entries. The code of each dimension and of each item in that dimension |  Yes| Set by the user| CODES("Sex")="-","1","2";|
+|`VALUES` | Y |None|The value of each dimension and of each item in that dimension|  Yes| Set by the user| VALUES("Sex")="Both sexes","Male","Female";|
+|`TIMEVAL` | N |None| The code to identify the time dimension and each item|Yes | Chosen by the user| TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
