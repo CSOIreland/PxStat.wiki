@@ -40,4 +40,4 @@ This document outlines the format of the PX file with specific reference to how 
 |`SOURCE` | N |None| The copyright source of the data|  Yes | Required by PxStat| "Central Statistics Office, Ireland"|
 |`NOTEX` | N|None| Notes to describe the dataset| Yes| Can be multiple lines. Each line no more than 256 chars| |
 |`PRECISION` | N |None| The number of decimal places applied specifically to each statistic|Yes | Set by the user| PRECISION("STATISTIC","Growth rate")=2;|
-|`DATA` | Y |None| The data point values in row-major order of the dimensions|  No | Defaulted to ".." when no data is suppplied||
+|`DATA` | Y |None| The data point values in [row-major order](https://en.wikipedia.org/wiki/Row-_and_column-major_order) of the dimensions|  No | Defaulted to ".." when no data is suppplied||
