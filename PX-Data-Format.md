@@ -2,9 +2,15 @@
 
 ### PX Data Format
 
-## PX Format
 
 This document outlines the format of the PX file with specific reference to how it may be constructed using the PxStat Build module
+
+## Links:
+[Full Px file format definition](https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf)
+
+[Row Major order definition](https://en.wikipedia.org/wiki/Row-_and_column-major_order)
+
+## PX Format with reference to PxStat Build module:
 
 | Name |  Required| Default Value| Description | Repeats for each Language | PX Build Requirement| Example |
 | :--- | :--- | :--- | :--- |  :--- | :--- | :--- | 
