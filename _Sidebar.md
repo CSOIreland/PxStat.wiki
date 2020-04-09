@@ -136,12 +136,7 @@
    * [Upload](EUG-Upload)
    * [Releases](EUG-Releases)
 
- * Build
-      * [Create](EUG-Manage-Users)
-      * [Update](EUG-Groups)
-      * [Import](EUG-Subjects)
-
-   * Manage
+ * Manage
       * [Users](EUG-Manage-Users)
       * [Groups](EUG-Groups)
       * [Subjects](EUG-Subjects)
