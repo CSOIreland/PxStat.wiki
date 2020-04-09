@@ -135,7 +135,7 @@
    * [Data](EUG-Data)
    * [Upload](EUG-Upload)
    * [Releases](EUG-Releases)
-   * [Build](EUG-Releases)
+   * Build
 
  * Manage
       * [Users](EUG-Manage-Users)
