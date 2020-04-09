@@ -135,6 +135,7 @@
    * [Data](EUG-Data)
    * [Upload](EUG-Upload)
    * [Releases](EUG-Releases)
+   * [Build](EUG-Releases)
 
  * Manage
       * [Users](EUG-Manage-Users)
@@ -145,6 +146,7 @@
       * [Analytics](EUG-Analytics)
       * [Tracing](EUG-Tracing)
       * [Logging](EUG-Logging)
+
 
    * Configuration
       * [Languages](EUG-Languages)
