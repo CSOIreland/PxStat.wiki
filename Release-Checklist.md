@@ -21,13 +21,14 @@ const C_APP_VERSION = "X.Y.Z";
 ### Step 2. Deployment
 **N.B.** The following procedure must be repeated for every environment, starting from `UAT` and `Test`. If successful, then proceed with the `Live` one.
 
+  #### Server Code
+  - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. Required for the `Live` environment but optional for `Test` and `UAT`.
+  - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Tag in the relevant environment
+
   #### Database
   - [ ] Log into the database server and copy the `db` folder from SVN Tag anywhere in the Server.
   - [ ] Run the **PowerShell** script `update.ps1` as Administrator
   - [ ] Follow the instruction against the relevant environment
-
-  #### Server Code
-  - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Tag in the relevant environment
 
   #### Client Code
   - [ ] Delete the source code in the relevant environment
