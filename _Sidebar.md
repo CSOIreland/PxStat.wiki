@@ -137,7 +137,7 @@
    * [Releases](EUG-Releases)
    
  * Build
-      * [Create](EUG-Manage-Users)
+      * [Create](Create)
       * [Update](EUG-Manage-Users)
       * [Import](EUG-Manage-Users)
 
