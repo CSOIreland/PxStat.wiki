@@ -23,7 +23,7 @@
  <details>
 <summary>Update</summary>
 
-  * [Home](Update)
+  * [Home](Release Update)
   * [Client Code](Update-Client-code)
   * [Server Code](Update-Server-code)
   * [Database](Update-Database)
