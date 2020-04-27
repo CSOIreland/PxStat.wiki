@@ -32,7 +32,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`STUB` | Y || The list of dimensions that make up the Y axis in the DATA array |  Yes |  "Month","Region"|
 |`HEADING` | Y || The list of dimensions that make up the X axis in the DATA array|  Yes| "Age Group"|
 |`CONTVARIABLE` | N || The code to used to identify the set of statistics. The name of the individual statistic is taken from Contents if not set.| Yes| "Statistic"|
-|`MAP` | N || Mapping data associated with a dimension| Yes| MAP("Region")="https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json";|
+|`MAP` | N || Mapping data associated with a dimension. This is a url with an absolute reference.| Yes| MAP("Region")="https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json";|
 |`CODES` | N ||Multiple entries. The code of each dimension and of each item in that dimension |  Yes|  CODES("Sex")="-","1","2";|
 |`VALUES` | Y ||The value of each dimension and of each item in that dimension|  Yes|  VALUES("Sex")="Both sexes","Male","Female";|
 |`TIMEVAL` | N || The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018"; See below for allowed values.|
