@@ -19,7 +19,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`AXIS-VERSION` | Y || The version of PX|  No |"2013" |
 |`LANGUAGE` | N |"en" (configurable)| The main language of the file|  No |"en" |
 |`LANGUAGES` | N || All languages used in the file. Required if more than one language is used|  No |"en","ga" |
-|`CREATION-DATE` | Y || The date/time the PX file was created|  No |"20200406 10:00"|
+|`CREATION-DATE` | Y || The date/time the PX file was created. Use YYYYMMDD HH:mm|  No |"20200406 10:00"|
 |`MATRIX` | Y || The code to identify the dataset|  No |"HPM08"|
 |`DECIMALS` | Y || The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No | 2 |
 |`OFFICIAL-STATISTICS` |N |"NO"| Indicates if the dataset contains official statistics|  No |"YES" or "NO"|
