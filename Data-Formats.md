@@ -31,6 +31,8 @@ Px is a standard format for statistical files used by a large number of statisti
 
  * Px file format specification 2013 PDF: [px-file_format_specification_2013.pdf](https://github.com/CSOIreland/PxStat/files/3475849/px-file_format_specification_2013.pdf)
 
+For an outline of how Px interacts with the PxStat application, please go to [this link](PX-Data-Format)
+
 ### RDF Data Cube (in progress)   
 
     The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model. It has come to be used as a general method for conceptual description or
