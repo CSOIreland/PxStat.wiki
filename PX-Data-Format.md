@@ -3,10 +3,11 @@
 ### PX Data Format
 
 
-This document outlines the format of the PX file with specific reference to how it may be constructed using the PxStat Build module
+This document outlines the format of the PX file with specific reference to how it interacts with the PxStat application.
 
 ## Links:
-[Full Px file format definition](https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf)
+[Full Px file format definition](https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf).
+Please note that while PxStat requires the same mandatory fields as the standard, there are some additional requirments and restrictions as outlined in the table below.
 
 [Row Major order definition](https://en.wikipedia.org/wiki/Row-_and_column-major_order)
 
