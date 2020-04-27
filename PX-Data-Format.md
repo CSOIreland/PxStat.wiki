@@ -28,7 +28,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`DESCRIPTION` |N || The description the dataset|  Yes | "Structural business statistics by NACE Rev 2 Sector"|
 |`TITLE` |Y || The title of the dataset| Yes | "Population per Member of Dáil Éireann and Percentage Change 2011 to 2016"|
 |`CONTENTS` |Y || The contents of the dataset| Yes |"Persons on the Live Register"|
-|`UNITS` |Y || The default unit of measurement for the data. Also set for each statistic dimension at a dimension level| Yes | "Number"|
+|`UNITS` |Y || The default unit of measurement for the data. Also set for each statistic dimension at a dimension level. A configurable value is used as a default (currently "-")| Yes | "Number"|
 |`STUB` | Y || The list of dimensions that make up the Y axis in the DATA array |  Yes |  "Month","Region"|
 |`HEADING` | Y || The list of dimensions that make up the X axis in the DATA array|  Yes| "Age Group"|
 |`CONTVARIABLE` | N || The code to used to identify the set of statistics. The name of the individual statistic is taken from Contents if not set.| Yes| "Statistic"|
