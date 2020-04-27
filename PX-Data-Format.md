@@ -35,7 +35,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`MAP` | N || Mapping data associated with a dimension| Yes| MAP("Region")="https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json";|
 |`CODES` | N ||Multiple entries. The code of each dimension and of each item in that dimension |  Yes|  CODES("Sex")="-","1","2";|
 |`VALUES` | Y ||The value of each dimension and of each item in that dimension|  Yes|  VALUES("Sex")="Both sexes","Male","Female";|
-|`TIMEVAL` | N || The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
+|`TIMEVAL` | N || The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018"; See below for allowed values.|
 |`DOMAIN` | N || The codes for the classifications| Yes| DOMAIN("Region")="C02196V04140";|
 |`UNITS` | N || The units for a specific dimension|Yes |  UNITS("Exports")="Millions";|
 |`REFPERIOD` |N || Additional data for periods. Not interpreted by PxStat|  Yes | |
@@ -44,3 +44,10 @@ This document outlines the format of the PX file with specific reference to how 
 |`NOTEX` | N|| Notes to describe the dataset. Can be multiple lines. Each line no more than 256 chars| Yes| |
 |`PRECISION` | N || The number of decimal places applied specifically to each statistic|Yes | PRECISION("STATISTIC","Growth rate")=2;|
 |`DATA` | Y || The data point values in [row-major order](https://en.wikipedia.org/wiki/Row-_and_column-major_order) of the dimensions. Defaulted to ".." when no data is suppplied|  No | |
+
+**TIMEVAL **values must be among:
+"TLIST(A1)" - Use for annual
+"TLIST(H1)" - Use for half-yearly
+"TLIST(Q1)" - Use for quarterly
+"TLIST(M1)" - Use for monthly
+"TLIST(W1)" - Use for weekly
