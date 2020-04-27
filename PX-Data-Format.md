@@ -35,7 +35,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`MAP` | N || Mapping data associated with a dimension| Yes| MAP("Region")="https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json";|
 |`CODES` | N ||Multiple entries. The code of each dimension and of each item in that dimension |  Yes|  CODES("Sex")="-","1","2";|
 |`VALUES` | Y ||The value of each dimension and of each item in that dimension|  Yes|  VALUES("Sex")="Both sexes","Male","Female";|
-|`TIMEVAL` | N |None| The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
+|`TIMEVAL` | N || The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
 |`DOMAIN` | N || The codes for the classifications| Yes| DOMAIN("Region")="C02196V04140";|
 |`UNITS` | N || The units for a specific dimension|Yes |  UNITS("Exports")="Millions";|
 |`REFPERIOD` |N || Additional data for periods. Not interpreted by PxStat|  Yes | |
