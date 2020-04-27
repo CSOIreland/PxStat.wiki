@@ -20,9 +20,9 @@ This document outlines the format of the PX file with specific reference to how 
 |`LANGUAGE` | N |"en" (configurable)| The main language of the file|  No |"en" |
 |`LANGUAGES` | N || All languages used in the file. Required if more than one language is used|  No |"en","ga" |
 |`CREATION-DATE` | Y || The date/time the PX file was created|  No |"20200406 10:00"|
-|`MATRIX` | Y |None| The code to identify the dataset|  No |"HPM08"|
-|`DECIMALS` | Y |None | The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No | 2 |
-|`OFFICIAL-STATISTICS` |N |NO| Indicates if the dataset contains official statistics|  No |"YES" or "NO"|
+|`MATRIX` | Y || The code to identify the dataset|  No |"HPM08"|
+|`DECIMALS` | Y || The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No | 2 |
+|`OFFICIAL-STATISTICS` |N |"NO"| Indicates if the dataset contains official statistics|  No |"YES" or "NO"|
 |`SUBJECT-AREA` | Y || The Subject Area of the dataset|  Yes| |
 |`SUBJECT-CODE` | Y || The Subject Code of the dataset|  No | |
 |`DESCRIPTION` |N || The description the dataset|  Yes | "Structural business statistics by NACE Rev 2 Sector"|
@@ -36,11 +36,11 @@ This document outlines the format of the PX file with specific reference to how 
 |`CODES` | N ||Multiple entries. The code of each dimension and of each item in that dimension |  Yes|  CODES("Sex")="-","1","2";|
 |`VALUES` | Y ||The value of each dimension and of each item in that dimension|  Yes|  VALUES("Sex")="Both sexes","Male","Female";|
 |`TIMEVAL` | N |None| The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018";|
-|`DOMAIN` | N |None| The codes for the classifications| Yes| DOMAIN("Region")="C02196V04140";|
-|`UNITS` | N |None| The units for a specific dimension|Yes |  UNITS("Exports")="Millions";|
-|`REFPERIOD` |N |None| Additional data for periods. Not interpreted by PxStat|  Yes | |
-|`BASEPERIOD` | N |None| Additional data for periods|  Yes | Not interpreted by PxStat | |
-|`SOURCE` |Y |None| The copyright source of the data. Required by PxStat|  Yes |  "Central Statistics Office, Ireland"|
-|`NOTEX` | N|None| Notes to describe the dataset. Can be multiple lines. Each line no more than 256 chars| Yes| |
-|`PRECISION` | N |None| The number of decimal places applied specifically to each statistic|Yes | PRECISION("STATISTIC","Growth rate")=2;|
-|`DATA` | Y |None| The data point values in [row-major order](https://en.wikipedia.org/wiki/Row-_and_column-major_order) of the dimensions. Defaulted to ".." when no data is suppplied|  No | |
+|`DOMAIN` | N || The codes for the classifications| Yes| DOMAIN("Region")="C02196V04140";|
+|`UNITS` | N || The units for a specific dimension|Yes |  UNITS("Exports")="Millions";|
+|`REFPERIOD` |N || Additional data for periods. Not interpreted by PxStat|  Yes | |
+|`BASEPERIOD` | N || Additional data for periods|  Yes | Not interpreted by PxStat | |
+|`SOURCE` |Y || The copyright source of the data. Required by PxStat|  Yes |  "Central Statistics Office, Ireland"|
+|`NOTEX` | N|| Notes to describe the dataset. Can be multiple lines. Each line no more than 256 chars| Yes| |
+|`PRECISION` | N || The number of decimal places applied specifically to each statistic|Yes | PRECISION("STATISTIC","Growth rate")=2;|
+|`DATA` | Y || The data point values in [row-major order](https://en.wikipedia.org/wiki/Row-_and_column-major_order) of the dimensions. Defaulted to ".." when no data is suppplied|  No | |
