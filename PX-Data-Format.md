@@ -43,7 +43,7 @@ This document outlines the format of the PX file with specific reference to how 
 |`SOURCE` |Y || The copyright source of the data. Required by PxStat|  Yes |  "Central Statistics Office, Ireland"|
 |`NOTEX` | N|| Notes to describe the dataset. Can be multiple lines. Each line no more than 256 chars| Yes| |
 |`PRECISION` | N || The number of decimal places applied specifically to each statistic|Yes | PRECISION("STATISTIC","Growth rate")=2;|
-|`DATA` | Y || The data point values in [row-major order](https://en.wikipedia.org/wiki/Row-_and_column-major_order) of the dimensions. Defaulted to ".." when no data is suppplied|  No | |
+|`DATA` | Y || The data point values in [row-major order](https://en.wikipedia.org/wiki/Row-_and_column-major_order) of the dimensions. Defaulted to ".." when no data is suppplied. The value ".." is configurable in PxStat|  No | |
 
 ## Allowed TIMEVAL values:
 
