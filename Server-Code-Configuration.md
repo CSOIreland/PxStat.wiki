@@ -4,7 +4,23 @@
 The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
 ### Static.config listings
-
+| Config item| Description |
+| :--- | :--- | 
+|APP_DEFAULT_DATASET_FORMAT |If no default format is specified when requesting a dataset, it is returned in this format | 
+|APP_DEFAULT_DATETIME_FORMAT| The datetime format in which date related data is represented| 
+|APP_DEFAULT_GROUP| Where a process must give a dataset a Group for validation purposes, this is the Group code used. This item is not visible to users.|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 
 
 ### 2. Solution web.config - Configuration
