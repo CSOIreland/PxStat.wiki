@@ -1,8 +1,8 @@
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration)
 
 ## 1. Static.config - System Static Configuration
-The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
-A static item is retrieved in code by the following call example:
+The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.<p>
+A static item is retrieved in code by the following call example:<p>
 Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 
 ### Static.config listings
