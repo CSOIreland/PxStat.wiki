@@ -17,7 +17,7 @@ Refreshes the static configuration after the config files have been modified ext
 
 No parameters are sent for this request
 
-**Return:** `success`  or  `fail` 
+**Return:** `success`  or  `error` 
 
 
 
