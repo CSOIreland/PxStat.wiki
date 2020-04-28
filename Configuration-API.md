@@ -11,24 +11,15 @@ Refreshes the static configuration after the config files have been modified ext
 
 **Privilege :** `Administrator` 
 
-**Method:** `PxStat.Security.Account_API.Read`
+**Method:** `PxStat.Security.Configuration_API.Refresh`
 
 **Parameters:**
 
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`CcnUsername` | String | null | AD User Name|
-|`PrvCode` | String | null | AD Privilege Code|
+No parameters are sent for this request
 
-**Return:** `Array` [ `Object` ]
+**Return:** `success`  or  `fail` 
 
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`CcnUsername` |string  |AD Account User Name|
-|`PrvCode` | string | Code for user privilege |
-|`PrvValue` | string | Privilege description |
-|`CcnEmail` | string | Email of the account |
-|`CcnName` | string | First and last names of user  |
+
 
 <hr>
 
