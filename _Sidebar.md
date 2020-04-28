@@ -59,6 +59,7 @@
   * [Logging](API-Logging)
   * [Privilege](API-Privilege)
   * [Trace](API-Trace)
+  * [Configuration](Configuration-API)
 * System
   * Navigation
     * [Alert](API-Alert)
