@@ -63,6 +63,8 @@ Items that are liable to change during runtime are stored as JSON objects in the
 * config.server.json
 * config.global.json
 
+In order to immediately implement any configuration changes from these files, you must call the PxStat.Security.Configuration_API.Refresh API after making and saving the changes.
+
 ### config.global.json
 These are items that are shared between the server and the client
 
