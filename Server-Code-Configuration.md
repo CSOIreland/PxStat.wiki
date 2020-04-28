@@ -33,30 +33,29 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_CSV_STATISTIC| The heading for a Statistic in a csv output|
 |APP_CSV_VALUE|The heading for a Value in a csv output|
 |APP_CSV_UNIT|The heading for a Unit in a csv output|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|APP_PX_DEFAULT_OFFICIAL_STATISTIC|When creating a PX file, the default value for "OFFICIAL STATISTIC"|
+|APP_PX_DEFAULT_CHARSET|When creating a PX file, the default value for "CHARSET"|
+|APP_PX_MULTILINE_CHAR_LIMIT|For certain lines in a PX file, the maximum length before the text overflows to the next line|
+|APP_PX_DATE_TIME_FORMAT|The date/time format on a PX file|
+|APP_PX_TRUE|The PX equivalent of true|
+|APP_PX_FALSE|The PX equivalent of false|
+|APP_PX_DEFAULT_UNITS|In the PX document the default value for "UNITS" if no other value exists|
+|APP_DATA_THRESHOLD|The maximum number of datapoints allowed in a dataset|
+|APP_JSON_STAT_QUERY|The value of the identifier for a JSON-stat query|
+|APP_JSON_STAT_QUERY_VERSION|The version of the JSON-stat query schema|
+|APP_REGEX_PHONE|Regex for phone number|
+|APP_REGEX_EMAIL|Regex for an email address|
+|APP_REGEX_URL|Regex for a web address|
+|APP_REGEX_ALPHA|Regex for standard letters|
+|APP_REGEX_ALPHA_NUMERIC|Regex for standard letters and numbers|
+|APP_REGEX_MASKED_IP|Regex for ip address|
+|APP_REGEX_NO_WHITESPACE|Regex to flag whitespaces|
+|APP_BUILD_REGEX_FORBIDDEN_CHARS|Regex to flag named characters|
+|APP_LANGUAGE_CULTURE|Regex for ISO Culture values e.g. "fr-CH"|
+|APP_CACHE_READ_ATTRIBUTE|The custom attribute for reading the cache if it exists|
+|APP_CACHE_FLUSH_ATTRIBUTE|The custom attribute for storing the cache after reading|
+|APP_COOKIELINK_RELEASE|string value for release when calling a dataset from a url|
+|APP_COOKIELINK_TABLE|string value for table when calling a collection from a url|
 
 
 ### 2. Solution web.config - Configuration
