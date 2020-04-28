@@ -2,17 +2,19 @@
 
 ## 1. Static.config - System Static Configuration
 The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
+A static item is retrieved in code by the following call example:
+Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 
 ### Static.config listings
-| Config item| Description |
+| Configuration item| Description |
 | :--- | :--- | 
 |APP_DEFAULT_DATASET_FORMAT |If no default format is specified when requesting a dataset, it is returned in this format | 
 |APP_DEFAULT_DATETIME_FORMAT| The datetime format in which date related data is represented| 
 |APP_DEFAULT_GROUP| Where a process must give a dataset a Group for validation purposes, this is the Group code used. This item is not visible to users.|
-|||
-|||
-|||
-|||
+|APP_DEFAULT_SOURCE|Where a process must give a dataset a Source for validation purposes, this is the Source name used. This item is not visible to users.|
+|APP_PX_DEFAULT_FORMAT|The name of the PX format|
+|APP_PX_DEFAULT_AXIS_VERSION|The current maximum version of PX managed by the application|
+|APP_INTERNATIONALISATION_SYNONYM_FILE|The root part of a file of synonyms for internationalisation. The remainder of the name must be the ISO language code for that language. This requires that a keyword class is written for that language|
 |||
 |||
 |||
