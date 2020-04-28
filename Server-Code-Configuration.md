@@ -43,7 +43,6 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_DATA_THRESHOLD|The maximum number of datapoints allowed in a dataset|
 |APP_JSON_STAT_QUERY|The value of the identifier for a JSON-stat query|
 |APP_JSON_STAT_QUERY_VERSION|The version of the JSON-stat query schema|
-|APP_REGEX_PHONE|Regex for phone number|
 |APP_REGEX_EMAIL|Regex for an email address|
 |APP_REGEX_URL|Regex for a web address|
 |APP_REGEX_ALPHA|Regex for standard letters|
