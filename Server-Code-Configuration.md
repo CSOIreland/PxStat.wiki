@@ -58,7 +58,14 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_COOKIELINK_TABLE|string value for table when calling a collection from a url|
 
 
-### 2. Solution web.config - Configuration
+## 2. Json config files
+Items that are liable to change during runtime are stored as JSON objects in the following files:
+* config.server.json
+* config.global.json
+
+### config.global.json
+These are items that are shared between the server and the client
+
 
 ### 3. Solution web.config - Configuration
 
