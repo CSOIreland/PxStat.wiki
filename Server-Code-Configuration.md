@@ -21,6 +21,26 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_INTERNATIONALISATION_IRISH|The ISO code for the Irish language|
 |APP_INTERNATIONALISATION_POLISH|The ISO code for the Polish language|
 |APP_INTERNATIONALISATION_EXTRACTOR_CLASS_NAME|The root part of a keyword extractor class. The remainder of the name must be the ISO language code for that language. An extractor class must be created for each language represented in the application|
+|APP_GEO_MIMETYPE|For a Geo tag in a JSON-stat structure, this gives the geo json default mimetype|
+|APP_JSON_MIMETYPE|The json mimetype|
+|APP_PX_MIMETYPE|The PX mimetype|
+|APP_CSV_MIMETYPE|The csv mimetype|
+|APP_SALSA|The salsa used for MD5 hashing |
+|APP_FORMAT_DOWNLOAD_NAME|The name used for the DOWNLOAD action|
+|APP_FORMAT_UPLOAD_NAME|The name used for the UPLOAD action|
+|APP_PX_FREQUENCY_CODES|The list of codes allowed for the FREQUENCY dimension|
+|APP_CSV_DIVIDER|The divider string used for csv outputs|
+|APP_CSV_STATISTIC| The heading for a Statistic in a csv output|
+|APP_CSV_VALUE|The heading for a Value in a csv output|
+|APP_CSV_UNIT|The heading for a Unit in a csv output|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 |||
 |||
 |||
