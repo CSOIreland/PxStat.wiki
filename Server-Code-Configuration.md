@@ -1,6 +1,15 @@
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration)
 
-### 1. Solution web.config - Configuration
+### 1. Static.config - System Static Configuration
+The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
+
+## Static.config listings
+
+
+
+### 2. Solution web.config - Configuration
+
+### 3. Solution web.config - Configuration
 
 **Each Deployment environment have specific `Web.config` file:**
 * `Web.config` - Development environment  (Debug)
@@ -392,7 +401,7 @@ More details about API Library MemCacheD at [API Library Logging]https://github.
 </configuration>
 ```
 
-### 2. Solution Repository `constans` definition
+### 4. Solution Repository `constans` definition
 
 `\Resources\Constants.cs`
 
