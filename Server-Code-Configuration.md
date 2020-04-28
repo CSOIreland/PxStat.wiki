@@ -14,7 +14,21 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_DEFAULT_SOURCE|Where a process must give a dataset a Source for validation purposes, this is the Source name used. This item is not visible to users.|
 |APP_PX_DEFAULT_FORMAT|The name of the PX format|
 |APP_PX_DEFAULT_AXIS_VERSION|The current maximum version of PX managed by the application|
-|APP_INTERNATIONALISATION_SYNONYM_FILE|The root part of a file of synonyms for internationalisation. The remainder of the name must be the ISO language code for that language. This requires that a keyword class is written for that language|
+|APP_INTERNATIONALISATION_SYNONYM_FILE|The root part of a file of synonyms for [internationalisation](Server-Multilingual-Support). The remainder of the name must be the ISO language code for that language. This requires that a keyword class is written for that language|
+|APP_INTERNATIONALISATION_MORPHOLOGY_FILE|For [internationalisation](Server-Multilingual-Support), the root part of a morphology file for pluralisation of a language. The remainder of the name must be the ISO language code for that language. This requires that a keyword class is written for that language, however the pluralisation method may not necessarily require a morphology file.|
+|APP_INTERNATIONALISATION_KEYWORD_FILE|The root part of a file of keywords for [internationalisation](Server-Multilingual-Support). The remainder of the name must be the ISO language code for that language. This requires that a keyword class is written for that language|
+|APP_INTERNATIONALISATION_ENGLISH| The ISO code for the English language|
+|APP_INTERNATIONALISATION_IRISH|The ISO code for the Irish language|
+|APP_INTERNATIONALISATION_POLISH|The ISO code for the Polish language|
+|APP_INTERNATIONALISATION_EXTRACTOR_CLASS_NAME|The root part of a keyword extractor class. The remainder of the name must be the ISO language code for that language. An extractor class must be created for each language represented in the application|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 |||
 |||
 |||
