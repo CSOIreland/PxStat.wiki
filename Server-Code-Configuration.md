@@ -1,9 +1,9 @@
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration)
 
-### 1. Static.config - System Static Configuration
+## 1. Static.config - System Static Configuration
 The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
-## Static.config listings
+### Static.config listings
 
 
 
