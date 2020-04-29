@@ -1,6 +1,9 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-### The API **Account** The Configuration API enables users to force the server to refresh its configuration from the config.server.json and config.global.json files
+### API **Account** 
+The Configuration API enables users to force the server to refresh its configuration from the config.server.json and config.global.json files<p>
+
+Details of configuration items can be found [here](Server-Code-Configuration)<p>
 
 ## Refresh
 
