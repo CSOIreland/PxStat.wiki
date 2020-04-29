@@ -67,7 +67,6 @@ Configuration_BSO.GetCustomConfig("configuration-item") <p>
 ### config.global.json
 These are items that are shared between the server and the client
 
-config.global.json listings
 | Configuration item| Description | Type|
 | :--- | :--- | :--- | 
 |language|Language object|object|
@@ -90,6 +89,20 @@ config.global.json listings
 |autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
 |autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
 
+### config.server.json
+These are items that are only used by the server application
+
+| Configuration item| Description | Type|
+| :--- | :--- | :--- | 
+|bulkcopy-tranche-multiplier|For database loading, the number of data item sets loaded in each tranche|Integer|
+|px|Px object|Object|
+|px.confidential-value|The string to represent a confidential or empty data point |String|
+|px.default-units|The string to represent an unknown unit|String|
+|analytic|Analytic object|Object|
+|analytic.read-os-item-limit|When listing Operating Systems in Analytics, show any number more than this as "Other"|Integer|
+|analytic.read-browser-item-limit|When listing Browsers in Analytics, show any number more than this as "Other"|Integer|
+|analytic.read-referrer-item-limit|When listing Referrers in Analytics, show any number more than this as "Other"|Integer|
+|analytic.referrer-not-applicable|Abbreviation for "Not Applicable"|String|
 
 ### 3. Solution web.config - Configuration
 
