@@ -33,14 +33,12 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_CSV_STATISTIC| The heading for a Statistic in a csv output|
 |APP_CSV_VALUE|The heading for a Value in a csv output|
 |APP_CSV_UNIT|The heading for a Unit in a csv output|
-|APP_PX_DEFAULT_OFFICIAL_STATISTIC|When creating a PX file, the default value for "OFFICIAL STATISTIC"|
 |APP_PX_DEFAULT_CHARSET|When creating a PX file, the default value for "CHARSET"|
 |APP_PX_MULTILINE_CHAR_LIMIT|For certain lines in a PX file, the maximum length before the text overflows to the next line|
 |APP_PX_DATE_TIME_FORMAT|The date/time format on a PX file|
 |APP_PX_TRUE|The PX equivalent of true|
 |APP_PX_FALSE|The PX equivalent of false|
 |APP_PX_DEFAULT_UNITS|In the PX document the default value for "UNITS" if no other value exists|
-|APP_DATA_THRESHOLD|The maximum number of datapoints allowed in a dataset|
 |APP_JSON_STAT_QUERY|The value of the identifier for a JSON-stat query|
 |APP_JSON_STAT_QUERY_VERSION|The version of the JSON-stat query schema|
 |APP_REGEX_EMAIL|Regex for an email address|
@@ -68,6 +66,29 @@ Configuration_BSO.GetCustomConfig("configuration-item") <p>
 
 ### config.global.json
 These are items that are shared between the server and the client
+
+config.global.json listings
+| Configuration item| Description | Type|
+| :--- | :--- | :--- | 
+|language|Language object|object|
+|language.iso|Language ISO|Object|
+|language.iso.code|ISO 639-1 language code| String|
+|url|url object| Object|
+|url.logo|url of logo to be displayed in Excel sheets for output| String|
+|dataset|dataset object| Object|
+|dataset.officialStatistics|Default value for OFFICIAL STATISTIC in a PX file| Boolean|
+|dataset.threshold|The maximum number of datapoints allowed in a dataset| Long|
+|embargo|Embargo object. Limits the times and days for dataset releases| Object|
+|embargo.time|Time of day allowed for a scheduled data release| Time|
+|embargo.day|List of weekdays (as integers) when scheduled data releases are allowed| Integer array|
+|regex|Regex object| Object|
+|regex.phone|Phone number|  Object|
+|regex.phone.pattern|Regex pattern for a phone number|  String|
+|regex.phone.placeholder|Placeholder pattern for a phone number|  String|
+|permission|Permissions object|  Object|
+|permission.workflow|Permissions for Workflow|  Object|
+|autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
+|autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
 
 
 ### 3. Solution web.config - Configuration
