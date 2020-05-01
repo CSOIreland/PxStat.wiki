@@ -77,15 +77,21 @@ These are items that are shared between the server and the client
 |dataset|dataset object| Object|
 |dataset.officialStatistics|Default value for OFFICIAL STATISTIC in a PX file| Boolean|
 |dataset.threshold|The maximum number of datapoints allowed in a dataset| Long|
-|embargo|Embargo object. Limits the times and days for dataset releases| Object|
-|embargo.time|Time of day allowed for a scheduled data release| Time|
-|embargo.day|List of weekdays (as integers) when scheduled data releases are allowed| Integer array|
+|worflow| Workflow object | Object|
+|workflow.embargo|Embargo object. Limits the times and days for dataset releases| Object|
+|workflow.embargo.time|Time of day allowed for a scheduled data release| Time|
+|workflow.embargo.day|List of weekdays (as integers) when scheduled data releases are allowed| Integer array|
+|workflow.fastrack.response|Details of user eligibility for fastracking workflow response| Object|
+|workflow.fastrack.response.approver|States whether an approver-moderator may fastrack response| Boolean|
+|workflow.fastrack.response.poweruser|States whether a Power User may fastrack response| Boolean|
+|workflow.fastrack.response.administrator|States whether an Administrator may fastrack response| Boolean|
+|workflow.fastrack.signoff|Details of user eligibility for fastracking workflow signoff| Object|
+|workflow.fastrack.signoff.poweruser|States whether a Power User may fastrack signoff| Boolean|
+|workflow.fastrack.signoff.administrator|States whether an Administrator may fastrack signoff| Boolean|
 |regex|Regex object| Object|
 |regex.phone|Phone number|  Object|
 |regex.phone.pattern|Regex pattern for a phone number|  String|
 |regex.phone.placeholder|Placeholder pattern for a phone number|  String|
-|permission|Permissions object|  Object|
-|permission.workflow|Permissions for Workflow|  Object|
 |autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
 |autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
 
