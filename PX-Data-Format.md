@@ -26,9 +26,8 @@ Please note that while PxStat requires the same mandatory fields as the standard
 |`OFFICIAL-STATISTICS` |N |"NO"| Indicates if the dataset contains official statistics|  No |"YES" or "NO"|
 |`SUBJECT-AREA` | Y || The Product Name of the dataset|  Yes| "Retail Sales - Monthly Series" |
 |`SUBJECT-CODE` | Y || The Product Code of the dataset|  No | "RSMS"|
-|`DESCRIPTION` |N || The description the dataset|  Yes | "Structural business statistics by NACE Rev 2 Sector"|
-|`TITLE` |Y || The title of the dataset| Yes | "Population per Member of Dáil Éireann and Percentage Change 2011 to 2016"|
-|`CONTENTS` |Y || The contents of the dataset| Yes |"Persons on the Live Register"|
+|`CONTENTS` |Y || The Title of the dataset| Yes |"Retail Sales Index (NACE Rev 2)"|
+|`TITLE` |Y || The Title of the dataset including the list of Classifications and Time series| Yes | "Retail Sales Index (NACE Rev 2) - NACE Group, Month"|
 |`UNITS` |Y || The default unit of measurement for the data. Also set for each statistic dimension at a dimension level. A configurable value is used as a default (currently "-")| Yes | "Number"|
 |`STUB` | Y || The list of dimensions that make up the Y axis in the DATA array |  Yes |  "Month","Region"|
 |`HEADING` | Y || The list of dimensions that make up the X axis in the DATA array|  Yes| "Age Group"|
