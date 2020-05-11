@@ -24,8 +24,8 @@ Please note that while PxStat requires the same mandatory fields as the standard
 |`MATRIX` | Y || The code to identify the dataset|  No |"HPM08"|
 |`DECIMALS` | Y || The default number of decimals points for the data. This can be overridden for any dimension by setting the individual PRECISION value for the dimension|  No | 2 |
 |`OFFICIAL-STATISTICS` |N |"NO"| Indicates if the dataset contains official statistics|  No |"YES" or "NO"|
-|`SUBJECT-AREA` | Y || The Subject Area of the dataset|  Yes| |
-|`SUBJECT-CODE` | Y || The Subject Code of the dataset|  No | |
+|`SUBJECT-AREA` | Y || The Product Name of the dataset|  Yes| "Retail Sales - Monthly Series" |
+|`SUBJECT-CODE` | Y || The Product Code of the dataset|  No | "RSMS"|
 |`DESCRIPTION` |N || The description the dataset|  Yes | "Structural business statistics by NACE Rev 2 Sector"|
 |`TITLE` |Y || The title of the dataset| Yes | "Population per Member of Dáil Éireann and Percentage Change 2011 to 2016"|
 |`CONTENTS` |Y || The contents of the dataset| Yes |"Persons on the Live Register"|
