@@ -39,8 +39,6 @@ Please note that while PxStat requires the same mandatory fields as the standard
 |`TIMEVAL` | N || The code to identify the time dimension and each item|Yes | TIMEVAL("TLIST(A1)")=TLIST(A1),"2017","2018"; See below for allowed values.|
 |`DOMAIN` | N || The codes for the classifications| Yes| DOMAIN("Region")="C02196V04140";|
 |`UNITS` | N || The units for a specific dimension|Yes |  UNITS("Exports")="Millions";|
-|`REFPERIOD` |N || Additional data for periods. Not interpreted by PxStat|  Yes | |
-|`BASEPERIOD` | N || Additional data for periods|  Yes | Not interpreted by PxStat | |
 |`SOURCE` |Y || The copyright source of the data. Required by PxStat|  Yes |  "Central Statistics Office, Ireland"|
 |`NOTEX` | N|| Notes to describe the dataset. Can be multiple lines. Each line no more than 256 chars| Yes| |
 |`PRECISION` | N || The number of decimal places applied specifically to each statistic|Yes | PRECISION("STATISTIC","Growth rate")=2;|
