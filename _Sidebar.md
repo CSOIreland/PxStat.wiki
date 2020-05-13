@@ -85,7 +85,6 @@
     * [Workflow Response](API-WorkflowResponse)
 * Px Build
   * [Build](Build)
-
 </details>
  
 <details>
@@ -95,74 +94,65 @@
   * [Data Formats](Data-Formats)
   * [Developer Tools](Developer-Tools)
   * Client Tier
-      * [Folder Structure](Client-Folder-Structure)
-      * [Resources](Client-Resources)
-      * [Application Entity Example](Client-Application-Entity-Example)
-      * [Making an API Request](Client-Making-an-API-Request)
-      * [AJAX Request](Client-AJAX-Request)
-      * [AJAX Response](Client-AJAX-Response)
-      * [3rd Party Libraries](Client-3rd-Party-Libraries)
-      
+    * [Folder Structure](Client-Folder-Structure)
+    * [Resources](Client-Resources)
+    * [Application Entity Example](Client-Application-Entity-Example)
+    * [Making an API Request](Client-Making-an-API-Request)
+    * [AJAX Request](Client-AJAX-Request)
+    * [AJAX Response](Client-AJAX-Response)
+    * [3rd Party Libraries](Client-3rd-Party-Libraries)
   * Server Tier
-      * [Folder Structure](Server-Folder-Structure)
-      * [Resources](Server-Resources)
-      * [Custom Attributes](Server-Custom-Attributes)
-      * [Multilingual Support](Server-Multilingual-Support)
-      * [Base Templates](Server-Base-Templates)
-      * [DTO](Server-DTO)
-      * [BSO](Server-BSO)
-      * [ADO](Server-ADO)
-      * [API](Server-API)
-      * [Validation](Server-Validation)
-      * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
-      * [Cache](Server-Cache)
-      * [Error Handling and Logging](Server-Error-handling-and-Logging)
-      * [Security](Server-Security)
-
- * Database Tier
-      * [Database Summary](Database-Summary)
-      * [Data Management](Data-Management)
-      * [Data Entities](Data-Entities)
-      * [Resources](Database-Resources)
-
+    * [Folder Structure](Server-Folder-Structure)
+    * [Resources](Server-Resources)
+    * [Custom Attributes](Server-Custom-Attributes)
+    * [Multilingual Support](Server-Multilingual-Support)
+    * [Base Templates](Server-Base-Templates)
+    * [DTO](Server-DTO)
+    * [BSO](Server-BSO)
+    * [ADO](Server-ADO)
+    * [API](Server-API)
+    * [Validation](Server-Validation)
+    * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
+    * [Cache](Server-Cache)
+    * [Error Handling and Logging](Server-Error-handling-and-Logging)
+    * [Security](Server-Security)
+  * Database Tier
+    * [Database Summary](Database-Summary)
+    * [Data Management](Data-Management)
+    * [Data Entities](Data-Entities)
+    * [Resources](Database-Resources)
 </details>
  
 <details>
 <summary>End User Guide</summary>
 
-   * [Home](End-User-Guide)   
-   * [General Navigation](General-Navigation)
-   * [Data](EUG-Data)
-   * [Upload](EUG-Upload)
-   * [Releases](EUG-Releases)
-   
- * Build
-      * [Create](Create)
-      * [Update](EUG-Manage-Users)
-      * [Import](EUG-Manage-Users)
-
- * Manage
-      * [Users](EUG-Manage-Users)
-      * [Groups](EUG-Groups)
-      * [Subjects](EUG-Subjects)
-      * [Products](EUG-Products) 
-      * [Alerts](EUG-Alerts)    
-      * [Analytics](EUG-Analytics)
-      * [Tracing](EUG-Tracing)
-      * [Logging](EUG-Logging)
-
-
-   * Configuration
-      * [Languages](EUG-Languages)
-      * [Formats](EUG-Formats)
-      * [Copyrights](EUG-Copyrights)
-      * [Reasons](EUG-Reasons) 
-
-   * Keywords
-      * [Subjects](EUG-Keyword-Subject)
-      * [Products](EUG-Keyword-Product)
-      * [Releases](EUG-Keyword-Release) 
-
+  * [Home](End-User-Guide)   
+  * [General Navigation](General-Navigation)
+  * [Data](EUG-Data)
+  * [Upload](EUG-Upload)
+  * [Releases](EUG-Releases)
+  * Build
+    * [Create](Create)
+    * [Update](EUG-Manage-Users)
+    * [Import](EUG-Manage-Users)
+  * Manage
+    * [Users](EUG-Manage-Users)
+    * [Groups](EUG-Groups)
+    * [Subjects](EUG-Subjects)
+    * [Products](EUG-Products) 
+    * [Alerts](EUG-Alerts)    
+    * [Analytics](EUG-Analytics)
+    * [Tracing](EUG-Tracing)
+    * [Logging](EUG-Logging)
+  * Configuration
+    * [Languages](EUG-Languages)
+    * [Formats](EUG-Formats)
+    * [Copyrights](EUG-Copyrights)
+    * [Reasons](EUG-Reasons)
+  * Keywords
+    * [Subjects](EUG-Keyword-Subject)
+    * [Products](EUG-Keyword-Product)
+    * [Releases](EUG-Keyword-Release) 
  </details>
 
 <details>
@@ -171,9 +161,3 @@
   * [PX](Px-Data-Format)  
 
  </details>
-
-
-
-
-
-
