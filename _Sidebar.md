@@ -93,7 +93,6 @@
 
   * [Home](Developer)
   * [Data Formats](Data-Formats)
-  * [Open Source Code](https://github.com/CSOIreland/PxStat)
   * [Developer Tools](Developer-Tools)
   * Client Tier
       * [Folder Structure](Client-Folder-Structure)
