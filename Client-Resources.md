@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Resources](Client-Resources)
 
-### 1. PxStat Application **Client Side Configuration**.
+### **Client Side Resources**.
 
 `/index.html` is the entry page for application (https://domain.name/index.html#)
 The file contains required `Resources` entries listed as below:
