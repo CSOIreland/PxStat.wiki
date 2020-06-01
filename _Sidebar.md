@@ -7,6 +7,7 @@
   * [Accessibility WCAG2.1](Accessibility-Requirements-WCAG-2.1)
   * [Hardware](Hardware-Requirements)
   * [Software](Software-Requirements)
+  * [Benchmark](Benchmark)
  </details>
 
  <details>
