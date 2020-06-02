@@ -1,6 +1,6 @@
 [Home](Home) / [Requirements](Requirements) / [Benchmark](Benchmark)
 
-# WORK IN PROGRESS
+### Benchmark
 
 The benchmark aims to provide an insight about the performance of the APIs (Web Services) operating across **Server Tier**, **DB Tier** and **Cache Tier** all jointly assessed. Please note the **Client Tier** is not covered by the present stress test because it depends on the client's device/hardware/software.
 
