@@ -28,7 +28,7 @@ The average response time is **86ms.** (0,09 seconds) with the **Cache Tier** `E
 
 ![image](https://user-images.githubusercontent.com/53212047/83521027-8801d700-a4d6-11ea-9f13-928d43d036d2.png)
 
-The average response time is**283ms.** (0,28 seconds) with the **Cache Tier** `DISABLED`. 
+The average response time is **283ms.** (0,28 seconds) with the **Cache Tier** `DISABLED`. 
 
 ![image](https://user-images.githubusercontent.com/53212047/83521103-a2d44b80-a4d6-11ea-9bc4-c5257fcdd751.png)
 
@@ -44,10 +44,10 @@ Considering the good capacity of the web server to deal with a high number of us
 
 The following results demonstrate the capacity of the application to deal with a heavy workload without impacting sensibly on performance.
 
-The average response time is less than **291ms.** (0,29 seconds) with the **Cache Tier** `ENABLED`.
+The average response time is **291ms.** (0,29 seconds) with the **Cache Tier** `ENABLED`.
 
 ![image](https://user-images.githubusercontent.com/53212047/83520471-a5827100-a4d5-11ea-8c97-9ecc4d95025b.png)
 
-The average response time was **3.077ms.** (3,08 seconds)with the **Cache Tier** `DISABLED`. 
+The average response time is **3.077ms.** (3,08 seconds)with the **Cache Tier** `DISABLED`. 
 
 ![image](https://user-images.githubusercontent.com/53212047/83520253-4b81ab80-a4d5-11ea-894b-2957e004c8de.png)
