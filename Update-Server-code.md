@@ -4,11 +4,17 @@
 
 **N.B.** Before doing any update, it is recommended that you take a backup of your code and data.
 
-Updating the Server Code is very straight forward but you must first ensure that your configuration and customisations are retained:
+Updating the Server Code is very straight forward but you must first ensure that your configuration and customisations are retained.
+Compare the following files and merge any difference against the new downloaded code.
 
-Compare the following files and merge any difference against the new downloaded code:
+#### Dynamic Configuration
+* `\server\PxStat\Resources\Config\config.global.json`
+* `\server\PxStat\Resources\Config\config.server.json`
 
+#### Static Configuration
 * `\server\PxStat\Static.config`
+
+#### Web Configuration
 * `\server\PxStat\Web.config`
 * `\server\PxStat\Web.Liveconfig`
 * `\server\PxStat\Web.Test.config`
