@@ -11,38 +11,38 @@ Information and user interface components must be presentable to users in ways t
 #### 1.1.1 Non-text Content - Level A ✔️ `COMPLIANT`
 
 ### Guideline 1.2 – Time-based Media
-#### 1.2.1 Audio-only and Video-only (Prerecorded) - Level A ✔️ `COMPLIANT`
-#### 1.2.2 Captions (Prerecorded) - Level A ✔️ `COMPLIANT`
-#### 1.2.3 Audio Description or Media Alternative (Prerecorded) - Level A ✔️ `COMPLIANT`
-#### 1.2.4 Captions (Live) - Level AA ❔ `UNDER EVALUATION`
+#### 1.2.1 Audio-only and Video-only (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
+#### 1.2.2 Captions (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
+#### 1.2.3 Audio Description or Media Alternative (Prerecorded) - Level A ⛔ `NOT APPLICABLE`
+#### 1.2.4 Captions (Live) - Level AA ⛔ `NOT APPLICABLE`
 #### 1.2.5 Audio Description (Prerecorded) - Level AA ❔ `UNDER EVALUATION`
-#### 1.2.6 Sign Language (Prerecorded) - Level AAA ❔ `UNDER EVALUATION`
-#### 1.2.7 Extended Audio Description (Prerecorded) - Level AAA ❔ `UNDER EVALUATION`
-#### 1.2.8 Media Alternative (Prerecorded) - Level AAA ❔ `UNDER EVALUATION`
-#### 1.2.9 Audio-only (Live) - Level AAA ❔ `UNDER EVALUATION`
+#### 1.2.6 Sign Language (Prerecorded) - Level AAA ⛔ `NOT APPLICABLE`
+#### 1.2.7 Extended Audio Description (Prerecorded) - Level AAA ⛔ `NOT APPLICABLE`
+#### 1.2.8 Media Alternative (Prerecorded) - Level AAA ⛔ `NOT APPLICABLE`
+#### 1.2.9 Audio-only (Live) - Level AAA ⛔ `NOT APPLICABLE`
 
 ### Guideline 1.3 - Adaptable
-#### 1.3.1 Info and Relationships - Level A ❔ `UNDER EVALUATION`
-#### 1.3.2 Meaningful Sequence - Level A ❔ `UNDER EVALUATION`
-#### 1.3.3 Sensory Characteristics - Level A ❔ `UNDER EVALUATION`
-#### 1.3.4 Orientation - Level AA ❔ `UNDER EVALUATION`
-#### 1.3.5 Identify Input Purpose Level AA ❔ `UNDER EVALUATION`
-#### 1.3.6 Identify Purpose Level AAA ❔ `UNDER EVALUATION`
+#### 1.3.1 Info and Relationships - Level A ✔️ `COMPLIANT`
+#### 1.3.2 Meaningful Sequence - Level A ✔️ `COMPLIANT`
+#### 1.3.3 Sensory Characteristics - Level A ✔️ `COMPLIANT`
+#### 1.3.4 Orientation - Level AA ✔️ `COMPLIANT`
+#### 1.3.5 Identify Input Purpose Level AA ✔️ `COMPLIANT`
+#### 1.3.6 Identify Purpose Level AAA ✔️ `COMPLIANT`
 
 ### Guideline 1.4 - Distinguishable
-#### 1.4.1 Use of Color - Level A ❌ `NOT COMPLIANT`
-#### 1.4.2 Audio Control - Level A ✔️ `COMPLIANT`
+#### 1.4.1 Use of Color - Level A ✔️ `COMPLIANT`
+#### 1.4.2 Audio Control - Level A ⛔ `NOT APPLICABLE`
 #### 1.4.3 Contrast (Minimum) - Level AA ❔ `UNDER EVALUATION`
-#### 1.4.4 Resize text - Level AA ❔ `UNDER EVALUATION`
-#### 1.4.5 Images of Text - Level AA ❔ `UNDER EVALUATION`
-#### 1.4.6 Contrast (Enhanced) - Level AAA ❔ `UNDER EVALUATION`
-#### 1.4.7 Low or No Background Audio - Level AAA ❔ `UNDER EVALUATION`
-#### 1.4.8 Visual Presentation - Level AAA ❔ `UNDER EVALUATION`
-#### 1.4.9 Images of Text (No Exception) - Level AAA ❔ `UNDER EVALUATION`
-#### 1.4.10 Reflow - Level AA ❔ `UNDER EVALUATION`
-#### 1.4.11 Non-text Contrast - Level AA ❔ `UNDER EVALUATION`
-#### 1.4.12 Text Spacing - Level AA ❔ `UNDER EVALUATION`
-#### 1.4.13 Content on Hover or Focus - Level AA ❔ `UNDER EVALUATION`
+#### 1.4.4 Resize text - Level AA ✔️ `COMPLIANT`
+#### 1.4.5 Images of Text - Level AA ✔️ `COMPLIANT`
+#### 1.4.6 Contrast (Enhanced) - Level AAA ✔️ `COMPLIANT`
+#### 1.4.7 Low or No Background Audio - Level AAA ⛔ `NOT APPLICABLE`
+#### 1.4.8 Visual Presentation - Level AAA ✔️ `COMPLIANT`
+#### 1.4.9 Images of Text (No Exception) - Level AAA ✔️ `COMPLIANT`
+#### 1.4.10 Reflow - Level AA ✔️ `COMPLIANT`
+#### 1.4.11 Non-text Contrast - Level AA ✔️ `COMPLIANT`
+#### 1.4.12 Text Spacing - Level AA ✔️ `COMPLIANT`
+#### 1.4.13 Content on Hover or Focus - Level AA ✔️ `COMPLIANT`
 
 ## Principle 2 – Operable
 User interface components and navigation must be operable.
