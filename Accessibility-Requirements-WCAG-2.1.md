@@ -79,12 +79,12 @@ User interface components and navigation must be operable.
 #### 2.4.10 Section Headings - Level AAA ✔️ `COMPLIANT`
 
 ### Guideline 2.5 - Input Modalities
-#### 2.5.1 Pointer Gestures - Level A ❔ `UNDER EVALUATION`
-#### 2.5.2 Pointer Cancellation - Level A ❔ `UNDER EVALUATION`
-#### 2.5.3 Label in Name - Level A ❔ `UNDER EVALUATION`
-#### 2.5.4 Motion Actuation - Level A ❔ `UNDER EVALUATION`
-#### 2.5.5 Target Size - Level AAA ❔ `UNDER EVALUATION`
-#### 2.5.6 Concurrent Input Mechanisms - Level AAA ❔ `UNDER EVALUATION`
+#### 2.5.1 Pointer Gestures - Level A ✔️ `COMPLIANT`
+#### 2.5.2 Pointer Cancellation - Level A ✔️ `COMPLIANT`
+#### 2.5.3 Label in Name - Level A ✔️ `COMPLIANT`
+#### 2.5.4 Motion Actuation - Level A ⛔ `NOT APPLICABLE`
+#### 2.5.5 Target Size - Level AAA ✔️ `COMPLIANT`
+#### 2.5.6 Concurrent Input Mechanisms - Level AAA ✔️ `COMPLIANT`
 
 ## Principle 3 – Understandable
 Information and the operation of user interface must be understandable.
