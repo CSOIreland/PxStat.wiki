@@ -125,19 +125,3 @@ Content must be robust enough that it can be interpreted by by a wide variety of
 *  4.1.3 Status Messages - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 
 
-***
-
-
-### Legend of symbols
-**N.B.** Please retain this legend to facilitate editing.
-
-![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
-
-![Capture](https://user-images.githubusercontent.com/53212047/83754702-4f900380-a664-11ea-8cfe-f7f3a7a124dc.PNG) `NOT COMPLIANT`
-
-![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`
-
-![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
-
-
-
