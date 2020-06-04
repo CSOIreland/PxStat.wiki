@@ -5,7 +5,7 @@ This document provides a reference to the **[Accessibility Requirements WCAG 2.1
 * **6%** the requirements are marked as ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`.
 * **0%** the requirements are marked as ![Capture](https://user-images.githubusercontent.com/53212047/83754702-4f900380-a664-11ea-8cfe-f7f3a7a124dc.PNG) `NOT COMPLIANT`
 
-Work is in progress to provide a better assessment or suitable solution for those requirements marked as ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`.
+**N.B.** Work is in progress to provide a better assessment or suitable solution for those requirements marked as ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`.
 
 Please refer to the online [WCAG 2.1 Quick Reference](https://www.w3.org/WAI/WCAG21/quickref/) guide for more information.
 
