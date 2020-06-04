@@ -1,6 +1,6 @@
 # WORK IN PROGRESS
 
-This document provides a reference to the implementation of the **Accessibility Requirements [WCAG 2.1](https://www.w3.org/TR/WCAG21/)** in **PxStat**.
+This document provides a reference to the implementation of the **[Accessibility Requirements WCAG 2.1](https://www.w3.org/TR/WCAG21/)** in **PxStat**.
 
 * **94%** of the requirements are marked as ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT` or ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`.
 * **6%** the requirements are marked as ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`. This means that there is work in progress to either better assess the requirement or provide a solution.
