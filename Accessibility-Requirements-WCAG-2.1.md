@@ -48,35 +48,35 @@ Information and user interface components must be presentable to users in ways t
 User interface components and navigation must be operable.
 
 ### Guideline 2.1 - Keyboard Accessible
-#### 2.1.1 Keyboard - Level A ❌ `NOT COMPLIANT`
-#### 2.1.2 No Keyboard Trap - Level A ❔ `UNDER EVALUATION`
-#### 2.1.3 Keyboard (No Exception) - Level AAA ❔ `UNDER EVALUATION`
-#### 2.1.4 Character Key Shortcuts - Level A ❔ `UNDER EVALUATION`
+#### 2.1.1 Keyboard - Level A ✔️ `COMPLIANT`
+#### 2.1.2 No Keyboard Trap - Level A ✔️ `COMPLIANT`
+#### 2.1.3 Keyboard (No Exception) - Level AAA ✔️ `COMPLIANT`
+#### 2.1.4 Character Key Shortcuts - Level A ⛔ `NOT APPLICABLE`
 
 ### Guideline 2.2 - Enough Time
-#### 2.2.1 Timing Adjustable - Level A ❔ `UNDER EVALUATION`
-#### 2.2.2 Pause, Stop, Hide - Level A ❔ `UNDER EVALUATION`
-#### 2.2.3 No Timing - Level AAA ❔ `UNDER EVALUATION`
-#### 2.2.4 Interruptions - Level AAA ❔ `UNDER EVALUATION`
-#### 2.2.5 Re-authenticating - Level AAA ❔ `UNDER EVALUATION`
-#### 2.2.6 Timeouts - Level AAA ❔ `UNDER EVALUATION`
+#### 2.2.1 Timing Adjustable - Level A ⛔ `NOT APPLICABLE`
+#### 2.2.2 Pause, Stop, Hide - Level A ✔️ `COMPLIANT`
+#### 2.2.3 No Timing - Level AAA ✔️ `COMPLIANT`
+#### 2.2.4 Interruptions - Level AAA ⛔ `NOT APPLICABLE`
+#### 2.2.5 Re-authenticating - Level AAA ✔️ `COMPLIANT`
+#### 2.2.6 Timeouts - Level AAA ✔️ `COMPLIANT`
 
 ### Guideline 2.3 - Seizures and Physical Reactions
 #### 2.3.1 Three Flashes or Below Threshold - Level A ✔️ `COMPLIANT`
 #### 2.3.2 Three Flashes - Level AAA ✔️ `COMPLIANT`
-#### 2.3.3 Animation from Interactions - Level AAA ❔ `UNDER EVALUATION`
+#### 2.3.3 Animation from Interactions - Level AAA ✔️ `COMPLIANT`
 
 ### Guideline 2.4 - Navigable
-#### 2.4.1 Bypass Blocks - Level A ❔ `UNDER EVALUATION`
+#### 2.4.1 Bypass Blocks - Level A ✔️ `COMPLIANT`
 #### 2.4.2 Page Titled - Level A ❔ `UNDER EVALUATION`
-#### 2.4.3 Focus Order - Level A ❔ `UNDER EVALUATION`
-#### 2.4.4 Link Purpose (In Context) - Level A ❔ `UNDER EVALUATION`
-#### 2.4.5 Multiple Ways - Level AA ❔ `UNDER EVALUATION`
-#### 2.4.6 Headings and Labels - Level AA ❔ `UNDER EVALUATION`
-#### 2.4.7 Focus Visible - Level AA ❔ `UNDER EVALUATION`
-#### 2.4.8 Location - Level AAA ❔ `UNDER EVALUATION`
-#### 2.4.9 Link Purpose (Link Only) - Level AAA ❔ `UNDER EVALUATION`
-#### 2.4.10 Section Headings - Level AAA ❔ `UNDER EVALUATION`
+#### 2.4.3 Focus Order - Level A ✔️ `COMPLIANT`
+#### 2.4.4 Link Purpose (In Context) - Level A ✔️ `COMPLIANT`
+#### 2.4.5 Multiple Ways - Level AA ✔️ `COMPLIANT`
+#### 2.4.6 Headings and Labels - Level AA ✔️ `COMPLIANT`
+#### 2.4.7 Focus Visible - Level AA ✔️ `COMPLIANT`
+#### 2.4.8 Location - Level AAA ✔️ `COMPLIANT`
+#### 2.4.9 Link Purpose (Link Only) - Level AAA ✔️ `COMPLIANT`
+#### 2.4.10 Section Headings - Level AAA ✔️ `COMPLIANT`
 
 ### Guideline 2.5 - Input Modalities
 #### 2.5.1 Pointer Gestures - Level A ❔ `UNDER EVALUATION`
