@@ -90,35 +90,35 @@ User interface components and navigation must be operable.
 Information and the operation of user interface must be understandable.
 
 ### Guideline 3.1 - Readable
-#### 3.1.1 Language of Page - Level A ❔ `UNDER EVALUATION`
-#### 3.1.2 Language of Parts - Level AA ❔ `UNDER EVALUATION`
+#### 3.1.1 Language of Page - Level A ✔️ `COMPLIANT`
+#### 3.1.2 Language of Parts - Level AA ✔️ `COMPLIANT`
 #### 3.1.3 Unusual Words - Level AAA ❔ `UNDER EVALUATION`
-#### 3.1.4 Abbreviations - Level AAA ❔ `UNDER EVALUATION`
-#### 3.1.5 Reading Level - Level AAA ❔ `UNDER EVALUATION`
-#### 3.1.6 Pronunciation - Level AAA ❔ `UNDER EVALUATION`
+#### 3.1.4 Abbreviations - Level AAA ⛔ `NOT APPLICABLE`
+#### 3.1.5 Reading Level - Level AAA ✔️ `COMPLIANT`
+#### 3.1.6 Pronunciation - Level AAA ⛔ `NOT APPLICABLE`
 
 ### Guideline 3.2 - Predictable
-#### 3.2.1 On Focus - Level A ❔ `UNDER EVALUATION`
-#### 3.2.2 On Input - Level A ❔ `UNDER EVALUATION`
-#### 3.2.3 Consistent Navigation - Level AA ❔ `UNDER EVALUATION`
-#### 3.2.4 Consistent Identification - Level AA ❔ `UNDER EVALUATION`
-#### 3.2.5 Change on Request - Level AAA ❔ `UNDER EVALUATION`
+#### 3.2.1 On Focus - Level A ✔️ `COMPLIANT`
+#### 3.2.2 On Input - Level A ✔️ `COMPLIANT`
+#### 3.2.3 Consistent Navigation - Level AA ✔️ `COMPLIANT`
+#### 3.2.4 Consistent Identification - Level AA ✔️ `COMPLIANT`
+#### 3.2.5 Change on Request - Level AAA ✔️ `COMPLIANT`
 
 ### Guideline 3.3 - Input Assistance
-#### 3.3.1 Error Identification - Level A ❔ `UNDER EVALUATION`
-#### 3.3.2 Labels or Instructions - Level A ❔ `UNDER EVALUATION`
-#### 3.3.3 Error Suggestion - Level AA ❔ `UNDER EVALUATION`
-#### 3.3.4 Error Prevention (Legal, Financial, Data) - Level AA ❔ `UNDER EVALUATION`
+#### 3.3.1 Error Identification - Level A ✔️ `COMPLIANT`
+#### 3.3.2 Labels or Instructions - Level A ✔️ `COMPLIANT`
+#### 3.3.3 Error Suggestion - Level AA ✔️ `COMPLIANT`
+#### 3.3.4 Error Prevention (Legal, Financial, Data) - Level AA ✔️ `COMPLIANT`
 #### 3.3.5 Help - Level AAA ❔ `UNDER EVALUATION`
-#### 3.3.6 Error Prevention (All) - Level AAA ❔ `UNDER EVALUATION`
+#### 3.3.6 Error Prevention (All) - Level AAA ✔️ `COMPLIANT`
 
 ## Principle 4 – Robust
 Content must be robust enough that it can be interpreted by by a wide variety of user agents, including assistive technologies.
 
 ### Guideline 4.1 - Compatible
-#### 4.1.1 Parsing - Level A ❔ `UNDER EVALUATION`
-#### 4.1.2 Name, Role, Value - Level A ❔ `UNDER EVALUATION`
-#### 4.1.3 Status Messages - Level AA ❔ `UNDER EVALUATION`
+#### 4.1.1 Parsing - Level A ✔️ `COMPLIANT`
+#### 4.1.2 Name, Role, Value - Level A ✔️ `COMPLIANT`
+#### 4.1.3 Status Messages - Level AA ✔️ `COMPLIANT`
 
 
 
