@@ -22,7 +22,7 @@ const C_APP_VERSION = "X.Y.Z";
 **N.B.** The following procedure must be repeated for every environment, starting from `UAT` and `Test`. If successful, then proceed with the `Live` one.
 
   #### Server Code
-  - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. Required for the `Live` environment but optional for `Test` and `UAT`.
+  - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. This is highly recommended for the `Live` environment to freeze the application and avoid any issue during the upgrade of all Tiers (Server, Database, Client).
   - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Tag in the relevant environment
 
   #### Database
@@ -36,6 +36,7 @@ const C_APP_VERSION = "X.Y.Z";
   - [ ] Replace the `config\config.json` file with the configuration file associate to the relevant environment  and delete the other configuration files that are not relevant
 
 ### Step 3. Verification
+- [ ] Disable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `FALSE` in the **Web.config** of the published `Live` environment to unfreeze the application.
 - [ ] Check each environment is up and running
 - [ ] Check the Application version in the page footer is updated as expected
 
@@ -48,13 +49,18 @@ const C_APP_VERSION = "X.Y.Z";
  * `client\index.html` (Pay attention to retain the _white label_ Favicons)
  * `client\Web.config`
 - [ ] Diff (merge where appropriate) the following **Server** files:
- * `server\Web.config`
- * `server\Web.Live.config`
- * `server\Web.Test.config`
- * `server\Web.UAT.config`
+ * `server\Web.config` 
+ * `server\Web.Live.config` 
+ * `server\Web.Test.config` 
+ * `server\Web.UAT.config` 
  * `server\PxStat\Resources\Config\config.global.json`
  * `server\PxStat\Resources\Config\config.server.json`
+ * **N.B.** Double-check the above `Web.*.config` to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
 - [ ] Add / Delete any relevant file where appropriate across the `client`, `server`, `db` folder
-- [ ] Commit the GitHub changes and list the Issues into the commit message, followed by a Push
-- [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant Milestone. 
+- [ ] Commit the GitHub changes and list the Issues into the commit message
+- [ ] Push the GitHub changes 
+ * **N.B.** This operation is irreversible, DO NOT push unless 100% sure of having stripped/anonymised all sensitive information.
+- [ ] Create a new **Release** and list all the Issues with the label `tested` against the relevant **Milestone**. 
  * Group the Issues by their type for better visibility: **Enhancement**, **Bug**, **Security Vulnerability** if any are present.
+- [ ] Add the label `released` to all the above Issues and mark them as `closed`. 
+- [ ] Close the relevant **Milestone** and create the next one.
