@@ -1,11 +1,13 @@
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration)
 
-## 1. Static.config - System Static Configuration
-The Static.config file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.<p>
-A static item is retrieved in code by the following call example:<p>
-Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
+# How to configure and customise the Server Interface
 
-### Static.config listings
+## /Static.config
+The `Static.config` file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
+
+A static item is retrieved in code by the following call example:
+`Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")`
+
 | Configuration item| Description |
 | :--- | :--- | 
 |APP_DEFAULT_DATASET_FORMAT |If no default format is specified when requesting a dataset, it is returned in this format | 
@@ -55,17 +57,18 @@ Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")
 |APP_COOKIELINK_TABLE|string value for table when calling a collection from a url|
 
 
-## 2. Json config files
+## /Resources/Config/config.*.json
 Items that are liable to change during runtime are stored as JSON objects in the following files:
-* config.server.json
-* config.global.json
+* `/config.global.json`
+* `/config.server.json`
 
-In order to immediately implement any configuration changes from these files, you must call the PxStat.Security.Configuration_API.Refresh API after making and saving the changes.<p>
-A config item is returned in code by the following example:<p>
-Configuration_BSO.GetCustomConfig("configuration-item") <p>
+In order to immediately implement any configuration changes from these files, you must call the `PxStat.Security.Configuration_API.Refresh` API after making and saving the changes.
 
-### config.global.json
-These are items that are shared between the server and the client
+A config item is returned in code by the following example:
+`Configuration_BSO.GetCustomConfig("configuration-item")`
+
+### `/config.global.json`
+These are items that are shared between the Server and the Client interfaces
 
 | Configuration item| Description | Type|
 | :--- | :--- | :--- | 
@@ -95,8 +98,8 @@ These are items that are shared between the server and the client
 |autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
 |autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
 
-### config.server.json
-These are items that are only used by the server application
+### `/config.server.json`
+These are items that are only used by the Server interface
 
 | Configuration item| Description | Type|
 | :--- | :--- | :--- | 
@@ -110,9 +113,9 @@ These are items that are only used by the server application
 |analytic.read-referrer-item-limit|When listing Referrers in Analytics, show any number more than this as "Other"|Integer|
 |analytic.referrer-not-applicable|Abbreviation for "Not Applicable"|String|
 
-### 3. Solution web.config - Configuration
+## /web.config
 
-**Each Deployment environment has a specific `Web.config` file:**
+Each deployment environment has a specific `Web.config` file:
 * `Web.config` - Development environment  (Debug)
 * `Web.Live.config` - Production environment  (Live)
 * `Web.Test.config` - Test environment  (Test)
