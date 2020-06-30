@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Security](Server-Security)
+[Home](Home) / [Developer](Developer) / Server Tier / [Security](Server-Security)
 
 **Server Security** Summary and **web.config** configuration variables definitions. 
 
