@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / Database Tier / [Entities](Data-Entities)
+[Home](Home) / [Developer](Developer) / Database Tier / [Entities](Database -Entities)
 
 **Data Entities** 
 
