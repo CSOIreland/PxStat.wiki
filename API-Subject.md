@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Subject](API-Subject)
 
-### The API **Subject** APIs to control creation, reading, updating and deleting of Subjects. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads a Subject. If the Subject Code `SbjCode` parameter is supplied then the Subject corresponding to that code will be returned. Otherwise all Subjects are returned.<p>
