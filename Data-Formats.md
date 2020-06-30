@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / [Data Formats](Data-Formats)
 
-### Data Formats used to develop the application:
+List of implemented data and meta-data formats:
 *  JSON-stat
 *  CSV
 *  PX
