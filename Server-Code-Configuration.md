@@ -1,8 +1,8 @@
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration)
 
-# How to configure and customise the Server Interface
+## How to configure and customise the Server Interface
 
-## /Static.config
+### `/Static.config`
 The `Static.config` file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
 A static item is retrieved in code by the following call example:
@@ -57,49 +57,13 @@ A static item is retrieved in code by the following call example:
 |APP_COOKIELINK_TABLE|string value for table when calling a collection from a url|
 
 
-## /Resources/Config/config.*.json
-Items that are liable to change during runtime are stored as JSON objects in the following files:
-* `/config.global.json`
-* `/config.server.json`
+### `/Resources/Config/config.server.json`
+This configuration is liable to change during runtime and it is stored as a JSON object.
 
 In order to immediately implement any configuration changes from these files, you must call the `PxStat.Security.Configuration_API.Refresh` API after making and saving the changes.
 
 A config item is returned in code by the following example:
 `Configuration_BSO.GetCustomConfig("configuration-item")`
-
-### `/config.global.json`
-These are items that are shared between the Server and the Client interfaces
-
-| Configuration item| Description | Type|
-| :--- | :--- | :--- | 
-|language|Language object|object|
-|language.iso|Language ISO|Object|
-|language.iso.code|ISO 639-1 language code| String|
-|url|url object| Object|
-|url.logo|url of logo to be displayed in Excel sheets for output| String|
-|dataset|dataset object| Object|
-|dataset.officialStatistics|Default value for OFFICIAL STATISTIC in a PX file| Boolean|
-|dataset.threshold|The maximum number of datapoints allowed in a dataset| Long|
-|worflow| Workflow object | Object|
-|workflow.embargo|Embargo object. Limits the times and days for dataset releases| Object|
-|workflow.embargo.time|Time of day allowed for a scheduled data release| Time|
-|workflow.embargo.day|List of weekdays (as integers) when scheduled data releases are allowed| Integer array|
-|workflow.fastrack.response|Details of user eligibility for fastracking workflow response| Object|
-|workflow.fastrack.response.approver|States whether an approver-moderator may fastrack response| Boolean|
-|workflow.fastrack.response.poweruser|States whether a Power User may fastrack response| Boolean|
-|workflow.fastrack.response.administrator|States whether an Administrator may fastrack response| Boolean|
-|workflow.fastrack.signoff|Details of user eligibility for fastracking workflow signoff| Object|
-|workflow.fastrack.signoff.poweruser|States whether a Power User may fastrack signoff| Boolean|
-|workflow.fastrack.signoff.administrator|States whether an Administrator may fastrack signoff| Boolean|
-|regex|Regex object| Object|
-|regex.phone|Phone number|  Object|
-|regex.phone.pattern|Regex pattern for a phone number|  String|
-|regex.phone.placeholder|Placeholder pattern for a phone number|  String|
-|autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
-|autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
-
-### `/config.server.json`
-These are items that are only used by the Server interface
 
 | Configuration item| Description | Type|
 | :--- | :--- | :--- | 
@@ -113,7 +77,7 @@ These are items that are only used by the Server interface
 |analytic.read-referrer-item-limit|When listing Referrers in Analytics, show any number more than this as "Other"|Integer|
 |analytic.referrer-not-applicable|Abbreviation for "Not Applicable"|String|
 
-## /web.config
+### `/web.config`
 
 Each deployment environment has a specific `Web.config` file:
 * `Web.config` - Development environment  (Debug)
