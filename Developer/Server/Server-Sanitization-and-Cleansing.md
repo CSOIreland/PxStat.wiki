@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
+[Home](Home) / [Developer](Developer) / Server Tier / [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
 
 Definition of **Server Sanitization and Cleansing**.
 
