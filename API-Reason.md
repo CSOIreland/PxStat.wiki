@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Reason](API-Reason)
 
-### The API **Reason** APIs to control creating, deleting, updating and reading Reasons. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads a Reason. If no parameters are passed then all Reasons will be returned. If the Reason Code `RsnCode `is passed then only that Reason will be returned. If the Reason Code `RlsCode `is returned then all Reasons for that Release will be returned.
