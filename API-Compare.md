@@ -1,8 +1,5 @@
 [Home](Home) / [API](API) / [Compare](API-Compare)
 
-### **Compare** 
-The Compare APIs allow similar releases to be compared and differences in the releases to be viewed. 
-
 ## ReadAmendment
 
 Reads data to the supplied Release Code. Data include "Corrected flag" ("status") for each record.
