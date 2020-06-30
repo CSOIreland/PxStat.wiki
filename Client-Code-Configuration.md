@@ -1,53 +1,18 @@
 [Home](Home) / [Configuration](Configuration) / [Client Code](Client-Code-Configuration)
 
-### `/index.html` **Configuration** file.
-`/index.html` is the entry page for application (https://domain.name/index.html#)
-The file contains entries for Client API Library Java Script listed as below:
+### How to configure and customise the Client Interface
 
-* api.constant.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-* api.config.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png) 
-* api.library.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-* api.plugin.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-* api.plugin.dragndrop.js ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
-
-More details about Client API Library Java Script at [Client API Library Java Script](https://github.com/CSOIreland/Client-API-Library/wiki/API-Library-JS).
-
-### Configuration entries at `/index.html` file.
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <!-- API Constant -->
-    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/js/api.constant.min.js"></script>
-
-    <!-- API Configuration -->
-    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/js/api.config.min.js"></script>
-
-    <!-- API Library -->
-    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/js/api.library.min.js"></script>
-
-    <!-- API Plugin -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/css/api.plugin.min.css">
-    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/js/api.plugin.min.js"></script>
-
-    <!-- API Plugin - Drag n Drop -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/css/api.plugin.dragndrop.min.css">
-    <script src="https://cdn.jsdelivr.net/gh/CSOIreland/Client-API-Library/src/js/api.plugin.dragndrop.min.js"></script>
-   
-</head>
-
-```
-
-### `/config.json` **configuration** file.
-
-`/config.json` contains development (debug) configuration parameters and constants.
-
-**Each Deployment environment have specific version of `config.json` file:**
+### `/config/` 
+* `config.json`
 * `config.json.test`
 * `config.json.uat`
 * `config.json.live`
+
+The application read the configuration always from the `config.json`.
+By default, the `config.json` contains the configuration parameters for the Development environment.
+
+Each deployment environment have specific version of `config.json` file, named after their environment (`.test`, `.UAT`, `.live`).
+During deployment, simply replace the `config.json` with the relevant file. 
 
 ###  URL 
 * `url.application`
