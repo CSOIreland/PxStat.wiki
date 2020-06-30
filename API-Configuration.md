@@ -1,14 +1,12 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-### API **Account** 
-The Configuration API enables users to force the server to refresh its configuration from the config.server.json and config.global.json files<p>
-
-Details of configuration items can be found [here](Server-Code-Configuration)<p>
-
 ## Refresh
 
 Refreshes the static configuration after the config files have been modified externally
 
+Details of configuration items can be found here:
+* [Server Code](Server-Code-Configuration)
+* [Global Code](Global-Code-Configuration)
 
 **Authentication:** `Windows` 
 
