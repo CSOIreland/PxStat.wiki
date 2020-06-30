@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [API](Server-API)
+[Home](Home) / [Developer](Developer) / Server Tier / [API](Server-API)
 
 Definition the **API methods** and example API call.
 
