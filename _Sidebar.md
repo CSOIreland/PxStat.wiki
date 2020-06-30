@@ -100,9 +100,6 @@
   * Client Tier
     * [Folder Structure](Client-Folder-Structure)
     * [Resources](Client-Resources)
-    * [Making an API Request](Client-Making-an-API-Request)
-    * [AJAX Request](Client-AJAX-Request)
-    * [AJAX Response](Client-AJAX-Response)
   * Server Tier
     * [Folder Structure](Server-Folder-Structure)
     * [Custom Attributes](Server-Custom-Attributes)
