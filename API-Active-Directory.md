@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Active Directory](API-Active-Directory)
 
-### The API **Active Directory** Active Directory APIs enable an interface to an Active Directory. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads Active Directory. Returns the entire Active Directory list if no User Name `CcnUsername `parameter is supplied Otherwise return the AD entry for the specified User.
