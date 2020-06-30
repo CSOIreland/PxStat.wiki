@@ -15,8 +15,6 @@
    
   * [Folder Structure](Client-Folder-Structure)
 
-  * [Application Entity](Client-Application-Entity)
-
   * [Making an API Request](Client-Making-an-API-Request)
 
   * [AJAX Request](Client-AJAX-Request)
