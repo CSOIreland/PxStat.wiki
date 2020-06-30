@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Workflow Signoff](API-Workflow-Signoff)
 
-### The API **Workflow Signoff** These APIs control access to the Workflow-Signoff process (i.e. the final stage of a Workflow). Methods list with Parameters and Return examples.
-
 ## Create
 
 Creates a Workflow Signoff. On approval, a Notification is sent to the Group and Power Users of the release. On rejection, a Notification is sent to the Group of the release and all Power Users.
