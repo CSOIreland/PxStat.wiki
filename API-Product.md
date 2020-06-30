@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Product](API-Product)
 
-### The API **Product** APIs to control creation, reading, updating and deleting of Products. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads Products. If neither Subject Code `SbjCode` nor Product Code `PrcCode` are supplied then all Products will be returned. If either or both of these parameters are supplied then the products corresponding to these codes will be returned.<p>
