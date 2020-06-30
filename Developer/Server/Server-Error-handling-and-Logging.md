@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Error handling and Logging](Server-Error-handling-and-Logging)
+[Home](Home) / [Developer](Developer) / Server Tier / [Error handling and Logging](Server-Error-handling-and-Logging)
 
  **Server Error** handling and Logging with **log4Net **description.
 
