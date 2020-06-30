@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Group Account](API-Group-Account)
 
-### The API **Group Account** Group Account APIs control user membership of Groups. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads Group Account. Both the `GroupID `and `CcnUsername` parameters are optional
