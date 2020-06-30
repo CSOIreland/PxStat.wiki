@@ -15,8 +15,6 @@
    
   * [Folder Structure](Client-Folder-Structure)
 
-  * [Resources](Client-Resources)
-
   * [Application Entity](Client-Application-Entity)
 
   * [Making an API Request](Client-Making-an-API-Request)
