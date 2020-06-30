@@ -7,9 +7,22 @@ This page describes some aspects of how data is structured and managed in the Px
 
 ## Delete Policy
 Generally speaking, in the interests of referential integrity, data in PxStat is soft-deleted rather than hard-deleted. Most tables contain a DELETE_FLAG column which is normally set to '0'. If a row is to be soft-deleted, this flag is set to '1'. All stored procedures are amended to take this into account when reading data.
-There are a number of exceptions to this where data is hard-deleted (i.e. completely removed):
-* Statistics data in the TD_DATA and TM_DATA_CELL tables
-* Keywords in the TD_KEYWORD_PRODUCT, TD_KEYWORD_SUBJECT and TD_KEYWORD_RELEASE tables
+
+There are a number of exceptions to this where data is hard-deleted because there is no requirement for soft-deletion:
+
+**Statistic information**
+  * TD_STATISTIC
+  * TD_CLASSIFICATION
+    * TD_VARIABLE
+  * TD_FREQUENCY
+    * TD_PERIOD
+  * TD_DATA
+    * TM_DATA_CELL
+
+**Keyword information**
+* TD_KEYWORD_PRODUCT 
+* TD_KEYWORD_SUBJECT 
+* TD_KEYWORD_RELEASE
 
 ## Foreign Key constraints
 Foreign keys are, generally speaking, enforced via foreign key constraints. Exceptions to this is where (a) a hard delete is employed, and (b) the foreign key constraint would result in a deep search of a large table. In these cases, the foreign key, while it exists, is not asserted via a constraint.
