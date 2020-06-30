@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Navigation](API-Navigation)
 
-### The API **Navigation** Navigation is a set of links used to enhance user experience. These APIs control the reading and creation of Navigation items. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads a summary of Subjects and Products for navigation purposes. If the ISO Language Code `LngIsoCode `parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
