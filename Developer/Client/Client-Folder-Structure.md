@@ -1,146 +1,47 @@
 [Home](Home) / [Developer](Developer) / [Folder Structure](Client-Folder-Structure)
 
-### PxStat Application **Client Side folders** and code files list, includes configuration and examples.
+This is the folder structure at the root level of the Client Code
 
+### `root/`
+* /config
+* /css
+* /entity
+* /image
+* /internationalisation
+* /js
+* /template
 
-The Root folder contains all files and folders that are needed to display an application on screen. They can be broken
-down to the following main files and folders:
+### `/config`
 
-**root/**
-* css
-* entity
-* js
-* template
-* `config.json`
-* `config.json.live`
-* `config.json.test`
-* `config.json.uat`
-* `index.html`
-* `index.js`
-* `web.config`
+This folder contains the Client Code configuration files in JSON format.
+Please refer to the documentation about the [Client Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Client-Code-Configuration)
 
-### `index.html` 
-This is the entry page for the application. The file contains all necessary CSS and JavaScript resources as well as the HTML structure to display the Client Side of the Application. 
+### `/css`
 
-### `index.js`
-This is required by the `/index.html` and it loads the following from the JQuery `$(document).ready`:.
-* Navigation Menu
-* Header 
-* Footer 
-* Spinner, Modals, alerts etc,
-* Default `/entity/data`
->
-```java script
-// Default entity on page load is the Data Page
-  api.content.goTo("entity/data/", "#nav-link-data");
-```
+This folder contains the CSS styling definitions at the global level.
+Stylesheets that are page specific are rather defined into each Entity.
 
-### `config.json`
+### `/entity`
 
-Contains default configuration parameters and constants.
+This folder contains the Entities available in the application.
 
-Example:
-- Default System Language: `language.iso.code`
-```json
-"language": {
-		"iso": {
-			"code": "en",
-			"value": "English"
-		}
-	},
-```
-- Default Date Display: `mask.datatime.display`
+**N.B.** Entities are self-contained modules (including specific JS and CSS resources) that can be moved anywhere within the application.
 
-```json
-"mask": {
-		"datatime": {
-			"ajax": "YYYY-MM-DDTHH:mm:ss",
-			"display": "DD/MM/YYYY HH:mm:ss",
-			"file": "YYYYMMDDTHHMMss",
-			"dateRangePicker": "DD/MM/YYYY HH:mm"
-		}	
-	},
-```
+### `/image`
+This folder contains the images used at the global level.
+The default images are based on a _white-label_ look & feel that can be simply replaced.
 
-**Each Deployment environment have specific `config.json` file:**
-* `config.live.json`
-* `config.test.json`
-* `config.uat.json`
+### `/internationalisation`
+This folder contains the internationalisation files in JSON format to allow the multi-lingual interface.
+Each subfolder is named after the language ISO code https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
 
+**N.B.** `en` (English) is the master language. Any missing language definitions will automatically default to the English one.
 
-***
+### `/js`
 
+This folder contains the Javascript files running at the global level.
+Javascript files that are page specific are rather defined into each Entity.
 
- ### Template Folder 
-
-The template folder `/template` contains code for the headers, footers, navigation, spinners and modals to be used by the application with the following structure. 
-* `template/css`
-> - `template/css/navigation.css`
-> - `template/css/footer.css`
-> - `template/css/header.css`
-* template/js  
-> - `template/js/navigation.library.js`
-> - `template/js/entity.js`
-> - `template/js/footer.js`
-> - `template/js/header.js`
-> - `template/js/navigation.js`
-* `template/footer.html` 
-* `template/header.html` 
-* `template/modal.group.html` 
-* `template/modal.html` 
-* `template/modal.user.html` 
-* `template/navigation.html`
-* `template/spiner.html`
- 
-
-***
-### CSS
-The template folder `/CSS` contains CSS styling definitions for the Application and specific java script libraries.
-
-* `css/app.bootstrap.guideline.css`  
-* `css/app.bootstrap.override.css`  
-* `css/app.library.css` 
-* `css/app.media.css` 
-* `css/app.prism.css` 
-* `css/app.prism.override.css`  
-* `css/app.xbbcode.css`
-
-
-<hr>
-
-###  js  
-
-
-The template folder /js contains code for Specific Application and 3rd Party libraries.
-
-- `js/app.bootstable.js`
-- `js/app.config.js` 
-- `js/app.constant.js`
-- `js/app.global.js` 
-- `js/app.library.group.js`
-- `js/app.library.js`
-- `js/app.library.user.js`
-- `js/app.mindmup.editabletable.js`
-- `js/app.plugin.js` 
-- `js/app.prism.js` 
-- `js/app.twbs-pagination.min.js`
-- `js/app.xbbcode.js`
-
-
-
-<hr>
-
- ###  `Entity` 
-
-The `entity` folder /entity contains code for the different entities that make up the Applications.
-
- - `entity/build` 
- - `entity/configuration` 
- - `entity/data`
- - `entity/developer`
- - `entity/keyword` 
- - `entity/manage` 
- - `entity/release`
- - `entity/upload`
-
-
+* /template
+This folder contains the templates available at the global level (i.e. Site Header/Footer/Navigation/Spinner etc...)
+Templates that are page specific are rather defined into each Entity.
