@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Request](API-Workflow-Request)
 
-### The API **Request** A Workflow Request is a user request to begin the workflow to create a live release. These APIs controls the Workflow Request process. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads the list of Request entities
