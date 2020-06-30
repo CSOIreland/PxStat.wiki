@@ -1,9 +1,5 @@
 [Home](Home) / [API](API) / [Reason Release](Reason-Release)
 
-### **Reason Release** 
-
-These APIs are used to Create, Read, Update and Delete the Reason data for a Release. 
-
 ## Read
 
 Reads a ReasonRelease. If a Reason Code `RsnCode` parameter is sent then only the Reason Releases corresponding to that Reason Code `RsnCode `and the Release Code `RlsCode `are returned.
