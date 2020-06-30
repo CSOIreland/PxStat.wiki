@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Multilingual Support](Server-Multilingual-Support)
+[Home](Home) / [Developer](Developer) / Server Tier / [Multilingual Support](Server-Multilingual-Support)
 
 PxStat Application **Server Side Multilingual Support** including required steps to accommodate another language.
 
