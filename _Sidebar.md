@@ -63,7 +63,7 @@
   * [Logging](API-Logging)
   * [Privilege](API-Privilege)
   * [Trace](API-Trace)
-  * [Configuration](Configuration-API)
+  * [Configuration](API-Configuration)
 * System
   * Navigation
     * [Alert](API-Alert)
