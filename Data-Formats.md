@@ -28,13 +28,13 @@ CSV (Comma Separated Values) is a simple file format used to store tabular data,
 
 ### PX   
 PX is a plain file format for statistical files used by a large number of organisation and members of the **PcAxis** community.
-The latest version is (PX 2013)[px-file_format_specification_2013.pdf](https://github.com/CSOIreland/PxStat/files/3475849/px-file_format_specification_2013.pdf)
+The latest version is [PX 2013](https://github.com/CSOIreland/PxStat/files/3475849/px-file_format_specification_2013.pdf)
 
-Please note that while PxStat follows the same mandatory requirements set in the PX format, there are some additional requirements and restrictions as outlined below.
+Please note that while PxStat follows the same mandatory requirements set in the PX 2013 format, there are some additional requirements and restrictions as outlined below.
+
  <details>
 <summary>Requirements</summary>
 
- 
 | Name |  Required| Default Value| Description | Language Specific | Example |
 | :--- | :--- | :--- | :--- |  :--- | :--- | 
 |`CHARSET` | N || The character set used in the file|  No |"UTF-8"|
