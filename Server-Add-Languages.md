@@ -1,4 +1,5 @@
-# Adapting PxStat API for additional languages&nbsp;
+# Add Languages;
+
 ## Introduction
 PxStat may be implemented in any number of languages. Additionally, it may be used in bilingual or multi-lingual settings. In a multi-lingual setup, data, products and subjects may be represented in all the chosen languages simultaneously.
 Multi-lingual implementations affect the following areas of the API application:
