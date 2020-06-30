@@ -1,8 +1,5 @@
 [Home](Home) / [API](API) / [Classification](API-Classification)
 
-###  **Classification** 
-These APIs are used for reading and search for Classifications. 
-
 ## Search
 
 Searches for Classifications based on a search string. The API searches for matches in the Classification Value, Classification Code and associated Variable Values.
