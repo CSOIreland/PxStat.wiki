@@ -1,0 +1,31 @@
+[Home](Home) / [Developer](Developer) / Client Tier / [Resources](Client-Resources)
+
+This is the main list of external resources required by the **Client Tier** to operate. 
+
+Please refer to the file `/root/index.html` for details and dependencies.
+
+* [jQuery](https://github.com/jquery/jquery/)
+* [jQuery Validate](https://github.com/jquery-validation/jquery-validation/)
+* [Client API Library](https://github.com/CSOIreland/Client-API-Library)
+* [Widget](https://github.com/CSOIreland/Widget)
+* [Bootstrap](https://github.com/twbs/bootstrap/)
+* [Bootstrap Toggle](https://github.com/minhur/bootstrap-toggle/)
+* [Bootstrap Pagination](https://github.com/josecebe/twbs-pagination/)
+* [Bootstrap Breakpoints](https://github.com/Johann-S/bs-breakpoints)
+* [URI.js](https://github.com/medialize/URI.js/)
+* [Clipboard.js](https://github.com/zenorocha/clipboard.js/)
+* [Font Awesome](https://github.com/FortAwesome/Font-Awesome/)
+* [Cookie Consent](https://github.com/osano/cookieconsent/)
+* [Moment](https://github.com/moment/moment/)
+* [Editable Table](https://github.com/mindmup/editable-table)
+* [Date Range Picker](https://github.com/dangrossman/daterangepicker/)
+* [Google Chart](https://developers.google.com/chart/) (Optional module)
+* [Highcharts](https://www.jsdelivr.com/package/npm/highcharts/) (Optional module - License required)
+* [JSON-stat](https://github.com/badosa/JSON-stat/)
+* [PapaParse](https://github.com/mholt/PapaParse/)
+* [Select2](https://github.com/select2/select2/)
+* [JS Cookie](https://github.com/js-cookie/js-cookie)
+* [Datatables](https://datatables.net/)
+* [TinyMCE](https://www.tiny.cloud/)
+* [Bootstrap Breakpoints](https://github.com/Johann-S/bs-breakpoints)
+* [PrismJS](https://prismjs.com/)
