@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Trace](API-Trace)
 
-### The API **Trace** The trace APIs are used to read user interactions with APIs. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads trace entries. Trace entries comprise records of all attempts at accessing an API. Some APIs may have tracing disabled. Authentication Type constants are defined in the API Constants file. You may get a list of current values by using the Read Type API (see below).
