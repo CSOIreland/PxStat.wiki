@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Keyword Product](API-Keyword-Product)
 
-### The API **Keyword Product** A Keyword Product is a search keyword, related to an individual product, that is used to enable searches. These APIs control the creation and reading of Keyword Products. Methods list with Parameters and Return examples.
-
 ## Read
 
 
