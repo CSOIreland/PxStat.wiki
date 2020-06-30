@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Cube](API-Cube)
 
-Cube APIs are used for reading data and metadata. 
-
 ## ReadCollection
 
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
