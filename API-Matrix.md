@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Matrix](API-Matrix)
 
-These APIs are used for handling **Matrix** related information.
-
 ## Read
 
 Returns the Matrix for a given release code and language
