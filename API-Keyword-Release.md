@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Keyword Release](API-Keyword-Release)
 
-### The API **Keyword Release** 	A Keyword Release is a search keyword, related to an individual Release, that is used to enable searches. These APIs control the creation and reading of Keyword Releases. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads a Keyword Release. If no parameters are sent then all Keyword Releases will be returned. If only the Keyword Release Value `KrlValue` is sent then that Keyword Release will be returned. If only the Release Code `RlsCode` is sent then all Keyword Releases for that `RlsCode` will be returned.
