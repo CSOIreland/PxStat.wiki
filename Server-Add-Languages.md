@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / Server Tier / [Add Languages](Add Languages)
+[Home](Home) / [Developer](Developer) / Server Tier / [Add Languages](Add-Languages)
 
 ## Introduction
 PxStat may be implemented in any number of languages. Additionally, it may be used in bilingual or multi-lingual settings. In a multi-lingual setup, data, products and subjects may be represented in all the chosen languages simultaneously.
