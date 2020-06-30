@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Workflow Response](API-WorkflowResponse)
 
-### The API **Workflow Response** These APIs control access to the approval process for Workflow requests. Methods list with Parameters and Return examples.
-
 ## Create
 
 Creates a Workflow Response. On Approval, a Notification is sent to the Group  of the release and all Power Users. On Rejection, a Notification is sent to the Group of the release.
