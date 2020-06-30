@@ -34,8 +34,9 @@
 <summary>Configuration</summary>  
 
   * [Home](Configuration)
-  * [Client Code](Client-Code-Configuration)  
-  * [Server Code](Server-Code-Configuration)  
+  * [Client](Client-Configuration)  
+  * [Server](Server-Configuration)  
+  * [Global](Global-Configuration)  
 </details>
  
  <details>
