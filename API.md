@@ -10,6 +10,8 @@ Here you can find the following information about the **API**:
 * #### Data
 
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
+  * [Cube `RESTful`](https://github.com/PC-Axis/PxStat/wiki/API-Cube-RESTful)
+  * [Cube `PxAPIv1`](https://github.com/PC-Axis/PxStat/wiki/API-Cube-PxAPIv1)
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)  
   * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
   * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
