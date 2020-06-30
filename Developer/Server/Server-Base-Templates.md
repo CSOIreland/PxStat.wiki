@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Base Templates](Server-Base-Templates)
+[Home](Home) / [Developer](Developer) / Server Tier / [Base Templates](Server-Base-Templates)
 
  PxStat Application Server Side **Base Template** definitions, Properties, Methods and Abstract Methods.
 
