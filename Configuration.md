@@ -5,6 +5,6 @@
 Here you can find the following information about the **Configuration**:
 
 * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Configuration)
-* [Client](Client-Configuration)  
-* [Server](Server-Configuration) 
-* [Global](Global-Configuration) 
+* [Client Code](Client-Code-Configuration)  
+* [Server Code](Server-Code-Configuration) 
+* [Global Code](Global-Code-Configuration) 
