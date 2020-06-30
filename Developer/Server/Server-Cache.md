@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Cache](Server-Cache)
+[Home](Home) / [Developer](Developer) / Server Tier / [Cache](Server-Cache)
 
 Configuration **Server Cache** using **Memcached** with examples.
 
