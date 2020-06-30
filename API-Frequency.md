@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Frequency](API-Frequency)
 
-### The API **Frequency** APIs to control read access to Frequencies. Frequencies are groupings of time periods.Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads Frequency.
