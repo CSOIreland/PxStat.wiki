@@ -117,8 +117,8 @@
     * [Add Languages](Server-Add-Languages)
   * Database Tier
     * [Summary](Database-Summary)
-    * [Management](Database -Management)
-    * [Entities](Database -Entities)
+    * [Management](Database-Management)
+    * [Entities](Database-Entities)
 </details>
  
 <details>
