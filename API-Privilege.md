@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Privilege](API-Privilege)
 
-### The API **Privilege** The Privilege APIs control user rights. Methods list with Parameters and Return examples.
-
 ## Read
 
 Read Privileges. If not Privilege Code `PrvCode `input parameter is supplied, it will result in all privileges being returned. 
