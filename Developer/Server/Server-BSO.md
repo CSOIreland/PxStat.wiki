@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [BSO](Server-BSO)
+[Home](Home) / [Developer](Developer) / Server Tier / [BSO](Server-BSO)
 
 **BSO** (Business System Object) definition and example.
 
