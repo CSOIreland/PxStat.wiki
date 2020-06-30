@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Workflow](API-Workflow)
 
-### The API **Workflow** Methods list with Parameters and Return examples.
-
 ## Read
 
 Gets details of a Workflow Request and corresponding Response and Signoff. The Current Workflow Requests `WrqCurrentFlagOnly `parameter is used to indicate whether or not we only want to read the current Workflow Request. 
