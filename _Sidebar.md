@@ -124,7 +124,6 @@
     * [Database Summary](Database-Summary)
     * [Data Management](Data-Management)
     * [Data Entities](Data-Entities)
-    * [Resources](Database-Resources)
 </details>
  
 <details>
