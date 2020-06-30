@@ -45,6 +45,8 @@
   * [Home](API)
 * Data
   * [Cube](API-Cube)
+  * [Cube `RESTful`](API-Cube-RESTful)
+  * [Cube `PxAPIv1`](API-Cube-PxAPIv1)
   * [Matrix](API-Matrix)
   * [Release](API-Release)
   * [Reason Release](Reason-Release)
