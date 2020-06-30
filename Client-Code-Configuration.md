@@ -2,7 +2,7 @@
 
 ### How to configure and customise the Client Interface
 
-### `/config/` 
+### `/config` 
 * `config.json`
 * `config.json.test`
 * `config.json.uat`
