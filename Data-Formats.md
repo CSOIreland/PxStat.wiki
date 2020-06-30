@@ -1,13 +1,12 @@
 [Home](Home) / [Developer](Developer) / [Data Formats](Data-Formats)
 
 ### Data Formats used to develop the application:
-* `JSON-Stat`
-*  `CSV`
-*  `PX`
-*  `RDF` (work in progress)
-*  `JSON`
-*  `JSON-RPC`
-*  `GeoJSON`
+*  JSON-stat
+*  CSV
+*  PX
+*  XLSX
+*  GeoJSON
+*  RDF `work in progress`
 
 ### JSON-stat
 
@@ -76,34 +75,8 @@ Please note that while PxStat follows the same mandatory requirements set in the
 "TLIST(D1)" | Use for daily|
  </details>
 
-
-### RDF (work in progress)   
-
-    The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model. It has come to be used as a general method for conceptual description or
-    modeling of information that is implemented in web resources, using a variety of syntax notations and data serialization formats. It is also used in knowledge management applications.
-    RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was published in 2004, the RDF 1.1 specification in 2014
-  
-
- * The RDF Data Cube Vocabulary: [The RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/)  
- * The RDF W3C: [The RDF W3C](https://www.w3.org/RDF/) 
- * The RDF Wiki: [The RDF Wiki](https://en.wikipedia.org/wiki/Resource_Description_Framework)  
-
-### JSON   
-JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is based on a subset of the JavaScript Programming Language,
-    Standard ECMA-262 3rd Edition - December 1999. JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java,
-    JavaScript, Perl, Python, and many others.   
-
- * JSON: [JSON](http://www.json.org/)
- * JSON Wiki: [JSON Wiki](https://en.wikipedia.org/wiki/JSON)  
-
-### JSON-RPC   
-JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol encoded in JSON. It is a very simple protocol (and very similar to XML-RPC), defining only a few data
-    types
-    and commands. JSON-RPC allows for notifications (data sent to the server that does not require a response) and for multiple calls to be sent to the server which may be answered out of order  
-
- * JSON-RPC: [JSON-RPC](https://www.jsonrpc.org/)  
- * JSON-RPC 2.0 Specification: [JSON-RPC 2.0 Specification](https://www.jsonrpc.org/specification) 
- * JSON-RPC Wiki: [JSON-RPC Wiki](https://en.wikipedia.org/wiki/JSON-RPC)  
+### XLSX   
+XLSX is the [Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML) standard used by any modern spreadsheet software such as _Microsoft Excel_, _Google Sheets_, _Open Office_, _Libre Office_,  etc...
 
 ### GeoJSON   
 GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on JSON, the JavaScript Object Notation.
@@ -111,3 +84,15 @@ GeoJSON is an open standard format designed for representing simple geographical
 
  * GeoJSON: [GeoJSON](https://geojson.org/) 
  * GeoJSON Wiki: [GeoJSON Wiki](https://en.wikipedia.org/wiki/GeoJSON) 
+
+### RDF `work in progress`
+
+The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model. 
+
+It has come to be used as a general method for conceptual description or modelling of information that is implemented in web resources, using a variety of syntax notations and data serialisation formats. It is also used in knowledge management applications. 
+
+RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was published in 2004, the RDF 1.1 specification in 2014
+  
+ * The RDF Data Cube Vocabulary: [The RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/)  
+ * The RDF W3C: [The RDF W3C](https://www.w3.org/RDF/) 
+ * The RDF Wiki: [The RDF Wiki](https://en.wikipedia.org/wiki/Resource_Description_Framework)  
