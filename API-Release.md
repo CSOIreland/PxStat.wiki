@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Release](API-Release)
 
-### The API **Release** These APIs are concerned with reading and amending Releases. Methods list with Parameters and  Return examples.
-
 ## Read
 
 Reads a Release. The view is restricted based on User Group membership. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
