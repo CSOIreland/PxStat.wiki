@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Logging](API-Logging)
 
-### The API **Logging** are used to read Application Logging's. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads logging entries. Logging entries level is defined by deployment environment (All – Log everything
