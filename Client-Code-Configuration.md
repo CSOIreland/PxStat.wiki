@@ -1,4 +1,4 @@
-[Home](Home) / [Configuration](Configuration) / [Client](Client-Configuration)
+[Home](Home) / [Configuration](Configuration) / [Client Code](Client-Code-Configuration)
 
 ### `/index.html` **Configuration** file.
 `/index.html` is the entry page for application (https://domain.name/index.html#)
