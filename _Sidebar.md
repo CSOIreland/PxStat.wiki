@@ -99,7 +99,6 @@
   * [Developer Tools](Developer-Tools)
   * Client Tier
     * [Folder Structure](Client-Folder-Structure)
-    * [Resources](Client-Resources)
     * [Application Entity Example](Client-Application-Entity-Example)
     * [Making an API Request](Client-Making-an-API-Request)
     * [AJAX Request](Client-AJAX-Request)
