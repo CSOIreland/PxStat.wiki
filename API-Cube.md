@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Cube](API-Cube)
 
-### Cube APIs are used for reading data and metadata. The API Cube Methods list with Parameters, Return examples.
+Cube APIs are used for reading data and metadata. 
 
 ## ReadCollection
 
