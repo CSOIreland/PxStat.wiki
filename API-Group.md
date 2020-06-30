@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Group](API-Group)
 
-### The API **Group** Group APIs enable control over application user groups. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads the user Groups. If no Group Code `GrpCode `parameter is supplied then all Groups will be returned. If a Group Code `GrpCode `is supplied then only that Group will be returned
