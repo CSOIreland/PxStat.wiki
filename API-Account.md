@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-### The API **Account** The Account APIs control the access to the application. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads Account - If a CcnUsername parameter is supplied then details for that user will be returned.
