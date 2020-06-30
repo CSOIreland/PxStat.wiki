@@ -2,6 +2,8 @@
 
 ## How to configure and customise the Server Interface
 
+The Server configuration is stored and managed under the **Server Tier**.
+
 ### `/Static.config`
 The `Static.config` file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
