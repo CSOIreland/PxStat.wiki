@@ -158,10 +158,3 @@
     * [Products](EUG-Keyword-Product)
     * [Releases](EUG-Keyword-Release) 
  </details>
-
-<details>
-<summary>Data Formats</summary>
-
-  * [PX](Px-Data-Format)  
-
- </details>
