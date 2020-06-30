@@ -1,7 +1,5 @@
 [Home](Home) / [API](API) / [Format](API-Format)
 
-### The API **Format** APIs to control  reading Formats. Methods list with Parameters and Return examples.
-
 ## Read
 
 Reads a Format entry. If no parameters are sent then all Formats will be returned. Otherwise the API will return the Formats corresponding to the parameter(s) that are sent.
