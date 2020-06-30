@@ -1,6 +1,7 @@
 [Home](Home) / [Configuration](Configuration) / [Client Code](Client-Code-Configuration)
 
 ### How to configure and customise the Client Interface
+The Client configuration is stored and managed under the **Client Tier**.
 
 ### `/config` 
 * `config.json`
