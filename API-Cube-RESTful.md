@@ -171,6 +171,7 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 
 
 <hr>
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
 
 ## ReadMetadata
 
@@ -191,6 +192,6 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 }
 ```
 
-**Return:** Metadata in JSON-stat format. (`JSON-stat` or `PX` or `csv`)
+**Return:** Metadata in JSON-stat format.
 
 <hr>
