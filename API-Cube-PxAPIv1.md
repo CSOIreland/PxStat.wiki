@@ -1,5 +1,7 @@
 [Home](Home) / [API](API) / [Cube `PxAPIv1`](API-Cube-PxAPIv1)
 
+This page contains the JSON-RPC versions of the Cube methods. For the RestFul methods, please go to 
+
 ## ReadCollection
 
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
