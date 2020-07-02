@@ -287,7 +287,7 @@ Format object:
 }
 ```
 
-**Return:** Metadata in JSON-stat format. (`JSON-stat` or `PX` or `csv`)
+**Return:** Metadata in JSON-stat format. 
 
 <hr>
 
@@ -429,4 +429,4 @@ Format object:
 }
 ```
 
-**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` 
