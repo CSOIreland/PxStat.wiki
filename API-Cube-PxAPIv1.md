@@ -234,7 +234,7 @@ An example request call with the parameter:
 }
 ```
 
-**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
 
 <hr>
 
@@ -375,7 +375,7 @@ Format:
 }
 ```
 
-**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
 
 <hr>
 
@@ -429,4 +429,4 @@ Format object:
 }
 ```
 
-**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
