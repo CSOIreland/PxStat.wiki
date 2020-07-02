@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Cube `PxAPIv1`](API-Cube-PxAPIv1)
 
-This page contains the JSON-RPC versions of the Cube methods. For the RestFul methods, please go to API-Cube-RESTful
+This page contains the JSON-RPC versions of the Cube methods. For the RestFul methods, please go to the [RESTful page](API-Cube-RESTful)
 
 ## ReadCollection
 
