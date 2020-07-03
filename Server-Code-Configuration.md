@@ -79,7 +79,7 @@ A config item is returned in code by the following example:
 |analytic.read-referrer-item-limit|When listing Referrers in Analytics, show any number more than this as "Other"|Integer|
 |analytic.referrer-not-applicable|Abbreviation for "Not Applicable"|String|
 |search.search-word-multiplier|Search weighting for search terms. A higher number will result in a higher score when a search term is found.|Int|
-|search.synonym-multiplier|Search weighting for synonyms of search terms. A higher number will result in a higher score when a search term is found.|Int|
+|search.synonym-multiplier|Search weighting for synonyms of search terms. A higher number will result in a higher score when a synonym of a search term is found.|Int|
 
 ### `/web.config`
 
