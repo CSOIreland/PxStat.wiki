@@ -1,4 +1,6 @@
-[Home](Home) / [API](API) / [Cube](API-Cube)
+[Home](Home) / [API](API) / [Cube `JSON-RPC`](API-Cube)
+
+This page contains the JSON-RPC versions of the Cube methods. For the RESTful methods, please go to the [RESTful page](API-Cube-RESTful) for Cube.
 
 ## ReadCollection
 
@@ -232,7 +234,7 @@ An example request call with the parameter:
 }
 ```
 
-**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
 
 <hr>
 
@@ -285,7 +287,7 @@ Format object:
 }
 ```
 
-**Return:** Metadata in JSON-stat format. (`JSON-stat` or `PX` or `csv`)
+**Return:** Metadata in JSON-stat format. 
 
 <hr>
 
@@ -373,7 +375,7 @@ Format:
 }
 ```
 
-**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
 
 <hr>
 
@@ -427,4 +429,4 @@ Format object:
 }
 ```
 
-**Return:** `JSON-stat` or `PX` or `csv` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` 
