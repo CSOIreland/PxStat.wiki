@@ -19,6 +19,87 @@ apps or open data initiatives, that has been designed for all kinds of dissemina
 * The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT)](https://github.com/badosa/JSON-stat)
 * JSON-stat Example: [JSON-stat Example](https://json-stat.org/samples/oecd.json)    
 
+ <details>
+<summary><b>JSON-stat - Query Schema</b></summary>
+
+This schema defines JSON-stat as a schema for how data may be queried.
+Please view the [JSON-stat schema](https://json-stat.org/format/schema/2.0/)
+```json
+{
+	"$schema": "http://json-schema.org/draft-04/schema#",
+	"title": "JSON-stat 2.0 Dataset Query Schema",
+	"id": "https://json-stat.org/format/schema/2.0/dataset.query.json",
+	"description": "This is version 1.00 of the JSON-stat 2.0 Dataset Query Schema (2020-02-27 10:55)",
+
+	"definitions": {
+		"strarray": {
+			"type": "array",
+			"items": {
+				"type": "string"
+			},
+			"uniqueItems": true
+		},
+		"version": {
+			"type": "string",
+			"enum": ["2.0"]
+		},
+		"extension": {
+			"type": "object"
+		},
+		"category": {
+			"type": "object",
+			"properties": {
+				"index": {
+					"oneOf":
+					[{
+							"$ref": "#/definitions/strarray"
+						}, {
+							"type": "object",
+							"additionalProperties": {
+								"type": "number"
+							}
+						}
+					]
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"type": "object",
+	"properties": {
+		"class": {
+			"type": "string",
+			"enum": ["query"]
+		},
+		"version": {
+			"$ref": "#/definitions/version"
+		},
+		"extension": {
+			"$ref": "#/definitions/extension"
+		},
+		"id": {
+			"$ref": "#/definitions/strarray"
+		},
+		"dimension": {
+			"type": "object",
+			"additionalProperties": {
+				"type": "object",
+				"properties": {
+					"category": {
+						"$ref": "#/definitions/category"
+					}
+				},
+				"additionalProperties": false,
+				"required": ["category"]
+			}
+		}
+	},
+	"additionalProperties": false,
+	"required": ["version", "class", "id", "dimension"]
+}
+```
+ </details>
+
 ### CSV  
 CSV (Comma Separated Values) is a simple file format used to store tabular data, such as a spreadsheet
     or database.   
@@ -32,7 +113,7 @@ The latest version is [PX 2013](https://github.com/CSOIreland/PxStat/files/34758
 Please note that while PxStat follows the same mandatory requirements set in the PX 2013 format, there are some additional requirements and restrictions as outlined below.
 
  <details>
-<summary>Requirements</summary>
+<summary><b>PX Requirements</b></summary>
 
 | Name |  Required| Default Value| Description | Language Specific | Example |
 | :--- | :--- | :--- | :--- |  :--- | :--- | 
