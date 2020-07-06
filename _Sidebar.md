@@ -52,8 +52,6 @@
   * [Reason Release](Reason-Release)
   * [Classification](API-Classification)
   * [Compare](API-Compare)
-* Schemas
-  * [Schemas](Schemas)
 * Security
   * [Account](API-Account)
   * [Active Directory](API-Active-Directory)
