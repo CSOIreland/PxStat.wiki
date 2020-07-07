@@ -93,7 +93,6 @@
 <summary>Developer</summary>
 
   * [Home](Developer)
-  * [Data Formats](Data-Formats)
   * [Developer Tools](Developer-Tools)
   * Client Tier
     * [Folder Structure](Client-Folder-Structure)
