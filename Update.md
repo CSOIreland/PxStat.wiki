@@ -2,7 +2,10 @@
 
 Here you can find the following information about how to **Update**:
 
-* [Home (this page)](Update)
-* [Client Code](Update-Client-code)
-* [Server Code](Update-Server-code)
-* [Database](Update-Database)
+* #### [Home (this page)](Update)
+* #### [Client Code](Update-Client-code)
+Updating Client code
+* #### [Server Code](Update-Server-code)
+Updating Server code
+* #### [Database](Update-Database)
+Updating Database entities
