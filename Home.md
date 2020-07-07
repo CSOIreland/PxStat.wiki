@@ -13,10 +13,10 @@ Here you can find the following information about the system:
   Details of all Private APIs for developers and Public APIs for end-users by using `JSON-PRC`, `RESTful` and `PxAPIv1.0` endpoints.
 * #### [Developer](Developer)
   Technical information for developers who wish to deep dive into the code
-* #### [Data Formats](Data-Formats) 
-  Get to know about the various data formats and standards offered by system
 * #### [End-User Guide](End-User-Guide) 
   General information about the end-user interface
+* #### [Data Formats](Data-Formats) 
+  Get to know about the various data formats and standards offered by system
 
 
 Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
