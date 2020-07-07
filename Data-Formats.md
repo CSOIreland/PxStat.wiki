@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Data Formats](Data-Formats)
+[Home](Home) /  [Data Formats](Data-Formats)
 
 List of implemented data and meta-data formats:
 *  JSON-stat
