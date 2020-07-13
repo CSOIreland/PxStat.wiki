@@ -189,8 +189,7 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 * format_version - The version of the format_type
 * language - If no language is supplied, the default language is assumed.
 
-}
-```
+
 
 **Return:** Metadata in JSON-stat format.
 
