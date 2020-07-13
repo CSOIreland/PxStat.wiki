@@ -604,3 +604,14 @@ A JSON-stat object is returned, see below:
     "id": null
 }
 ```
+
+## Logging
+
+The following data is retained by the system as part of the API read process:
+
+* All HTTP logs
+* IP address of caller
+* Parameters of the call
+* Data for analysis, e.g. browser type, operating system etc
+* Date and time
+
