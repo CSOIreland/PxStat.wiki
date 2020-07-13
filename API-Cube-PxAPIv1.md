@@ -263,6 +263,206 @@ The call shown below will return the metadata for a table The data is formatted 
 
 
 **/pxapiv1/language/subject/product/table**
+
 Output example for /pxapiv1/en/4/C2016P3/TSA02
 ```json
+
+{
+    "jsonrpc": "2.0",
+    "result": {
+        "class": "dataset",
+        "dimension": {
+            "STATISTIC": {
+                "category": {
+                    "index": [
+                        "TSA02C1",
+                        "TSA02C2",
+                        "TSA02C3"
+                    ],
+                    "label": {
+                        "TSA02C1": "Trade Price Index for Imports (Base 2010=100)",
+                        "TSA02C2": "Trade Price Index for Exports (Base 2010=100)",
+                        "TSA02C3": "Terms of Trade Index (Base 2010=100)"
+                    },
+                    "unit": {
+                        "TSA02C1": {
+                            "decimals": 1,
+                            "label": "Base 2010=100",
+                            "position": "end"
+                        },
+                        "TSA02C2": {
+                            "decimals": 1,
+                            "label": "Base 2010=100",
+                            "position": "end"
+                        },
+                        "TSA02C3": {
+                            "decimals": 1,
+                            "label": "Base 2010=100",
+                            "position": "end"
+                        }
+                    }
+                },
+                "label": "Statistic"
+            },
+            "TLIST(A1)": {
+                "category": {
+                    "index": [
+                        "2016",
+                        "2017",
+                        "2018",
+                        "2019"
+                    ],
+                    "label": {
+                        "2016": "2016",
+                        "2017": "2017",
+                        "2018": "2018",
+                        "2019": "2019"
+                    }
+                },
+                "label": "Year"
+            },
+            "AASTATE": {
+                "category": {
+                    "index": [
+                        "-"
+                    ],
+                    "label": {
+                        "-": "State"
+                    }
+                },
+                "label": "State"
+            }
+        },
+        "extension": {
+            "matrix": "TSA02",
+            "reasons": [],
+            "language": {
+                "code": "en",
+                "name": "English"
+            },
+            "contact": {
+                "name": "John Carroll",
+                "email": "john.carroll@cso.ie",
+                "phone": ""
+            },
+            "subject": {
+                "code": 11,
+                "value": "Business Expenditure on Research and Development"
+            },
+            "product": {
+                "code": "BERD",
+                "value": "BERD Region"
+            },
+            "official": true,
+            "copyright": {
+                "name": "Central Statistics Office, Ireland",
+                "code": "CSO",
+                "href": "https://www.cso.ie"
+            },
+            "exceptional": true,
+            "reservation": false,
+            "archive": false,
+            "analytical": false,
+            "dependency": false
+        },
+        "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/2.0/en",
+        "id": [
+            "STATISTIC",
+            "TLIST(A1)",
+            "AASTATE"
+        ],
+        "label": "Merchandise Trade Price Indices",
+        "link": {
+            "alternate": [
+                {
+                    "type": "text/csv",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/CSV/1.0/en"
+                },
+                {
+                    "type": "application/json",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/1.0/en"
+                },
+                {
+                    "type": "text/plain",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/PX/2013/en"
+                },
+                {
+                    "type": "application/base64",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/XLSX/2007/en"
+                }
+            ]
+        },
+        "note": [],
+        "role": {
+            "metric": [
+                "STATISTIC"
+            ],
+            "time": [
+                "TLIST(A1)"
+            ]
+        },
+        "size": [
+            3,
+            4,
+            1
+        ],
+        "updated": "2020-07-08T11:51:48.437Z",
+        "value": [],
+        "version": "2.0"
+    },
+    "id": null
+}
+```
+
+## Read Table Data 
+The call shown below will return the data for a table. The query object enables us to filter the data by any combination of dimension value or values.
+The query will exist either as a Query Definition at the end of the url (e.g. a GET request) or in the Request Body (e.g. a POST request).
+
+For details of the Query object, please see [Data Formats](Data-Formats)
+
+GET Request
+**/pxapiv1/language/subject/product/table?query={query}**
+
+An example of a query included in the Query Definition is:
+
+
+					/pxapiv1/en/4/C2016P3/TSA02/?query={"class": "query",
+					"id": [
+						"STATISTIC",
+						"TLIST(A1)"
+					],
+					"dimension": {
+						"STATISTIC": {
+							"category": {
+								"index": [
+									"TSA02C3"
+								]
+							}
+						},
+						"TLIST(A1)": {
+							"category": {
+								"index": [
+									"2019",
+									"2018"
+								]
+							}
+						}
+					},
+					"extension": {
+						"language": {
+							"code": "en"
+						},
+						"format": {
+							"type": "JSON-stat",
+							"version": "2.0"
+						},
+						"matrix": "TSA02"
+					},
+					"version": "2.0"
+				}
+			}
+                  }
+        
+Alternatively, we can make the call as /pxapiv1/en/4/C2016P3/TSA02/ while including the query in the body of the Request.
+
 
