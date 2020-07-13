@@ -407,7 +407,6 @@ Output example for /pxapiv1/en/4/C2016P3/TSA02
             1
         ],
         "updated": "2020-07-08T11:51:48.437Z",
-        "value": [],
         "version": "2.0"
     },
     "id": null
@@ -465,4 +464,143 @@ An example of a query included in the Query Definition is:
         
 Alternatively, we can make the call as /pxapiv1/en/4/C2016P3/TSA02/ while including the query in the body of the Request.
 
+In the example below, we want to filter as follows:
+* Only data for STATISTIC with code TSA02C3 (1 item)
+* Only data for TLIST(A1) with codes 2018 and 2019 (2 items)
+* Looking at the metadata tells us there's another dimen sion called AASTATE. However, as we want all values of AASTATE, we do not include a filter for this dimension. There is 1 item in this dimension
 
+The total number of datapoints returned will be 1 x 2 x 1, i.e. 2 datapoints. The ordering is per the metadata, i.e. STATISTIC, TLIST(A1), AASTATE.
+
+A JSON-stat object is returned, see below:
+```json
+{
+    "jsonrpc": "2.0",
+    "result": {
+        "class": "dataset",
+        "dimension": {
+            "STATISTIC": {
+                "category": {
+                    "index": [
+                        "TSA02C3"
+                    ],
+                    "label": {
+                        "TSA02C3": "Terms of Trade Index (Base 2010=100)"
+                    },
+                    "unit": {
+                        "TSA02C3": {
+                            "decimals": 1,
+                            "label": "Base 2010=100",
+                            "position": "end"
+                        }
+                    }
+                },
+                "label": "Statistic"
+            },
+            "TLIST(A1)": {
+                "category": {
+                    "index": [
+                        "2018",
+                        "2019"
+                    ],
+                    "label": {
+                        "2018": "2018",
+                        "2019": "2019"
+                    }
+                },
+                "label": "Year"
+            },
+            "AASTATE": {
+                "category": {
+                    "index": [
+                        "-"
+                    ],
+                    "label": {
+                        "-": "State"
+                    }
+                },
+                "label": "State"
+            }
+        },
+        "extension": {
+            "matrix": "TSA02",
+            "reasons": [],
+            "language": {
+                "code": "en",
+                "name": "English"
+            },
+            "contact": {
+                "name": "John Carroll",
+                "email": "john.carroll@cso.ie",
+                "phone": ""
+            },
+            "subject": {
+                "code": 11,
+                "value": "Business Expenditure on Research and Development"
+            },
+            "product": {
+                "code": "BERD",
+                "value": "BERD Region"
+            },
+            "official": true,
+            "copyright": {
+                "name": "Central Statistics Office, Ireland",
+                "code": "CSO",
+                "href": "https://www.cso.ie"
+            },
+            "exceptional": true,
+            "reservation": false,
+            "archive": false,
+            "analytical": false,
+            "dependency": false
+        },
+        "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/2.0/en",
+        "id": [
+            "STATISTIC",
+            "TLIST(A1)",
+            "AASTATE"
+        ],
+        "label": "Merchandise Trade Price Indices",
+        "link": {
+            "alternate": [
+                {
+                    "type": "text/csv",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/CSV/1.0/en"
+                },
+                {
+                    "type": "application/json",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/1.0/en"
+                },
+                {
+                    "type": "text/plain",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/PX/2013/en"
+                },
+                {
+                    "type": "application/base64",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/XLSX/2007/en"
+                }
+            ]
+        },
+        "note": [],
+        "role": {
+            "metric": [
+                "STATISTIC"
+            ],
+            "time": [
+                "TLIST(A1)"
+            ]
+        },
+        "size": [
+            1,
+            2,
+            1
+        ],
+        "updated": "2020-07-08T11:51:48.437Z",
+        "value": [
+            99.6,
+            103.0
+        ],
+        "version": "2.0"
+    },
+    "id": null
+}
+```
