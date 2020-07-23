@@ -7,7 +7,7 @@ If the ISO Language Code `LngIsoCode` parameter is supplied then the API will re
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Power User`  
+**Privilege :** `Public` 
 
 **Method:** `PxStat.System.Navigation.Subject_API.Read`
 
