@@ -106,172 +106,56 @@ text: "Profile 1 - Housing in Ireland"
 | :--- | :--- | :--- | 
 |`id`  | String|Subject Identifier  |
 |`type` |String | 'l' in the case of a Product|
-|`text` |String| Name of the subject |
+|`text` |String| Name of the Product|
 
 ## Read Collection for Product
-The call shown below will return a list of live tables for a given Product. The data is formatted as a JSON-stat Collection object. For details of the Collection object, see https://json-stat.org/format/schema/2.0/collection.json
+The call shown below will return a list of live tables for a given Product. 
 
 
-**/pxapiv1/language/subject/product**
-Output example for /pxapiv1/en/4/C2016P3
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject/product**
+Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3
 ```json
+[
 {
-    "jsonrpc": "2.0",
-    "result": {
-        "class": "collection",
-        "link": {
-            "item": [
-                {
-                    "dimension": {
-                        "STATISTIC": {
-                            "category": {},
-                            "label": "STATISTIC"
-                        },
-                        "TLIST(A1)": {
-                            "category": {
-                                "index": [
-                                    "2011",
-                                    "2016"
-                                ],
-                                "label": {
-                                    "2011": "2011",
-                                    "2016": "2016"
-                                }
-                            },
-                            "label": "Census Year"
-                        },
-                        "C02": {
-                            "category": {},
-                            "label": "Age of youngest child"
-                        },
-                        "C01": {
-                            "category": {},
-                            "label": "Electoral Division"
-                        }
-                    },
-                    "extension": {
-                        "copyright": {
-                            "name": "Central Statistics Office, Ireland",
-                            "code": "CSO",
-                            "href": "https://www.cso.ie"
-                        },
-                        "exceptional": true,
-                        "language": {
-                            "code": "en",
-                            "name": "English"
-                        },
-                        "matrix": "SAPTHM4TBL4"
-                    },
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/2.0/en",
-                    "id": [
-                        "TLIST(A1)"
-                    ],
-                    "label": "Families by age of youngest child",
-                    "link": {
-                        "alternate": [
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/CSV/1.0/en"
-                            },
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/1.0/en"
-                            },
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/PX/2013/en"
-                            },
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/XLSX/2007/en"
-                            }
-                        ]
-                    },
-                    "role": {
-                        "metric": [
-                            "STATISTIC"
-                        ],
-                        "time": [
-                            "TLIST(A1)"
-                        ]
-                    },
-                    "size": [],
-                    "updated": "2020-01-22T14:54:39.680Z"
-                },
-                {
-                    "dimension": {
-                        "STATISTIC": {
-                            "category": {},
-                            "label": "STATISTIC"
-                        },
-                        "TLIST(A1)": {
-                            "category": {
-                                "index": [
-                                    "2016",
-                                    "2011"
-                                ],
-                                "label": {
-                                    "2016": "2016",
-                                    "2011": "2011"
-                                }
-                            },
-                            "label": "Census year"
-                        },
-                        "C01": {
-                            "category": {},
-                            "label": "Electoral Division"
-                        },
-                        "C02": {
-                            "category": {},
-                            "label": "Number of children born"
-                        }
-                    },
-                    "extension": {
-                        "copyright": {
-                            "name": "Central Statistics Office, Ireland",
-                            "code": "CSO",
-                            "href": "https://www.cso.ie"
-                        },
-                        "exceptional": true,
-                        "language": {
-                            "code": "en",
-                            "name": "English"
-                        },
-                        "matrix": "SAPTHM4TBL6"
-                    },
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/1.0/en",
-                    "id": [
-                        "TLIST(A1)"
-                    ],
-                    "label": "Females aged 20 years or over by number of children born",
-                    "link": {
-                        "alternate": [
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/CSV/1.0/en"
-                            },
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/PX/2013/en"
-                            },
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/XLSX/2007/en"
-                            },
-                            {
-                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/2.0/en"
-                            }
-                        ]
-                    },
-                    "role": {
-                        "metric": [
-                            "STATISTIC"
-                        ],
-                        "time": [
-                            "TLIST(A1)"
-                        ]
-                    },
-                    "size": [],
-                    "updated": "2020-01-23T9:36:48.480Z"
-                }
-             }
-         }
-    }
+id: "E3002ENOnly",
+type: "t",
+text: "Population 2011 to 2016"
+},
+{
+id: "CENSUS2",
+type: "t",
+text: "Population by local gov districts"
+},
+{
+id: "AHM04",
+type: "t",
+text: "Agricultural Input and Output Price Indices (Base 2015=100)"
+},
+{
+id: "AHM04DR123",
+type: "t",
+text: "Agricultural Input and Output Price Indices (Base 2015=100)"
+},
+{
+id: "LIAMTESTFNA08",
+type: "t",
+text: "Foreign Nationals in Employment (Number)"
+},
+{
+id: "LIAMTESTPEC18",
+type: "t",
+text: "Projected Annual Births"
 }
+]
 ```
+
+**Table:**
+
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`id`  | String|Table Identifier  |
+|`type` |String | 't' in the case of a Table|
+|`text` |String| Name of the Table|
 
 ## Read Metadata of a Table 
 The call shown below will return the metadata for a table The data is formatted as a JSON-stat object. This is equivalent to a standard JSON-stat object except without the data.
