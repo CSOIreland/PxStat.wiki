@@ -12,7 +12,7 @@ The PxAPIvi interface uses a REST-like endpoint to return data and metadata. The
 
 The format of the Request url is as follows:
 
-**/pxapiv1/language/[subject]/[product]/[table]/?[query definition]**
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/{language}/[subject]/[product]/[table]/?[query definition]**
 
 Optional parameters are shown in square brackets, however if an optional parameter is included then all of the preceding parameters must be included as well. The number of parameters included will define the nature of the returned data.
 
@@ -25,73 +25,88 @@ The "language" parameter in this case represents the user's preferred language. 
 
 The language parameter must conform to the ISO 639-1 code, e.g. English="en", Irish="ga", Swedish="sv" etc.
 
-Output example for /pxapiv1/en/:
+Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/:
 ```json
+
+[
 {
-    "jsonrpc": "2.0",
-    "result": [
-        {
-            "SbjCode": 11,
-            "SbjValue": "Business Expenditure on Research and Development",
-            "PrcCount": 1
-        },
-        {
-            "SbjCode": 4,
-            "SbjValue": "Census 2016",
-            "PrcCount": 4
-        }
+id: "11",
+type: "l",
+text: "Business Expenditure on Research and Development"
+},
+{
+id: "4",
+type: "l",
+text: "Census 2016"
+},
+{
+id: "7",
+type: "l",
+text: "jcsubject"
+},
+{
+id: "8",
+type: "l",
+text: "LMNEW"
+},
+{
+id: "3",
+type: "l",
+text: "Prices"
+},
+{
+id: "2",
+type: "l",
+text: "RPSubject"
 }
+]
+
 ```
 
 **Subject:**
 
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
-|`SbjCode`  | Int|Subject Identifier  |
-|`SbjValue` |String |  Name of the subject |
-|`PrcCount` |Int|  Number of Products associated with this Subject |
+|`id`  | String|Subject Identifier  |
+|`type` |String | 'l' in the case of a Subject  |
+|`text` |String| Name of the subject |
 
 ## Read Products
 The call shown below will return a list of valid live Products for a given Subject:
 
-**/pxapiv1/language/subject**
-Output example for /pxapiv1/en/4:
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject**
+Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4:
 ```json
+[
 {
-    "jsonrpc": "2.0",
-    "result": [
-        {
-            "PrcCode": "C2016P3",
-            "PrcValue": "Profile 3 - An Age Profile of Ireland",
-            "SbjCode": 4,
-            "SbjValue": "Census 2016",
-            "PrcReleaseCount": 29
-        },
-        {
-            "PrcCode": "CODE2",
-            "PrcValue": "Profile 1 - Housing in Ireland",
-            "SbjCode": 4,
-            "SbjValue": "Census 2016",
-            "PrcReleaseCount": 2
-        },
-        {
-            "PrcCode": "CODE3",
-            "PrcValue": "Profile 1 - Housing in Ireland",
-            "SbjCode": 4,
-            "SbjValue": "Census 2016",
-            "PrcReleaseCount": 0
-        }
+id: "C2016P3",
+type: "l",
+text: "Profile 3 - An Age Profile of Ireland"
+},
+{
+id: "CODE2",
+type: "l",
+text: "Profile 1 - Housing in Ireland"
+},
+{
+id: "CODE3",
+type: "l",
+text: "Profile 1 - Housing in Ireland"
+},
+{
+id: "CP1HII",
+type: "l",
+text: "Profile 1 - Housing in Ireland"
 }
+]
 ```
 **Product:**
 
 | Name | Type | Description  |
 | :--- | :--- | :--- | 
-|`PrcCode`  | String|Product Identifier  |
-|`PrcValue` |String |  Name of the Product|
-|`SbjCode`  | Int|Subject Identifier  |
-|`SbjValue` |String |  Name of the subject |
-|`PrcReleaseCount` |Int| Count of live tables associated with this Product|
+|`id`  | String|Subject Identifier  |
+|`type` |String | 'l' in the case of a Product|
+|`text` |String| Name of the subject |
 
 ## Read Collection for Product
 The call shown below will return a list of live tables for a given Product. The data is formatted as a JSON-stat Collection object. For details of the Collection object, see https://json-stat.org/format/schema/2.0/collection.json
