@@ -6,7 +6,7 @@ The PxAPIvi interface uses a REST-like endpoint to return data and metadata. The
 * Available Products for a Subject
 * Current data tables for a Product
 * Metadata for a table
-* Data for a table. This will require a query object being passed, either as a Query Definition (i.e. in the url of a GET request) or in the Request Body (in the case of a POST request). The query will filter the data to be returned.
+* Data for a table. This will require a query object being passed, as a Query Definition . The query will filter the data to be returned.
 
 ## Request url
 
@@ -236,8 +236,8 @@ elimination: false
 
 **Metadata:**
 The metadata consists of: 
-"title" : String value of the table title
-Array of "variables" - see below. A variable is a representation of a dimension including its dimension items.
+* "title" : String value of the table title
+* Array of "variables" - see below. A variable is a representation of a dimension including its dimension items.
 
 **Variable:**
 | Name | Type | Description  |
