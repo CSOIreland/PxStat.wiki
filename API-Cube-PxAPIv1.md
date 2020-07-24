@@ -251,8 +251,6 @@ Array of "variables" - see below. A variable is a representation of a dimension 
 The call shown below will return the data for a table. The query object enables us to filter the data by any combination of dimension value or values.
 The query will exist either as a Query Definition at the end of the url (e.g. a GET request) or in the Request Body (e.g. a POST request).
 
-For details of the Query object, please see [Data Formats](Data-Formats)
-
 GET Request
 **/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject/product/table?query={query}**
 for example:
@@ -270,10 +268,10 @@ for example:
 |`format`  | String|The required format of the output|
 
 **Allowed values of format**
-json-stat - returns the data in JSON-stat 2.0 format
-csv - returns the data in csv format
-xlsx - returns the data in xlsx format
-px- returns the data in PX 2013 format
+* json-stat - returns the data in JSON-stat 2.0 format
+* csv - returns the data in csv format
+* xlsx - returns the data in xlsx format
+* px- returns the data in PX 2013 format
 
 **Query:**
 | Name | Type | Description  |
