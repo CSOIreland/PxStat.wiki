@@ -158,159 +158,94 @@ text: "Projected Annual Births"
 |`text` |String| Name of the Table|
 
 ## Read Metadata of a Table 
-The call shown below will return the metadata for a table The data is formatted as a JSON-stat object. This is equivalent to a standard JSON-stat object except without the data.
+The call shown below will return the metadata for a table 
 
 
-**/pxapiv1/language/subject/product/table**
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject/product/table**
 
 Output example for /pxapiv1/en/4/C2016P3/TSA02
 ```json
-
 {
-    "jsonrpc": "2.0",
-    "result": {
-        "class": "dataset",
-        "dimension": {
-            "STATISTIC": {
-                "category": {
-                    "index": [
-                        "TSA02C1",
-                        "TSA02C2",
-                        "TSA02C3"
-                    ],
-                    "label": {
-                        "TSA02C1": "Trade Price Index for Imports (Base 2010=100)",
-                        "TSA02C2": "Trade Price Index for Exports (Base 2010=100)",
-                        "TSA02C3": "Terms of Trade Index (Base 2010=100)"
-                    },
-                    "unit": {
-                        "TSA02C1": {
-                            "decimals": 1,
-                            "label": "Base 2010=100",
-                            "position": "end"
-                        },
-                        "TSA02C2": {
-                            "decimals": 1,
-                            "label": "Base 2010=100",
-                            "position": "end"
-                        },
-                        "TSA02C3": {
-                            "decimals": 1,
-                            "label": "Base 2010=100",
-                            "position": "end"
-                        }
-                    }
-                },
-                "label": "Statistic"
-            },
-            "TLIST(A1)": {
-                "category": {
-                    "index": [
-                        "2016",
-                        "2017",
-                        "2018",
-                        "2019"
-                    ],
-                    "label": {
-                        "2016": "2016",
-                        "2017": "2017",
-                        "2018": "2018",
-                        "2019": "2019"
-                    }
-                },
-                "label": "Year"
-            },
-            "AASTATE": {
-                "category": {
-                    "index": [
-                        "-"
-                    ],
-                    "label": {
-                        "-": "State"
-                    }
-                },
-                "label": "State"
-            }
-        },
-        "extension": {
-            "matrix": "TSA02",
-            "reasons": [],
-            "language": {
-                "code": "en",
-                "name": "English"
-            },
-            "contact": {
-                "name": "John Carroll",
-                "email": "john.carroll@cso.ie",
-                "phone": ""
-            },
-            "subject": {
-                "code": 11,
-                "value": "Business Expenditure on Research and Development"
-            },
-            "product": {
-                "code": "BERD",
-                "value": "BERD Region"
-            },
-            "official": true,
-            "copyright": {
-                "name": "Central Statistics Office, Ireland",
-                "code": "CSO",
-                "href": "https://www.cso.ie"
-            },
-            "exceptional": true,
-            "reservation": false,
-            "archive": false,
-            "analytical": false,
-            "dependency": false
-        },
-        "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/2.0/en",
-        "id": [
-            "STATISTIC",
-            "TLIST(A1)",
-            "AASTATE"
-        ],
-        "label": "Merchandise Trade Price Indices",
-        "link": {
-            "alternate": [
-                {
-                    "type": "text/csv",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/CSV/1.0/en"
-                },
-                {
-                    "type": "application/json",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/1.0/en"
-                },
-                {
-                    "type": "text/plain",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/PX/2013/en"
-                },
-                {
-                    "type": "application/base64",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/XLSX/2007/en"
-                }
-            ]
-        },
-        "note": [],
-        "role": {
-            "metric": [
-                "STATISTIC"
-            ],
-            "time": [
-                "TLIST(A1)"
-            ]
-        },
-        "size": [
-            3,
-            4,
-            1
-        ],
-        "updated": "2020-07-08T11:51:48.437Z",
-        "version": "2.0"
-    },
-    "id": null
+title: "Persons aged 25-64 who participated in non-formal education (%)",
+variables: [
+{
+code: "Statistic",
+text: "Persons aged 25-64 who participated in non-formal education (%)",
+values: [
+"740f2ad00b408b25fc5659da7b301cd2"
+],
+elimination: false
+},
+{
+code: "TLIST(A1)",
+text: "Year",
+values: [
+"2017"
+],
+elimination: false
+},
+{
+code: "C02196V02652",
+text: "Region",
+values: [
+"IE11",
+"IE12",
+"IE13",
+"IE21",
+"IE22",
+"IE23",
+"IE24",
+"IE25"
+],
+elimination: false
+},
+{
+code: "C02199V02655",
+text: "Sex",
+values: [
+"-",
+"1",
+"2"
+],
+elimination: false
+},
+{
+code: "C03459V04182",
+text: "Reason for Participation",
+values: [
+"01",
+"02",
+"03",
+"04",
+"05",
+"06",
+"07",
+"08",
+"09",
+"10",
+"11",
+"12",
+"13",
+"14"
+],
+elimination: false
+}
+]
 }
 ```
+
+**Metadata:**
+The metadata consists of: 
+"title" : String value of the table title
+Array of "variables" - see below. A variable is a representation of a dimension including its dimension items.
+
+**Variable:**
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`code`  | String|Dimension code |
+|`text`  | String|Dimension description  |
+|`values`  | String[]|Array of codes for the dimension items  |
+|`elimination`  | Boolean|Indicates if elimination is used in the table. For PxStat this will always be false|
 
 ## Read Table Data 
 The call shown below will return the data for a table. The query object enables us to filter the data by any combination of dimension value or values.
@@ -319,190 +254,47 @@ The query will exist either as a Query Definition at the end of the url (e.g. a 
 For details of the Query object, please see [Data Formats](Data-Formats)
 
 GET Request
-**/pxapiv1/language/subject/product/table?query={query}**
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject/product/table?query={query}**
+for example:
+/api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/CODE2/E1022?query={"query":[{"code":"STATISTIC","selection":{"filter":"item","values":["E1022C01","E1022C02"]}},{"code":"TLIST(A1)","selection":{"filter":"item","values":["2011","2016"]}}],"response":{"format":"json-stat"}}
 
-An example of a query included in the Query Definition is:
+**Query Definition:**
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`query`  | Array of Query dimensions|Query dimensions|
+|`response`  | response|Description of returned data|
 
+**Response:**
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`format`  | String|The required format of the output|
 
-					/pxapiv1/en/4/C2016P3/TSA02/?query={"class": "query",
-					"id": [
-						"STATISTIC",
-						"TLIST(A1)"
-					],
-					"dimension": {
-						"STATISTIC": {
-							"category": {
-								"index": [
-									"TSA02C3"
-								]
-							}
-						},
-						"TLIST(A1)": {
-							"category": {
-								"index": [
-									"2019",
-									"2018"
-								]
-							}
-						}
-					},
-					"extension": {
-						"language": {
-							"code": "en"
-						},
-						"format": {
-							"type": "JSON-stat",
-							"version": "2.0"
-						},
-						"matrix": "TSA02"
-					},
-					"version": "2.0"
-				}
-			}
-                  }
-        
-Alternatively, we can make the call as /pxapiv1/en/4/C2016P3/TSA02/ while including the query in the body of the Request.
+**Allowed values of format**
+json-stat - returns the data in JSON-stat 2.0 format
+csv - returns the data in csv format
+xlsx - returns the data in xlsx format
+px- returns the data in PX 2013 format
+
+**Query:**
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`code`  | String|Dimension code|
+|`selection`  | selection|Selection description|
+
+**Selection:**
+| Name | Type | Description  |
+| :--- | :--- | :--- | 
+|`filter`  | String|default to 'item'|
+|`values`  | String array|list of item codes|
 
 In the example below, we want to filter as follows:
-* Only data for STATISTIC with code TSA02C3 (1 item)
-* Only data for TLIST(A1) with codes 2018 and 2019 (2 items)
-* Looking at the metadata tells us there's another dimen sion called AASTATE. However, as we want all values of AASTATE, we do not include a filter for this dimension. There is 1 item in this dimension
+* Only data for STATISTIC with code E1022C01 and E1022C02 (2 items)
+* Only data for TLIST(A1) with codes 2011 and 2016 (2 items)
+* Looking at the metadata tells us there's a called C02196V02652. However, as we want all values of C02196V02652, we do not include a filter for this dimension. There are 8 items in this dimension.
+* There is also a dimension called C02699V03267. Again we want all values for this dimension and so we don't include a filter for it. There are 4 items in this dimension.
 
-The total number of datapoints returned will be 1 x 2 x 1, i.e. 2 datapoints. The ordering is per the metadata, i.e. STATISTIC, TLIST(A1), AASTATE.
+The total number of datapoints returned will be 2 x 2 x 8 x 4, i.e. 128 datapoints. The ordering is per the metadata, i.e. STATISTIC, TLIST(A1), C02196V02652, C02699V03267.
 
-A JSON-stat object is returned, see below:
-```json
-{
-    "jsonrpc": "2.0",
-    "result": {
-        "class": "dataset",
-        "dimension": {
-            "STATISTIC": {
-                "category": {
-                    "index": [
-                        "TSA02C3"
-                    ],
-                    "label": {
-                        "TSA02C3": "Terms of Trade Index (Base 2010=100)"
-                    },
-                    "unit": {
-                        "TSA02C3": {
-                            "decimals": 1,
-                            "label": "Base 2010=100",
-                            "position": "end"
-                        }
-                    }
-                },
-                "label": "Statistic"
-            },
-            "TLIST(A1)": {
-                "category": {
-                    "index": [
-                        "2018",
-                        "2019"
-                    ],
-                    "label": {
-                        "2018": "2018",
-                        "2019": "2019"
-                    }
-                },
-                "label": "Year"
-            },
-            "AASTATE": {
-                "category": {
-                    "index": [
-                        "-"
-                    ],
-                    "label": {
-                        "-": "State"
-                    }
-                },
-                "label": "State"
-            }
-        },
-        "extension": {
-            "matrix": "TSA02",
-            "reasons": [],
-            "language": {
-                "code": "en",
-                "name": "English"
-            },
-            "contact": {
-                "name": "John Carroll",
-                "email": "john.carroll@cso.ie",
-                "phone": ""
-            },
-            "subject": {
-                "code": 11,
-                "value": "Business Expenditure on Research and Development"
-            },
-            "product": {
-                "code": "BERD",
-                "value": "BERD Region"
-            },
-            "official": true,
-            "copyright": {
-                "name": "Central Statistics Office, Ireland",
-                "code": "CSO",
-                "href": "https://www.cso.ie"
-            },
-            "exceptional": true,
-            "reservation": false,
-            "archive": false,
-            "analytical": false,
-            "dependency": false
-        },
-        "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/2.0/en",
-        "id": [
-            "STATISTIC",
-            "TLIST(A1)",
-            "AASTATE"
-        ],
-        "label": "Merchandise Trade Price Indices",
-        "link": {
-            "alternate": [
-                {
-                    "type": "text/csv",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/CSV/1.0/en"
-                },
-                {
-                    "type": "application/json",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/JSON-stat/1.0/en"
-                },
-                {
-                    "type": "text/plain",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/PX/2013/en"
-                },
-                {
-                    "type": "application/base64",
-                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA02/XLSX/2007/en"
-                }
-            ]
-        },
-        "note": [],
-        "role": {
-            "metric": [
-                "STATISTIC"
-            ],
-            "time": [
-                "TLIST(A1)"
-            ]
-        },
-        "size": [
-            1,
-            2,
-            1
-        ],
-        "updated": "2020-07-08T11:51:48.437Z",
-        "value": [
-            99.6,
-            103.0
-        ],
-        "version": "2.0"
-    },
-    "id": null
-}
-```
 
 ## Logging
 
