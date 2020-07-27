@@ -17,9 +17,9 @@ The format of the Request url is as follows:
 Optional parameters are shown in square brackets, however if an optional parameter is included then all of the preceding parameters must be included as well. The number of parameters included will define the nature of the returned data.
 
 ## Read Subjects
-The call shown below will return a list of valid live Subjects:
+The call shown below will return a list of valid live Subjects. English langugage versions will be delivered where possible:
 
-**/pxapiv1/language/**
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/en**
 
 The "language" parameter in this case represents the user's preferred language. If the data is available in that language, the output will be in that language. If not, then the data will be delivered in the default language of the system.
 
