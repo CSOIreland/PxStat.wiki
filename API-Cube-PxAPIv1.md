@@ -1,7 +1,9 @@
 [Home](Home) / [API](API) / [Cube `PxAPIv1`](API-Cube-PxAPIv1)
 
 ## Summary
-The PxAPIvi interface uses a REST-like endpoint to return data and metadata. The following data/metadata may be returned by the interface:
+The PxAPIvi interface uses a REST-like endpoint to return data and metadata. This is included for backward compatibility and it emulates the version used by Statistics Sweden, see https://www.scb.se/en/services/oppna-data/api-for-the-statistical-database/
+
+ The following data/metadata may be returned by the interface:
 * Available Subjects
 * Available Products for a Subject
 * Current data tables for a Product
