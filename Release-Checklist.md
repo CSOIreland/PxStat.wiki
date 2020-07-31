@@ -23,6 +23,7 @@ const C_APP_VERSION = "X.Y.Z";
 
   #### Server Code
   - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. This is highly recommended for the `Live` environment to freeze the application and avoid any issue during the upgrade of all Tiers (Server, Database, Client).
+  - [ ] Replace the `PxStat\Resources\Config\config.global.json` file with the configuration file associate to the relevant environment  and delete the other configuration files that are not relevant
   - [ ] Publish the `server` compiled code using **Visual Studio** from the SVN Tag in the relevant environment
 
   #### Database
