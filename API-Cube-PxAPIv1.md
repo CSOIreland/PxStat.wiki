@@ -165,7 +165,7 @@ The call shown below will return the metadata for a table
 
 **/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject/product/table**
 
-Output example for /pxapiv1/en/4/C2016P3/TSA02
+Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02 
 ```json
 {
 title: "Persons aged 25-64 who participated in non-formal education (%)",
