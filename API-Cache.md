@@ -1,4 +1,4 @@
-Read
+## Read
 Reads cache information from the default server.
 
 Authentication: Windows
