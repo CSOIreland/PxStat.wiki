@@ -59,6 +59,7 @@ Reads an analytic report based on Browser
 |`PrcCode`           |Integer  | 0       | Product Code - optional                         |
 |`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional       |
+|`LngIsoCode`   |String|    | Language to read returned data - optional     |
 
 **Return:** `Array` [ `Object` ]
 
@@ -90,6 +91,7 @@ Reads an analytic report based on Dates
 |`SbjCode`           |Integer  |         | Subject Code - optional                         |
 |`PrcCode`           |Integer  |         | Product Code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
+|`LngIsoCode`   |String|    | Language to read returned data - optional     |
 
 **Return:** `Array` [ `Object` ]
 
@@ -123,6 +125,7 @@ Read an analytic report based on Operating System
 |`MtrCode`           |Integer  |     null    | Matrix Code - optional                         |
 |`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
+|`LngIsoCode`   |String|    | Language to read returned data - optional     |
 
 **Return:** `Array` [ `Object` ]
 
@@ -155,6 +158,7 @@ Reads an analytic report based on Referrers
 |`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
 |`MtrCode`           |Integer  |         | Matrix Code - optional                         |
 |`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
+|`LngIsoCode`   |String|    | Language to read returned data - optional     |
 
 **Return:** `Array` [ `Object` ]
 
@@ -225,5 +229,36 @@ Read an analytic report based on Formats
 |`Format`          | String| Format type plus version|
 |`NltCount`            |Int     | Count of entries using the Format type/version combination|
 
+<hr>
+
+## ReadEnvironmentLanguage
+
+Reads an analytic report based on the language environment of the API user
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Power User` , `Moderator`  
+
+**Method:** `PxStat.Security.Analytic_API.ReadEnvironmentLanguage`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`DateFrom`          |Date ('YYYY-MM-DD')    |         | Start of the date range for Read               |
+|`DateTo`            |Date ('YYYY-MM-DD')    |         | End of the date range for Read                 |
+|`SbjCode`           |Integer  |         | Subject Code - optional                         |
+|`PrcCode`           |Integer  |         | Product Code - optional                         |
+|`NltInternalNetworkMask`   |Boolean  | false   | To exclude internal access events - optional    |
+|`MtrCode`           |Integer  |         | Matrix Code - optional                         |
+|`ExcludeInternal`   |Boolean  | false   | To exclude internal access events - optional   |
+|`LngIsoCode`   |String|    | Language to read returned data - optional     |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`LngIsoCode`          | String| LngIsoCode of user                               |
+|`LngCount`            |Int| Count of entries for this language|
 
 <hr>
