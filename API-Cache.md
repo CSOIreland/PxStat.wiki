@@ -37,6 +37,7 @@ Reads cache information from the default server.
 }
 ```
 <hr>
+
 ## FlushAll
 Removes all cache information.
 
