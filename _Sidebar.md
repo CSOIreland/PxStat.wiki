@@ -56,6 +56,7 @@
   * [Account](API-Account)
   * [Active Directory](API-Active-Directory)
   * [Analytic](API-Analytic)
+  * [Cache](API-Cache)
   * [Group](API-Group)
   * [Group Account](API-Group-Account)
   * [Logging](API-Logging)
