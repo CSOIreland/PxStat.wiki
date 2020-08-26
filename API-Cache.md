@@ -10,9 +10,9 @@ Reads cache information from the default server.
 
 **Parameters:**
 
-**Return:** `Array` [ `Object` ]
+**Return:** `Array` [ `Object` ] Example shown below
 
-
+```json
 {
     "jsonrpc": "2.0",
     "result": {
@@ -35,7 +35,7 @@ Reads cache information from the default server.
     },
     "id": null
 }
-
+```
 <hr>
 ## FlushAll
 Removes all cache information.
