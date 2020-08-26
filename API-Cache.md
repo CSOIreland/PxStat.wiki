@@ -1,15 +1,16 @@
+[Home](Home) / [API](API) / [Cache](API-Cache)
 ## Read
 Reads cache information from the default server.
 
-Authentication: Windows
+**Authentication:** `Windows`
 
-Privilege : Administrator
+**Privilege :** `Administrator`
 
-Method: PxStat.Security.Cache_API.Read
+**Method:** `PxStat.Security.Cache_API.Read`
 
-Parameters:
+**Parameters:**
 
-Return: Array [ Object ]
+**Return:** `Array` [ `Object` ]
 
 
 {
@@ -35,16 +36,16 @@ Return: Array [ Object ]
     "id": null
 }
 
-
-FlushAll
+<hr>
+## FlushAll
 Removes all cache information.
 
-Authentication: Windows
+**Authentication:** `Windows`
 
-Privilege : Administrator
+**Privilege :** `Administrator`
 
-Method: PxStat.Security.Cache_API.FlushAll
+**Method:** `PxStat.Security.Cache_API.FlushAll`
 
-Parameters:
+**Parameters:**
 
-Return: 
+**Return:** String with value of `success`
