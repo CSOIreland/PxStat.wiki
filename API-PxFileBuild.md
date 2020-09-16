@@ -687,19 +687,18 @@ Example Parameters - Details
 
 <hr>
 
-## ReadDatasetByAllPeriods
+## ReadDataset
 
 
 Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods (with their values) and new periods (with empty data). This enables users to fill in the template with the required values prior to update. 
 
 
-Validate Period for Matrix Properties
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Build.Build_API.ReadDatasetByAllPeriods`
+**Method:** `PxStat.Build.Build_API.ReadDataset`
 
 **Parameters:**  
 
@@ -719,7 +718,7 @@ Validate Period for Matrix Properties
 |`LngIsoCode`  | String  | |Language ISO Code |
 |`Frequency`  | Frequency Object | |Frequency Object(see below) |
 
-**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
+**Period:**  [Object] . If the data is to be limited to certain periods then these periods must be listed below.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -735,32 +734,39 @@ Example Parameters - Details
 
 ```json
 {
-    "jsonrpc": "2.0",
-    "method": "PxStat.Build.Build_API.Read",
-    "params": {
-        "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkxMDA5IDE1OjQ1IjsNCk9GRklDSUFMLVNUQVRJU1RJQ1M9Ik5PIjsNCkRFQ0lNQUxTPTE7DQpNQVRSSVg9IlNQUTIzIjsNClNVQkpFQ1QtQVJFQT0ibi9hIjsNClNVQkpFQ1QtQ09ERT0iTkEiOw0KREVTQ1JJUFRJT049IlRoaXMgaXMgdGhlIGFtZW5kZWQgdGl0bGUiOw0KVElUTEU9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSAoVHlwZSBvZiBTcG9ydCxQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzKSI7DQpDT05URU5UUz0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwgYWN0aXZpdHkgKCUpIjsNClVOSVRTPSIlIjsNClNUVUI9IlF1YXJ0ZXIiOw0KSEVBRElORz0iVHlwZSBvZiBTcG9ydCIsIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiOw0KVkFMVUVTKCJRdWFydGVyIik9IjIwMTNRMiIsIjIwMTNRM2VuIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpUSU1FVkFMKCJRdWFydGVyIik9VExJU1QoUTEpLCIyMDEzUTIiLCIyMDEzUTMiOw0KQ09ERVMoIlR5cGUgb2YgU3BvcnQiKT0iMDIiLCIwMyIsIjA0IjsNCkNPREVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IjEiLCIyIiwiMyI7DQpET01BSU4oIlR5cGUgb2YgU3BvcnQiKT0iU1BTUE9SVCI7DQpET01BSU4oIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiKT0iQ05KT0JTIjsNCk1BUCgiVHlwZSBvZiBTcG9ydCIpPSJodHRwczovL2Nkbi5jc28uaWUvY2xpZW50LzIuMC4wL21hcC9lbi9pZV9udXRzMi5qc29uIjsNClNPVVJDRT0iQ2VudHJhbCBTdGF0aXN0aWNzIE9mZmljZSwgSXJlbGFuZCI7DQpOT1RFWD0iVGhpcyBpcyBhIG5ldyB0ZXN0IG5vdGUiOw0KREFUQT0NCjExLjMgMTIuNyA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA3Ny4zIA0KMTEuMSAxLjEgMy4zIDQuNCA1LjUgNi42IDcuNyA3LjggNzcuOTs=",
-        "FrqValueTimeval": "Quarter",
-        "FrqCodeTimeval": "TLIST(Q1)",
-        
-        "Signature": "9644d37c8588e901241345eabac16458",
-        "Dimension": [
-            {
-                "LngIsoCode": "en",
-                "Frequency": {
-                    
-                    "Period": [
-                        
-                        {
-                            "PrdCode": "2018Q1",
-                            "PrdValue": "2018Q1en"
-                        }
-                    ]
-                }
-            }
-            
+	"jsonrpc": "2.0",
+	"method": "PxStat.Build.Build_API.ReadDataset",
+	"params": {
+  "MtrInput": "data:application/octet-stream;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMDYiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMjAwOTA0IDEwOjQyIjsNCkRFQ0lNQUxTPTA7DQpTSE9XREVDSU1BTFM9MDsNCk1BVFJJWD0iTVVNMDIiOw0KU1VCSkVDVC1BUkVBPSJDZW5zdXMgb2YgUG9wdWxhdGlvbiI7DQpTVUJKRUNULUNPREU9IkEwMSI7DQpUSVRMRT0iQ292aWQtMTkgQWRqdXN0ZWQgTW9udGhseSBVbmVtcGxveW1lbnQgRXN0aW1hdGVzIGJ5IExvd2VyIGFuZCBVcHBlciINCiJCb3VuZCwgU2V4LCBBZ2UgR3JvdXAsIHN0YXRpc3RpY2FsIGluZGljYXRvciBhbmQgTW9udGgiOw0KQ09OVEVOVFM9IkNvdmlkLTE5IEFkanVzdGVkIE1vbnRobHkgVW5lbXBsb3ltZW50IEVzdGltYXRlcyI7DQpVTklUUz0iIC0iOw0KU1RVQj0iTG93ZXIgYW5kIFVwcGVyIEJvdW5kIiwiU2V4IiwiQWdlIEdyb3VwIiwic3RhdGlzdGljYWwgaW5kaWNhdG9yIjsNCkhFQURJTkc9Ik1vbnRoIjsNCkNPTlRWQVJJQUJMRT0ic3RhdGlzdGljYWwgaW5kaWNhdG9yIjsNClZBTFVFUygiTG93ZXIgYW5kIFVwcGVyIEJvdW5kIik9Ikxvd2VyIEJvdW5kIChUcmFkaXRpb25hbCBNVVIpIiwiVXBwZXIgQm91bmQgKENPVklELTE5IEFkanVzdGVkIE1VUikiOw0KVkFMVUVTKCJTZXgiKT0iQm90aCBzZXhlcyIsIk1hbGUiLCJGZW1hbGUiOw0KVkFMVUVTKCJBZ2UgR3JvdXAiKT0iMTUgLSAyNCB5ZWFycyIsIjE1IC0gNzQgeWVhcnMiLCIyNSAtIDc0IHllYXJzIjsNClZBTFVFUygic3RhdGlzdGljYWwgaW5kaWNhdG9yIik9Ik51bWJlciBvZiBwZXJzb25zIG91dCBvZiB3b3JrIChOdW1iZXIpIiwiTW9udGhseSBVbmVtcGxveW1lbnQgUmF0ZSAoJSkiOw0KVkFMVUVTKCJNb250aCIpPSIyMDIwTTAzIiwiMjAyME0wNCIsIjIwMjBNMDUiLCIyMDIwTTA2IiwiMjAyME0wNyI7DQpUSU1FVkFMKCJNb250aCIpPVRMSVNUKE0xKSwiMjAyME0wMyIsIjIwMjBNMDQiLCIyMDIwTTA1IiwiMjAyME0wNiIsIjIwMjBNMDciOw0KQ09ERVMoIkxvd2VyIGFuZCBVcHBlciBCb3VuZCIpPSIxMCIsIjIwIjsNCkNPREVTKCJTZXgiKT0iLSIsIjEiLCIyIjsNCkNPREVTKCJBZ2UgR3JvdXAiKT0iMzEwIiwiMzE2IiwiNDM1MCI7DQpDT0RFUygic3RhdGlzdGljYWwgaW5kaWNhdG9yIik9Ik1VTTAyQzAxIiwiTVVNMDJDMDIiOw0KQ09ERVMoIk1vbnRoIik9IjIwMjBNMDMiLCIyMDIwTTA0IiwiMjAyME0wNSIsIjIwMjBNMDYiLCIyMDIwTTA3IjsNCkRPTUFJTigiTG93ZXIgYW5kIFVwcGVyIEJvdW5kIik9IkxPV1VQUEIiOw0KRE9NQUlOKCJTZXgiKT0iREJTRVgiOw0KRE9NQUlOKCJBZ2UgR3JvdXAiKT0iQUdFR1JQIjsNClBSRUNJU0lPTigic3RhdGlzdGljYWwgaW5kaWNhdG9yIiwiTW9udGhseSBVbmVtcGxveW1lbnQgUmF0ZSAoJSkiKT0xOw0KTEFTVC1VUERBVEVEKCJOdW1iZXIgb2YgcGVyc29ucyBvdXQgb2Ygd29yayAoTnVtYmVyKSIpPSIyMDIwMDgwNSAxMDozMyI7DQpMQVNULVVQREFURUQoIk1vbnRobHkgVW5lbXBsb3ltZW50IFJhdGUgKCUpIik9IjIwMjAwODA1IDEwOjMzIjsNClVOSVRTKCJOdW1iZXIgb2YgcGVyc29ucyBvdXQgb2Ygd29yayAoTnVtYmVyKSIpPSJOdW1iZXIiOw0KVU5JVFMoIk1vbnRobHkgVW5lbXBsb3ltZW50IFJhdGUgKCUpIik9IiUiOw0KU09VUkNFPSJDZW50cmFsIFN0YXRpc3RpY3MgT2ZmaWNlLCBJcmVsYW5kIjsNCkRBVEFCQVNFPSJTdGF0QmFuayBJcmVsYW5kIjsNCkRBVEE9DQozMzc3OS4wIDM3MDM4LjAgNDMxMDUuMCA0MzA1My4wIDQ3MTQwLjAgMTIuMSAxNC40IDE3LjUgMTguMSAxOC45IDExOTg2MC4wIDExODIyMi4wIDEyMTQyMC4wIDExNjUxMi4wIDEyODUyOS4wIDQuOSA1LjAgNS4yIDUuMSA1LjUgODYwODEuMCA4MTE4NC4wIDc4MzE1LjAgNzM0NTkuMCA4MTM4OS4wIDQuMCAzLjkgMy44IDMuNiAzLjkgMTkzMjEuMCAxODM2MC4wIDE4NzUxLjAgMTc3MzIuMCAxOTYwNS4wIDEzLjEgDQoxMy44IDE1LjEgMTQuOSAxNS4zIDY1NTk0LjAgNjUyMTYuMCA2NjE1My4wIDYyODk1LjAgNjg2MDUuMCA1LjAgNS4xIDUuMyA1LjEgNS41IDQ2MjczLjAgNDY4NTYuMCA0NzQwMi4wIDQ1MTYzLjAgNDkwMDAuMCA0LjAgNC4xIDQuMiA0LjAgNC4zIDE0NDU4LjAgMTg2NzguMCAyNDM1NC4wIDI1MzIxLjAgMjc1MzUuMCAxMC45IDE1LjAgMjAuMCAyMS40IDIyLjcgNTQyNjYuMCA1MzAwNi4wIA0KNTUyNjcuMCA1MzYxNy4wIDU5OTI0LjAgNC45IDQuOSA1LjIgNS4xIDUuNiAzOTgwOC4wIDM0MzI4LjAgMzA5MTMuMCAyODI5Ni4wIDMyMzg5LjAgNC4wIDMuNiAzLjMgMy4wIDMuNCA5NTAyOS4wIDE1NDQxNS4wIDE1MjY4Mi4wIDEzNzIxMC4wIDEwMjU0My4wIDM0LjAgNjAuMCA2Mi4wIDU3LjggNDEuMiAzNzg4NzguMCA2ODAyNTcuMCA2MjI1OTUuMCA1MzE0MTIuMCAzODY5MzUuMCAxNS42IDI4LjggMjYuOCANCjIzLjEgMTYuNyAyODM4NDkuMCA1MjU4NDIuMCA0Njk5MTMuMCAzOTQyMDIuMCAyODQzOTIuMCAxMy4yIDI1LjAgMjIuNiAxOS4xIDEzLjcgNDYzMjYuMCA3OTcwNS4wIDc0MzY2LjAgNjMyMTIuMCA0ODI5MC4wIDMxLjUgNjAuMCA1OS44IDUzLjIgMzcuOCAxOTE2MjMuMCAzOTEwNzAuMCAzNDM2NDIuMCAyNzgwNDEuMCAyMDcyNzYuMCAxNC42IDMwLjYgMjcuMyAyMi40IDE2LjUgMTQ1Mjk3LjAgMzExMzY1LjAgMjY5Mjc2LjAgMjE0ODI5LjAgDQoxNTg5ODYuMCAxMi41IDI3LjIgMjMuOCAxOS4xIDE0LjEgNDg3MDMuMCA3NDcxMC4wIDc4MzE2LjAgNzM5OTguMCA1NDI1My4wIDM2LjggNjAuMSA2NC40IDYyLjQgNDQuOCAxODcyNTUuMCAyODkxODcuMCAyNzg5NTMuMCAyNTMzNzEuMCAxNzk2NTkuMCAxNi44IDI2LjcgMjYuMiAyNC4xIDE2LjkgMTM4NTUyLjAgMjE0NDc3LjAgMjAwNjM3LjAgMTc5MzczLjAgMTI1NDA2LjAgMTQuMSAyMi40IDIxLjMgMTkuMiAxMy4zOw0K",
+
+"Signature": "787a29a5d4399bf49091d04f2b0051a1",
+ "FrqCodeTimeval": null,
+  "FrqValueTimeval": null,
+  "MtrCode": "SIA50",
+  "FrmType": "PX",
+  "FrmVersion": "2013",
+  "MtrOfficialFlag": true,
+  "CprCode": "CSO",
+  "Dimension": [
+    {
+      "LngIsoCode": "en",
+
+      "Frequency": {
+        "FrqValue": "Year",
+        "Period": [
+          {
+            "PrdCode": "2020M06",
+            "PrdValue": "2020M06"
+          },
+          {
+            "PrdCode": "2020M07",
+            "PrdValue": "2020M07"
+          }
         ]
-    },
-    "id": "2"
+      }
+    }
+  ]
+}
 }
 
 **Return:**  CSV Template object
@@ -770,167 +776,4 @@ Example Parameters - Details
 <hr>
 
  
-## ReadDatasetByNewPeriods
-
-
-Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the new periods with empty data. This enables users to fill in the template with the required values prior to update. 
-
-
-Validate Period for Matrix Properties
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
-
-**Method:** `PxStat.Build.Build_API.ReadDatasetByNewPeriods`
-
-**Parameters:**  
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
-|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
-|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
-|`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
-|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
-
-
-**Dimension:**  [Object]
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`LngIsoCode`  | String  | |Language ISO Code |
-|`Frequency`  | Frequency Object | |Frequency Object(see below) |
-
-**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`PrdCode`  | String  | |Period Code |
-|`PrdValue`  | String  | |Period Name|
-
-
-**Example Parameters:**
-
-
-Example Parameters - Details
-
-
-```json
-{
-    "jsonrpc": "2.0",
-    "method": "PxStat.Build.Build_API.Read",
-    "params": {
-        "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkxMDA5IDE1OjQ1IjsNCk9GRklDSUFMLVNUQVRJU1RJQ1M9Ik5PIjsNCkRFQ0lNQUxTPTE7DQpNQVRSSVg9IlNQUTIzIjsNClNVQkpFQ1QtQVJFQT0ibi9hIjsNClNVQkpFQ1QtQ09ERT0iTkEiOw0KREVTQ1JJUFRJT049IlRoaXMgaXMgdGhlIGFtZW5kZWQgdGl0bGUiOw0KVElUTEU9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSAoVHlwZSBvZiBTcG9ydCxQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzKSI7DQpDT05URU5UUz0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwgYWN0aXZpdHkgKCUpIjsNClVOSVRTPSIlIjsNClNUVUI9IlF1YXJ0ZXIiOw0KSEVBRElORz0iVHlwZSBvZiBTcG9ydCIsIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiOw0KVkFMVUVTKCJRdWFydGVyIik9IjIwMTNRMiIsIjIwMTNRM2VuIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpUSU1FVkFMKCJRdWFydGVyIik9VExJU1QoUTEpLCIyMDEzUTIiLCIyMDEzUTMiOw0KQ09ERVMoIlR5cGUgb2YgU3BvcnQiKT0iMDIiLCIwMyIsIjA0IjsNCkNPREVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IjEiLCIyIiwiMyI7DQpET01BSU4oIlR5cGUgb2YgU3BvcnQiKT0iU1BTUE9SVCI7DQpET01BSU4oIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiKT0iQ05KT0JTIjsNCk1BUCgiVHlwZSBvZiBTcG9ydCIpPSJodHRwczovL2Nkbi5jc28uaWUvY2xpZW50LzIuMC4wL21hcC9lbi9pZV9udXRzMi5qc29uIjsNClNPVVJDRT0iQ2VudHJhbCBTdGF0aXN0aWNzIE9mZmljZSwgSXJlbGFuZCI7DQpOT1RFWD0iVGhpcyBpcyBhIG5ldyB0ZXN0IG5vdGUiOw0KREFUQT0NCjExLjMgMTIuNyA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA3Ny4zIA0KMTEuMSAxLjEgMy4zIDQuNCA1LjUgNi42IDcuNyA3LjggNzcuOTs=",
-        "FrqValueTimeval": "Quarter",
-        "FrqCodeTimeval": "TLIST(Q1)",
-        
-        "Signature": "9644d37c8588e901241345eabac16458",
-        "Dimension": [
-            {
-                "LngIsoCode": "en",
-                "Frequency": {
-                    
-                    "Period": [
-                        
-                        {
-                            "PrdCode": "2018Q1",
-                            "PrdValue": "2018Q1en"
-                        }
-                    ]
-                }
-            }
-            
-        ]
-    },
-    "id": "2"
-}
-
-**Return:**  CSV Template object
-
-
-
-<hr>
-
-
-## ReadDatasetByExistingPeriods
-
-
-Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods along with their values. 
-
-
-Validate Period for Matrix Properties
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
-
-**Method:** `PxStat.Build.Build_API.ReadDatasetByExistingPeriods`
-
-**Parameters:**  
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
-|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
-|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
-|`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
-|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
-
-
-**Dimension:**  [Object]
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`LngIsoCode`  | String  | |Language ISO Code |
-|`Frequency`  | Frequency Object | |Frequency Object(see below) |
-
-**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`PrdCode`  | String  | |Period Code |
-|`PrdValue`  | String  | |Period Name|
-
-
-**Example Parameters:**
-
-
-Example Parameters - Details
-
-
-```json
-{
-    "jsonrpc": "2.0",
-    "method": "PxStat.Build.Build_API.Read",
-    "params": {
-        "MtrInput": "data:text/x-pcaxis;base64,Q0hBUlNFVD0iQU5TSSI7DQpBWElTLVZFUlNJT049IjIwMTMiOw0KTEFOR1VBR0U9ImVuIjsNCkNSRUFUSU9OLURBVEU9IjIwMTkxMDA5IDE1OjQ1IjsNCk9GRklDSUFMLVNUQVRJU1RJQ1M9Ik5PIjsNCkRFQ0lNQUxTPTE7DQpNQVRSSVg9IlNQUTIzIjsNClNVQkpFQ1QtQVJFQT0ibi9hIjsNClNVQkpFQ1QtQ09ERT0iTkEiOw0KREVTQ1JJUFRJT049IlRoaXMgaXMgdGhlIGFtZW5kZWQgdGl0bGUiOw0KVElUTEU9IlBlcnNvbnMgYWdlZCAxNSB5ZWFycyBhbmQgb3ZlciB3aG8gcGFydGljaXBhdGUgaW4gc3BvcnQgYW5kL29yIHBoeXNpY2FsIGFjdGl2aXR5ICglKSAoVHlwZSBvZiBTcG9ydCxQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzKSI7DQpDT05URU5UUz0iUGVyc29ucyBhZ2VkIDE1IHllYXJzIGFuZCBvdmVyIHdobyBwYXJ0aWNpcGF0ZSBpbiBzcG9ydCBhbmQvb3IgcGh5c2ljYWwgYWN0aXZpdHkgKCUpIjsNClVOSVRTPSIlIjsNClNUVUI9IlF1YXJ0ZXIiOw0KSEVBRElORz0iVHlwZSBvZiBTcG9ydCIsIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiOw0KVkFMVUVTKCJRdWFydGVyIik9IjIwMTNRMiIsIjIwMTNRM2VuIjsNClZBTFVFUygiVHlwZSBvZiBTcG9ydCIpPSJTd2ltbWluZyIsIkN5Y2xpbmciLCJBdGhsZXRpY3MiOw0KVkFMVUVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IkF0IHdvcmsiLCJVbmVtcGxveWVkIiwiU3R1ZGVudCI7DQpUSU1FVkFMKCJRdWFydGVyIik9VExJU1QoUTEpLCIyMDEzUTIiLCIyMDEzUTMiOw0KQ09ERVMoIlR5cGUgb2YgU3BvcnQiKT0iMDIiLCIwMyIsIjA0IjsNCkNPREVTKCJQcmluY2lwYWwgRWNvbm9taWMgU3RhdHVzIik9IjEiLCIyIiwiMyI7DQpET01BSU4oIlR5cGUgb2YgU3BvcnQiKT0iU1BTUE9SVCI7DQpET01BSU4oIlByaW5jaXBhbCBFY29ub21pYyBTdGF0dXMiKT0iQ05KT0JTIjsNCk1BUCgiVHlwZSBvZiBTcG9ydCIpPSJodHRwczovL2Nkbi5jc28uaWUvY2xpZW50LzIuMC4wL21hcC9lbi9pZV9udXRzMi5qc29uIjsNClNPVVJDRT0iQ2VudHJhbCBTdGF0aXN0aWNzIE9mZmljZSwgSXJlbGFuZCI7DQpOT1RFWD0iVGhpcyBpcyBhIG5ldyB0ZXN0IG5vdGUiOw0KREFUQT0NCjExLjMgMTIuNyA5LjUgMTUuMiAxNS45IDcuMiAxMi4yIDYuMSA3Ny4zIA0KMTEuMSAxLjEgMy4zIDQuNCA1LjUgNi42IDcuNyA3LjggNzcuOTs=",
-        "FrqValueTimeval": "Quarter",
-        "FrqCodeTimeval": "TLIST(Q1)",
-        
-        "Signature": "9644d37c8588e901241345eabac16458",
-        "Dimension": [
-            {
-                "LngIsoCode": "en",
-                "Frequency": {
-                    
-                    "Period": [
-                        
-                        {
-                            "PrdCode": "2018Q1",
-                            "PrdValue": "2018Q1en"
-                        }
-                    ]
-                }
-            }
-            
-        ]
-    },
-    "id": "2"
-}
-
-**Return:**  CSV Template object
-
-
-
 <hr>
