@@ -707,6 +707,7 @@ Reads a CSV template to allow the front end to create an array of Data objects (
 |`MtrInput`  | String  | |Px file as a string (Base64 Encoded)|
 |`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
 |`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Labels`  | Boolean| |Indicates whether or not we want to see column headers on the returned csv file|
 |`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
 |`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
 
@@ -742,11 +743,7 @@ Example Parameters - Details
 "Signature": "787a29a5d4399bf49091d04f2b0051a1",
  "FrqCodeTimeval": null,
   "FrqValueTimeval": null,
-  "MtrCode": "SIA50",
-  "FrmType": "PX",
-  "FrmVersion": "2013",
-  "MtrOfficialFlag": true,
-  "CprCode": "CSO",
+  "Labels" : true,
   "Dimension": [
     {
       "LngIsoCode": "en",
