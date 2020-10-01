@@ -17,7 +17,7 @@ The performance has been tested by using the open-source application [RESTful St
 This stress-test simulate a kind of normal workload, with a hypothetical scenario of **100 Users** hitting continuously **every second** and fetching a selection of about **3.000 data-points** from a database containing about 200.000.000 data-points.
 
 **RESTful Stress** configuration:
-* `Iterations: 1000`
+* `Iterations: 100`
 * `Delay: 10ms`
 * `Warm-up: 10`
 * `Timeout: 30s`
@@ -37,7 +37,7 @@ The average response time is **283ms.** (0,28 seconds) with the **Cache Tier** `
 Considering the good capacity of the web server to deal with a high number of user-requests, this stress-test simulates a kind of heavy workload **increased of about 40 times** in the same hypothetical scenario of **100 Users** hitting continuously **every second** and fetching a selection of about **120.000 data-points** (40 times bigger) from a database containing about 200.000.000 data-points.
 
 **RESTful Stress** configuration:
-* `Iterations: 100`
+* `Iterations: 1000`
 * `Delay: 10ms`
 * `Warm-up: 10`
 * `Timeout: 30s`
