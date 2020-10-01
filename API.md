@@ -31,6 +31,7 @@ Here you can find the following information about the **API**.
   * [Logging](https://github.com/PC-Axis/PXStat/wiki/API-Logging)
   * [Privilege](https://github.com/PC-Axis/PXStat/wiki/API-Privilege)
   * [Trace](https://github.com/PC-Axis/PXStat/wiki/API-Trace)
+  * [Configuration API](https://github.com/PC-Axis/PXStat/wiki/Configuration-API)
 
 <hr>
 
