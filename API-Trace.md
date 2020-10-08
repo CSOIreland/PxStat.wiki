@@ -18,7 +18,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.
 | :--- | :--- | :--- | :--- | 
 |`StartDate`          | DateTime  |  |Start of Date/Time range for this read.|
 |`EndDate`            | DateTime  |  |End of Date/Time range for this read|
-|`AuthenticationType` | DateTime  |  |Type of access|
+|`AuthenticationType` | String  |  |Type of access|
 |`TrcUsername` | String|  |Trace User Name |
 |`TrcIp` | String|  |Trace Ip|
 
