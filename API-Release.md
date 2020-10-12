@@ -44,6 +44,12 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`SbjValue` |String  |Name of the Subject of this Release  |
 |`PrcCode` |String |Code to identify the Product of this Release |
 |`PrcValue` | String  |Name of the Product of this Release |
+|`RqsCode` | String| Request Code|
+|`RqsValue` | String| Request Value|
+|`RspCode` | String| Response Code|
+|`RspValue` | String| Response Value|
+|`SgnCode` | String| Signoff Code|
+|`SgnValue` | String| Signoff Value|
 
 <hr>
 
