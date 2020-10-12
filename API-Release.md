@@ -80,8 +80,7 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
 |`RlsRevision` | Int  |Release Revision |
 |`RlsVersion` | Int | Release Version |
-|`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
-|`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
+|`RlsExceptionalFlag` |Boolean | Flag to indicate an Exceptional Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 |`MtrTitle` | String| Matrix title|
 |`RqsCode` | String| Request Code|
@@ -114,26 +113,6 @@ Updates the value of the Release Analytical flag
 
 <hr>
 
-## UpdateDependencyFlag
-
-Updates the value of the Dependency Flag
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Power User`
-
-**Method:** `Pxstat.Data.Release_API.UpdateDependencyFlag`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release Code |
-| `RlsDependencyFlag`|Boolean  | |RlsDependencyFlag |
-
-**Return:** String with value of `success`
-
-<hr>
 
 ## UpdateProduct
 
