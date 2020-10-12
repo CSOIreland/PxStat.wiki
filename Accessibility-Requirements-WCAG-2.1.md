@@ -77,7 +77,7 @@ User interface components and navigation must be operable.
 
 ### Guideline 2.4 - Navigable
 *  2.4.1 Bypass Blocks - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
-*  2.4.2 Page Titled - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`
+*  2.4.2 Page Titled - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  2.4.3 Focus Order - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  2.4.4 Link Purpose (In Context) - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  2.4.5 Multiple Ways - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
