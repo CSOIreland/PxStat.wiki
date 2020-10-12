@@ -24,7 +24,7 @@ Information and user interface components must be presentable to users in ways t
 *  1.2.2 Captions (Prerecorded) - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
 *  1.2.3 Audio Description or Media Alternative (Prerecorded) - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
 *  1.2.4 Captions (Live) - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
-*  1.2.5 Audio Description (Prerecorded) - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`
+*  1.2.5 Audio Description (Prerecorded) - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
 *  1.2.6 Sign Language (Prerecorded) - Level AAA ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
 *  1.2.7 Extended Audio Description (Prerecorded) - Level AAA ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
 *  1.2.8 Media Alternative (Prerecorded) - Level AAA ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
@@ -41,7 +41,7 @@ Information and user interface components must be presentable to users in ways t
 ### Guideline 1.4 - Distinguishable
 *  1.4.1 Use of Color - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  1.4.2 Audio Control - Level A ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
-*  1.4.3 Contrast (Minimum) - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754889-9e3d9d80-a664-11ea-87f7-888200d4e180.PNG) `UNDER EVALUATION`
+*  1.4.3 Contrast (Minimum) - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  1.4.4 Resize text - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  1.4.5 Images of Text - Level AA ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT`
 *  1.4.6 Contrast (Enhanced) - Level AAA ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`
