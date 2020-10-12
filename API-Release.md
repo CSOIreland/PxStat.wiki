@@ -31,8 +31,7 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
 |`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
 |`RlsLiveDatetimeTo` |Datetime | End of Release period  |
-|`RlsDependencyFlag` |Boolean|Flag to indicate a Dependency |
-|`RlsEmergencyFlag` |Boolean | Flag to indicate an Emergency Release |
+|`RlsExceptionalFlag` |Boolean | Flag to indicate an Exceptional Release |
 |`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
 |`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
 |`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
