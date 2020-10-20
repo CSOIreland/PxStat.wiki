@@ -168,13 +168,22 @@ The call shown below will return the metadata for a table
 Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02 
 ```json
 {
-title: "Persons aged 25-64 who participated in non-formal education (%)",
+title: "Greenhouse Gas Emissions",
 variables: [
 {
 code: "Statistic",
-text: "Persons aged 25-64 who participated in non-formal education (%)",
+text: "Greenhouse Gas Emissions",
 values: [
-"740f2ad00b408b25fc5659da7b301cd2"
+"EAA09C1",
+"EAA09C2",
+"EAA09C3",
+"EAA09C4"
+],
+valueTexts: [
+"Greenhouse Gas Emissions (CO2, N2O, CH4, HFC, PFC, SF6)",
+"Carbon Dioxide (CO2) Emissions",
+"Nitrous Oxide (N2O) Emissions",
+"Methane (CH4) Emissions"
 ],
 elimination: false
 },
@@ -182,58 +191,85 @@ elimination: false
 code: "TLIST(A1)",
 text: "Year",
 values: [
+"2009",
+"2010",
+"2011",
+"2012",
+"2013",
+"2014",
+"2015",
+"2016",
+"2017"
+],
+valueTexts: [
+"2009",
+"2010",
+"2011",
+"2012",
+"2013",
+"2014",
+"2015",
+"2016",
 "2017"
 ],
 elimination: false
 },
 {
-code: "C02196V02652",
-text: "Region",
+code: "C02597V03821",
+text: "Sector NACE Rev 2",
 values: [
-"IE11",
-"IE12",
-"IE13",
-"IE21",
-"IE22",
-"IE23",
-"IE24",
-"IE25"
+"19",
+"20",
+"21",
+"26",
+"27",
+"28",
+"35",
+"V0100",
+"V0800",
+"V1505",
+"V1900",
+"V2400",
+"V2715",
+"V3430",
+"V3500",
+"V3700",
+"V3920",
+"V3945",
+"V3960",
+"V39845",
+"ZXD100",
+"ZXD200"
 ],
-elimination: false
-},
-{
-code: "C02199V02655",
-text: "Sex",
-values: [
-"-",
-"1",
-"2"
-],
-elimination: false
-},
-{
-code: "C03459V04182",
-text: "Reason for Participation",
-values: [
-"01",
-"02",
-"03",
-"04",
-"05",
-"06",
-"07",
-"08",
-"09",
-"10",
-"11",
-"12",
-"13",
-"14"
+valueTexts: [
+"Coke and refined petroleum products (19)",
+"Chemicals and chemical products (20)",
+"Basic pharmaceutical products and preparations (21)",
+"Computer, electronic and optical products (26)",
+"Electrical equipment (27)",
+"Machinery and equipment n.e.c. (28)",
+"Electricity, gas, steam and air conditioning supply (35)",
+"Agriculture, forestry and fishing (01 to 03)",
+"Mining and quarrying (05 to 09)",
+"Industries and construction (05 to 43)",
+"Food products, beverages and tobacco (10 to 12)",
+"Textiles, wearing apparel and leather products (13 to 15)",
+"Wood, paper, printing and reproduction of recorded media (16 to 18)",
+"Rubber and plastic products, other non-metallic mineral products (22,23)",
+"Basic metals and fabricated metal products (24,25)",
+"Transport equipment (29,30)",
+"Furniture, and other manufacturing, repair and installation of machinery and equipment (31 to 33)",
+"Water supply; sewerage, waste management and remediation activities (36 to 39)",
+"Construction (41 to 43)",
+"Services (45 to 96)",
+"Households",
+"Total emissions"
 ],
 elimination: false
 }
 ]
 }
+
 ```
 
 **Metadata:**
