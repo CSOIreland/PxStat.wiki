@@ -38,7 +38,7 @@ FYI, `ws` stands for Web-Service
 ![image](https://user-images.githubusercontent.com/53212047/61707123-ac7f1580-ad41-11e9-8685-f7a4b97783d2.png)
 
 ### Add the Website in IIS
-
+N.B. Take note of the `Application pool` name (i.e. `PxStat WS`). You will need this name later when setting the permission for the **Performance Monitor Users**.
 ![addwebsite](https://user-images.githubusercontent.com/5030226/60879836-60f54380-a23a-11e9-8905-17f30fc4d041.png)
 
 ### Add HTTPS binding against your SSL Certificate
@@ -137,3 +137,18 @@ Please note these settings can be tuned according to your environment and requir
 ```
 
 ![image](https://user-images.githubusercontent.com/53212047/61702895-74270980-ad38-11e9-9692-05e1f96fb906.png)
+
+### Add the `Application pool` name (i.e. `PxStat WS`) to the **Performance Monitor Users** group.
+* Change the Location to be the local Server
+* Add the user by typing `IIS APPPOOL\PxStat WS` and click on Check Names to validate.
+
+![image](https://user-images.githubusercontent.com/53212047/97722870-0e8d0580-1ac3-11eb-866d-5ecf279394dd.png)
+
+* Open the **Command Line** or **PowerShell** as **Administrator**.
+
+![image](https://user-images.githubusercontent.com/53212047/97717593-e26e8600-1abc-11eb-801d-913dfe52641e.png)
+
+* Run `iisrest` for all changes to take immediately effect.
+
+![image](https://user-images.githubusercontent.com/53212047/97718001-501ab200-1abd-11eb-82b3-481587c35fbb.png)
+
