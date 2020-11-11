@@ -52,7 +52,27 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`SgnValue` | String| Signoff Value|
 
 <hr>
+## ReadHasWipForLive
 
+Tests if a live release has an associated Work In Progress release
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `Pxstat.Data.Release_API.ReadHasWipForLive`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode` | Integer  |  |Release Code |
+
+
+*This default may vary depending on API configuration
+
+**Return:**  `Boolean`
+<hr>
 
 ## ReadList
 
