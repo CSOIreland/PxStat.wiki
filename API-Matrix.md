@@ -89,6 +89,61 @@ Returns a list of matrix codes that are associated with the supplied product cod
 
 <hr>
 
+
+## ReadBCopyright
+
+Returns a list of matrix codes that are associated with the supplied Copyright code
+
+**Authentication:** `Windows` 
+
+**Privilege :**  `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.Matrix_API.ReadByCopyright`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`CprCode` | String  |  | Copyright Code|
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`MtrCode`|String | Matrix Identifier |
+|`MtrTitle`|String | Matrix Description|
+|`RlsCode`|Int| Release Code|
+|`IsLive`|Boolean| Indicates if this is a live release |
+<hr>
+
+
+## ReadByLanguage
+
+Returns a list of matrix codes that are associated with the supplied Language code
+
+**Authentication:** `Windows` 
+
+**Privilege :**  `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.Matrix_API.ReadByLanguage`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode` | String  |  | Language Code|
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`MtrCode`|String | Matrix Identifier |
+|`MtrTitle`|String | Matrix Description|
+|`RlsCode`|Int| Release Code|
+|`IsLive`|Boolean| Indicates if this is a live release |
+<hr>
+
+
 ## ReadCodeList
 
 Returns the list of matrices base on the user profile. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
