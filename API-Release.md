@@ -52,6 +52,7 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`SgnValue` | String| Signoff Value|
 
 <hr>
+
 ## ReadHasWipForLive
 
 Tests if a live release has an associated Work In Progress release
