@@ -25,8 +25,8 @@ Reads the user Groups. If no Group Code `GrpCode `parameter is supplied then all
 |`GrpContactName`  | String |First and last name of the Group Contact  |  
 |`GrpContactPhone` | String |Group Contact Phone number  |  
 |`GrpContactEmail` | String |Group Contact email address  |  
-|`GrpUserCount` | Int|Number of users in the Group  |
-|`GrpReleaseCount` | Int|Number of Releases assigned to the Group  |
+|`CcnCount` | Int|Number of users in the Group  |
+|`MtrCount` | Int|Number of Tables assigned to the Group  |
 
 </details>
 
