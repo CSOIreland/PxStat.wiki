@@ -86,11 +86,11 @@ Returns a list of matrix codes that are associated with the supplied product cod
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`MtrCode`|String | Matrix Identifier |
-
+|`MtrTitle`|String | Matrix Name|
 <hr>
 
 
-## ReadBCopyright
+## ReadByCopyright
 
 Returns a list of matrix codes that are associated with the supplied Copyright code
 
@@ -112,8 +112,6 @@ Returns a list of matrix codes that are associated with the supplied Copyright c
 | :--- | :--- |  :--- | 
 |`MtrCode`|String | Matrix Identifier |
 |`MtrTitle`|String | Matrix Description|
-|`RlsCode`|Int| Release Code|
-|`IsLive`|Boolean| Indicates if this is a live release |
 <hr>
 
 
@@ -139,8 +137,6 @@ Returns a list of matrix codes that are associated with the supplied Language co
 | :--- | :--- |  :--- | 
 |`MtrCode`|String | Matrix Identifier |
 |`MtrTitle`|String | Matrix Description|
-|`RlsCode`|Int| Release Code|
-|`IsLive`|Boolean| Indicates if this is a live release |
 <hr>
 
 
