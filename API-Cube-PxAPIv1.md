@@ -8,13 +8,13 @@ The PxAPIvi interface uses a REST-like endpoint to return data and metadata. Thi
 * Available Products for a Subject
 * Current data tables for a Product
 * Metadata for a table
-* Data for a table. This will require a query object being passed, as a Query Definition . The query will filter the data to be returned.
+* Data for a table. This will require a query object being passed, as a Query Definition . The query will filter the data to be returned. Data requested in the formats "csv" and "xlsx" will be pivoted on the time dimension by default. This data may be pivoted on any of the other dimensions by specifying it in the url.
 
 ## Request url
 
 The format of the Request url is as follows:
 
-**/api.restful/PxStat.Data.Cube_API.PxAPIv1/{language}/[subject]/[product]/[table]/?[query definition]**
+**/api.restful/PxStat.Data.Cube_API.PxAPIv1/{language}/[subject]/[product]/[table]/[pivot-dimension]?[query definition]**
 
 Optional parameters are shown in square brackets, however if an optional parameter is included then all of the preceding parameters must be included as well. The number of parameters included will define the nature of the returned data.
 
@@ -331,6 +331,13 @@ In the example below, we want to filter as follows:
 
 The total number of datapoints returned will be 2 x 2 x 8 x 4, i.e. 128 datapoints. The ordering is per the metadata, i.e. STATISTIC, TLIST(A1), C02196V02652, C02699V03267.
 
+## Data Pivoting
+By default, data requested in the csv and xlsx formats will be displayed pivoted on the time dimension, i.e. a value will be shown for each item in the time dimension on any given tuple.
+If the data needs to be pivoted on any other dimension, this may be done by specifying the dimension code in the request url. For example:
+
+/api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/CODE2/E1022/C02010V02440/?query={"query":[{"code":"STATISTIC","selection":{"filter":"item","values":["E1022C01","E1022C02"]}},{"code":"TLIST(A1)","selection":{"filter":"item","values":["2011","2016"]}}],"response":{"format":"xlsx"}}
+
+The "C02010V02440" parameter will ensure that the data will be pivoted on the C02010V02440 dimension instead of the time dimension.
 
 ## Logging
 
