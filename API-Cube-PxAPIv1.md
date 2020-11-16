@@ -339,6 +339,8 @@ If the data needs to be pivoted on any other dimension, this may be done by spec
 
 The "C02010V02440" parameter will ensure that the data will be pivoted on the C02010V02440 dimension instead of the time dimension.
 
+Data may only be pivoted on one dimension at a time.
+
 ## Logging
 
 The following data is retained by the system as part of the API read process:
