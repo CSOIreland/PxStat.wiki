@@ -67,7 +67,7 @@ Returns the Matrix for a given release code and language
 
 ## ReadByProduct
 
-Returns a list of matrix codes that are associated with the supplied product code
+Returns a list of matrix codes and titles that are associated with the supplied product code
 
 **Authentication:** `Windows` 
 
@@ -92,7 +92,7 @@ Returns a list of matrix codes that are associated with the supplied product cod
 
 ## ReadByCopyright
 
-Returns a list of matrix codes that are associated with the supplied Copyright code
+Returns a list of matrix codes and titles that are associated with the supplied Copyright code
 
 **Authentication:** `Windows` 
 
@@ -117,7 +117,7 @@ Returns a list of matrix codes that are associated with the supplied Copyright c
 
 ## ReadByLanguage
 
-Returns a list of matrix codes that are associated with the supplied Language code
+Returns a list of matrix codes and titles that are associated with the supplied Language code
 
 **Authentication:** `Windows` 
 
