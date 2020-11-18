@@ -227,7 +227,8 @@ An example request call with the parameter:
     "format": {
       "type": "XLSX",
       "version": "2007"
-    }
+    },
+    "codes": true
   },
   "version": "2.0"
 }
@@ -369,7 +370,8 @@ Format:
     "format": {
       "type": "XLSX",
       "version": "2007"
-    }
+    },
+    "codes": false
   },
   "version": "2.0"
 }
