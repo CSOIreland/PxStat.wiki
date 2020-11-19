@@ -6,7 +6,7 @@ Reads Copyright.
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
+**Privilege :** n/a 
 
 **Method:** `PxStat.System.Settings.Copyright_API.Read`
 
