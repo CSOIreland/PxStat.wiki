@@ -8,7 +8,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator`
-**Method:** `Security.Performance.ReadPrfMemoryAvailable`
+**Method:** `Security.Performance.Performance_API.ReadPrfMemoryAvailable`
 
 **Parameters:**
 
