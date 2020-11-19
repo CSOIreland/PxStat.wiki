@@ -1,4 +1,4 @@
-[Home](Home) / [API](API) / [Logging](API-Performance)
+[Home](Home) / [API](API) / [Performance](API-Performance)
 
 ## ReadPrfMemoryAvailable
 
