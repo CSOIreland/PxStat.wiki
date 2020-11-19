@@ -37,7 +37,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
         ],
         "server": [
             {
-                "CSO-WEB-TD-S01": [
+                "SERVERNAME": [
                     "0",
                     "0",
                     null
