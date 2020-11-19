@@ -8,7 +8,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 **Authentication:** `Anonymous` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User`  
+**Privilege :** n/a  
 
 **Method:** `PxStat.System.Settings.Language_API.Read`
 
