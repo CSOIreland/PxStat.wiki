@@ -95,7 +95,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
     },
 }
 ```
-```
+
 ## ReadPrfRequestQueue
 
 Reads average requests queued on the server for the time period. 
