@@ -20,7 +20,7 @@ const C_APP_VERSION = "X.Y.Z";
 - [ ] Create a Branch against the **next** relevant version
 
 ### Step 2. Deployment
-**N.B.** The following procedure must be repeated for every environment, starting from `UAT` and `Test`. If successful, then proceed with the `Live` one.
+**N.B.** The following procedure must be repeated for every environment, starting from `Test`. If successful, then proceed with the `Live` one.
 
   #### Server Code
   - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. This is highly recommended for the `Live` environment to freeze the application and avoid any issue during the upgrade of all Tiers (Server, Database, Client).
@@ -52,9 +52,9 @@ const C_APP_VERSION = "X.Y.Z";
  * `client\Web.config`
 - [ ] Diff (merge where appropriate) the following **Server** files:
  * `server\Web.config` 
- * `server\Web.Live.config` 
+ * `server\Web.Dev.config` 
  * `server\Web.Test.config` 
- * `server\Web.UAT.config` 
+ * `server\Web.Live.config` 
  * `server\PxStat\Resources\Config\config.global.json`
  * `server\PxStat\Resources\Config\config.server.json`
  * **N.B.** Double-check the above `Web.*.config` to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
