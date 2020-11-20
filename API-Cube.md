@@ -2,7 +2,7 @@
 
 This page contains the JSON-RPC versions of the Cube methods. For the RESTful methods, please go to the [RESTful page](API-Cube-RESTful) for Cube.
 
-## ReadCollection
+## ReadMetaCollection
 
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
 
@@ -10,7 +10,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 **Privilege :** `N/A` 
 
-**Method:** `PxStat.Data.Cube_API.ReadCollection`
+**Method:** `PxStat.Data.Cube_API.ReadMetaCollection`
 
 **Parameters:**
 
@@ -151,6 +151,81 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
         "version": "2.0"
     },
     "id": "2"
+}
+```
+<hr>
+
+## ReadCollection
+
+Returns a shorter Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+
+**Authentication:** `Anonymous` 
+
+**Privilege :** `N/A` 
+
+**Method:** `PxStat.Data.Cube_API.ReadCollection`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`language`  | String  | null or empty |ISO Language Code  |
+|`datefrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
+
+**Return:** `json`
+
+The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
+
+```json
+{
+
+    "jsonrpc": "2.0",
+    "result": {
+        "class": "collection",
+        "link": {
+            "item": [
+                {
+                    "extension": {
+                        "copyright": {
+                            "name": "Central Statistics Office, Ireland",
+                            "code": "CSO",
+                            "href": "https://www.cso.ie"
+                        },
+                        "exceptional": false,
+                        "language": {
+                            "code": "en",
+                            "name": "English"
+                        },
+                        "matrix": "TEM17"
+                    },
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TEM17/JSON-stat/2.0/en",
+                    "label": "Motor Cycles Licensed for the First Time",
+                    "link": {
+                        "alternate": [
+                            {
+                                "type": "text/csv",
+                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TEM17/CSV/1.0/en"
+                            },
+                            {
+                                "type": "application/json",
+                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TEM17/JSON-stat/1.0/en"
+                            },
+                            {
+                                "type": "text/plain",
+                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TEM17/PX/2013/en"
+                            },
+                            {
+                                "type": "application/base64",
+                                "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TEM17/XLSX/2007/en"
+                            }
+                        ]
+                    },
+                    "updated": "2020-11-20T11:00:00.000Z"
+                               }
+            ]
+        },
+        "version": "2.0"
+    }
 }
 ```
 <hr>
