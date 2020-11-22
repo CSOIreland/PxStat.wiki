@@ -52,7 +52,6 @@ const C_APP_VERSION = "X.Y.Z";
  * `client\Web.config`
 - [ ] Diff (merge where appropriate) the following **Server** files:
  * `server\Web.config` 
- * `server\Web.Dev.config` 
  * `server\Web.Test.config` 
  * `server\Web.Live.config` 
  * `server\PxStat\Resources\Config\config.global.json`
