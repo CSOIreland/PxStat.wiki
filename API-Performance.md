@@ -9,7 +9,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
 
 **Privilege :** `Administrator`
 
-**Method:** `Security.Performance.Performance_API.ReadPrfMemoryAvailable`
+**Method:** `PxStat.Security.Performance_API.ReadPrfMemoryAvailable`
 
 **Parameters:**
 
@@ -56,7 +56,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator`
-**Method:** `Security.Performance.Performance_API.ReadPrfRequestPerSecond`
+**Method:** `PxStat.Security.Performance_API.ReadPrfRequestPerSecond`
 
 **Parameters:**
 
@@ -105,7 +105,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
 
 **Privilege :** `Administrator`
 
-**Method:** `Security.Performance.Performance_API.ReadPrfRequestQueue`
+**Method:** `PxStat.Security.Performance_API.ReadPrfRequestQueue`
 
 **Parameters:**
 
@@ -154,7 +154,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format wit
 
 **Privilege :** `Administrator`
 
-**Method:** `Security.Performance.Performance_API.ReadPrfProcessorPercentage`
+**Method:** `PxStat.Security.Performance_API.ReadPrfProcessorPercentage`
 
 **Parameters:**
 
@@ -201,7 +201,7 @@ Purges the performance entries from the database.
 
 **Privilege :** `Administrator`
 
-**Method:** `Security.Performance.Performance_API.Delete`
+**Method:** `PxStat.Security.Performance_API.Delete`
 
 **Parameters:**
 Ignored
