@@ -29,121 +29,81 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
         "link": {
             "item": [
                 {
-                    "dimension": {
-                        "STATISTIC": {
-                            "category": {},
-                            "label": "STATISTIC"
-                        },
-                        "TLIST(A1)": {
-                            "category": {
-                                "index": [
-                                    "2011",
-                                    "2016"
-                                ],
-                                "label": {
-                                    "2011": "2011",
-                                    "2016": "2016"
-                                }
-                            },
-                            "label": "Census Year"
-                        },
-                        "C01": {
-                            "category": {},
-                            "label": "Electoral Division"
-                        },
-                        "C02": {
-                            "category": {},
-                            "label": "Age of youngest child"
-                        }
-                    },
-                    "extension": {
-                        "copyright": {
-                            "name": "Central Statistics Office, Ireland",
-                            "code": "CSO",
-                            "href": "https://www.cso.ie"
-                        },
-                        "emergency": true,
-                        "language": {
-                            "code": "en",
-                            "name": "English"
-                        },
-                        "matrix": "SAPTHM4TBL4"
-                    },
-                    "href": "https://dev-data.cso.ie/table/SAPTHM4TBL4",
-                    "id": [
-                        "TLIST(A1)"
-                    ],
-                    "label": "Families by age of youngest child",
-                    "role": {
-                        "metric": [
-                            "STATISTIC"
-                        ],
-                        "time": [
-                            "TLIST(A1)"
-                        ]
-                    },
-                    "size": [],
-                    "updated": "2020-01-22T14:54:39.680Z"
-                },
-                {
-                    "dimension": {
-                        "STATISTIC": {
-                            "category": {},
-                            "label": "STATISTIC"
-                        },
-                        "TLIST(A1)": {
-                            "category": {
-                                "index": [
-                                    
-                                    "2015",
-                                    "2016",
-                                    "2017",
-                                    "2018"
-                                ],
-                                "label": {
-                                    
-                                    "2015": "2015",
-                                    "2016": "2016",
-                                    "2017": "2017",
-                                    "2018": "2018"
-                                }
-                            },
-                            "label": "Year"
-                        },
-                        "C02196V02652": {
-                            "category": {},
-                            "label": "State"
-                        }
-                    },
-                    "extension": {
-                        "copyright": {
-                            "name": "Central Statistics Office, Ireland",
-                            "code": "CSO",
-                            "href": "https://www.cso.ie"
-                        },
-                        "emergency": true,
-                        "language": {
-                            "code": "en",
-                            "name": "English"
-                        },
-                        "matrix": "CPA05"
-                    },
-                    "href": "https://dev-data.cso.ie/table/CPA05",
-                    "id": [
-                        "TLIST(A1)"
-                    ],
-                    "label": "Purchasing Power",
-                    "role": {
-                        "metric": [
-                            "STATISTIC"
-                        ],
-                        "time": [
-                            "TLIST(A1)"
-                        ]
-                    },
-                    "size": [],
-                    "updated": "2020-01-22T16:28:38.937Z"
-                }
+extension: {
+copyright: {
+name: "Central Statistics Office, Ireland",
+code: "CSO",
+href: "https://www.cso.ie"
+},
+exceptional: true,
+language: {
+code: "en",
+name: "English"
+},
+matrix: "SAPTHM4TBL4"
+},
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/2.0/en",
+label: "Families by age of youngest child",
+link: {
+alternate: [
+{
+type: "text/csv",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/CSV/1.0/en"
+},
+{
+type: "application/json",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/1.0/en"
+},
+{
+type: "text/plain",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/PX/2013/en"
+},
+{
+type: "application/base64",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/XLSX/2007/en"
+}
+]
+},
+updated: "2020-01-22T14:54:39.680Z"
+},
+{
+extension: {
+copyright: {
+name: "Central Statistics Office, Ireland",
+code: "CSO",
+href: "https://www.cso.ie"
+},
+exceptional: true,
+language: {
+code: "en",
+name: "English"
+},
+matrix: "SAPTHM4TBL6"
+},
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/2.0/en",
+label: "Females aged 20 years or over by number of children born",
+link: {
+alternate: [
+{
+type: "text/csv",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/CSV/1.0/en"
+},
+{
+type: "application/json",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/1.0/en"
+},
+{
+type: "text/plain",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/PX/2013/en"
+},
+{
+type: "application/base64",
+href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/XLSX/2007/en"
+}
+]
+},
+updated: "2020-01-23T9:36:48.480Z"
+}
             ]
         },
         "version": "2.0"
