@@ -29,11 +29,11 @@ Change eventually the version number ot the one you downloaded (i.e. `1.5.15`)
 ### Configure the MemCacheD service 
 * Set the **Path **to the memcached.exe file you downloaded.stored 
 * Set the **Startup directory** to the parent folder of the above executable.
-* Set the **Arguments** (i.e. `-m 20480 -I 128M`) to configure the MemCacheD environment:
+* Set the **Arguments** (i.e. `-m 20480 -I 128m`) to configure the MemCacheD environment:
 
 `-m` is the amount of RAM in MB, usually as much close as the total size of your disseminate Database (i.e. `-m 20480` for 20 GB). Remember not to set a value higher than your physical RAM and to leave enough RAM available for your OS and IIS to run. This setting is not capped.
 
-`-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB, usually as much closer to the largest data-set in your disseminate Database (i.e. `-I 128M` for 128 MB). This setting is capped at 128 MB.
+`-I` (uppercase `i`) the max size of a single record to be cached with the post-fix M for MB, usually as much closer to the largest data-set in your disseminate Database (i.e. `-I 128m` for 128 MB). This setting is capped at 128 MB.
 
 ![runnssm2](https://user-images.githubusercontent.com/5030226/60880467-a1a18c80-a23b-11e9-8e29-1ca36f414625.png)
 
