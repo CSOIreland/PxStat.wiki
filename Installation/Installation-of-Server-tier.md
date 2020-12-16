@@ -148,7 +148,8 @@ Please note these settings can be tuned according to your environment and requir
 
 ![image](https://user-images.githubusercontent.com/53212047/97717593-e26e8600-1abc-11eb-801d-913dfe52641e.png)
 
-* Run `iisrest` for all changes to take immediately effect.
+* Run `iisreset` for all changes to take immediately effect.
 
-![image](https://user-images.githubusercontent.com/53212047/97718001-501ab200-1abd-11eb-82b3-481587c35fbb.png)
+![image](https://user-images.githubusercontent.com/53212047/102381954-c28a1780-3fc1-11eb-9673-f7db3689569a.png)
+
 
