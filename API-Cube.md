@@ -349,7 +349,7 @@ Format object:
 ```json
 {
     "jsonrpc": "2.0",
-    "method": "PxStat.Data.Cube_API.ReadDataset",
+    "method": "PxStat.Data.Cube_API.ReadMetadata",
     "params": {
        "matrix": "CPA05",
        "format": {
