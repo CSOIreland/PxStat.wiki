@@ -29,7 +29,7 @@ The base URL of the application with a trailing slash.
 The public API endpoints used for Ajax-JSON-RPC requests used for anonymous authentication.
 * `url.api.private`.
 The private API endpoints used for Ajax-JSON-RPC requests used for windows authentication.
-```json.
+```json
 "url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
@@ -43,7 +43,7 @@ The alternative text attached to the header logo.
 * `url.header.logo.src`.
 The path to the image file used in the header.
 
-```json.
+```json
 "url": {
 		"header": {
 			"logo": {
@@ -60,7 +60,7 @@ An array of objects used as links in the footer.
 The text to be displayed in the link.
 * `url.footer.href`.
 The URL of the page the link goes to.
-```json.
+```json
 "url": {
 		
 			"footer": [
@@ -78,7 +78,7 @@ The default client side language.
 ISO code of default language.
 * `language.iso.name`.
 Name of default language.
-```json.
+```json
 "language": {
 		"iso": {
 			"code": "en",
@@ -96,7 +96,7 @@ The time of day to set as the publish time of embargo releases.
 ```
 * `embargo.day`.
 An array of days of the week by number (Monday=1) to allow the publishing of embargo releases.
-```json.
+```json
 "embargo": {
 		"day": [
 			1,
@@ -146,9 +146,9 @@ Date format used for display in the browser.
 		}
 	}
 ```
-* `Mask.time`
+* `Mask.time`.
 How to format times.
-* `Mask.time.display`
+* `Mask.time.display`.
 Date format used for display in the browser.
 ```json
 "mask": {
@@ -157,9 +157,9 @@ Date format used for display in the browser.
 		}
 	}
 ```
-###  Separator 
+###  Separator.
 
-* `separator.thousand.display`
+* `separator.thousand.display`.
 Thousand separator used for display on browser.
 
 ```json
@@ -170,7 +170,7 @@ Thousand separator used for display on browser.
 	}
 ```
 
-* `separator.decimal.display`
+* `separator.decimal.display`.
 Decimal separator used for display on browser.
 ```json
 "separator": {
@@ -179,7 +179,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Upload 
+###  Upload. 
 * `Upload.treshold: Limits on upload file sizes.`
 * `Upload.treshold.soft: Filesize threshold that will display warning alert to user before upload.`
 * `Upload.treshold.hard: Filesize threshold that will prevent user to upload.`
@@ -213,7 +213,7 @@ Decimal separator used for display on browser.
 		"timeout": 3600000
 	}
 ```
-###  Regex 
+###  Regex.
 * `Regex.phone.pattern: Regex of local phone pattern to validate phone numbers against.`
 * `Regex.phone.Placeholder: Placeholder to display as an example of a valid phone number.`
 
@@ -226,7 +226,7 @@ Decimal separator used for display on browser.
 		}
 	}
 ```
-###  Entity 
+###  Entity.
 * `Entity.data.datatable: Datatable settings for data entity.`
 * `Entity.data.datatable.length: Default length of datatable.`
 * `Entity.data.datatable.null: What string to display in datatable when value is null.`
