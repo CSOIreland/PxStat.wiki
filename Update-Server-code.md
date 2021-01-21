@@ -11,8 +11,8 @@ Compare the following files and merge any differences against the new downloaded
 * `\server\PxStat\Resources\Config\config.global.json`.
 * `\server\PxStat\Resources\Config\config.server.json`.
 
-#### Static Configuration
-* `\server\PxStat\Static.config`
+#### Static Configuration.
+* `\server\PxStat\Static.config`.
 
 #### Web Configuration.
 * `\server\PxStat\Web.config`.
