@@ -29,9 +29,9 @@ The technology behind is [MemCacheD](https://en.wikipedia.org/wiki/Memcached), a
 The Database tier is based on **SQL Server 2016** (Standard Edition) or higher.
 This version (or higher) come shipped with the [Always Encrypted](https://docs.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-2016) feature to enable _Confidential Computing_.
 
-_If you look for running SQL Server on Linux, then you can check out the [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-2017)_
+_If you look for running SQL Server on Linux, then you can check out the [Installation guidance for SQL Server on Linux].(https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-2017)_
 
-Please refer to the `XML` **Data Model** [/root/db/datamodel.xml](https://github.com/CSOIreland/PxStat/blob/master/db/datamodel.xml) that can be freely opened, viewed and edited using the **Open Platform** [Draw.io](https://draw.io.)
+Please refer to the `XML` **Data Model** [/root/db/datamodel.xml](https://github.com/CSOIreland/PxStat/blob/master/db/datamodel.xml) that can be freely opened, viewed and edited using the **Open Platform** [Draw.io].(https://draw.io)
 
 ![datamodel](https://github.com/CSOIreland/PxStat/blob/master/db/datamodel.png)
 
