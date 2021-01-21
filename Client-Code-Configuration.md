@@ -1,23 +1,23 @@
 [Home](Home) / [Configuration](Configuration) / [Client Code](Client-Code-Configuration)
 
-### How to configure and customise the Client Interface
+### How to configure and customise the Client Interface.
 The Client configuration is stored and managed under the **Client Tier**.
 
-### `/config` 
-* `config.json`
-* `config.json.test`
-* `config.json.uat`
-* `config.json.live`
+### `/config`. 
+* `config.json`.
+* `config.json.test`.
+* `config.json.uat`.
+* `config.json.live`.
 
-The application read the configuration always from the `config.json`.
+The application always reads the configuration from the `config.json`.
 By default, the `config.json` contains the configuration parameters for the Development environment.
 
 Each deployment environment have specific version of `config.json` file, named after their environment (`.test`, `.UAT`, `.live`).
 During deployment, simply replace the `config.json` with the relevant file. 
 
 ###  URL 
-* `url.application`
-The base URL of the application with trailing slash
+* `url.application`.
+The base URL of the application with a trailing slash.
 
 ```json
 	"url": {
@@ -25,11 +25,11 @@ The base URL of the application with trailing slash
 	}
 ```
 
-* `url.api.public`
+* `url.api.public`.
 The public API endpoints used for Ajax-JSON-RPC requests used for anonymous authentication.
-* `url.api.private`
+* `url.api.private`.
 The private API endpoints used for Ajax-JSON-RPC requests used for windows authentication.
-```json
+```json.
 "url": {
 		"api": {
 			"public": "https://ws.domain.extension/public/api.jsonrpc",
@@ -38,12 +38,12 @@ The private API endpoints used for Ajax-JSON-RPC requests used for windows authe
 	}
 ```
 
-* `url.header.logo.alt`
+* `url.header.logo.alt`.
 The alternative text attached to the header logo.
-* `url.header.logo.src`
+* `url.header.logo.src`.
 The path to the image file used in the header.
 
-```json
+```json.
 "url": {
 		"header": {
 			"logo": {
@@ -54,13 +54,13 @@ The path to the image file used in the header.
 	}
 ```
 
-* `url.footer
+* `url.footer.
 An array of objects used as links in the footer.
-* `url.footer.text`
+* `url.footer.text`.
 The text to be displayed in the link.
-* `url.footer.href`
+* `url.footer.href`.
 The URL of the page the link goes to.
-```json
+```json.
 "url": {
 		
 			"footer": [
@@ -71,14 +71,14 @@ The URL of the page the link goes to.
 		]
 	}
 ```
-###  Language
-* `language.iso`
+###  Language.
+* `language.iso`.
 The default client side language.
-* `language.iso.code`
+* `language.iso.code`.
 ISO code of default language.
-* `language.iso.name`
+* `language.iso.name`.
 Name of default language.
-```json
+```json.
 "language": {
 		"iso": {
 			"code": "en",
@@ -86,17 +86,17 @@ Name of default language.
 		}
 	}
 ```
-###  Embargo 
-* `embargo.time`
+###  Embargo .
+* `embargo.time`.
 The time of day to set as the publish time of embargo releases.
-```json
+```json.
 "embargo": {
 		"time": "11:00:00"
 	}
 ```
-* `embargo.day`
-An array of days of the week by number (Monday=1) to allow publishing of embargo releases.
-```json
+* `embargo.day`.
+An array of days of the week by number (Monday=1) to allow the publishing of embargo releases.
+```json.
 "embargo": {
 		"day": [
 			1,
