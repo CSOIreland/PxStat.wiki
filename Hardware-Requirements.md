@@ -117,8 +117,8 @@ The Server tier runs C# code over the Microsoft .NET Framework having hardware r
 * **HDD**: 50 GB
 
 ### DB tier 
-The Database tier is based on the **Microsoft SQL Server** with hardware requirements of **high-level**.
-Please add into the equation also any backup requirements.
+The Database tier is based on **Microsoft SQL Server** with hardware requirements of a **high-level**.
+Please add into the equation any backup requirements.
 
 **N.B.** The HDD/SDD volume depends on the number and size of data-sets to store in the database.
 
