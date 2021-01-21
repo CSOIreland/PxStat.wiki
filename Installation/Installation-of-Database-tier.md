@@ -14,7 +14,7 @@ The items selected in blue are optional depending on your organisation's passwor
 
 ### Install the AlwaysEncrypted Certificate on the Server.
 
-Check out the [Installation of Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate)
+Check out the [Installation of Always Encrypted Certificate](Installation-of-Always-Encrypted-Certificate).
 
 ### Open Windows PowerShell. 
 
