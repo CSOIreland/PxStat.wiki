@@ -4,7 +4,7 @@
 
 Please read the [Requirements](Installation-Requirements) first.
 
-### Download stable Windows Binaries for **MemCacheD**  (https://github.com/nono303/memcached)
+### Download stable Windows Binaries for **MemCacheD**  (https://github.com/nono303/memcached).
 
 ### Click on `Clone or download` and select the `Download ZIP` option.
 
@@ -14,7 +14,7 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![memcachefolder](https://user-images.githubusercontent.com/5030226/60880411-86368180-a23b-11e9-8563-43e82a776044.png)
 
-### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/download)
+### Download NSSM (`Non-Sucking Service Manager`) - (https://nssm.cc/download).
 
 ![downloadnssm](https://user-images.githubusercontent.com/5030226/60880431-90588000-a23b-11e9-9246-358ec4832155.png)
 
@@ -22,9 +22,9 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![runnssm1](https://user-images.githubusercontent.com/5030226/60880460-9ea69c00-a23b-11e9-8ecb-1324935b7a73.png)
 
-### Open the Command Promt as Administrator and run the following command to install **MemCacheD** as a service.
-Change eventually the version number ot the one you downloaded (i.e. `1.5.15`)
-`C:/nssm/2.24/win64/nssm install MemCacheD-1.5.15`
+### Open the Command Prompt as Administrator and run the following command to install **MemCacheD** as a service.
+Change eventually the version number to the one you downloaded (i.e. `1.5.15`).
+`C:/nssm/2.24/win64/nssm install MemCacheD-1.5.15`.
 
 ### Configure the MemCacheD service 
 * Set the **Path **to the memcached.exe file you downloaded.stored 
