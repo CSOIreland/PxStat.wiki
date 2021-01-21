@@ -5,17 +5,17 @@ The hardware requirements vary for each Tier, depending on the chosen Architectu
 <details>
 <summary>Minimum Requirements</summary>
 
-  * Hosting only small data-sets, up to few hundred thousand data cells each. (Please note the number of data-sets is almost irrelevant)
-  * Having less than one hundred `Administrators`/`Power Users`/`Moderators` managing the system
-  * Expecting a low/moderate Web traffic coming from both Users and M2M (_Machine To Machine_) queries
+  * Hosting only small data-sets, up to few hundred thousand data cells each. (Please note the number of data-sets is almost irrelevant).
+  * Having less than one hundred `Administrators`/`Power Users`/`Moderators` managing the system.
+  * Expecting a low/moderate Web traffic coming from both Users and M2M (_Machine To Machine_) queries.
 </details>
 
 <details>
 <summary>Standard Requirements</summary>
 
-* Hosting data-sets of any size, up to few million data cells each. (Please note the number of data-sets is almost irrelevant)
-* Having hundreds of `Administrators`/`Power Users`/`Moderators` managing the system
-* Expecting a moderate/intense Web traffic coming from both Users and M2M (_Machine To Machine_) queries
+* Hosting data-sets of any size, up to few million data cells each. (Please note the number of data-sets is almost irrelevant).
+* Having hundreds of `Administrators`/`Power Users`/`Moderators` managing the system.
+* Expecting a moderate/intense Web traffic coming from both Users and M2M (_Machine To Machine_) queries.
 </details>
 
 <details>
