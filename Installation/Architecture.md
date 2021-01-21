@@ -5,10 +5,10 @@ Here you can find information about the **Architecture**.
 ### Multi-Tier Architecture
 
 The core-system is based on a Four-Tier architecture:
-1. **Client**
-2. **Server**
-3. **Cache**
-4. **DB**
+1. **Client.**
+2. **Server.**
+3. **Cache.**
+4. **DB.**
 
 ![image](https://user-images.githubusercontent.com/5030226/60878652-ffcc7080-a237-11e9-8ddc-e15f973b14b2.png)
 
