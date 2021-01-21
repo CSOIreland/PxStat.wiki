@@ -5,20 +5,20 @@
 **N.B.** Before doing any update, it is recommended that you take a backup of your code and data.
 
 Updating the Server Code is very straight forward but you must first ensure that your configuration and customisations are retained.
-Compare the following files and merge any difference against the new downloaded code.
+Compare the following files and merge any differences against the new downloaded code.
 
-#### Dynamic Configuration
-* `\server\PxStat\Resources\Config\config.global.json`
-* `\server\PxStat\Resources\Config\config.server.json`
+#### Dynamic Configuration.
+* `\server\PxStat\Resources\Config\config.global.json`.
+* `\server\PxStat\Resources\Config\config.server.json`.
 
 #### Static Configuration
 * `\server\PxStat\Static.config`
 
-#### Web Configuration
-* `\server\PxStat\Web.config`
-* `\server\PxStat\Web.Liveconfig`
-* `\server\PxStat\Web.Test.config`
-* `\server\PxStat\Web.UAT.config`
+#### Web Configuration.
+* `\server\PxStat\Web.config`.
+* `\server\PxStat\Web.Liveconfig`.
+* `\server\PxStat\Web.Test.config`.
+* `\server\PxStat\Web.UAT.config`.
 
 FYI, you can use the free comparison tool by **TortoiseGit** referenced in the [Developer Tools](https://github.com/CSOIreland/PxStat/wiki/Developer-Tools) Wiki page.
 
@@ -28,7 +28,7 @@ Open the Solution `\server\PxStat.sln` and run **Publish PxStat** from the **Bui
 
 ![image](https://user-images.githubusercontent.com/53212047/72919260-0e472900-3d3f-11ea-819c-e9041a2597a7.png)
 
-If any issue arise, just roll-back the environment using your backup and log an [Issue](https://github.com/CSOIreland/PxStat/issues) describing the problem.
+If any issues arise, just roll-back the environment using your backup and log an [Issue](https://github.com/CSOIreland/PxStat/issues) describing the problem.
 
 FYI, you can double check the Version of the Server Code by verifying the **Assembly Version** under the **Application Properties** in Visual Studio.
 
