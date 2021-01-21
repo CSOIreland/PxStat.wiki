@@ -17,10 +17,10 @@ The performance has been tested by using the open-source application [RESTful St
 This stress-test simulate a kind of normal workload, with a hypothetical scenario of **100 Users** hitting continuously **every second** and fetching a selection of about **3,000 data-points** from a database containing about 200,000,000 data-points.
 
 **RESTful Stress** configuration:
-* `Iterations: 100`
-* `Delay: 10ms`
-* `Warm-up: 10`
-* `Timeout: 30s`
+* `Iterations: 100`.
+* `Delay: 10ms`.
+* `Warm-up: 10`.
+* `Timeout: 30s`.
 
 The following results highlight the benefit of implementing the Cache Tier, with results at least **3 times faster**. They also demonstrate the capacity of the web server to deal with a high number of user-requests.
 
