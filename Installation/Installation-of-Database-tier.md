@@ -44,7 +44,7 @@ Use the Object Explorer to locate the database:
 
 ![encryption](https://user-images.githubusercontent.com/5030226/60882022-e67af280-a23e-11e9-948d-441982a5f855.png)
 
-* Enter the name of the Column Master Key `CMK`
+* Enter the name of the Column Master Key `CMK`.
 * Set the **Key store** to `Windows Certificates Store - Local Machine` and then select your Always Encrypted SSL certificate from the list.
 
 ![masterkey](https://user-images.githubusercontent.com/5030226/60882036-f2ff4b00-a23e-11e9-811e-0021339379b6.png)
