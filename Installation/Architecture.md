@@ -19,7 +19,7 @@ The Client tier provides the user's interface based on the [Bootstrap 4](https:/
 The Server tier powers the Web-Services (API) through `public `(anonymous) and `private `(authenticated) interfaces.
 The coding language adopted is [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) (aka C Sharp / .NET 4.7.2)
 
-_If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)_
+_If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)._
 
 ### Cache
 The Cache tier enables the server-side caching, to speed up Web-Service requests against the Server tier, reduce the network traffic between the Server / DB tiers and scale down the workload on the DB tier.
@@ -39,9 +39,9 @@ Please refer to the `XML` **Data Model** [/root/db/datamodel.xml](https://github
 
 The nature of the Tiers can be based on either `physical `or `virtual ` Servers. They can also work in single-mode or as part of a [Cluster](https://en.wikipedia.org/wiki/Computer_cluster) or attached to a [Load-Balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing)) for redundancy and performance:
 
-* Single Server
-* Cluster of Servers
-* Servers attached to a Load-Balancer
+* Single Server.
+* Cluster of Servers.
+* Servers attached to a Load-Balancer.
 
 ![image](https://user-images.githubusercontent.com/5030226/60878747-3f935800-a238-11e9-96c0-34e592a8391c.png)
 
