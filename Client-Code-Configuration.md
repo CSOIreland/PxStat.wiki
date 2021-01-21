@@ -12,7 +12,7 @@ The Client configuration is stored and managed under the **Client Tier**.
 The application always reads the configuration from the `config.json`.
 By default, the `config.json` contains the configuration parameters for the Development environment.
 
-Each deployment environment have specific version of `config.json` file, named after their environment (`.test`, `.UAT`, `.live`).
+Each deployment environment has a specific version of the `config.json` file, named after their environment (`.test`, `.UAT`, `.live`).
 During deployment, simply replace the `config.json` with the relevant file. 
 
 ###  URL 
@@ -111,13 +111,13 @@ An array of days of the week by number (Monday=1) to allow the publishing of emb
 * `Mask.datetime`
 How to format datetimes.
 * `Mask.datetime.ajax`
-Datatime format used in Ajax-JSON-RPC requests.
+Datetime format used in Ajax-JSON-RPC requests.
 * `Mask.datetime.display`
-Datatime format used for display in the browser.
+Datetime format used for display in the browser.
 * `Mask.datetime.file`
-Datatime format used for download file names.
+Datetime format used for download file names.
 * `Mask.daterangepicker`
-Datatime format used in the date range picker.
+Datetime format used in the date range picker.
 
 ```json
 "mask": {
