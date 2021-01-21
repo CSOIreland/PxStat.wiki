@@ -20,7 +20,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879016-bfb9bd80-a238-11e9-9ce0-67c8ec328398.png)
 
-### Open the Server Certificates at the root level of the IIS Serve.r
+### Open the Server Certificates at the root level of the IIS Server.
 
 ![image](https://user-images.githubusercontent.com/5030226/60879094-e1b34000-a238-11e9-94ca-cd977a160192.png)
 
@@ -32,7 +32,7 @@ Select `Internet Information Servies (IIS) Manager` from the `Tools` menu on the
 
 ![image](https://user-images.githubusercontent.com/5030226/60879185-0e675780-a239-11e9-9e65-195b0d9b8730.png)
 
-### Go to the new website
+### Go to the new website.
 
 ![image](https://user-images.githubusercontent.com/5030226/60879220-20e19100-a239-11e9-8d24-64193f1df49a.png)
 
