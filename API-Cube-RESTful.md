@@ -5,7 +5,7 @@ This page contains the JSON-RPC versions of the Cube methods. For the JSON-RPC m
 
 ## ReadCollection
 
-Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -19,7 +19,7 @@ Returns a Collection of JsonStat items. Please refer to JSON-stat documentation 
 
 **Return:** `json`
 
-The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
+The Json format follows the JSON-Stat schema. Please refer to the JSON-stat documentation. An example (containing just one dataset) is shown below:
 
 ```json
 {
@@ -113,9 +113,9 @@ updated: "2020-01-23T9:36:48.480Z"
 ```
 <hr>
 
-## ReadDataset
+## ReadDataset.
 
-Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -133,9 +133,9 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 <hr>
 **Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
 
-## ReadMetadata
+## ReadMetadata.
 
-Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -144,9 +144,9 @@ Reads the metadata for a live dataset based on specific criteria. Please refer t
 **Method:** `PxStat.Data.Cube_API.ReadMetadata/[matrix]/{language}`
 
 **Parameters:**
-* matrix - The matrix code of the requested dataset
-* format_type - The format type, i.e. one of PX,JSON-stat, CSV, XLSX
-* format_version - The version of the format_type
+* matrix - The matrix code of the requested dataset.
+* format_type - The format type, i.e. one of PX,JSON-stat, CSV, XLSX.
+* format_version - The version of the format_type.
 * language - If no language is supplied, the default language is assumed.
 
 
