@@ -2,9 +2,9 @@
 
 This page contains the JSON-RPC versions of the Cube methods. For the RESTful methods, please go to the [RESTful page](API-Cube-RESTful) for Cube.
 
-## ReadMetaCollection
+## ReadMetaCollection.
 
-Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -155,9 +155,9 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 ```
 <hr>
 
-## ReadCollection
+## ReadCollection.
 
-Returns a shorter Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Returns a shorter Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -174,7 +174,7 @@ Returns a shorter Collection of JsonStat items. Please refer to JSON-stat docume
 
 **Return:** `json`
 
-The Json format follow the JSON-Stat schema. Please refer to JSON-stat documentation. An example (containing just one dataset) is shown below:
+The Json format follows the JSON-Stat schema. Please refer to the JSON-stat documentation. An example (containing just one dataset) is shown below:
 
 ```json
 {
@@ -230,9 +230,9 @@ The Json format follow the JSON-Stat schema. Please refer to JSON-stat documenta
 ```
 <hr>
 
-## ReadDataset
+## ReadDataset.
 
-Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Reads a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -243,7 +243,7 @@ Reads a live dataset based on specific criteria. Please refer to JSON-stat docum
 **Parameters:**
 
 Parameters must conform to the JSON-stat query schema. See [query schema](Schemas)
-Additionally PxStat requires the following structure in the extension object
+Additionally PxStat requires the following structure in the extension object:
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -310,13 +310,13 @@ An example request call with the parameter:
 }
 ```
 
-**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter.
 
 <hr>
 
-## ReadMetadata
+## ReadMetadata.
 
-Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Reads the metadata for a live dataset based on specific criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Anonymous` 
 
@@ -367,9 +367,9 @@ Format object:
 
 <hr>
 
-## ReadPreDataset
+## ReadPreDataset.
 
-Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+Reads any Dataset (including pre-release data) based on Release Code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Windows` 
 
@@ -380,7 +380,7 @@ Reads any Dataset (including pre-release data) based on Release Code and other c
 **Parameters:**
 
 Parameters must conform to the JSON-stat query schema. See [query schema](Schemas)
-Additionally PxStat requires the following structure in the extension object
+Additionally PxStat requires the following structure in the extension object.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -452,13 +452,13 @@ Format:
 }
 ```
 
-**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter
+**Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter.
 
 <hr>
 
-## ReadPreMetadata
+## ReadPreMetadata.
 
- Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/
+ Reads the metadata for a non live dataset based on Release code and other criteria. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
 **Authentication:** `Windows` 
 
@@ -485,7 +485,7 @@ Format object:
 |type|String|`JSON-stat*`|`JSON-stat` or `PX` or `csv`|
 |version|String|x.y|Version of the format, e.g 2.0|
 
-*This default may vary depending on API configuration
+*This default may vary depending on API configuration.
 
 **An example request call with the parameter:**
 
@@ -506,4 +506,4 @@ Format object:
 }
 ```
 
-**Return:** Data in format: `JSON-stat` 
+**Return:** Data in format: `JSON-stat`. 
