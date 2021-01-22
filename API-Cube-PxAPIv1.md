@@ -1,16 +1,16 @@
 [Home](Home) / [API](API) / [Cube `PxAPIv1`](API-Cube-PxAPIv1)
 
-## Summary
-The PxAPIvi interface uses a REST-like endpoint to return data and metadata. This is included for backward compatibility and it emulates the version used by Statistics Sweden, see https://www.scb.se/en/services/oppna-data/api-for-the-statistical-database/
+## Summary.
+The PxAPIvi interface uses a REST-like endpoint to return data and metadata. This is included for backward compatibility and it emulates the version used by Statistics Sweden, see https://www.scb.se/en/services/oppna-data/api-for-the-statistical-database/.
 
  The following data/metadata may be returned by the interface:
-* Available Subjects
-* Available Products for a Subject
-* Current data tables for a Product
-* Metadata for a table
+* Available Subjects.
+* Available Products for a Subject.
+* Current data tables for a Product.
+* Metadata for a table.
 * Data for a table. This will require a query object being passed, as a Query Definition . The query will filter the data to be returned. Data requested in the formats "csv" and "xlsx" will be pivoted on the time dimension by default. This data may be pivoted on any of the other dimensions by specifying it in the url.
 
-## Request url
+## Request url.
 
 The format of the Request url is as follows:
 
@@ -18,8 +18,8 @@ The format of the Request url is as follows:
 
 Optional parameters are shown in square brackets, however if an optional parameter is included then all of the preceding parameters must be included as well. The number of parameters included will define the nature of the returned data.
 
-## Read Subjects
-The call shown below will return a list of valid live Subjects. English langugage versions will be delivered where possible:
+## Read Subjects.
+The call shown below will return a list of valid live Subjects. English language versions will be delivered where possible:
 
 **/api.restful/PxStat.Data.Cube_API.PxAPIv1/en**
 
@@ -73,7 +73,7 @@ text: "RPSubject"
 |`type` |String | 'l' in the case of a Subject  |
 |`text` |String| Name of the subject |
 
-## Read Products
+## Read Products.
 The call shown below will return a list of valid live Products for a given Subject:
 
 **/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject**
@@ -110,7 +110,7 @@ text: "Profile 1 - Housing in Ireland"
 |`type` |String | 'l' in the case of a Product|
 |`text` |String| Name of the Product|
 
-## Read Collection for Product
+## Read Collection for Product.
 The call shown below will return a list of live tables for a given Product. 
 
 
@@ -159,13 +159,13 @@ text: "Projected Annual Births"
 |`type` |String | 't' in the case of a Table|
 |`text` |String| Name of the Table|
 
-## Read Metadata of a Table 
-The call shown below will return the metadata for a table 
+## Read Metadata of a Table. 
+The call shown below will return the metadata for a table. 
 
 
 **/api.restful/PxStat.Data.Cube_API.PxAPIv1/language/subject/product/table**
 
-Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02 
+Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02.
 ```json
 {
 title: "Greenhouse Gas Emissions",
@@ -274,7 +274,7 @@ elimination: false
 
 **Metadata:**
 The metadata consists of: 
-* "title" : String value of the table title
+* "title" : String value of the table title.
 * Array of "variables" - see below. A variable is a representation of a dimension including its dimension items.
 
 **Variable:**
@@ -285,7 +285,7 @@ The metadata consists of:
 |`values`  | String[]|Array of codes for the dimension items  |
 |`elimination`  | Boolean|Indicates if elimination is used in the table. For PxStat this will always be false|
 
-## Read Table Data 
+## Read Table Data. 
 The call shown below will return the data for a table. The query object enables us to filter the data by any combination of dimension value or values.
 The query will exist either as a Query Definition at the end of the url (e.g. a GET request) or in the Request Body (e.g. a POST request).
 
@@ -324,14 +324,14 @@ for example:
 |`values`  | String array|list of item codes|
 
 In the example below, we want to filter as follows:
-* Only data for STATISTIC with code E1022C01 and E1022C02 (2 items)
-* Only data for TLIST(A1) with codes 2011 and 2016 (2 items)
+* Only data for STATISTIC with code E1022C01 and E1022C02 (2 items).
+* Only data for TLIST(A1) with codes 2011 and 2016 (2 items).
 * Looking at the metadata tells us there's a called C02196V02652. However, as we want all values of C02196V02652, we do not include a filter for this dimension. There are 8 items in this dimension.
 * There is also a dimension called C02699V03267. Again we want all values for this dimension and so we don't include a filter for it. There are 4 items in this dimension.
 
 The total number of datapoints returned will be 2 x 2 x 8 x 4, i.e. 128 datapoints. The ordering is per the metadata, i.e. STATISTIC, TLIST(A1), C02196V02652, C02699V03267.
 
-## Data Pivoting
+## Data Pivoting.
 By default, data requested in the csv and xlsx formats will be displayed pivoted on the time dimension, i.e. a value will be shown for each item in the time dimension on any given tuple.
 If the data needs to be pivoted on any other dimension, this may be done by specifying the dimension code in the request url. For example:
 
@@ -341,13 +341,13 @@ The "C02010V02440" parameter will ensure that the data will be pivoted on the C0
 
 Data may only be pivoted on one dimension at a time.
 
-## Logging
+## Logging..
 
 The following data is retained by the system as part of the API read process:
 
-* All HTTP logs
-* IP address of caller
-* Parameters of the call
+* All HTTP logs.
+* IP address of caller.
+* Parameters of the call.
 * Data for analysis, e.g. browser type, operating system etc
-* Date and time
+* Date and time.
 
