@@ -2,16 +2,16 @@
 
 ## How to configure and customise the Global Interface. 
 
-This allows to share the same parameters between the Client and Server Interfaces.
+This allows the sharing of the same parameters between the Client and Server Interfaces.
 
 The Global configuration is stored and managed under the **Server Tier**.
 
-### `/Resources/Config/config.global.json`
+### `/Resources/Config/config.global.json`.
 
 In order to immediately implement any configuration changes from these files, you must call the `PxStat.Security.Configuration_API.Refresh` API after making and saving the changes.
 
 A config item is returned in code by the following example:
-`Configuration_BSO.GetCustomConfig("configuration-item")`
+`Configuration_BSO.GetCustomConfig("configuration-item")`.
 
 | Configuration item| Description | Type|
 | :--- | :--- | :--- | 
