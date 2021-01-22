@@ -1,14 +1,14 @@
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration)
 
-## How to configure and customise the Server Interface
+## How to configure and customise the Server Interface.
 
 The Server configuration is stored and managed under the **Server Tier**.
 
-### `/Static.config`
+### `/Static.config`.
 The `Static.config` file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
 A static item is retrieved in code by the following call example:
-`Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME")`
+`Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME").
 
 | Configuration item| Description |
 | :--- | :--- | 
@@ -59,13 +59,12 @@ A static item is retrieved in code by the following call example:
 |APP_COOKIELINK_TABLE|string value for table when calling a collection from a url|
 
 
-### `/Resources/Config/config.server.json`
-This configuration is liable to change during runtime and it is stored as a JSON object.
+### `/Resources/Config/config.server.json`.This configuration is liable to change during runtime and it is stored as a JSON object.
 
 In order to immediately implement any configuration changes from these files, you must call the `PxStat.Security.Configuration_API.Refresh` API after making and saving the changes.
 
 A config item is returned in code by the following example:
-`Configuration_BSO.GetCustomConfig("configuration-item")`
+`Configuration_BSO.GetCustomConfig("configuration-item")`.
 
 | Configuration item| Description | Type|
 | :--- | :--- | :--- | 
@@ -81,18 +80,18 @@ A config item is returned in code by the following example:
 |search.search-word-multiplier|Search weighting for search terms. A higher number will result in a higher score when a search term is found.|Int|
 |search.synonym-multiplier|Search weighting for synonyms of search terms. A higher number will result in a higher score when a synonym of a search term is found.|Int|
 
-### `/web.config`
+### `/web.config`.
 
 Each deployment environment has a specific `Web.config` file:
-* `Web.config` - Development environment  (Debug)
-* `Web.Live.config` - Production environment  (Live)
-* `Web.Test.config` - Test environment  (Test)
-* `Web.UATconfig` - UAT environment  (UAT)
+* `Web.config` - Development environment  (Debug).
+* `Web.Live.config` - Production environment  (Live).
+* `Web.Test.config` - Test environment  (Test).
+* `Web.UATconfig` - UAT environment  (UAT).
 
 
 #### `\PxStat\Web.config` entries listed as below:
 
-  * #### IIS - Compilation & Worker limit
+  * #### IIS - Compilation & Worker limit.
 
 ```xml
 <configuration>
@@ -105,7 +104,7 @@ Each deployment environment has a specific `Web.config` file:
 </configuration>
 ```
 
-  * #### IIS - Request limit and handlers
+  * #### IIS - Request limit and handlers.
 
 ```xml
 <configuration>
@@ -129,7 +128,7 @@ Each deployment environment has a specific `Web.config` file:
 </configuration>
 ```
 
-  * #### CORS - Cross-Origin Resource Sharing
+  * #### CORS - Cross-Origin Resource Sharing.
 
 ```xml
 <configuration>
@@ -179,8 +178,8 @@ Each deployment environment has a specific `Web.config` file:
 </configuration>
 ```
 
-  * #### API - JSONRPC
-  More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
+  * #### API - JSONRPC.
+  More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC).
 
 ```xml
 <configuration>
@@ -196,7 +195,7 @@ Each deployment environment has a specific `Web.config` file:
 </configuration>
 ```
 
-  * #### API - Active Directory
+  * #### API - Active Directory.
 
 More details about API Library Active Directory at [API Library Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 
@@ -237,9 +236,9 @@ More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://gith
 </configuration>
 ```
 
-  * #### API - eMail
+  * #### API - eMail.
 
-More details about API Library eMail at [API Library eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
+More details about API Library eMail at [API Library eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail).
 
 ```xml
 <configuration>
@@ -273,9 +272,9 @@ More details about API Library eMail at [API Library eMail](https://github.com/C
 </configuration>
 ```
 
-  * #### API - ADO
+  * #### API - ADO.
 
-More details about API Library ADO at [API Library ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ADO)
+More details about API Library ADO at [API Library ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ADO).
 
 ```xml
 <configuration>
@@ -295,9 +294,9 @@ More details about API Library ADO at [API Library ADO](https://github.com/CSOIr
 </configuration>
 ```
 
-  * #### API - MemCacheD
+  * #### API - MemCacheD.
 
-More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
+More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD).
 
 ```xml
 <configuration>
@@ -330,7 +329,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### CACHE - MemCacheD - `enyim`
+  * #### CACHE - MemCacheD - `enyim`.
 
 More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
@@ -351,9 +350,9 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### LOGGING - Log4Net 
+  * #### LOGGING - Log4Net. 
 
-More details about API Library MemCacheD at [API Library Logging]https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log)
+More details about API Library MemCacheD at [API Library Logging]https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log).
 
 ```xml
 <configuration>
