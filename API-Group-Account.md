@@ -1,8 +1,8 @@
 [Home](Home) / [API](API) / [Group Account](API-Group-Account)
 
-## Read
+## Read.
 
-Reads Group Account. Both the `GroupID `and `CcnUsername` parameters are optional
+Reads Group Account. Both the `GroupID `and `CcnUsername` parameters are optional.
 If no parameters are sent, all data is returned. If just the `GrpCode `parameter is sent then all User/Group combinations for that group are returned. If just the `CcnUsername `parameter is sent then all user/group combinations for that user are returned. If both parameters are sent, then the user/group combination for that User and Group are returned, if it exists. 
 
 **Authentication:** `Windows` 
@@ -29,7 +29,7 @@ If no parameters are sent, all data is returned. If just the `GrpCode `parameter
 
 <hr>
 
-## Create
+## Create.
 
 Create the GroupAccount, i.e. creates a Group Membership.
 
@@ -51,7 +51,7 @@ Create the GroupAccount, i.e. creates a Group Membership.
 
 <hr>
 
-## Update
+## Update.
 
 Updates a Group account entry, i.e. changes the value of the Approver Flag. 
 
@@ -73,7 +73,7 @@ Updates a Group account entry, i.e. changes the value of the Approver Flag.
 
 <hr>
 
-## Delete
+## Delete.
 
 Deletes a username/group combination. 
 
