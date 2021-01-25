@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Keyword Product](API-Keyword-Product)
 
-## Read
+## Read.
 
 
 Reads product keywords. If all parameters are sent then all Keyword Products are returned. Otherwise the set will be restricted to Keyword Products that correspond to the parameter combination.
@@ -34,9 +34,9 @@ Reads product keywords. If all parameters are sent then all Keyword Products are
 *Generally speaking, this refers to acronyms etc which are not singularised as part of the search process.
 <hr>
 
-## Create
+## Create.
 
-Creates a non-mandatory product keyword 
+Creates a non-mandatory product keyword. 
 
 **Authentication:** `Windows` 
 
@@ -58,7 +58,7 @@ Creates a non-mandatory product keyword
 
 <hr>
 
-## Update
+## Update.
 
 Updates a product keyword.
 
@@ -78,11 +78,11 @@ Updates a product keyword.
 |`LngIsoCode`  | string|  | Language ISO Code* |
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
  Deletes a product keyword.
 
@@ -98,4 +98,4 @@ Updates a product keyword.
 | :--- | :--- | :--- | :--- | 
 | `KprCode`| Integer | | Keyword Product Code |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
