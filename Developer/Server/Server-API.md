@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / Server Tier / [API](Server-API)
 
-Definition the **API methods** and example API call.
+Definition of the **API methods** and example API call.
 
 ## Summary.
 The API classes contain the API methods, each of which is an entry point to the application for API clients. Typically the methods will call one of the BSO classes that inherit the BaseTemplate classes. 
@@ -25,7 +25,7 @@ The API classes contain the API methods, each of which is an entry point to the 
     }
 
 ## Example of an API call.
-An API is called from an external client, using the namespace,API and method name along with any required parameters. An example is shown below:
+An API is called from an external client, using the namespace, API and method name along with any required parameters. An example is shown below:
 <p>
 {
     "jsonrpc": "2.0",
