@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Reason](API-Reason)
 
-## Read
+## Read.
 
 Reads a Reason. If no parameters are passed then all Reasons will be returned. If the Reason Code `RsnCode `is passed then only that Reason will be returned. If the Reason Code `RlsCode `is returned then all Reasons for that Release will be returned.
 
@@ -27,9 +27,9 @@ Reads a Reason. If no parameters are passed then all Reasons will be returned. I
 
 <hr>
 
-## Create
+## Create.
 
-Creates a Reason
+Creates a Reason.
 
 **Authentication:** `Windows` 
 
@@ -45,11 +45,11 @@ Creates a Reason
 |`RsnValueExternal` | String | | An internal description of the reason for a release  |
 |`RsnValueInternal` | String | | An internal description of the reason for a release |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Update
+## Update.
 
 Updates a Reason
 
@@ -67,13 +67,13 @@ Updates a Reason
 |`RsnValueExternal`   | String  |  | An internal description of the reason for a release  |
 |`RsnValueInternal`   | String  |  | An internal description of the reason for a release  |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
-Deletes a Reason
+Deletes a Reason.
 
 **Authentication:** `Windows`
 
@@ -87,4 +87,4 @@ Deletes a Reason
 | :--- | :--- | :--- | :--- | 
 |`RsnCode` | String |  | A Code for the Reason for a Release|
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
