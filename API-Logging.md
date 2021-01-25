@@ -1,11 +1,11 @@
 [Home](Home) / [API](API) / [Logging](API-Logging)
 
-## Read
+## Read.
 
 Reads logging entries. Logging entries level is defined by deployment environment (All – Log everything
 Debug, Info, Warn, Error, Fatal, Off – Don’t log anything). You may get a list of current values by using the Read Type API (see below).
 
-The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.e. "yyyy-MM-ddTHH:mm:ss"
+The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.e. "yyyy-MM-ddTHH:mm:ss".
 
 **Authentication:** `Windows` 
 
@@ -33,7 +33,7 @@ The `StartDate `and `EndDate` parameters should use the Sortable Date format, i.
 |`LggMessage` |String|Logging entry Message details | 
 |`LggException` |String|Logging entry Exception details | 
 
-**Return:** Example is shown below:
+**Return:** An example is shown below:
 
 ```json
 [
