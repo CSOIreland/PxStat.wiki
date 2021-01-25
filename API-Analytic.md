@@ -1,8 +1,8 @@
 [Home](Home) / [API](API) / [Analytic](API-Analytic)
 
-## Read
+## Read.
 
-Read a summary of analytics
+Read a summary of analytics.
 
 **Authentication:** `Windows` 
 
@@ -39,9 +39,9 @@ Read a summary of analytics
 
 <hr>
 
-## ReadBrowser
+## ReadBrowser.
 
-Reads an analytic report based on Browser
+Reads an analytic report based on Browser.
 
 **Authentication:** `Windows` 
 
@@ -70,9 +70,9 @@ Reads an analytic report based on Browser
 
 <hr>
 
-## ReadTimeLine
+## ReadTimeLine.
 
-Reads an analytic report based on Dates
+Reads an analytic report based on Dates.
 
 **Authentication:** `Windows` 
 
@@ -104,9 +104,9 @@ Reads an analytic report based on Dates
 |`Total`  |Integer    | total number of calls |
 <hr>
 
-## ReadOs
+## ReadOs.
 
-Read an analytic report based on Operating System
+Read an analytic report based on Operating System.
 
 **Authentication:** `Windows` 
 
@@ -137,9 +137,9 @@ Read an analytic report based on Operating System
 
 <hr>
 
-## ReadReferrer
+## ReadReferrer.
 
-Reads an analytic report based on Referrers
+Reads an analytic report based on Referrers.
 
 **Authentication:** `Windows` 
 
@@ -170,9 +170,9 @@ Reads an analytic report based on Referrers
 
 <hr>
 
-## ReadLanguage
+## ReadLanguage.
 
-Reads an analytic report based on Language
+Reads an analytic report based on Language.
 
 **Authentication:** `Windows` 
 
@@ -200,9 +200,9 @@ Reads an analytic report based on Language
 
 <hr>
 
-## ReadFormat
+## ReadFormat.
 
-Read an analytic report based on Formats
+Reads an analytic report based on Formats.
 
 **Authentication:** `Windows` 
 
@@ -231,9 +231,9 @@ Read an analytic report based on Formats
 
 <hr>
 
-## ReadEnvironmentLanguage
+## ReadEnvironmentLanguage.
 
-Reads an analytic report based on the language environment of the API user
+Reads an analytic report based on the language environment of the API user.
 
 **Authentication:** `Windows` 
 
