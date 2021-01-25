@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-## Read
+## Read.
 
 Reads Account - If a CcnUsername parameter is supplied then details for that user will be returned.
 
@@ -31,7 +31,7 @@ If not, then details for all users will be returned.
 
 <hr>
 
-## ReadCurrent
+## ReadCurrent.
 
 Reads the currently logged in user. If a Privilege Code `PrvCode `is supplied then the user will be returned only if that parameter the user has that privilege. If a User Name `CcnUsername `is supplied then details for that user will be returned.
 
@@ -65,13 +65,12 @@ Reads the currently logged in user. If a Privilege Code `PrvCode `is supplied th
 | :--- | :--- |  :--- | 
 |`GrpCode` |string  |Group Code  |
 |`GrpName` | string | Group Name |
-|`GccApproveFlag` | bool| true if the user is a Group Approver |
+|`GccApproveFlag` | bool| True if the user is a Group Approver |
 
 <hr>
 
-## ReadCurrentAccess
-
-Reads the currently logged in user similar to Read Current but in this case it doesn't return group membership information
+## ReadCurrentAccess.
+Reads the currently logged in user similar to Read Current but in this case it doesn't return group membership information.
 
 **Authentication:** `Windows` 
 
@@ -95,9 +94,9 @@ Reads the currently logged in user similar to Read Current but in this case it d
 
 <hr>
 
-## Create
+## Create.
 
-Creates an Account 
+Creates an Account. 
 
 **Authentication:** `Windows` 
 
@@ -116,9 +115,9 @@ Creates an Account
 
 <hr>
 
-## Create a non-Windows/AD remote account
+## Create a non-Windows/AD remote account.
 
-Creates a non-Windows/AD remote account 
+Creates a non-Windows/AD remote account. 
 
 **Authentication:** `Windows`
 
@@ -140,9 +139,9 @@ Creates a non-Windows/AD remote account
 
 <hr>
 
-## Create a Windows/AD remote account
+## Create a Windows/AD remote account.
 
-Creates a Windows/AD remote account 
+Creates a Windows/AD remote account. 
 
 **Authentication:** `Windows` 
 
@@ -163,9 +162,9 @@ Creates a Windows/AD remote account
 
 <hr>
 
-## Update
+## Update.
 
-Updates an Account
+Updates an Account.
 
 **Authentication:** `Windows` 
 
@@ -184,7 +183,7 @@ Updates an Account
 
 <hr>
 
-## UpdateCurrent
+## UpdateCurrent.
 
 Updates a user's account to change email preferences for Workflow Notification. The username is taken automatically from the API call. 
 
@@ -206,9 +205,9 @@ Updates a user's account to change email preferences for Workflow Notification. 
 
 
 
-## Delete
+## Delete.
 
-Deletes an Account
+Deletes an Account.
 
 **Authentication:** `Windows` 
 
@@ -226,7 +225,7 @@ Deletes an Account
 
 <hr>
 
-## ReadIsAdministrator
+## ReadIsAdministrator.
 
 Tests if a user is an administrator.  If no CcnUsername is passed then the api will test the current user.
 
@@ -246,7 +245,7 @@ Tests if a user is an administrator.  If no CcnUsername is passed then the api w
 
 <hr>
 
-## ReadIsModerator
+## ReadIsModerator.
 
 Tests if a user is a Moderator.  If no User Name `CcnUsername `is passed then the api will test the current User.
 
@@ -266,7 +265,7 @@ Tests if a user is a Moderator.  If no User Name `CcnUsername `is passed then th
 
 <hr>
 
-## ReadIsPowerUser
+## ReadIsPowerUser.
 
 Tests if a user is a power user. If no User Name `CcnUsername `is passed then the api will test the current User.
 
@@ -286,7 +285,7 @@ Tests if a user is a power user. If no User Name `CcnUsername `is passed then th
 
 <hr>
 
-## ReadIsRegistered
+## ReadIsRegistered.
 
 Tests if a user is registered on the system. If no User Name `CcnUsername `is passed then the api will test the current user.
 
@@ -306,7 +305,7 @@ Tests if a user is registered on the system. If no User Name `CcnUsername `is pa
 
 <hr>
 
-## ReadIsInAD
+## ReadIsInAD.
 
 Tests if a user is in Active Directory. If no User Name `CcnUsername `is passed then the api will test the current user.
 
@@ -326,7 +325,7 @@ Tests if a user is in Active Directory. If no User Name `CcnUsername `is passed 
 
 <hr>
 
-## ReadIsApprover
+## ReadIsApprover.
 
 Tests if a user is a Release Approver by they type of group membership and the group assigned to the Release. If no CcnUsername is passed then the api will test the current user.
 
