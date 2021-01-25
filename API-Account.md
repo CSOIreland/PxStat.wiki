@@ -116,6 +116,51 @@ Creates an Account
 
 <hr>
 
+## Create a non-Windows/AD account
+
+Creates a non-Windows/AD account 
+
+**Authentication:** `Windows`
+
+**Privilege :** `Administrator` , `Power User` 
+
+**Method:** `PxStat.Security.Account_API.CreateLocal`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`CcnEmail` | String |  |Account Email/UserName|
+|`CcnDisplayName` | String |  |Account Display Name|
+|`PrvCode`     | String |  |Code for User Privilege|
+|`CcnNotificationFlag`| bool |true  |Flag to allow email notifications for Workflow|
+|`LngIsoCode `     | String |  |Language Iso Code|
+
+**Return:** String with value of `success`
+
+<hr>
+## Create a Windows/AD account
+
+Creates a Windows/AD account 
+
+**Authentication:** `Windows` 
+
+**Privilege :**  `Administrator` , `Power User` 
+
+**Method:** `PxStat.Security.Account_API.CreateAD`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`CcnUsername` | String |  |AD Account User Name|
+|`PrvCode`     | String |  |Code for User Privilege|
+|`CcnNotificationFlag`| bool |true  |Flag to allow email notifications for Workflow|
+|`LngIsoCode`     | String |  |Language Iso Code|
+
+**Return:** String with value of `success`
+
+<hr>
 ## Update
 
 Updates an Account
