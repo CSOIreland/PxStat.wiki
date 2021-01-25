@@ -2,10 +2,10 @@
 
 Definition the **API methods** and example API call.
 
-## Summary
+## Summary.
 The API classes contain the API methods, each of which is an entry point to the application for API clients. Typically the methods will call one of the BSO classes that inherit the BaseTemplate classes. 
 
-## Example
+## Example.
     public class Comment_API 
     {
         public static dynamic Create(JSONRPC_API requestApi)
@@ -24,7 +24,7 @@ The API classes contain the API methods, each of which is an entry point to the 
         }
     }
 
-## Example of an API call
+## Example of an API call.
 An API is called from an external client, using the namespace,API and method name along with any required parameters. An example is shown below:
 <p>
 {
