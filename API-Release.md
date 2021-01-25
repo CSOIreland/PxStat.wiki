@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Release](API-Release)
 
-## Read
+## Read.
 
 Reads a Release. The view is restricted based on User Group membership. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
@@ -53,9 +53,9 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 
 <hr>
 
-## ReadHasWipForLive
+## ReadHasWipForLive.
 
-Tests if a live release has an associated Work In Progress release
+Tests if a live release has an associated Work In Progress release.
 
 **Authentication:** `Windows` 
 
@@ -75,7 +75,7 @@ Tests if a live release has an associated Work In Progress release
 **Return:**  `Boolean`
 <hr>
 
-## ReadList
+## ReadList.
 
  Returns the list of releases for a given Matrix Code. The view is restricted based on User Group membership. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
@@ -119,9 +119,9 @@ Tests if a live release has an associated Work In Progress release
 
 <hr>
 
-## UpdateAnalyticalFlag
+## UpdateAnalyticalFlag.
 
-Updates the value of the Release Analytical flag
+Updates the value of the Release Analytical flag.
 
 **Authentication:** `Windows` 
 
@@ -141,9 +141,9 @@ Updates the value of the Release Analytical flag
 <hr>
 
 
-## UpdateProduct
+## UpdateProduct.
 
-Updates the Product associated with the Release
+Updates the Product associated with the Release.
 
 **Authentication:** `Windows` 
 
@@ -162,9 +162,9 @@ Updates the Product associated with the Release
 
 <hr>
 
-## UpdateComment
+## UpdateComment.
 
-Updates the Comment of a Release
+Updates the Comment of a Release.
 
 **Authentication:** `Windows` 
 
@@ -183,9 +183,9 @@ Updates the Comment of a Release
 
 <hr>
 
-## DeleteComment
+## DeleteComment.
 
-Deletes a Release Comment
+Deletes a Release Comment.
 
 **Authentication:** `Windows` 
 
