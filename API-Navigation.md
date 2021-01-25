@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Navigation](API-Navigation)
 
-## Read
+## Read.
 
 Reads a summary of Subjects and Products for navigation purposes. If the ISO Language Code `LngIsoCode `parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
 
@@ -34,7 +34,7 @@ _product_ <p>
 
 <hr>
 
-## Search
+## Search.
 
 To use this API either the "Search" parameter or at least one of the other parameters (apart from `LngIsoCode`) must be sent.<p>
 The ISO Language Code `LngIsoCode `parameter tells the API which language is used to return the data. If there is a version of a Matrix in that language then the returned data will be in that Language. 
