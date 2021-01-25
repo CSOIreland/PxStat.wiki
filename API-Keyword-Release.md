@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Keyword Release](API-Keyword-Release)
 
-## Read
+## Read.
 
 Reads a Keyword Release. If no parameters are sent then all Keyword Releases will be returned. If only the Keyword Release Value `KrlValue` is sent then that Keyword Release will be returned. If only the Release Code `RlsCode` is sent then all Keyword Releases for that `RlsCode` will be returned.
 
@@ -29,9 +29,9 @@ Reads a Keyword Release. If no parameters are sent then all Keyword Releases wil
 *This usually applies to words, e.g. acronyms, that will not be singularised as part of the search
 <hr>
 
-## Create
+## Create.
 
-Creates a non-mandatory Release Keyword
+Creates a non-mandatory Release Keyword.
  
 **Authentication:** `Windows` 
 
@@ -46,13 +46,13 @@ Creates a non-mandatory Release Keyword
 |`RlsCode`   | Integer |  | Release Code  |
 |`KrlValue`  | String  |  | Keyword Release Value |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Update
+## Update.
 
-Updates a Release Keyword
+Updates a Release Keyword.
 
 **Authentication:** `Windows` 
 
@@ -67,13 +67,13 @@ Updates a Release Keyword
 |`KrlCode`  | Integer  |  | Keyword Release Code |
 |`KrlValue` | String  |  | Keyword Release Value |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
-Deletes a Release Keyword 
+Deletes a Release Keyword. 
 
 **Authentication:** `Windows` 
 
@@ -87,4 +87,4 @@ Deletes a Release Keyword
 | :--- | :--- | :--- | :--- | 
 | `KrlCode`| Integer |  | Keyword Release Code  |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
