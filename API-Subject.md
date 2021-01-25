@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Subject](API-Subject)
 
-## Read
+## Read.
 
 Reads a Subject. If the Subject Code `SbjCode` parameter is supplied then the Subject corresponding to that code will be returned. Otherwise all Subjects are returned.<p>
 If the ISO Language Code `LngIsoCode` parameter is supplied then the API will return the Subject name in that Language provided a translation exists. If no translation exists then the Subject name will be returned in the default Language of the Subject.
@@ -28,7 +28,7 @@ If the ISO Language Code `LngIsoCode` parameter is supplied then the API will re
 
 <hr>
 
-## Create
+## Create.
 
 Creates a new Subject. 
 
@@ -44,11 +44,11 @@ Creates a new Subject.
 | :--- | :--- | :--- | :--- | 
 |`SbjValue` |String  |  | Subject Name |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Update
+## Update.
 
 Updates a Subject. If the ISO Language Code `LngIsoCode` parameter is supplied, and the Language is different to the default Language, we assume that this is a request to create a translation of the Subject name to the requested Language.
 
@@ -66,13 +66,13 @@ Updates a Subject. If the ISO Language Code `LngIsoCode` parameter is supplied, 
 |`SbjValue` | String    |  | Subject Value |
 |`LngIsoCode` | String    | null | ISO Language Code |
 
-**Return:** String with value of `success` 
+**Return:** String with value of `success`. 
 
 <hr>
 
-## Delete
+## Delete.
 
-Deletes a Subject
+Deletes a Subject.
 
 **Authentication:**  `Windows` 
 
@@ -86,4 +86,4 @@ Deletes a Subject
 | :--- | :--- | :--- | :--- | 
 | `SbjCode`| Integer |  | Subject Code |
 
-**Return:** String with value of `success` 
+**Return:** String with value of `success`. 
