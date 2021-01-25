@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Keyword Subject](API-Keyword-Subject)
 
-## Read
+## Read.
 
 Reads a subject keyword. If no parameters are sent then all Keyword Subjects will be returned. If only Keyword Subject Code `KsbCode` is sent then that Keyword Subject will be returned. If only Subject Code `SbjCode` is sent then all Keyword Subjects for that Subject Code `SbjCode` will be returned.
 
@@ -30,7 +30,7 @@ Reads a subject keyword. If no parameters are sent then all Keyword Subjects wil
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 <hr>
 
-## Create
+## Create.
 
  Creates a non-mandatory Subject Keyword.
 
@@ -50,11 +50,11 @@ Reads a subject keyword. If no parameters are sent then all Keyword Subjects wil
 |`LngIsoCode`  | string|  | ISO Language code* |
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Update
+## Update.
 
 Updates a subject keyword.
 
@@ -74,11 +74,11 @@ Updates a subject keyword.
 |`LngIsoCode`  | string|  | ISO Language code* |
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
 Deletes a subject keyword. 
 
@@ -94,4 +94,4 @@ Deletes a subject keyword.
 | :--- | :--- | :--- | :--- | 
 | `KsbCode`| Integer | | Keyword Subject Code|
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
