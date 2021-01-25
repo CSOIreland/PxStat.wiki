@@ -116,9 +116,9 @@ Creates an Account
 
 <hr>
 
-## Create a non-Windows/AD account
+## Create a non-Windows/AD remote account
 
-Creates a non-Windows/AD account 
+Creates a non-Windows/AD remote account 
 
 **Authentication:** `Windows`
 
@@ -139,9 +139,9 @@ Creates a non-Windows/AD account
 **Return:** String with value of `success`
 
 <hr>
-## Create a Windows/AD account
+## Create a Windows/AD remote account
 
-Creates a Windows/AD account 
+Creates a Windows/AD remote account 
 
 **Authentication:** `Windows` 
 
