@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Reason Release](Reason-Release)
 
-## Read
+## Read.
 
 Reads a ReasonRelease. If a Reason Code `RsnCode` parameter is sent then only the Reason Releases corresponding to that Reason Code `RsnCode `and the Release Code `RlsCode `are returned.
 
@@ -29,9 +29,9 @@ Reads a ReasonRelease. If a Reason Code `RsnCode` parameter is sent then only th
 
 <hr>
 
-## Create
+## Create.
 
-Creates a Reason Release
+Creates a Reason Release.
 
 **Authentication:** `Windows` 
 
@@ -52,9 +52,9 @@ Creates a Reason Release
 
 <hr>
 
-## Update
+## Update.
 
-Updates a Reason Release Comment
+Updates a Reason Release Comment.
 
 **Authentication:** `Windows` 
 
@@ -74,9 +74,9 @@ Updates a Reason Release Comment
 
 <hr>
 
-## Delete
+## Delete.
 
- Deletes a Reason Release
+ Deletes a Reason Release.
 
 **Authentication:** `Windows` 
 
