@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Workflow Request](API-WorkflowRequest)
 
-## Create
+## Create.
 
 Creates a Workflow Request. Notification sent to Approvers' Group of the release. 
 
@@ -24,11 +24,11 @@ Creates a Workflow Request. Notification sent to Approvers' Group of the release
 |WrqAlertFlag | Boolean   | null ROLLBACK,DELETE | Flag to indicate Alert|
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
 Deletes a Workflow Request. This may only be done if the Workflow Request is in the Awaiting Response status. 
 
@@ -45,4 +45,4 @@ Deletes a Workflow Request. This may only be done if the Workflow Request is in 
 |RlsCode |Int  |  | Release Code|
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
