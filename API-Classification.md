@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Classification](API-Classification)
 
-## Search
+## Search.
 
 Searches for Classifications based on a search string. The API searches for matches in the Classification Value, Classification Code and associated Variable Values.
 
@@ -15,7 +15,7 @@ Searches for Classifications based on a search string. The API searches for matc
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `Search`|String |  | The search string|
-| `LngIsoCode`|String |null  | The ISO language code. This restricts the search to matrices in this language only|
+| `LngIsoCode`|String |null  | The ISO language code. This restricts the search to matrices in this language only.|
 
 
 **Return:** `Array` [ `Object` ]
@@ -31,9 +31,9 @@ Searches for Classifications based on a search string. The API searches for matc
 
 <hr>
 
-## Read
+## Read.
 
-Reads an individual Classification based on a ClassificationID
+Reads an individual Classification based on a ClassificationID.
 
 **Authentication:** `Windows` 
 
