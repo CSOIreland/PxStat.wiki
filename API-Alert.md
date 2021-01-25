@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Alert](API-Alert)
 
-## Read
+## Read.
 
 Reads one or more Alerts, including alerts set in the future. If the Alert Code `LrtCode `parameter is passed in, then only that Alert will be returned. Otherwise, all Alerts are returned.
 
@@ -26,9 +26,9 @@ Reads one or more Alerts, including alerts set in the future. If the Alert Code 
 
 <hr>
 
-## ReadLive
+## ReadLive.
 
-Reads one or more alerts but only if they are in the past
+Reads one or more alerts but only if they are in the past.
 
 **Authentication:** `Windows` 
 
@@ -52,7 +52,9 @@ Reads one or more alerts but only if they are in the past
 
 <hr>
 
-## Create
+## Create.
+
+Creates an Alert.
 
 **Authentication:** `Windows` 
 
@@ -71,9 +73,9 @@ Reads one or more alerts but only if they are in the past
 
 <hr>
 
-## Update
+## Update.
 
-Updates an Alert
+Updates an Alert.
 
 **Authentication:** `Windows` 
 
@@ -93,9 +95,9 @@ Updates an Alert
 
 <hr>
 
-## Delete
+## Delete.
 
-Deletes an Alert
+Deletes an Alert.
 
 **Authentication:** `Windows` 
 
