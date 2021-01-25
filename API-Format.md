@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Format](API-Format)
 
-## Read
+## Read.
 
 Reads a Format entry. If no parameters are sent then all Formats will be returned. Otherwise the API will return the Formats corresponding to the parameter(s) that are sent.
 
