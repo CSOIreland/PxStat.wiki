@@ -2,7 +2,7 @@
 
 ## Read.
 
-Read a summary of analytics.
+Reads a summary of analytics.
 
 **Authentication:** `Windows` 
 
