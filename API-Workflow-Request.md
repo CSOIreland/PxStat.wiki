@@ -1,8 +1,8 @@
 [Home](Home) / [API](API) / [Request](API-Workflow-Request)
 
-## Read
+## Read.
 
-Reads the list of Request entities
+Reads the list of Request entities.
 
 **Authentication:** `Windows` 
 
