@@ -1,5 +1,5 @@
 [Home](Home) / [API](API) / [Cache](API-Cache)
-## Read
+## Read.
 Reads cache information from the default server.
 
 **Authentication:** `Windows`
@@ -38,7 +38,7 @@ Reads cache information from the default server.
 ```
 <hr>
 
-## FlushAll
+## FlushAll.
 Removes all cache information.
 
 **Authentication:** `Windows`
