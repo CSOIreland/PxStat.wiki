@@ -2,7 +2,7 @@
 
 ### The API **Language** APIs to control creating, deleting, updating and reading Languages. Methods list with Parameters and Return examples.
 
-## Read
+## Read.
 
 The Read method is used to return one or more Languages related to the Matrix. If a valid `LngIsoCode` is passed in, the method will return the corresponding language. If the default value for  `LngIsoCode` is passed in, the method will return all languages. 
 
@@ -28,7 +28,7 @@ The Read method is used to return one or more Languages related to the Matrix. I
 
 <hr>
 
-## Create
+## Create.
 
  The Create method must receive ISO Language Name ``LngIsoCode`` and ISO Language Code ``LngIsoName`` as parameters. If these are validated successfully, and the ISO Language Code ``LngIsoCode`` doesn't already exist then this method will create the new entry.
 
@@ -45,11 +45,11 @@ The Read method is used to return one or more Languages related to the Matrix. I
 | `LngIsoCode `| String |  | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 | `LngIsoName `| String  |  |ISO Language Name|
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Update
+## Update.
 
 Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be changed.
 
@@ -66,11 +66,11 @@ Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be chan
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 | `LngIsoName `| String |  |ISO Language Name |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
  This method will delete an entity. A valid ``LngIsoCode`` must be supplied by the client.
 
@@ -86,4 +86,4 @@ Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be chan
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
