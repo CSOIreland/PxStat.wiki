@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Frequency](API-Frequency)
 
-## Read
+## Read.
 
 Reads Frequency.
 
