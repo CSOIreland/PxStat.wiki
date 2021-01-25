@@ -33,7 +33,7 @@ Transactions are not initiated in any stored procedures in PxStat. This is becau
 
 The transaction setting process is handled by the (Server API Library)[https://github.com/CSOIreland/Server-API-Library]. 
 
-In PxStat, the transactions are set with Snapshot Isolation level. Snapshot isolation means that all queries in the transaction see the same version, or snapshot, of the database, based on the state of the database at the moment in time when the transaction begins. No locks are acquired on the underlying data rows. 
+In PxStat, the transactions are set with a Snapshot Isolation level. Snapshot isolation means that all queries in the transaction see the same version, or snapshot, of the database, based on the state of the database at the moment in time when the transaction begins. No locks are acquired on the underlying data rows. 
 
 ## Indexing.
 Indexing is used widely on all data tables in order to prioritise the retrieval of data. Indexes are set in the DDL as part of table creation.
