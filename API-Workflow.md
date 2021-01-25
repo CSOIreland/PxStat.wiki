@@ -85,7 +85,7 @@ Reads a list of Workflows that are in a state of Awaiting Signoff.
 
 ## ReadLive.
 
-Read Workflows for which there are no approvals yet.
+Reads Workflows for which there are no approvals yet.
 
 **Authentication:** `Windows` 
 
