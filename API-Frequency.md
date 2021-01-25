@@ -2,7 +2,7 @@
 
 ## Read.
 
-Reads Frequency.
+Reads the Frequency.
 
 **Authentication:** `Anonymous` 
 
