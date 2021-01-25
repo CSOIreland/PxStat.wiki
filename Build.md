@@ -1,11 +1,11 @@
 
-## Create
+## Create.
 
 
-Create- Details
+Create- Details.
 
 
-Create a PX-file
+Create a PX-file.
 
 **Authentication:** `Windows` 
 
@@ -80,7 +80,7 @@ Create a PX-file
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -298,44 +298,44 @@ Example creating a PX file with two languages:
 }
 ```
 
-**Return:** Px File
+**Return:** Px File.
 
 **Validation Rules** 
 If multiple languages are used in the build then the following must hold true:
-* All dimensions are in the same order for each language
-* Classification codes are the same for each classification in each language
-* Within each classification, variable codes are the same for each language and are in the same order in each language
-* Individual statistics in the statistic dimension have the same statistic code and are in the same order in each language
-* Individual periods within the time dimension have the same period code and are in the same order in each language
-* Any language may only be represented once in the request
-* The default language of the system must be represented in the request
-* Any chosen language must have already been setup in the system
+* All dimensions are in the same order for each language.
+* Classification codes are the same for each classification in each language.
+* Within each classification, variable codes are the same for each language and are in the same order in each language.
+* Individual statistics in the statistic dimension have the same statistic code and are in the same order in each language.
+* Individual periods within the time dimension have the same period code and are in the same order in each language.
+* Any language may only be represented once in the request.
+* The default language of the system must be represented in the request.
+* Any chosen language must have already been setup in the system.
 * A format must be supplied and the chosen format and version must be represented in the system.
-* The number of data cells required by these dimensions does not exceed the configured maximum
+* The number of data cells required by these dimensions does not exceed the configured maximum.
 
 Within each language parameter set:
-* Statistic label must not be the same as the Frequency Value
-* Any statistic code must be unique
-* Any statistic value must be unique
-* Any statistic value must not be same as the statistic label 
-* There must be at least one statistic
-* Any classification code must be unique
-* Any classification value must be unique
-* You must have at least one classification
-* A geo-code in a classification must be a valid url
-* Any variables in the classification must be unique
-* There must be at least one period
-* Any dimension codes must not equal "value" or "unit"
+* Statistic label must not be the same as the Frequency Value.
+* Any statistic code must be unique.
+* Any statistic value must be unique.
+* Any statistic value must not be same as the statistic label. 
+* There must be at least one statistic.
+* Any classification code must be unique.
+* Any classification value must be unique.
+* You must have at least one classification.
+* A geo-code in a classification must be a valid url.
+* Any variables in the classification must be unique.
+* There must be at least one period.
+* Any dimension codes must not equal "value" or "unit".
 
 
 <hr>
 
 
 
-## Update
+## Update.
 
 
-Update- Details
+Update- Details.
 
 
 Update a px file. New data for a period(s) may be added or data for existing periods may be updated. Other properties may be updated as outlined below.
@@ -402,12 +402,12 @@ Update a px file. New data for a period(s) may be added or data for existing per
 | _Classification Code_  | String  | |The variable value corresponding to _Classification Code_ for this data point|
 |`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
 
-The Classification Code entry will be repeated for each Classification in the Matrix
+The Classification Code entry will be repeated for each Classification in the Matrix.
 
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -529,33 +529,33 @@ Example Parameters - Details
 ```
 
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 **Validation Rules**
 
-* Period codes must not be duplicated
-* Languages must be unique in each dimension parameter
-* Requested format must be a valid format configured in the system
-* Any dimension codes must not equal "value" or "unit"
-* The signature field must correspond to the signature returned for a validation of the same px file
+* Period codes must not be duplicated.
+* Languages must be unique in each dimension parameter.
+* Requested format must be a valid format configured in the system.
+* Any dimension codes must not equal "value" or "unit".
+* The signature field must correspond to the signature returned for a validation of the same px file.
 
 Validations for Data array:
 
-* Each data object must contain a value
-* Each data object must contain a statistic
-* Each data object must contain a period
-* Each data object must contain a variable for each classification 
+* Each data object must contain a value.
+* Each data object must contain a statistic.
+* Each data object must contain a period.
+* Each data object must contain a variable for each classification .
 
 Note - These validations will not result in the request being refused. Invalid items in the data array will be ignored and the response report will show them as not updated.
 <hr>
 
-## ReadTemplate
+## ReadTemplate.
 
 
-Reads a CSV template to allow the front end to create an array of Data objects (see Update)
+Reads a CSV template to allow the front end to create an array of Data objects (see Update).
 
 
-Validate Period for Matrix Properties
+Validate Period for Matrix Properties.
 
 **Authentication:** `Windows` 
 
@@ -576,7 +576,7 @@ Validate Period for Matrix Properties
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -588,13 +588,13 @@ Example Parameters - Details
 ```
 
 
-**Return:**  CSV Template object
+**Return:**  CSV Template object.
 
 
 
 <hr>
 
-## Read
+## Read.
 
 
 Reads a px file as an array of json-stat objects. There will be one json-stat object for each language in the px file. 
@@ -620,7 +620,7 @@ Reads a px file as an array of json-stat objects. There will be one json-stat ob
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -632,11 +632,11 @@ Example Parameters - Details
 ```
 
 
-**Return:**  json-stat array corresponding to the px file
+**Return:**  json-stat array corresponding to the px file.
 
 
 
-## Validate
+## Validate.
 
 
 Validates a px file and returns a signature to be used as a validation token for other operations. If the time dimension is not specified in the px file (i.e. in a TIMEVAL), a list of candidate dimension names is returned and the user will choose which of them is to represent the time dimension.
@@ -671,7 +671,7 @@ Validates a px file and returns a signature to be used as a validation token for
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -687,13 +687,13 @@ Example Parameters - Details
 
 <hr>
 
-## ReadDatasetByAllPeriods
+## ReadDatasetByAllPeriods.
 
 
 Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods (with their values) and new periods (with empty data). This enables users to fill in the template with the required values prior to update. 
 
 
-Validate Period for Matrix Properties
+Validate Period for Matrix Properties.
 
 **Authentication:** `Windows` 
 
@@ -730,7 +730,7 @@ Validate Period for Matrix Properties
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -763,20 +763,20 @@ Example Parameters - Details
     "id": "2"
 }
 
-**Return:**  CSV Template object
+**Return:**  CSV Template object.
 
 
 
 <hr>
 
  
-## ReadDatasetByNewPeriods
+## ReadDatasetByNewPeriods.
 
 
 Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the new periods with empty data. This enables users to fill in the template with the required values prior to update. 
 
 
-Validate Period for Matrix Properties
+Validate Period for Matrix Properties.
 
 **Authentication:** `Windows` 
 
@@ -813,7 +813,7 @@ Validate Period for Matrix Properties
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -846,15 +846,14 @@ Example Parameters - Details
     "id": "2"
 }
 
-**Return:**  CSV Template object
+**Return:**  CSV Template object.
 
 
 
 <hr>
 
 
-## ReadDatasetByExistingPeriods
-
+## ReadDatasetByExistingPeriods.
 
 Reads a CSV template to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods along with their values. 
 
@@ -896,7 +895,7 @@ Validate Period for Matrix Properties
 **Example Parameters:**
 
 
-Example Parameters - Details
+Example Parameters - Details.
 
 
 ```json
@@ -929,7 +928,7 @@ Example Parameters - Details
     "id": "2"
 }
 
-**Return:**  CSV Template object
+**Return:**  CSV Template object.
 
 
 
