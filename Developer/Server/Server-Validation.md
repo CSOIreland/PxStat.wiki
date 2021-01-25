@@ -1,12 +1,12 @@
 [Home](Home) / [Developer](Developer) / Server Tier / [Validation](Server-Validation)
 
-Description of **Server Side Validation**, using **Fluent Validation **as a validation framework with code example for Creating the Validator.
+Description of **Server Side Validation**, using **Fluent Validation **as a validation framework with code example for creating the Validator.
 
-## Summary
+## Summary.
 PxStat uses FluentValidation as a validation framework. For details, please see https://fluentvalidation.net/. 
 The FluentValidation Validators are part of the BaseTemplate model - a relevant validator must be injected into the Base class during construction.
 
-## Creating the Validator
+## Creating the Validator.
 The Validator is applied to a specific DTO. Therefore your DTO must be defined before creating the validator. An example of a validator is shown below:
 
     internal class Comment_VLD : AbstractValidator<Comment_DTO>
