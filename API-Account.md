@@ -134,11 +134,12 @@ Creates a non-Windows/AD remote account
 |`CcnDisplayName` | String |  |Account Display Name|
 |`PrvCode`     | String |  |Code for User Privilege|
 |`CcnNotificationFlag`| bool |true  |Flag to allow email notifications for Workflow|
-|`LngIsoCode `     | String |  |Language Iso Code|
+|`LngIsoCode`     | String |  |Language Iso Code|
 
 **Return:** String with value of `success`
 
 <hr>
+
 ## Create a Windows/AD remote account
 
 Creates a Windows/AD remote account 
@@ -161,6 +162,7 @@ Creates a Windows/AD remote account
 **Return:** String with value of `success`
 
 <hr>
+
 ## Update
 
 Updates an Account
