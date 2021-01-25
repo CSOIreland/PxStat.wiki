@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Workflow Response](API-WorkflowResponse)
 
-## Create
+## Create.
 
 Creates a Workflow Response. On Approval, a Notification is sent to the Group  of the release and all Power Users. On Rejection, a Notification is sent to the Group of the release.
 
@@ -19,4 +19,4 @@ Creates a Workflow Response. On Approval, a Notification is sent to the Group  o
 |RlsCode | Int |  |Release Code |
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
