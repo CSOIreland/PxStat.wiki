@@ -3,7 +3,7 @@
 ## Read
 
 Read Privileges. If not Privilege Code `PrvCode `input parameter is supplied, it will result in all privileges being returned. 
-Otherwise it returns the privilege corresponding to the Privilege Code `PrvCode `parameter
+Otherwise it returns the privilege corresponding to the Privilege Code `PrvCode `parameter.
 
 **Authentication:** `Windows` 
 
