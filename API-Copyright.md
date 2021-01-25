@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Copyright](API-Copyright)
 
-## Read
+## Read.
 
 Reads Copyright.
 
@@ -27,9 +27,9 @@ Reads Copyright.
 
 <hr>
 
-## Create
+## Create.
 
-Creates a new Copyright
+Creates a new Copyright.
  
 **Authentication:** `Windows` 
 
@@ -45,11 +45,11 @@ Creates a new Copyright
 |`CprValue` | String |  | The name of the Copyright entity  |
 |`CprUrl`   | String |  | The Url address of the Copyright entity |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Update
+## Update..
 
 Updates an existing copyright
 
@@ -69,13 +69,13 @@ Updates an existing copyright
 |`CprValue`   | String  |  | The name of the Copyright entity |
 |`CprUrl`     | String  |  | The Url address of the Copyright entity  |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
 
 <hr>
 
-## Delete
+## Delete.
 
-Deletes a Copyright
+Deletes a Copyright.
 
 **Authentication:** `Windows` 
 
@@ -89,4 +89,4 @@ Deletes a Copyright
 | :--- | :--- | :--- | :--- | 
 | `CprCode`| String |  | A code to describe the Copyright owner of the statistical data  |
 
-**Return:** String with value of `success`
+**Return:** String with value of `success`.
