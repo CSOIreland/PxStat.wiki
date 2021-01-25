@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Compare](API-Compare)
 
-## ReadAmendment
+## ReadAmendment.
 
 Reads data to the supplied Release Code. Data include "Corrected flag" ("status") for each record.
 
@@ -17,14 +17,14 @@ Reads data to the supplied Release Code. Data include "Corrected flag" ("status"
 |`RlsCode` | Integer  |  |Release Code |
 |LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
-*This default may vary depending on API configuration
+*This default may vary depending on API configuration.
 
 **Return:** Data in `JSON-stat` format.
 
 <hr>
 
 ## ReadAddition
-
+.
 Reads data to the supplied Release Code. Data include "Added flag" ("status") for each record.
 
 **Authentication:** `N/A` 
@@ -40,13 +40,13 @@ Reads data to the supplied Release Code. Data include "Added flag" ("status") fo
 |`RlsCode` | Integer  |  |Release Code |
 |LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
-*This default may vary depending on API configuration
+*This default may vary depending on API configuration.
 
 **Return:**  Data in `JSON-stat` format.
 
 <hr>
 
-## ReadDeletion
+## ReadDeletion.
 
 Reads data to the supplied Release Code. Data include "Deleted flag" ("status") for each record.
 
@@ -63,13 +63,13 @@ Reads data to the supplied Release Code. Data include "Deleted flag" ("status") 
 |`RlsCode` | Integer  |  |Release Code |
 |LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
-*This default may vary depending on API configuration
+*This default may vary depending on API configuration.
 
 **Return:**  Data in `JSON-stat` format.
 
 <hr>
 
-## ReadPreviousRelease
+## ReadPreviousRelease.
 
 Reads the Previous Release Code to the supplied Release code.
 
@@ -86,7 +86,7 @@ Reads the Previous Release Code to the supplied Release code.
 |`RlsCode` | Integer  |  |Release Code |
 |LngIsoCode|String|`en*`|LngIsoCode e.g. "en"|
 
-*This default may vary depending on API configuration
+*This default may vary depending on API configuration.
 
 **Return:**  
 
