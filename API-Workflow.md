@@ -1,8 +1,8 @@
 [Home](Home) / [API](API) / [Workflow](API-Workflow)
 
-## Read
+## Read.
 
-Gets details of a Workflow Request and corresponding Response and Signoff. The Current Workflow Requests `WrqCurrentFlagOnly `parameter is used to indicate whether or not we only want to read the current Workflow Request. 
+Gets details of a Workflow Request and the corresponding Response and Signoff. The Current Workflow Requests `WrqCurrentFlagOnly `parameter is used to indicate whether or not we only want to read the current Workflow Request. 
 
 **Authentication:** `Windows` 
 
@@ -45,9 +45,9 @@ Gets details of a Workflow Request and corresponding Response and Signoff. The C
 
 <hr>
 
-## ReadAwaitingSignoff
+## ReadAwaitingSignoff.
 
-Reads a list of Workflows that are in a state of Awaiting Signoff
+Reads a list of Workflows that are in a state of Awaiting Signoff.
 
 **Authentication:** `Windows` 
 
@@ -83,9 +83,9 @@ Reads a list of Workflows that are in a state of Awaiting Signoff
 
 <hr>
 
-## ReadLive
+## ReadLive.
 
-Read Workflows for which there are no approvals yet
+Read Workflows for which there are no approvals yet.
 
 **Authentication:** `Windows` 
 
@@ -116,9 +116,9 @@ Read Workflows for which there are no approvals yet
 *If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 <hr>
 
-## ReadAwaitingResponse
+## ReadAwaitingResponse.
 
-Reads a list of Workflows that are in a state of Awaiting Response
+Reads a list of Workflows that are in a state of Awaiting Response.
 
 **Authentication:** `Windows` 
 
@@ -152,9 +152,9 @@ Reads a list of Workflows that are in a state of Awaiting Response
 *If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 <hr>
 
-## ReadWorkInProgress
+## ReadWorkInProgress.
 
-Reads a list of Workflows that are in a state of Work In Progress
+Reads a list of Workflows that are in a state of Work In Progress.
 
 **Authentication:** `Windows` 
 
@@ -185,9 +185,9 @@ Reads a list of Workflows that are in a state of Work In Progress
 
 <hr>
 
-## ReadHistory
+## ReadHistory.
 
-Reads a Workflow History
+Reads a Workflow History.
 
 **Authentication:** `Windows` 
 
