@@ -2,7 +2,7 @@
 
 ## Read.
 
-Reads a subject keyword. If no parameters are sent then all Keyword Subjects will be returned. If only Keyword Subject Code `KsbCode` is sent then that Keyword Subject will be returned. If only Subject Code `SbjCode` is sent then all Keyword Subjects for that Subject Code `SbjCode` will be returned.
+Reads a subject keyword. If no parameters are sent then all Keyword Subjects will be returned. If only the Keyword Subject Code `KsbCode` is sent then that Keyword Subject will be returned. If only the Subject Code `SbjCode` is sent then all Keyword Subjects for that Subject Code `SbjCode` will be returned.
 
 **Authentication:** `Windows` 
 
