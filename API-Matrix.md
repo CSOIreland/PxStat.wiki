@@ -1,8 +1,8 @@
 [Home](Home) / [API](API) / [Matrix](API-Matrix)
 
-## Read
+## Read.
 
-Returns the Matrix for a given release code and language
+Returns the Matrix for a given release code and language.
 
 **Authentication:** `Windows` 
 
@@ -65,9 +65,9 @@ Returns the Matrix for a given release code and language
 <hr>
 
 
-## ReadByProduct
+## ReadByProduct.
 
-Returns a list of matrix codes and titles that are associated with the supplied product code
+Returns a list of matrix codes and titles that are associated with the supplied product code.
 
 **Authentication:** `Windows` 
 
@@ -90,9 +90,9 @@ Returns a list of matrix codes and titles that are associated with the supplied 
 <hr>
 
 
-## ReadByCopyright
+## ReadByCopyright.
 
-Returns a list of matrix codes and titles that are associated with the supplied Copyright code
+Returns a list of matrix codes and titles that are associated with the supplied Copyright code.
 
 **Authentication:** `Windows` 
 
@@ -115,9 +115,9 @@ Returns a list of matrix codes and titles that are associated with the supplied 
 <hr>
 
 
-## ReadByLanguage
+## ReadByLanguage.
 
-Returns a list of matrix codes and titles that are associated with the supplied Language code
+Returns a list of matrix codes and titles that are associated with the supplied Language code.
 
 **Authentication:** `Windows` 
 
@@ -140,7 +140,7 @@ Returns a list of matrix codes and titles that are associated with the supplied 
 <hr>
 
 
-## ReadCodeList
+## ReadCodeList.
 
 Returns the list of matrices base on the user profile. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
@@ -166,7 +166,7 @@ Returns the list of matrices base on the user profile. If a version of the matri
 
 <hr>
 
-## ReadHistory
+## ReadHistory.
 Reads a release history of datasets. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
 **Authentication:** `Windows` 
@@ -205,7 +205,7 @@ Reads a release history of datasets. If a version of the matrix exists in the Ln
 |`SgnCode`     |String|Signoff Code |
 *If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
 
-## Validate
+## Validate.
 
 Validates a .px file. If a validation error is identified then details are returned. 
 The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not specified then the user must choose which dimension is to serve as a time dimension. Therefore when this situation is identified, a list of candidate dimensions is returned to the user in the FrqValue array.
@@ -232,9 +232,9 @@ The time dimension is obtained from the TIMEVAL key in px. If a TIMEVAL is not s
 | Signature|String  | |A validation token - returned if success |
 |FrqValue|String[]  | |An array of candidate dimensions. Returned if valid but no time dimension identified |
 
-## Create
+## Create.
 
-Creates a matrix from the contents of a .px file
+Creates a matrix from the contents of a .px file.
 
 **Authentication:** `Windows` 
 
