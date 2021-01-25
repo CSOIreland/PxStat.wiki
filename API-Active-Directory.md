@@ -1,8 +1,8 @@
 [Home](Home) / [API](API) / [Active Directory](API-Active-Directory)
 
-## Read
+## Read.
 
-Reads Active Directory. Returns the entire Active Directory list if no User Name `CcnUsername `parameter is supplied Otherwise return the AD entry for the specified User.
+Reads Active Directory. Returns the entire Active Directory list if no User Name `CcnUsername `parameter is supplied otherwise return the AD entry for the specified User.
 
 **Authentication:** `Windows` 
 
