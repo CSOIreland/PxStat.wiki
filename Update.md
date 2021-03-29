@@ -4,8 +4,8 @@ Here you can find the following information about how to **Update**:
 
 * #### [Home (this page)](Update).
 * #### [Client Code](Update-Client-code).
-Updating Client code.
+How to updating the **Client Code**.
 * #### [Server Code](Update-Server-code).
-Updating Server code.
+How to updating the **Server Code**.
 * #### [Database](Update-Database).
-Updating Database entities.
+How to updating the **Database**.
