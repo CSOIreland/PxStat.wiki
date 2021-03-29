@@ -41,5 +41,5 @@ If any issue arise, just roll-back the environment using your backup and log an 
 
 FYI, you can double check the successful update of the Client Code by verifying the Version number at the bottom-right of your application's footer.
 
-![image](https://user-images.githubusercontent.com/53212047/72918813-3a15df00-3d3e-11ea-8a24-8ec12c939574.png)
+![image](https://user-images.githubusercontent.com/53212047/112813499-2965a500-9076-11eb-9b13-7d237decd049.png)
 
