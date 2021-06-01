@@ -59,7 +59,7 @@ Visit Visual Studio Menu Tools/Options/Text Editor/C#/Tabs and set up parameters
 
 ### Visual Studio - Extensions ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png).
 
-* [Format document on Save](https://marketplace.visualstudio.com/items?itemName=mynkow.FormatdocumentonSave)
+* [Format on Save](https://marketplace.visualstudio.com/items?itemName=WinstonFeng.FormatonSave)
 * [NuGet Package Manager](https://marketplace.visualstudio.com/items?itemName=NuGetTeam.NuGetPackageManager)
 
 ### .NET Framework 4.7.2 ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png).
