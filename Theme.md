@@ -2,50 +2,49 @@
 
 ## Read.
 
-Reads Themes. If neither Subject Code `SbjCode` nor Product Code `PrcCode` are supplied then all Products will be returned. If either or both of these parameters are supplied then the products corresponding to these codes will be returned.<p>
-If ISO Language Code `LngIsoCode` is supplied then the API will return a translation of the product and subject names if they exist. If there is no translation available then the API will return product and subject names in the default language of that Product.
+Reads Themes. If neither Theme Code `ThmCode` nor Theme Value `ThmValue` are supplied then all Themes will be returned. If either or both of these parameters are supplied then the themes corresponding to these codes will be returned.<p>
+If ISO Language Code `LngIsoCode` is supplied then the API will return a translation of the theme names if they exist. If there is no translation available then the API will return the theme code and value in the default language of that Theme.
 
 **Authentication:** `Anonymous` 
 
 **Privilege :** `Public` 
 
-**Method:** `PxStat.System.Navigation.Product_API.Read`
+**Method:** `PxStat.System.Navigation.Theme_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`SbjCode`| Integer | 0 or empty |Subject Code |
-|`PrcCode`| Integer | 0 or empty |Product Code |
+|`ThmCode`| String| null |Theme Code |
+|`ThmValue`| String| null |Theme Name|
 |`LngIsoCode`| String| null |ISO Language Code |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PrcCode` | Integer  | Product Code | 
-|`PrcValue` | String| Product Name | 
-|`SbjCode` | Integer  | Subject Code | 
-|`MtrCount` | Integer  | Count of Tables featuring this Product | 
+|`ThmCode` | String| Theme Code | 
+|`ThmValue` | String| Theme Name | 
+|`SbjCount` | Integer  | Count of Subjects featuring this theme | 
 
 <hr>
 
 ## Create.
 
-Creates a new Product.
+Creates a new Theme.
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User`  
 
-**Method:** `PxStat.System.Navigation.Product_API.Create`
+**Method:** `PxStat.System.Navigation.Theme_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`PrcValue`  | String |  | Product Name |
-|`SbjCode`   | Integer |  | Subject Code of the Product|
+|`ThmValue`  | String |  | Theme Name |
+|`LngIsoCode`   | String |  | ISO Language Code|
 
 **Return:** String with value of `success`
 
@@ -53,23 +52,21 @@ Creates a new Product.
 
 ## Update.
 
-Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Language is different from the current Product Language then it is assumed that we are adding or updating a translation of the Product name to the alternative Language. If ISO Language Code `LngIsoCode` is not supplied then any update of Product name will be in the Product's default Language.
+Updates a Theme. If ISO Language Code `LngIsoCode` is supplied and if this Language is different from the current Theme Language then it is assumed that we are adding or updating a translation of the Theme name to the alternative Language. If ISO Language Code `LngIsoCode` is not supplied then any update of Them name will be in the Theme's default Language.
 
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Power User`  
 
-**Method:** `PxStat.System.Navigation.Product_API.Update`
+**Method:** `PxStat.System.Navigation.Theme_API.Update`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`PrcCode`  | Integer |  | Product Code |
-|`SbjCode`  | Integer |  | Subject Code |
-|`PrcValue` | String |  | Product Name |
-|`LngIsoCode` | String | null | Language of the Product name |
+|`ThmCode`  | Integer |  | Theme Code |
+|`ThmValue` | String |  | Theme Name |
 
 **Return:** String with value of `success`.
 
@@ -77,18 +74,18 @@ Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Lan
 
 ## Delete.
 
- Deletes a Product.
+ Deletes a Theme.
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Power User`  
 
-**Method:** `PxStat.System.Navigation.Product_API.Delete`
+**Method:** `PxStat.System.Navigation.Theme_API.Delete`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `PrcCode`| Integer | | Product Code |
+| `ThmCode`| String | | Theme Code |
 
 **Return:** String with value of `success`.
