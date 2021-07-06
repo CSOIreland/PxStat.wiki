@@ -5,7 +5,7 @@
 Reads a Subject. If the Subject Code `SbjCode` parameter is supplied then the Subject corresponding to that code will be returned. Otherwise all Subjects are returned.<p>
 If the ISO Language Code `LngIsoCode` parameter is supplied then the API will return the Subject name in that Language provided a translation exists. If no translation exists then the Subject name will be returned in the default Language of the Subject.
 
-**Authentication:** `Windows` 
+**Authentication:** `Anonymous` 
 
 **Privilege :** `Public` 
 
