@@ -52,7 +52,7 @@ Creates a new Theme.
 
 ## Update.
 
-Updates a Theme. If ISO Language Code `LngIsoCode` is supplied and if this Language is different from the current Theme Language then it is assumed that we are adding or updating a translation of the Theme name to the alternative Language. If ISO Language Code `LngIsoCode` is not supplied then any update of Them name will be in the Theme's default Language.
+Updates a Theme. If ISO Language Code `LngIsoCode` is supplied and if this Language is different from the current Theme Language then it is assumed that we are adding or updating a translation of the Theme name to the alternative Language. If ISO Language Code `LngIsoCode` is not supplied then any update of Theme name will be in the Theme's default Language.
 
 
 **Authentication:** `Windows` 
