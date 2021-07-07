@@ -45,6 +45,7 @@ Here you can find the following information about the **API**.
     * [Keyword  Subject](https://github.com/PC-Axis/PXStat/wiki/API-Keyword-Subject)
     * [Product](https://github.com/PC-Axis/PXStat/wiki/API-Product)  
     * [Subject](https://github.com/PC-Axis/PXStat/wiki/API-Subject)
+    * [Theme](https://github.com/PC-Axis/PXStat/wiki/Theme)
     * [Navigation](https://github.com/PC-Axis/PxStat/wiki/API-Navigation)  
 
   * #### Settings
