@@ -24,6 +24,8 @@ If the ISO Language Code `LngIsoCode` parameter is supplied then the API will re
 | :--- | :--- |  :--- | 
 |`SbjCode`  | Int|  |
 |`SbjValue` | String  |  |
+|`ThmCode` | String  |  |
+|`ThmValue` | String  |  |
 |`PrcCount` | Int | Count of Products attached to this Subject |
 
 <hr>
@@ -43,6 +45,7 @@ Creates a new Subject.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`SbjValue` |String  |  | Subject Name |
+|`ThmCode` |String  |  | Theme Code |
 
 **Return:** String with value of `success`.
 
@@ -65,6 +68,7 @@ Updates a Subject. If the ISO Language Code `LngIsoCode` parameter is supplied, 
 |`SbjCode`  | Integer   |  | Subject Code |
 |`SbjValue` | String    |  | Subject Value |
 |`LngIsoCode` | String    | null | ISO Language Code |
+|`ThmCode` |String  |  | Theme Code |
 
 **Return:** String with value of `success`. 
 
