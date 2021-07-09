@@ -76,15 +76,14 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`MtrTitle` |String |Matrix Title  |
 |`MtrOfficialFlag` |Boolean |Official Flag Indicator  |
 |`SbjCode` |Int |Subject Code  |
-|`SbjValue` |String|Subject Name  |
-|`PrcCode` |Int |Product Code  |
+|`SbjValue` |String |Subject Name  |
+|`PrcCode` |String |Product Code  |
 |`PrcValue` |String |Product Value  |
 |`RlsLiveDatetimeFrom` |Date Time |Start date of Release  |
-|`RlsEmergencyFlag` |Boolean |Emergency Flag Indicator  |
+|`RlsExceptionalFlag` |Boolean |Exceptional Flag Indicator  |
 |`RlsReservationFlag` |Boolean |Reservation Flag Indicator  |
 |`RlsArchiveFlag` |Boolean |Archive Flag Indicator  |
 |`RlsAnalyticalFlag` |Boolean |Analytical Flag Indicator  |
-|`RlsDependencyFlag` |Boolean |Dependency Flag Indicator  |
 |`CprCode` |String |Copyright Code  |
 |`CprValue` |String |Copyright Value  |
 |`LngIsoCode` |String |ISO Language Code of the returned Matrix  |
