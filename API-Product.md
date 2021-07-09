@@ -16,16 +16,18 @@ If ISO Language Code `LngIsoCode` is supplied then the API will return a transla
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`SbjCode`| Integer | 0 or empty |Subject Code |
-|`PrcCode`| Integer | 0 or empty |Product Code |
+|`PrcCode`| String | null |Product Code |
 |`LngIsoCode`| String| null |ISO Language Code |
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PrcCode` | Integer  | Product Code | 
+|`PrcCode` | String  | Product Code | 
 |`PrcValue` | String| Product Name | 
-|`SbjCode` | Integer  | Subject Code | 
+|`SbjCode` | Integer  | Subject Code |
+|`SbjValue` | String  | Subject Name | 
+|`RlsLiveCount` | Integer  | Release Live Count |  
 |`MtrCount` | Integer  | Count of Tables featuring this Product | 
 
 <hr>
@@ -66,7 +68,7 @@ Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Lan
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`PrcCode`  | Integer |  | Product Code |
+|`PrcCode`  | String |  | Product Code |
 |`SbjCode`  | Integer |  | Subject Code |
 |`PrcValue` | String |  | Product Name |
 |`LngIsoCode` | String | null | Language of the Product name |
@@ -89,6 +91,6 @@ Updates a Product. If ISO Language Code `LngIsoCode` is supplied and if this Lan
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `PrcCode`| Integer | | Product Code |
+| `PrcCode`| String | | Product Code |
 
 **Return:** String with value of `success`.
