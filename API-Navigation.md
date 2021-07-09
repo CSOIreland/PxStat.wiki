@@ -49,7 +49,7 @@ The ISO Language Code `LngIsoCode `parameter tells the API which language is use
 
 **Privilege :** `N/A`  
 
-**Method:** `PxStat.System.Navigation.Subject_API.Read`
+**Method:** `PxStat.System.Navigation.Navigation_API.Search`
 
 **Parameters:**
 Note - The Boolean parameters can be considered to be nullable. A null value does not equate to "false", rather it indicates that this parameter will not form part of the search.
