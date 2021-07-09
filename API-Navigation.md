@@ -103,7 +103,7 @@ Classification <p>
 | :--- | :--- | :--- | 
 |`ClsCode` |String |Classification Code |
 |`ClsValue` |String |Classification Value |
-|`ClsGeoFlag` |String |Geo Flag - Indicates this is geographic data|
+|`ClsGeoFlag` |Boolean |Geo Flag - Indicates this is geographic data|
 |`ClsGeoUrl` |String |Geo Url - The Url of the Geo resource |
 
 Period <p>
