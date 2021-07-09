@@ -60,7 +60,7 @@ Note - The Boolean parameters can be considered to be nullable. A null value doe
 |`MtrCode` |String |null |Matrix Code|
 |`MtrOfficialFlag` |Boolean |null |Official Flag Indicator |
 |`SbjCode` |Int |0 |Subject Code |
-|`PrcCode` |Int |0 |Product Code |
+|`PrcCode` |String | |Product Code |
 |`CprCode` |String |null |Copyright Code |
 |`RlsEmergencyFlag` |Boolean |null |Emergency Flag Indicator |
 |`RlsReservationFlag` |Boolean |null |Reservation Flag Indicator |
