@@ -2,7 +2,7 @@
 
 ## Read.
 
-Reads a summary of Subjects and Products for navigation purposes. If the ISO Language Code `LngIsoCode `parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
+Reads a summary of Themes, Subjects and Products for navigation purposes. If the ISO Language Code `LngIsoCode `parameter is sent then the API will return versions of Product name and Subject name in that language if such translations exist. Otherwise it returns the names in the default Language of the Product/Subject.
 
 **Authentication:** `Anonymous` 
 
@@ -17,7 +17,13 @@ Reads a summary of Subjects and Products for navigation purposes. If the ISO Lan
 |`LngIsoCode`|String |null |ISO Language Code |
 
 **Return:** `Array` [ `Object` ]
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`ThmCode`  |Int |Theme code  |
+|`ThmValue` |String| Theme name  |
+|`subject` |Array [Subject] | A list of Subjects associated with this Theme |
 
+_subject_ <p>
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`SbjCode`  |Int |Subject code  |
@@ -28,8 +34,8 @@ _product_ <p>
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PrcCode`  |Int |Product code  |
-|`PrcValue`  |String|Subject code  |
+|`PrcCode`  |String |Product code  |
+|`PrcValue`  |String |Product code  |
 |`PrcReleaseCount`  |Int |Count of live Releases associated with this Product  |
 
 <hr>
