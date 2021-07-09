@@ -24,8 +24,8 @@ If the ISO Language Code `LngIsoCode` parameter is supplied then the API will re
 | :--- | :--- |  :--- | 
 |`SbjCode`  | Int|  |
 |`SbjValue` | String  |  |
-|`ThmCode` | String  |  |
 |`ThmValue` | String  |  |
+|`ThmCode` | String  |  |
 |`PrcCount` | Int | Count of Products attached to this Subject |
 
 <hr>
