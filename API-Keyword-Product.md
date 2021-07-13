@@ -16,7 +16,7 @@ Reads product keywords. If all parameters are sent then all Keyword Products are
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`SbjCode`  | Integer | 0 or empty | Subject Code|
-|`PrcCode`  | Integer | 0 or empty | Product Code |
+|`PrcCode`  | String |  | Product Code |
 |`KprCode`  | Integer | 0 or empty | Keyword Product Code|
 
 
@@ -49,7 +49,7 @@ Creates a non-mandatory product keyword.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`KprValue` | String  |  | Keyword Product Code|
-|`PrcCode`  | Integer |  | Product Code |
+|`PrcCode`  | String |  | Product Code |
 |`KprMandatoryFlag`  | boolean| false | Product Code |
 |`LngIsoCode`  | string|  | Language ISO Code* |
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
@@ -73,7 +73,7 @@ Updates a product keyword.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`KprValue` | String  |  | Keyword Product Code|
-|`PrcCode`  | Integer |  | Product Code |
+|`PrcCode`  | String |  | Product Code |
 |`KprMandatoryFlag`  | boolean| false | Product Code |
 |`LngIsoCode`  | string|  | Language ISO Code* |
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
