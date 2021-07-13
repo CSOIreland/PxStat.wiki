@@ -25,10 +25,10 @@ Reads product keywords. If all parameters are sent then all Keyword Products are
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
 |`KprCode` | Integer  | Keyword Product Code|
-|`KprValue` | String| Keyword Product Value|
+|`KprValue` | String | Keyword Product Value|
 |`KprMandatoryFlag` | Boolean| Denotes if this is a Mandatory Keyword |
 |`SbjCode` | Integer  | Subject Code|
-|`SbjValue` | Integer| Subject Value|
+|`SbjValue` | String | Subject Value|
 |`KprSingularisedFlag` | Boolean| Indicates if the keyword has been singularised*|
 
 *Generally speaking, this refers to acronyms etc which are not singularised as part of the search process.
@@ -48,10 +48,10 @@ Creates a non-mandatory product keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KprValue` | String  |  | Keyword Product Code|
+|`KprValue` | String  |  | Keyword Product Value|
 |`PrcCode`  | String |  | Product Code |
 |`KprMandatoryFlag`  | boolean| false | Product Code |
-|`LngIsoCode`  | string|  | Language ISO Code* |
+|`LngIsoCode`  | string |  | Language ISO Code* |
 *This value is passed if the word has been singularised. The code must correspond to the language in which the word has been singularised.
 
 **Return:** String with value of `success`
@@ -72,7 +72,7 @@ Updates a product keyword.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`KprValue` | String  |  | Keyword Product Code|
+|`KprValue` | String  |  | Keyword Product Value|
 |`PrcCode`  | String |  | Product Code |
 |`KprMandatoryFlag`  | boolean| false | Product Code |
 |`LngIsoCode`  | string|  | Language ISO Code* |
