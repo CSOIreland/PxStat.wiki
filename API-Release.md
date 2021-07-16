@@ -61,7 +61,7 @@ Tests if a live release has an associated Work In Progress release.
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `Pxstat.Data.Release_API.ReadHasWipForLive`
+**Method:** `PxStat.Data.Release_API.ReadHasWipForLive`
 
 **Parameters:**
 
@@ -83,7 +83,7 @@ Tests if a live release has an associated Work In Progress release.
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `Pxstat.Data.Release_API.ReadList`
+**Method:** `PxStat.Data.Release_API.ReadList`
 
 **Parameters:**
 
@@ -127,7 +127,7 @@ Updates the value of the Release Analytical flag.
 
 **Privilege :** `Administrator` , `Power User`
 
-**Method:** `Pxstat.Data.Release_API.UpdateAnalyticalFlag`
+**Method:** `PxStat.Data.Release_API.UpdateAnalyticalFlag`
 
 **Parameters:**
 
@@ -149,7 +149,7 @@ Updates the Product associated with the Release.
 
 **Privilege :** `Administrator` , `Power User`
 
-**Method:** `Pxstat.Data.Release_API.UpdateProduct`
+**Method:** `PxStat.Data.Release_API.UpdateProduct`
 
 **Parameters:**
 
@@ -170,7 +170,7 @@ Updates the Comment of a Release.
 
 **Privilege :**`Administrator` , `Power User` 
 
-**Method:** `Pxstat.Data.Release_API.UpdateComment`
+**Method:** `PxStat.Data.Release_API.UpdateComment`
 
 **Parameters:**
 
@@ -191,7 +191,7 @@ Deletes a Release Comment.
 
 **Privilege :** `Administrator` , `Power User`
 
-**Method:** `Pxstat.Data.Release_API.DeleteComment`
+**Method:** `PxStat.Data.Release_API.DeleteComment`
 
 **Parameters:**
 
