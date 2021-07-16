@@ -8,7 +8,7 @@ Reads data to the supplied Release Code. Data include "Corrected flag" ("status"
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `Pxstat.Data.Compare_API.ReadAmendment`
+**Method:** `PxStat.Data.Compare_API.ReadAmendment`
 
 **Parameters:**
 
@@ -31,7 +31,7 @@ Reads data to the supplied Release Code. Data include "Added flag" ("status") fo
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `Pxstat.Data.Compare_API.ReadAddition`
+**Method:** `PxStat.Data.Compare_API.ReadAddition`
 
 **Parameters:**
 
@@ -54,7 +54,7 @@ Reads data to the supplied Release Code. Data include "Deleted flag" ("status") 
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `Pxstat.Data.Compare_API.ReadDeletion`
+**Method:** `PxStat.Data.Compare_API.ReadDeletion`
 
 **Parameters:**
 
@@ -77,7 +77,7 @@ Reads the Previous Release Code to the supplied Release code.
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `Pxstat.Data.Compare_API.ReadPreviousRelease`
+**Method:** `PxStat.Data.Compare_API.ReadPreviousRelease`
 
 **Parameters:**
 
