@@ -119,6 +119,53 @@ Tests if a live release has an associated Work In Progress release.
 
 <hr>
 
+## ReadPrevious
+
+Reads the previous Release to the code supplied. The view is restricted based on User Group membership. If a version of the matrix exists in the LngIsoCode parameter, the matrix title will be returned in that language. Otherwise the default language version is returned.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `Pxstat.Data.Release_API.ReadPrevious`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode` | Integer  |  |Release Code |
+|`LngIsoCode` | String|  |Iso Language Code |
+
+
+*This default may vary depending on API configuration
+
+**Return:**  `Object`
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`RlsCode` | Int  | Release Code |
+|`RlsVersion` | Int | Release Version |
+|`RlsRevision` | Int  |Release Revision |
+|`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
+|`RlsLiveDatetimeFrom` | Datetime |  Start of Release period|
+|`RlsLiveDatetimeTo` |Datetime | End of Release period  |
+|`RlsExceptionalFlag` |Boolean | Flag to indicate an Exceptional Release |
+|`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
+|`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
+|`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
+|`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
+|`MtrCode` | String | Code of Matrix associated with this Release|
+|`GrpCode` | String | Code of Group to which this Release is assigned|
+|`GrpName` | String |Name of Group to which this Release is assigned |
+|`CmmCode` | Int| Code to identify the Comment associated with this Release |
+|`CmmValue` | String | The Comment associated with this Release |
+|`SbjCode` | String |Code to identify the Subject of this Release |
+|`SbjValue` |String  |Name of the Subject of this Release  |
+|`PrcCode` |String |Code to identify the Product of this Release |
+|`PrcValue` | String  |Name of the Product of this Release |
+
+<hr>
+
 ## UpdateAnalyticalFlag.
 
 Updates the value of the Release Analytical flag.
