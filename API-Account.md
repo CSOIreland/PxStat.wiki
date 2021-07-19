@@ -94,6 +94,38 @@ Reads the currently logged in user similar to Read Current but in this case it d
 
 <hr>
 
+## ReadCurrentWindowsAccess.
+Reads the currently logged in user similar to Read Current but in this case it doesn't return group membership information.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User`  
+
+**Method:** `PxStat.Security.Account_API.ReadCurrentWindowsAccess`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|No Parameters are defined|
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`CcnUsername` |string  |AD Account User Name|
+|`PrvCode` | string | Code for User Privilege |
+|`PrvValue` | string | Privilege Description |
+|`CcnNotificationFlag` | Boolean | Notification Flag indicator |
+|`CcnDisplayName` | string | AD Account Display Name |
+|`CCcnEmail` | string | AD Account Email |
+|`CcnId` | Int | AD Account ID |
+|`CcAdFlag` | Boolean | AD Flag indicator |
+|`CcnLockedFlag` | Boolean | Locked Flag indicator |
+|`Lgn2Fa` | String | |
+
+<hr>
+
 ## Create.
 
 Creates an Account. 
