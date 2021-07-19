@@ -21,6 +21,12 @@ Here you can find the following information about the **API**.
 
 <hr>
 
+* #### Px Build
+   
+  * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
+
+<hr>
+
 * #### Security
 
   * [Account](https://github.com/PC-Axis/PXStat/wiki/API-Account)
@@ -66,8 +72,3 @@ Here you can find the following information about the **API**.
     * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
     * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
-<hr>
-
-* #### Px Build
-   
-  * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
