@@ -450,6 +450,7 @@ Format:
   },
   "version": "2.0"
 }
+}
 ```
 
 **Return:** Data in format: `JSON-stat` or `PX` or `csv` or `xlsx` depending on the chosen `format` input parameter.
