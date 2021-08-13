@@ -4,7 +4,7 @@ Here you can find the following information about the **Requirements**:
 
 * #### [Home (this page)](Requirements)
 * #### [Architecture](Architecture)
-Describes the physical infrastructure of the application.
+Describes the required components of the system.
 * #### [Infrastructure](Infrastructure)
 Describes the physical infrastructure of the application.
 * #### [Non Functional Requirements](Non-Functional-Requirements) 
