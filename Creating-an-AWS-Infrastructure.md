@@ -2,7 +2,7 @@
 
 This document outlines the creation of the AWS stack for the PxStat application. The steps are outlined on the assumption that the AWS web console will be used, however it can also form the basis of Cloud Formation scripts or PowerShell scripts.
 
-
+![CSO stack](https://user-images.githubusercontent.com/46999344/129358428-a89c693c-083d-4b86-875b-720a88c37d0a.jpg)
 
 ## Create the VPC
 
@@ -323,7 +323,7 @@ A shared drive can be useful in a load-balanced network, ensuring that applicati
 - Give a name and a description to the Security Group
 - AWS recommend giving access according to the following rules:
 
-![](RackMultipart20210813-4-hk1hj6_html_f48c73db5b3798e6.png)
+![FsxPorts](https://user-images.githubusercontent.com/46999344/129358624-8a505a5d-5f25-43b8-8977-14e520701999.jpg)
 
 | Protocol | Ports | Role |
 | --- | --- | --- |
