@@ -22,3 +22,4 @@ The **Option (B)** is probably the best solution performance-wise, where the Ser
 # Cloud Infrastructure
 
 PxStat may be deployed in a Cloud infrastructure. 
+* #### [Creating an AWS Infrastructure](Creating-an-AWS-Infrastructure) 
