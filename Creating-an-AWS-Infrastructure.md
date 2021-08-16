@@ -7,8 +7,8 @@ This document outlines the creation of the AWS stack for the PxStat application.
 ## Create the VPC
 
 - On the VPCs page, select the Create VPC button
-- Enter a name for the VPC, e.g. vpc-awspoc
-- Create an IPv4 CIDR block, suggested value 10.0.0.0/16
+- Enter a name for the VPC, e.g. `vpc-awspoc`
+- Create an IPv4 CIDR block, suggested value `10.0.0.0/16`
 
 ## Create the Public Subnets
 
