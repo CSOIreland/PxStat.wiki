@@ -4,7 +4,7 @@ This document outlines the creation of the AWS stack for the PxStat application.
 
 ![CSO stack](https://user-images.githubusercontent.com/46999344/129358428-a89c693c-083d-4b86-875b-720a88c37d0a.jpg)
 
-## Create the VPC
+## Create the VPC (Virtual Private Cloug)
 
 - On the VPCs page, select the Create VPC button
 - Enter a name for the VPC, e.g. `vpc-awspoc`
@@ -16,23 +16,23 @@ This document outlines the creation of the AWS stack for the PxStat application.
 - Select &quot;Subnets&quot; from the left hand Navigation pane
 - Select the &quot;Create Subnet&quot; button
 - Select the VPC you have just created
-- Enter a name for the subnet (e.g. awspoc-public-a)
+- Enter a name for the subnet (e.g. `awspoc-public-a`)
 - Select the availability zone as eu-west-1a
-- Enter an IPv4 CIDR block e.g. 10.0.0.0/24
+- Enter an IPv4 CIDR block e.g. `10.0.0.0/24`
 - Press Save
 
 Repeat for the other public subnet with the following differences:
 
 - Name: awspoc-public-a
 - Availability zone: eu-west-1b
-- IPv4: e.g. 10.0.134.0/24
+- IPv4: e.g. `10.0.134.0/24`
 
 ## Create an Internet Gateway
 
 - Open the VPC page
 
 - Select Internet Gateways from the left hand Navigation pane
-- Give the Internet Gateway a name, e.g. ig-vpc-awspoc
+- Give the Internet Gateway a name, e.g. `ig-vpc-awspoc`
 
 ## Attach the Internet Gateway to the VPC
 
@@ -46,9 +46,9 @@ Repeat for the other public subnet with the following differences:
 - Select &quot;Subnets&quot; from the left hand Navigation pane
 - Select the &quot;Create Subnet&quot; button
 - Select the VPC you have just created
-- Enter a name for the subnet (e.g. awspoc-private-a)
-- Select the availability zone as eu-west-1a
-- Enter an IPv4 CIDR block e.g. 10.0.2.0/23
+- Enter a name for the subnet (e.g. `awspoc-private-a`)
+- Select the availability zone as `eu-west-1a`
+- Enter an IPv4 CIDR block e.g. `10.0.2.0/23`
 - Press Save
 
 ## Configure Route tables for subnets
@@ -64,7 +64,7 @@ Repeat for the other public subnet with the following differences:
 - Give the Route table a name and select &quot;Subnet Associations&quot;
 - Associate the Route table with the first public subnet
 - On the Routes Tab select Edit Routes
-- Click &quot;Add Route&quot; with Destination 0.0.0.0/0 (public internet) and for Target, select &quot;Internet Gateway&quot; and the Internet Gateway you created recently. Give the Route a suitable name by creating a Name tag and value in the Tags tab.
+- Click &quot;Add Route&quot; with Destination `0.0.0.0/0 `(public internet) and for Target, select &quot;Internet Gateway&quot; and the Internet Gateway you created recently. Give the Route a suitable name by creating a Name tag and value in the Tags tab.
 - Repeat the above steps for the other public subnet
 
 ## Create the EC2 instances
@@ -73,12 +73,12 @@ The EC2 instances are the Windows virtual servers. You will create 2 API servers
 
 For reliability, there will be one API server and one Web Server in each of two availability zones.
 
-## Create the API A server
+## Create the SERVER TIER A server
 
 - Select EC2 in the AWS panel
 - Click on Instances and &quot;Launch Instances&quot;
-- Select Microsoft Windows Server 2019 Base
-- The exact specification depends on requirements, but I suggest selecting t2.2xlarge
+- Select Microsoft `Windows Server 2019 Base`
+- The exact specification depends on requirements, but I suggest selecting `t2.2xlarge`
 - Press Next
 - For &quot;Network&quot; select the VPC you just created
 - For &quot;Subnet&quot; select the &quot;A&quot; public subnet you created previously
@@ -91,28 +91,28 @@ For reliability, there will be one API server and one Web Server in each of two 
 - Press Next.
 - Review the instance and if you are happy with it, press Launch. The instance will take a few minutes to set itself up.
 
-## Create the API B server
+## Create the SERVER TIER B server
 
 - Select EC2 in the AWS panel
 - Click on Instances and &quot;Launch Instances&quot;
 - Select Microsoft Windows Server 2019 Base
-- The exact specification depends on requirements, but I suggest selecting t2.2xlarge
+- The exact specification depends on requirements, but I suggest selecting `t2.2xlarge`
 - Press Next
 - For &quot;Network&quot; select the VPC you just created
 - For &quot;Subnet&quot; select the &quot;B&quot; public subnet you created previously
 - For &quot;Auto-assign Public IP&quot; select Enable
 - Press Next
 - Select the type of storage you need and press Next
-- Select &quot;Add Tag&quot;, create a tag called Name and give the server a name, e.g. awspoc-api-b
+- Select &quot;Add Tag&quot;, create a tag called Name and give the server a name, e.g. `awspoc-api-b`
 - For &quot;Assign a Security Group&quot; select the security group you created when creating the API A server
 - Press Next.
 - Review the instance and if you are happy with it, press Launch. The instance will take a few minutes to set itself up.
 
-## Create the WEB A server
+## Create the CLIENT TIER A server
 
 - Select EC2 in the AWS panel
 - Click on Instances and &quot;Launch Instances&quot;
-- Select Microsoft Windows Server 2019 Base
+- Select `Microsoft Windows Server 2019 Base`
 - The exact specification depends on requirements, but I suggest selecting t2.2xlarge
 - Press Next
 - For &quot;Network&quot; select the VPC you just created
@@ -122,23 +122,23 @@ For reliability, there will be one API server and one Web Server in each of two 
 - Select the type of storage you need and press Next
 - Select &quot;Add Tag&quot;, create a tag called Name and give the server a name, e.g. awspoc-web-a
 - For &quot;Assign a Security Group&quot; select &quot;Create a new Security Group&quot;
-- Give the Security Group a name, e.g. awspoc-web-sg. You will do some further configuration on this Security Group later on in the process.
+- Give the Security Group a name, e.g. `awspoc-web-sg`. You will do some further configuration on this Security Group later on in the process.
 - Press Next.
 - Review the instance and if you are happy with it, press Launch. The instance will take a few minutes to set itself up.
 
-## Create the WEB B server
+## Create the CLIENT TIER B server
 
 - Select EC2 in the AWS panel
 - Click on Instances and &quot;Launch Instances&quot;
-- Select Microsoft Windows Server 2019 Base
-- The exact specification depends on requirements, but I suggest selecting t2.2xlarge
+- Select `Microsoft Windows Server 2019 Base`
+- The exact specification depends on requirements, but I suggest selecting `t2.2xlarge`
 - Press Next
 - For &quot;Network&quot; select the VPC you just created
 - For &quot;Subnet&quot; select the &quot;B&quot; public subnet you created previously
 - For &quot;Auto-assign Public IP&quot; select Enable
 - Press Next
 - Select the type of storage you need and press Next
-- Select &quot;Add Tag&quot;, create a tag called Name and give the server a name, e.g. awspoc-web-b
+- Select &quot;Add Tag&quot;, create a tag called Name and give the server a name, e.g. `awspoc-web-b`
 - For &quot;Assign a Security Group&quot; select the security group you created when creating the WEB A server
 - Press Next.
 - Review the instance and if you are happy with it, press Launch. The instance will take a few minutes to set itself up.
@@ -172,6 +172,8 @@ Once you have access to the EC2 instance, login via RDP. You will need to change
 - Import Chrome and set it as the default browser
 - Under &quot;Control Panel&quot;, &quot;Programs&quot; select &quot;Turn Windows Features On and Off&quot;
 - Select &quot;Next&quot; until you see &quot;Web Server&quot; as an option on a list. Use this to enable IIS on the server.
+
+You may wish to investigate scripting these changes in Powershell. A Powershell script may be included in a Cloud Formation Json Script.
 
 ## Create the Database
 
@@ -209,12 +211,12 @@ You will need a certificate to enable https on the load balancers.
 - Press &quot;Confirm and Request&quot;
 - When the Certificate is ready, the status will change to &quot;Issued&quot; on the Certificates page
 
-## Create the API Load Balancer
+## Create the SERVER TIER Load Balancer
 
 - Open the EC2 page
 - Select &quot;Load Balancers&quot; in the Navigation page on the left
 - Select &quot;Application Load Balancer&quot;
-- Select a name for the load balancer, e.g. &quot;lb-awspoc-api&quot;
+- Select a name for the load balancer, e.g. `lb-awspoc-api`
 - Select &quot;internet facing&quot; for the Scheme
 - Select address type IPv4
 - Change the listener to HTTPS
@@ -224,29 +226,29 @@ You will need a certificate to enable https on the load balancers.
 - Select the certificate from the drop down list
 - Select Security Policy ELBSecurityPolicy-2016-08 and press &quot;Next&quot;
 - Select to create a new Security Group for the load balancer
-- Add an inbound rule to accept traffic from 0.0.0.0/0 (pubic internet) using https
+- Add an inbound rule to accept traffic from `0.0.0.0/0 `(pubic internet) using https
 - Give a name to the security group and press &quot;Next&quot;
 - Select &quot;New Target Group&quot;
 - Select Target Type &quot;Instance&quot;, Protocol Type HTTP1 and press &quot;Next&quot;
 - Select the two API instances and add them to the target group
 - Press Review and Create
 
-## Create the WEB Load Balancer
+## Create the CLIENT TIER Load Balancer
 
 - Open the EC2 page
 - Select &quot;Load Balancers&quot; in the Navigation page on the left
 - Select &quot;Application Load Balancer&quot;
-- Select a name for the load balancer, e.g. &quot;lb-awspoc-web&quot;
+- Select a name for the load balancer, e.g. `lb-awspoc-web`
 - Select &quot;internet facing&quot; for the Scheme
 - Select address type IPv4
 - Change the listener to HTTPS
 - Select the VPC your created earlier
-- Check the availability zones where you created the public subnets, i.e. eu-west-1a and eu-west-1b and select &quot;Next&quot;
+- Check the availability zones where you created the public subnets, i.e. `eu-west-1a` and `eu-west-1b `and select &quot;Next&quot;
 - Select &quot;Choose a certificate from ACM&quot;
 - Select the certificate from the drop down list
-- Select Security Policy ELBSecurityPolicy-2016-08 and press &quot;Next&quot;
+- Select Security Policy `ELBSecurityPolicy-2016-08 `and press &quot;Next&quot;
 - Select to create a new Security Group for the load balancer
-- Add an inbound rule to accept traffic from 0.0.0.0/0 (pubic internet) using https
+- Add an inbound rule to accept traffic from `0.0.0.0/0` (pubic internet) using https
 - Give a name to the security group and press &quot;Next&quot;
 - Select &quot;New Target Group&quot;
 - Select Target Type &quot;Instance&quot;, Protocol Type HTTP1 and press &quot;Next&quot;
@@ -364,6 +366,8 @@ A shared drive can be useful in a load-balanced network, ensuring that applicati
 - On the FSx page, select the drive
 - Press the Attach button
 - AWS will list a set of instructions to be followed using the command window of each instance.
+
+You may wish to investigate scripting the details of attachment in Windows via Powershell. A Powershell script may be included in a Cloud Formation Json Script.
 
 ## Deployment of PxStat
 
