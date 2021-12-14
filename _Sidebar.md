@@ -64,11 +64,11 @@
   * [Trace](API-Trace)
   * [Configuration](API-Configuration)
 * Subscription
-    * [Channel](API-Channel)
-    * [Notification](API-Notification)
-    * [Query](API-Query)
-    * [Subscriber](API-Subscriber)
-    * [Subscription](API-Subscription)
+    * [Channel](API-Subscription-Channel)
+    * [Notification](API-Subscription-Notification)
+    * [Query](API-Subscription-Query)
+    * [Subscriber](API-Subscription-Subscriber)
+    * [Subscription](API-Subscription-Subscription)
 * System
   * Navigation
     * [Alert](API-Alert)
