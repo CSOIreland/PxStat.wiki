@@ -63,6 +63,12 @@
   * [Privilege](API-Privilege)
   * [Trace](API-Trace)
   * [Configuration](API-Configuration)
+* Subscription
+    * Channel
+    * Notification
+    * Query
+    * Subscriber
+    * Subscription
 * System
   * Navigation
     * [Alert](API-Alert)
