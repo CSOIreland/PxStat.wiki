@@ -39,7 +39,7 @@ Reads table subscriptions for the current user
 
 **Privilege :** `None` 
 
-**Method:** `PxStat.Subscription.Subscriber_API.ReadCurrent`
+**Method:** `PxStat.Subscription.Subscription_API.TableReadCurrent`
 
 **Parameters:**
 
@@ -71,6 +71,7 @@ Creates a new subscription to a table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+| `TsbTable` |String|Table code, e.g. MTR01|
 | `Uid` | String| required for Firebase user|Firebase identifier. This will be read from Firebase during login|
 | `AccessToken` | String| required for Firebase user|This will be issued by Firebase during login and has a lifetime of one hour  |
 
@@ -90,6 +91,7 @@ Deletes a subscription to a table
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
+| `TsbTable` |String|Table code, e.g. MTR01|
 | `Uid` | String| required for Firebase user|Firebase identifier. This will be read from Firebase during login|
 | `AccessToken` | String| required for Firebase user|This will be issued by Firebase during login and has a lifetime of one hour  |
 
@@ -109,10 +111,80 @@ Read all of the available subscriptions to channels. If a ChnCode value is inclu
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `TsbTable` | String| optional|Table code, e.g. MTR01|
+| `ChnCode` | String| optional|Channel code, e.g. TECHNICAL|
 
 **Return:** `Array` [ `Object` ]
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `TsbTable` |String|Table code, e.g. MTR01|
+| `ChnCode` |String|Channel code, e.g. TECHNICAL|
+| `ChnName` |String|Channel name, e.g. Technical|
+| `CcnUsername` |String|Username if this is an Active Directory or Local user|
+| `SbrUserId` |String|UID if this is a Firebase user|
+| `CcnEmail` |String|User's email|
+| `LngIsoCode` |String|Langugage ISO 639-1 Code as preferred by the user|
+
+
+## Channel Subscription Read Current
+
+Reads channel subscriptions for the current user
+
+**Authentication:** `Windows` for AD User, `Firebase` for Subscriber 
+
+**Privilege :** `None` 
+
+**Method:** `PxStat.Subscription.Subscription_API.ChannelSubscriptionReadCurrent`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `Uid` | String| required for Firebase user|Firebase identifier. This will be read from Firebase during login|
+| `AccessToken` | String| required for Firebase user|This will be issued by Firebase during login and has a lifetime of one hour  |
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| `ChnCode` |String|Channel code, e.g. TECHNICAL|
+| `ChnName` |String|Channel name, e.g. Technical|
+
+## Create Channel Subscription
+
+Creates a new subscription to a channel
+
+**Authentication:** `Firebase`, `Windows` 
+
+**Privilege :** `None` 
+
+**Method:** `PxStat.Subscription.Subscription_API.ChannelSubscriptionCreate`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `ChnCode` |String|required|Channel code, e.g. TECHNICAL|
+| `Uid` | String| required for Firebase user|Firebase identifier. This will be read from Firebase during login|
+| `AccessToken` | String| required for Firebase user|This will be issued by Firebase during login and has a lifetime of one hour  |
+
+**Return:** `success` or   `error`
+
+## Delete Channel Subscription
+
+Deletes a subscription to a channel
+
+**Authentication:** `Firebase`, `Windows` 
+
+**Privilege :** `None` 
+
+**Method:** `PxStat.Subscription.Subscription_API.ChannelSubscriptionDelete`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `ChnCode` |String|required|Channel code, e.g. TECHNICAL|
+| `Uid` | String| required for Firebase user|Firebase identifier. This will be read from Firebase during login|
+| `AccessToken` | String| required for Firebase user|This will be issued by Firebase during login and has a lifetime of one hour  |
+
+
