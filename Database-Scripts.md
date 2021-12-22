@@ -62,6 +62,7 @@ This is a scheduled task for data maintenance. It runs the DataMatrixDeleteEntit
 * Data_Matrix_DeleteEntities - This will delete all data and metadata related to a matrix that is itself soft-deleted
 * Security_Database_UpdateIndexes - This will reorganise indexes with a fragmentation greater than 51%
 * System_Navigation_Keyword_Release_EliminateDupes - From 3.8.3 onwards, keywords are not checked for duplicates during loading (for efficiency reasons). This procedure will eliminate any keyword duplicates.
+Note - $(DB_DATA) refers to the database name, e.g. pxstat_live
 
 ### Scheduling
 The schedule is controlled by the sql script, e.g:
