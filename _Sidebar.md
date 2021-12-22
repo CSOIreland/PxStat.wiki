@@ -31,6 +31,9 @@
  </details>
 
 <details>
+<summary>Database Scripts</summary>  
+</details>
+<details>
 <summary>Configuration</summary>  
 
   * [Home](Configuration)
