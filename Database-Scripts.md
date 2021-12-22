@@ -57,7 +57,7 @@ The contents of all of the following will be installed by the install powershell
 ## Scheduled Tasks
 
 ### Data_Maintenance.sql
-This is a scheduled task for data maintenance. It runs the DataMatrixDeleteEntities_{DB_NAME} job which itself runs the following stored procedures:
+This is a scheduled task for data maintenance. It runs the DataMatrixDeleteEntities_$(DB_DATA) job which itself runs the following stored procedures:
 
 * Data_Matrix_DeleteEntities - This will delete all data and metadata related to a matrix that is itself soft-deleted
 * Security_Database_UpdateIndexes - This will reorganise indexes with a fragmentation greater than 51%
