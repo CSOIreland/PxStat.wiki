@@ -65,12 +65,14 @@ This is a scheduled task for data maintenance. It runs the DataMatrixDeleteEntit
 
 ### Scheduling
 The schedule is controlled by the sql script, e.g:
+
 EXEC sp_add_schedule  
     @schedule_name = N'DataMaintenance_$(DB_DATA)' ,  
     @freq_type = 4,  
     @freq_interval = 1,  
     @active_start_time = 012000 ;  
 GO  
+
 In this case:
 * Frequency type is daily, i.e. @freq_type = 4
 * Frequency interval is every 1 day, i.e. @freq_interval = 1
