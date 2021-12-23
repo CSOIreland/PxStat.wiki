@@ -33,9 +33,9 @@ Different powershell scripts are used depending on (a) if this is a new installa
 
 ### Database scripts for use by SqlScriptInstall.ps1
 
-* CloudScriptInstall.sql
+* CloudScriptInstall.sql - this script is recreated by the powershell script each time the powershell script is run. You must then run the sql script against the database using e.g. SSMS.
 
-### Database scripts for use by SqlScriptUpdate.ps1
+### Database scripts for use by SqlScriptUpdate.ps1 - this script is recreated by the powershell script each time the powershell script is run. You must then run the sql script against the database using e.g. SSMS.
 
 * CloudScriptUpdate.sql
 
