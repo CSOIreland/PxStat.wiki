@@ -18,7 +18,7 @@ Creates a widget query for a specific user.
 |`AccessToken`    | String|  | Firebase access token*|
 |`TagName`    | String|  | Tag name for widget query|
 |`Matrix`    | String|  | Matrix name |
-|`Snippet`    | Object|  | Snippet object Note: Query field is the widget in Base64|
+|`Snippet`    | Object|  | Snippet object Note: Query field is the widget query in Base64|
 
 *Parameter is not needed for Windows authentication
 
