@@ -43,6 +43,14 @@ Here you can find the following information about the **API**.
 
 <hr>
 
+* #### Subscription
+  * #### Navigation
+
+      * [Query](https://github.com/PC-Axis/PXStat/wiki/Query)
+ 
+
+<hr>
+
 * #### System
   * #### Navigation
 
