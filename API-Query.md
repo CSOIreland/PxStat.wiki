@@ -19,6 +19,7 @@ Creates a widget query for a specific user.
 |`TagName`    | String|  | Tag name for widget query|
 |`Matrix`    | String|  | Matrix name |
 |`Snippet`    | Object|  | Snippet object Note: Query field is the widget in Base64|
+
 *Parameter is not needed for Windows authentication
 
 Example of Snippet object
