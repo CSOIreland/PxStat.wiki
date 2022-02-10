@@ -44,9 +44,8 @@ Here you can find the following information about the **API**.
 <hr>
 
 * #### Subscription
-  * #### Query
 
-      * [Query](https://github.com/PC-Axis/PXStat/wiki/Query)
+  * [Query](https://github.com/PC-Axis/PXStat/wiki/Query)
  
 
 <hr>
