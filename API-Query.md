@@ -2,7 +2,7 @@
 
 ## Create.
 
-Creates a widget query for a specific user.
+Creates a widget query snippet for a specific user.
 
 **Authentication:** `Windows`, `Firebase` 
 
@@ -35,6 +35,7 @@ Creates a widget query for a specific user.
 }
 ```
 **Return:** String with value of `success`
+
 <hr>
 
 ## Read.
@@ -114,3 +115,26 @@ Returns a subset of all the snippets corresponding to a specific user.
     "id": null
 }
 ```
+<hr>
+
+## Delete.
+
+Deletes a snippet corresponding to a UserQueryId from a specific user.
+
+**Authentication:** `Windows`, `Firebase` 
+
+**Privilege :**  `Administrator` , `Moderator` , `Power User` TODO Check
+
+**Method:** `PxStat.Subscription.Query_API.Delete`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`Uid` | String  |   | Firebase User UID*|
+|`AccessToken`    | String|  | Firebase access token*|
+|`UserQueryId`    | String|  | The User Query ID|
+
+*Parameter is not needed for Windows authentication
+
+**Return:** String with value of `success`
