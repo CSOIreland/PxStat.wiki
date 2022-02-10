@@ -6,7 +6,7 @@ Send an email notification.
 
 **Authentication:** `Windows`, `Firebase` 
 
-**Privilege :**  `Administrator` , `Moderator` , `Power User`
+**Privilege :**  `Administrator` , `Power User`
 
 **Method:** `PxStat.Subscription.NotificationChannel_API.Send`
 
