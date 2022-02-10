@@ -1,10 +1,10 @@
 [Home](Home) / [API](API) / [Query](API-Query)
 
-## Read.
+## Create.
 
-Returns the Matrix for a given release code and language.
+Creates a widget query for a specific user.
 
-**Authentication:** `Windows` 
+**Authentication:** `Windows, Firebase` 
 
 **Privilege :**  `Administrator` , `Moderator` , `Power User` 
 
