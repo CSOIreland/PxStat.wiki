@@ -22,7 +22,7 @@ Creates a widget query for a specific user.
 
 *Parameter is not needed for Windows authentication
 
-Example of Snippet object
+**Example of Snippet object:**
 
 ```json
 {
@@ -34,21 +34,13 @@ Example of Snippet object
    }
 }
 ```
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-|`MtrCode`|String | Matrix Identifier |
-|`MtrTitle`     | String| Matrix Title |
-|`MtrNote`     |String | Matrix Note |
-
-
+**Return:** string with value of success
 <hr>
 
 
-## ReadByProduct.
+## Read.
 
-Returns a list of matrix codes and titles that are associated with the supplied product code.
+Returns a snippet corresponding to a UserQueryId from a specific user.
 
 **Authentication:** `Windows` 
 
