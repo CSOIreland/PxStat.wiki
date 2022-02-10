@@ -34,7 +34,7 @@ Creates a widget query for a specific user.
    }
 }
 ```
-**Return:** string with value of success
+**Return:** String with value of `success`
 <hr>
 
 
