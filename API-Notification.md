@@ -14,11 +14,11 @@ Send an email notification.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LgnIsoCode` | String  |   | ISO Language code|
-|`ChnCode`    | String|  | Firebase access token*|
-|`EmailBody`    | String|  | Tag name for widget query|
-|`EmailSubject`    | String|  | Matrix name |
-|`SingleLanguage`    | Bool|  | Snippet object Note: Query field is the widget query in Base64|
+|`LgnIsoCode` | String  | System Default Language ||
+|`ChnCode`    | String|  | Channel code|
+|`EmailBody`    | String|  | Body of the email|
+|`EmailSubject`    | String|  | Subject of the email |
+|`SingleLanguage`    | Bool|  | Flag for single language|
 
 **Return:** String with value of `success`
 
