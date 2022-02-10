@@ -6,7 +6,7 @@ Creates a widget query snippet for a specific user.
 
 **Authentication:** `Windows`, `Firebase` 
 
-**Privilege :**  `Administrator` , `Moderator` , `Power User` TODO Check
+**Privilege :**  `Administrator` , `Moderator` , `Power User`
 
 **Method:** `PxStat.Subscription.Query_API.Create`
 
@@ -44,7 +44,7 @@ Returns a snippet corresponding to a UserQueryId from a specific user.
 
 **Authentication:** `Windows`, `Firebase` 
 
-**Privilege :**  `Administrator` , `Moderator` , `Power User` TODO Check
+**Privilege :**  `Administrator` , `Moderator` , `Power User`
 
 **Method:** `PxStat.Subscription.Query_API.Create`
 
@@ -85,7 +85,7 @@ Returns a subset of all the snippets corresponding to a specific user.
 
 **Authentication:** `Windows`, `Firebase` 
 
-**Privilege :**  `Administrator` , `Moderator` , `Power User` TODO Check
+**Privilege :**  `Administrator` , `Moderator` , `Power User`
 
 **Method:** `PxStat.Subscription.Query_API.Create`
 
@@ -123,7 +123,7 @@ Deletes a snippet corresponding to a UserQueryId from a specific user.
 
 **Authentication:** `Windows`, `Firebase` 
 
-**Privilege :**  `Administrator` , `Moderator` , `Power User` TODO Check
+**Privilege :**  `Administrator` , `Moderator` , `Power User`
 
 **Method:** `PxStat.Subscription.Query_API.Delete`
 
