@@ -4,18 +4,21 @@
 
 Creates a widget query for a specific user.
 
-**Authentication:** `Windows, Firebase` 
+**Authentication:** `Windows`, `Firebase` 
 
-**Privilege :**  `Administrator` , `Moderator` , `Power User` 
+**Privilege :**  `Administrator` , `Moderator` , `Power User` TODO Check
 
-**Method:** `PxStat.Data.Matrix_API.Read`
+**Method:** `PxStat.Subscription.Query_API.Create`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`LngIsoCode` | String  |System Default Language  | |
-|`RlsCode`    | Integer |  | |
+|`Uid` | String  | Firebase User UID  | |
+|`AccessToken`    | String| Firebase access token | |
+|`TagName`    | String| Tag name for widget query | |
+|`Matrix`    | String| Matrix name | |
+|`Snippet`    | Object| Snippet object | |
 
 **Return:** `Array` [ `Object` ]
 
