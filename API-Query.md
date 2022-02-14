@@ -16,11 +16,12 @@ Creates a widget query snippet for a specific user.
 | :--- | :--- | :--- | :--- | 
 |`Uid` | String  |   | Firebase User UID*|
 |`AccessToken`    | String|  | Firebase access token*|
-|`TagName`    | String|  | Tag name for widget query|
+|`TagName`    | String|  | Tag name for widget query**|
 |`Matrix`    | String|  | Matrix name |
 |`Snippet`    | Object|  | Snippet object Note: Query field is the widget query in Base64|
 
 *Parameter is not needed for Windows authentication
+** The TagName has to be unique for every widget query a subscriber wants to save
 
 **Example of Snippet object:**
 
