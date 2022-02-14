@@ -79,6 +79,7 @@ A config item is returned in code by the following example:
 |analytic.referrer-not-applicable|Abbreviation for "Not Applicable"|String|
 |search.search-word-multiplier|Search weighting for search terms. A higher number will result in a higher score when a search term is found.|Int|
 |search.synonym-multiplier|Search weighting for synonyms of search terms. A higher number will result in a higher score when a synonym of a search term is found.|Int|
+|subscription.query-threshold|The maximum number of queries a subscriber can save(default = 1000)|Integer|
 
 ### `/web.config`.
 
