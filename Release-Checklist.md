@@ -56,6 +56,7 @@ const C_APP_VERSION = "X.Y.Z";
  * `server\Web.Live.config` 
  * `server\PxStat\Resources\Config\config.global.json`
  * `server\PxStat\Resources\Config\config.server.json`
+ * `server\PxStat\Resources\FirebaseKey.json`
  * **N.B.** Double-check the above `Web.*.config` to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
 - [ ] Add / Delete any relevant file where appropriate across the `client`, `server`, `db` folder
 - [ ] Commit the GitHub changes and list the Issues into the commit message
