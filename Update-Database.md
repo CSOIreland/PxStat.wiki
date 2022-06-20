@@ -18,3 +18,5 @@ Follow the instructions on screen and provide the required information when prom
 This will run all the cumulative scripts from your current version up to the latest one, in order to synch the `Data Model`, `Users`, `Types`, `Views`, `Stored Procedures`, `Jobs` and `Data`.
 
 If any issues arise, just roll-back the environment using your backup and log an [Issue](https://github.com/CSOIreland/PxStat/issues) describing the problem.
+
+### Migration. 
