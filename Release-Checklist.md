@@ -33,6 +33,10 @@ const C_APP_VERSION = "X.Y.Z";
   - [ ] Run the **PowerShell** script `update.ps1` as Administrator
   - [ ] Follow the instruction against the relevant environment
 
+  #### Migration (optional)
+  - [ ] If the upgrade requires any migration to be performed, this is the moment.
+  - [ ] Configure and run the relevant migration script following the specific instructions in the Release notes.
+
   #### Client Code
   - [ ] Delete the source code in the relevant environment
   - [ ] Export the `client` source code from the SVN Tag in the relevant environment
