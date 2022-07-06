@@ -10,6 +10,7 @@ const C_APP_VERSION = "X.Y.Z";
 ````
 - [ ] Diff (merge where appropriate) the **Server** configuration files in the `server\PxStat\Web.*.config`
 - [ ] Diff (merge where appropriate) the **Global** configuration files in the `server\PxStat\Resources\Config\config.global.*.json`
+- [ ] Diff (merge where appropriate) the **Firebase** configuration files in the `server\PxStat\Resources\FirebaseKey.*.json`
 - [ ] Update the **Server** version **X.Y.Z** in the file `server\PxStat\Properties\AssemblyInfo.cs`:
 ````json
 [assembly: AssemblyVersion("X.Y.Z")]
