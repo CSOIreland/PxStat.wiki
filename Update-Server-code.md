@@ -14,6 +14,9 @@ Compare the following files and merge any differences against the new downloaded
 #### Static Configuration.
 * `\server\PxStat\Static.config`.
 
+#### Firebase Configuration.
+* `\server\PxStat\Resources\FirebaseKey.json`.
+
 #### Web Configuration.
 * `\server\PxStat\Web.config`.
 * `\server\PxStat\Web.Dev.config`.
