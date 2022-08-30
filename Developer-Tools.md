@@ -72,6 +72,13 @@ Manage all API requests in Postman.
 * [Postman](https://www.getpostman.com/)
 * [Postman Download](https://www.getpostman.com/downloads/)
 
+
+### Selenium IDE ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png).
+
+Open source record and playback test automation for the web.
+* [Selenium IDE Download](https://www.selenium.dev/selenium-ide/)
+
+
 ## Tools for the DB Tier.
 
 ### Microsoft SQL Server Management Studio (SSMS) 17.4 ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png).
