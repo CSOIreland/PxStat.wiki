@@ -21,11 +21,12 @@ Once installed, launch it by clicking the Selenium IDE icon ( as shown above) fr
 Step 1 : Project Name
 
 
-![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
 
 First we must create a new project. Select the 'Create a new project' menu option. 
 
 A pop up window will appear prompting you to name your project. /Enter your name and click OK to continue.
+
+![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
 
 
 With your new project created and the URL details added save your project to a designated folder. You can use this folder to store your .side (Selenium IDE) project file and any other files you may want to use for automated testing (e.g. .px files, .CSV files etc.)
