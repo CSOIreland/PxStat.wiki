@@ -12,7 +12,6 @@ Selenium IDE is designed to record your interactions with websites to help you g
 
 Once installed, launch it by clicking the Selenium IDE icon ( as shown above) from the menu bar in your browser.
 
-### Visual Studio Code - Extensions ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png)
 
 
 Step 1 : Project Name
@@ -21,4 +20,59 @@ First we must create a new project. Select the 'Create a new project' menu optio
 
 A pop up window will appear prompting you to name your project. /Enter your name and click OK to continue.
 
+
+With your new project created and the URL details added save your project to a designated folder. You can use this folder to store your .side (Selenium IDE) project file and any other files you may want to use for automated testing (e.g. .px files, .CSV files etc.)
+
+Important : Remember to Save your project whenever you update it with more tests to ensure you don't lose any information.
+
+
+
+Step 3 : Add a new Test
+
+
+
+Step 4 : Start recording 
+
 ![Selenium5](https://user-images.githubusercontent.com/44837351/187456197-1579c95a-db4b-4abb-a20e-f052ac5de363.png)
+
+
+Once you have completed whatever steps you wish to record open the Selenium IDE window and click on the red square icon to Stop recording and complete your test. 
+NB: Remember to save you project each time you add or remove a test to keep your changes.
+
+
+
+Step 5: Playing back a test.
+
+To play back a test I would amend the test application first. If you created a test to add a theme I would delete this theme from your test environment before running your recorded test. This way you can be sure your theme (or other test) is genuinely recreated. If  a test runs successfully it will be marked in green on the test list. If it fails it will be marked in red and the log window will indicate where it failed. If Selenium IDE can't recreate a step it will time out after a short time.
+
+
+To run a test highlight the test you want and click on the play button indicated below. 
+
+
+Step 6 : Create a test suite.
+
+You can easily create a suite of test.  Select the drop down list for Tests and Select Test suites.
+
+
+Click on the + to add a new suite as below and give it a name.
+
+Click on the three dots to the right of your newly created test suite and you will get the drop down menu shown below.  
+
+
+Selecting Add Tests  will bring up a list of all your tests and you simply choose the ones you want for your suite.
+
+
+To run your suite of tests highlight the first test in your list and click on the run all tests icon indicated below
+
+
+
+**Editing the .side file for use by a different URL** :
+
+Each .side file needs a URL to run against. In order for one .side file to be used by another person against a separate test account or by the same person against a different URL ( e.g running the same tests against a test/live or development environment then the URL needs to be changed. I have not found a way to do this using the selenium IDE app. I have come up with a straightforward solution using notepad. 
+
+
+1. If you open your existing Selenium file that you wish to test in a separate environment you will see that it has a default URL at the top and each individual test also shows this URL in its code as highlighted below :
+
+
+Changing the default URL **WILL NOT** change the open command for each test.  Rather than having to do a global replace once the test were recorded I removed all references to the URL in the .side apart from the global one we declared initially. This means we can just change this line in our file and don't need to do a global replace in the .side file. 
+
