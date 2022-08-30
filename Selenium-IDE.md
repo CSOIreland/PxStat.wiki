@@ -40,6 +40,10 @@ Your new project window will open. You will need to add the URL of the webpage y
 
 With your new project created and the URL details added save your project to a designated folder. You can use this folder to store your .side (Selenium IDE) project file and any other files you may want to use for automated testing (e.g. .px files, .CSV files etc.)
 
+
+![Selenium_save](https://user-images.githubusercontent.com/44837351/187468325-a5b18079-6420-4aea-b57f-f921dba32fe9.png)
+
+
 **Important** : Remember to Save your project whenever you update it with more tests to ensure you don't lose any information.
 
 
@@ -50,7 +54,7 @@ Step 3 : Add a new Test
 
 Step 4 : Start recording 
 
-![Selenium5](https://user-images.githubusercontent.com/44837351/187456197-1579c95a-db4b-4abb-a20e-f052ac5de363.png)
+
 
 
 Once you have completed whatever steps you wish to record open the Selenium IDE window and click on the red square icon to Stop recording and complete your test. 
