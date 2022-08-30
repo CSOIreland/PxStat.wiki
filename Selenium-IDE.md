@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Selenium](Selenium)
+[Home](Home) / [Developer](Developer) / [Selenium IDE](Selenium IDE)
 
 Selenium IDE is designed to record your interactions with websites to help you generate and maintain site automation, tests, and remove the need to manually step through repetitive takes. Features include:
 
