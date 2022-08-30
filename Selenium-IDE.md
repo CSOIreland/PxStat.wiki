@@ -16,9 +16,12 @@ Selenium IDE is designed to record your interactions with websites to help you g
 
 Once installed, launch it by clicking the Selenium IDE icon ( as shown above) from the menu bar in your browser.
 
-![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
+![SeleniumLaunch](https://user-images.githubusercontent.com/44837351/187466805-ed809e2b-c1a6-4e89-8736-c5ac3ab37a8a.png)
 
 Step 1 : Project Name
+
+
+![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
 
 First we must create a new project. Select the 'Create a new project' menu option. 
 
