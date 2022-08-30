@@ -61,7 +61,17 @@ An 'Add new test case' pop up window will appears. Enter your test name and clic
 **Step 4** : Start Recording 
 
 
+![Selenium_record](https://user-images.githubusercontent.com/44837351/187474819-25e65d63-ddaa-474c-8567-dfc437c1ddbc.png)
 
+To begin recording click on the red 'REC' icon as shown above.
+
+![Selenium_recording](https://user-images.githubusercontent.com/44837351/187474778-28d5191b-c181-422b-b22b-8d2c103fd574.png)
+
+Selenium will open your default URL with a warning that you are now recording. Perform your desired test and selenium will save the steps you follow. 
+
+![Selenium_stop](https://user-images.githubusercontent.com/44837351/187475799-1ad57ff2-47fa-4d65-892a-f6b3f02e02c0.png)
+
+To finish recording your test click on the red stop icon on the far right as shown above. 
 
 Once you have completed whatever steps you wish to record open the Selenium IDE window and click on the red square icon to Stop recording and complete your test. 
 NB: Remember to save you project each time you add or remove a test to keep your changes.
