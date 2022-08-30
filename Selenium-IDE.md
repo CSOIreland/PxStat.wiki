@@ -18,7 +18,7 @@ Once installed, launch it by clicking the Selenium IDE icon ( as shown above) fr
 
 ![SeleniumLaunch](https://user-images.githubusercontent.com/44837351/187466805-ed809e2b-c1a6-4e89-8736-c5ac3ab37a8a.png)
 
-Step 1 : Project Name
+**Step 1** : Project Name
 
 
 
@@ -29,7 +29,7 @@ A pop up window will appear prompting you to name your project. /Enter your name
 ![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
 
 
-Step 2 : URL
+**Step 2** : URL
 
 Your new project window will open. You will need to add the URL of the webpage you wish to begin recording from. This is entered where indicated by the red line in the screen shot below.
 
@@ -48,11 +48,11 @@ With your new project created and the URL details added save your project to a d
 
 
 
-Step 3 : Add a new Test
+**Step 3** : Add a new Test
 
 
 
-Step 4 : Start recording 
+**Step 4** : Start Recording 
 
 
 
@@ -62,7 +62,7 @@ NB: Remember to save you project each time you add or remove a test to keep your
 
 
 
-Step 5: Playing back a test.
+**Step 5**: Playing back a test.
 
 To play back a test I would amend the test application first. If you created a test to add a theme I would delete this theme from your test environment before running your recorded test. This way you can be sure your theme (or other test) is genuinely recreated. If  a test runs successfully it will be marked in green on the test list. If it fails it will be marked in red and the log window will indicate where it failed. If Selenium IDE can't recreate a step it will time out after a short time.
 
@@ -70,7 +70,7 @@ To play back a test I would amend the test application first. If you created a t
 To run a test highlight the test you want and click on the play button indicated below. 
 
 
-Step 6 : Create a test suite.
+**Step 6** : Create a test suite.
 
 You can easily create a suite of test.  Select the drop down list for Tests and Select Test suites.
 
