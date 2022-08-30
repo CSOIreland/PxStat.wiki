@@ -50,7 +50,13 @@ With your new project created and the URL details added save your project to a d
 
 **Step 3** : Add a new Test
 
+![Selenium_add_test](https://user-images.githubusercontent.com/44837351/187473668-1eb6ac15-cf87-4aff-b5be-1a5a1b1eeec3.png)
 
+To Add a new test click on the + sign to the right of the Tests menu option as shown above.
+
+![Selenium_test_case](https://user-images.githubusercontent.com/44837351/187473698-e8d9bfbf-37bb-4df0-888d-8dfba2af9550.png)
+
+An 'Add new test case' pop up window will appears. Enter your test name and click on 'ADD' to continue. 
 
 **Step 4** : Start Recording 
 
