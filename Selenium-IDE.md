@@ -86,21 +86,35 @@ To play back a test I would amend the test application first. If you created a t
 To run a test highlight the test you want and click on the play button indicated below. 
 
 
+![Selenium_playback](https://user-images.githubusercontent.com/44837351/187476547-987e0b1e-e6d0-4c41-8ae1-8f297c958525.png)
+
+
 **Step 6** : Create a test suite.
 
 You can easily create a suite of test.  Select the drop down list for Tests and Select Test suites.
 
+![Selenium_suites](https://user-images.githubusercontent.com/44837351/187477138-7359f360-922e-49f8-8744-2fdc563a144f.png)
+
 
 Click on the + to add a new suite as below and give it a name.
 
+![Selenium_add_Suite](https://user-images.githubusercontent.com/44837351/187477193-d047aa4b-a35a-415e-9929-d9233b34edd4.png)
+
+
 Click on the three dots to the right of your newly created test suite and you will get the drop down menu shown below.  
 
+![Selenium_suite_select](https://user-images.githubusercontent.com/44837351/187477224-dc42b781-ffc0-4c5b-9b48-be0bd3c669c3.png)
 
 Selecting Add Tests  will bring up a list of all your tests and you simply choose the ones you want for your suite.
 
 
+![Select_suite_tests](https://user-images.githubusercontent.com/44837351/187477716-4b2259df-61e1-45d8-b26d-69a4ca8aef60.png)
+
+
 To run your suite of tests highlight the first test in your list and click on the run all tests icon indicated below
 
+
+![Run_suite](https://user-images.githubusercontent.com/44837351/187477772-258c5093-d810-41d6-aee7-aa7cdcd971cb.png)
 
 
 **Editing the .side file for use by a different URL** :
