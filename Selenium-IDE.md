@@ -29,6 +29,15 @@ A pop up window will appear prompting you to name your project. /Enter your name
 ![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
 
 
+Step 2 : URL
+
+Your new project window will open. You will need to add the URL of the webpage you wish to begin recording from. This is entered where indicated by the red line in the screen shot below.
+
+
+
+![Selenium_url](https://user-images.githubusercontent.com/44837351/187467914-66e617c7-7154-42c1-9eee-959282a638fa.png)
+
+
 With your new project created and the URL details added save your project to a designated folder. You can use this folder to store your .side (Selenium IDE) project file and any other files you may want to use for automated testing (e.g. .px files, .CSV files etc.)
 
 **Important** : Remember to Save your project whenever you update it with more tests to ensure you don't lose any information.
