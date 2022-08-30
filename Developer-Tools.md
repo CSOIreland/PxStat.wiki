@@ -77,7 +77,6 @@ Manage all API requests in Postman.
 
 Open source record and playback test automation for the web.
 * [Selenium IDE Download](https://www.selenium.dev/selenium-ide/)
-* [Home](Home) / [Developer](Developer) / [Selenium](Selenium)
 * [Selenium](Selenium)
 
 
