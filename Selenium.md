@@ -93,8 +93,7 @@ To run a test highlight the test you want and click on the play button indicated
 
 You can easily create a suite of test.  Select the drop down list for Tests and Select Test suites.
 
-![Selenium_suites](https://user-images.githubusercontent.com/44837351/187477138-7359f360-922e-49f8-8744-2fdc563a144f.png)
-
+![Selenium_suites](https://user-images.githubusercontent.com/44837351/187483735-60d021b3-b243-4685-a820-49677f4362a8.png)
 
 Click on the + to add a new suite as below and give it a name.
 
