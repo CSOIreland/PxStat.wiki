@@ -10,6 +10,10 @@ Selenium IDE is designed to record your interactions with websites to help you g
 
  **Launch the IDE**:
 
+
+![Selenium_APP_Icon](https://user-images.githubusercontent.com/44837351/187464158-a01d5d11-1171-4b46-8af2-64a164761310.png)
+
+
 Once installed, launch it by clicking the Selenium IDE icon ( as shown above) from the menu bar in your browser.
 
 ![Selenium](https://user-images.githubusercontent.com/44837351/187459567-51d08229-e5cb-4768-92d0-7b9b6ba2b088.png)
