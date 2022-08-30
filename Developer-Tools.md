@@ -73,7 +73,7 @@ Manage all API requests in Postman.
 * [Postman Download](https://www.getpostman.com/downloads/)
 
 
-### Selenium IDE ![RecommendedOK](https://user-images.githubusercontent.com/5030226/61053955-77d89900-a3e6-11e9-87bc-98a4ba63f046.png).
+### Selenium IDE.
 
 Open source record and playback test automation for the web.
 * [Selenium IDE Download](https://www.selenium.dev/selenium-ide/)
