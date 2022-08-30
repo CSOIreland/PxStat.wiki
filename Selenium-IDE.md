@@ -8,3 +8,7 @@ Selenium IDE is designed to record your interactions with websites to help you g
 * Saving and loading scripts, for later playback.
 
 
+ **Launch the IDE**:
+
+
+
