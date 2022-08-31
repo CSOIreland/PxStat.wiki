@@ -86,7 +86,7 @@ To play back a test I would amend the test application first. If you created a t
 To run a test highlight the test you want and click on the play button indicated below. 
 
 
-![Selenium_playback](https://user-images.githubusercontent.com/44837351/187476547-987e0b1e-e6d0-4c41-8ae1-8f297c958525.png)
+![Run_test](https://user-images.githubusercontent.com/44837351/187709718-c6a4113c-55a0-4feb-8726-703f9ee66dbe.png)
 
 
 **Step 6** : Create a test suite.
