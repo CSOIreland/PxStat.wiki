@@ -113,7 +113,9 @@ Selecting Add Tests  will bring up a list of all your tests and you simply choos
 To run your suite of tests highlight the first test in your list and click on the run all tests icon indicated below
 
 
-![Run_suite](https://user-images.githubusercontent.com/44837351/187477772-258c5093-d810-41d6-aee7-aa7cdcd971cb.png)
+
+
+![Run_suites](https://user-images.githubusercontent.com/44837351/187712646-67aeddef-befe-4cfb-8eaf-32760f5fd472.png)
 
 
 **Editing the .side file for use by a different URL** :
