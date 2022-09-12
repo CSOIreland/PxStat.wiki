@@ -16,15 +16,25 @@ Reads a Release Product association.
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`| Int | | Release Code|
 | `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
-<hr>
 
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+| `PrcCode`| Int| Product Code|
+| `ProductValue`| String | Product value|
+| `SbjCode`| String |Subject code|
+| `SbjValue`| String |Subject value |
+
+<hr>
 ## Create.
 
 Creates a Release Product association.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Power User`  
+**Privilege :** `Power User`  
 
 **Method:** `PxStat.Data.ReasonRelease_API.Create`
 
@@ -33,51 +43,6 @@ Creates a Release Product association.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`|Int  | |Release Code |
-| `RsnCode`|String | |Reason Code |
-| `CmmValue`| String | null|Comment Value |
-| `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
-
-**Return:** String with value of `success`
-
-<hr>
-
-## Update.
-
-Updates a Reason Release Comment.
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Power User`  
-
-**Method:** `PxStat.Data.ReasonRelease_API.Update`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release Code |
-| `RsnCode`|String | |Reason Code |
-| `CmmValue`| String ||Comment Value |
-
-**Return:** String with value of `success`
-
-<hr>
-
-## Delete.
-
- Deletes a Reason Release.
-
-**Authentication:** `Windows` 
-
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
-
-**Method:** `PxStat.Data.ReasonRelease_API.Delete`
-
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-| `RlsCode`|Int  | |Release Code |
-| `RsnCode`|String | |Reason Code |
+| `PrcCode`|String | |Product Code |
 
 **Return:** String with value of `success`
