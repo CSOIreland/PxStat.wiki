@@ -34,7 +34,7 @@ Creates a Release Product association.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Power User`  
+**Privilege :** `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.ReasonRelease_API.Create`
 
