@@ -2,36 +2,25 @@
 
 ## Read.
 
-Reads a ReasonProduct. If a Reason Code `RsnCode` parameter is sent then only the Reason Releases corresponding to that Reason Code `RsnCode `and the Release Code `RlsCode `are returned.
+Reads a Release Product association. 
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Administrator` , `Moderator` , `Power User` 
+**Privilege :** `Moderator` , `Power User` 
 
-**Method:** `PxStat.Data.ReasonRelease_API.Read`
+**Method:** `PxStat.Data.ReleaseProductAssociation_API.Read`
 
 **Parameters:**
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `RlsCode`| Int | | Release Code|
-| `RsnCode`| String | null|Reason Code |
-
-**Return:** `Array` [ `Object` ]
-
-| Name | Type |  Description  |
-| :--- | :--- |  :--- | 
-| `RlsCode`| Int| Release Code|
-| `RsnCode`| String | Reason Code|
-| `RsnValueExternal`| String |Value of External Reason |
-| `RsnValueInternal`| String |Value of Internal Reason |
-| `CmmValue`| String |Comment Value |
-
+| `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
 <hr>
 
 ## Create.
 
-Creates a Reason Release.
+Creates a Release Product association.
 
 **Authentication:** `Windows` 
 
