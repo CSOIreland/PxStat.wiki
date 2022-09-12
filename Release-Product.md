@@ -28,6 +28,7 @@ Reads a Release Product association.
 | `SbjValue`| String |Subject value |
 
 <hr>
+
 ## Create.
 
 Creates a Release Product association.
@@ -37,6 +38,27 @@ Creates a Release Product association.
 **Privilege :** `Moderator` , `Power User` 
 
 **Method:** `PxStat.Data.ReasonRelease_API.Create`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `RlsCode`|Int  | |Release Code |
+| `PrcCode`|String | |Product Code |
+
+**Return:** String with value of `success`
+
+<hr>
+
+## Delete.
+
+Deletes a Release Product association.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.ReasonRelease_API.Delete`
 
 **Parameters:**
 
