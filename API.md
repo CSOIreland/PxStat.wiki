@@ -17,6 +17,8 @@ Here you can find the following information about the **API**.
   * [Matrix](https://github.com/PC-Axis/PXStat/wiki/API-Matrix)  
   * [Release](https://github.com/PC-Axis/PXStat/wiki/API-Release)
   * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
+  * [Reason Release](https://github.com/PC-Axis/PxStat/wiki/Reason-Release)
+  * [Release Product](https://github.com/PC-Axis/PxStat/wiki/Release-Product)
   
 
 <hr>
