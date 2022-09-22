@@ -47,6 +47,7 @@ Returns the Matrix for a given release code and language.
 |`LngIsoName`     | String|Name of the Language of the Matrix  |
 |`CprValue`     | String|Copyright value  |
 |`CprCode`     |String |Copyright code  |
+|`CprUrl`     |String |Copyright Url  |
 |`FrqValue`     |String |Frequency value  |
 |`FrqCode`     |String |Frequency code  |
 |`FrmType`     |String |Format type  |
