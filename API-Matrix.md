@@ -189,6 +189,7 @@ Reads a release history of datasets. If a version of the matrix exists in the Ln
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
+|`MtrCode`     |Int |Matrix code  |
 |`RlsCode`     |Int |Release code  |
 |`RlsLiveDatetimeFrom`     | DateTime|Start date and time of Release  |
 |`RlsLiveDatetimeTo`     |DateTime | End date and time of Release |
