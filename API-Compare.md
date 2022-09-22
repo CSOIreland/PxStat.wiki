@@ -92,4 +92,4 @@ Reads the Previous Release Code to the supplied Release code.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`PreviousRlsCode` |String  | Code of the Previous Release Code |
+|`Result` |Int  | Code of the Previous Release Code |
