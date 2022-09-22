@@ -26,6 +26,7 @@ Returns the Matrix for a given release code and language.
 |`MtrNote`     |String | Matrix Note |
 |`MtrOfficialFlag`     |Boolean | Matrix Official Flag |
 |`MtrInput`     | String| Matrix data content |
+|`MtrId`     | Int| Matrix Id |
 |`CcnUsernameCreate`     |String | AD username that created the Matrix |
 |`DtgCreateDatetime`     |DateTime | Date and time of Matrix creation |
 |`CcnUsernameUpdate`     |String |AD username that most recently updated the Matrix|
