@@ -59,3 +59,4 @@ Reads an individual Classification based on a ClassificationID.
 |`MtrCode`         | String | Matrix Code | 
 |`VrbEliminationFlag`         | Boolean | Variable Elimination associated with this Classification |
 |`VrbCount`         | Int | Variable Count - total number of variables associated with this Classification | 
+| `ClsID`|Int| Null |Classification Identifier|
