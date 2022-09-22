@@ -34,7 +34,6 @@ Reads a Release. The view is restricted based on User Group membership. If a ver
 |`RlsExceptionalFlag` |Boolean | Flag to indicate an Exceptional Release |
 |`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
 |`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
-|`RlsExperimentalFlag` | Boolean |Flag to indicate Experimental |
 |`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
 |`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
 |`GrpCode` | String | Code of Group to which this Release is assigned|
@@ -103,6 +102,7 @@ Tests if a live release has an associated Work In Progress release.
 |`RlsAlertFlag` | Boolean |Flag to indicate an Alert  |
 |`RlsAnalyticalFlag` | Boolean |Flag to indicate Analytical |
 |`RlsArchiveFlag` | Boolean |Flag to indicate Archive |
+|`RlsExperimentalFlag` | Boolean |Flag to indicate Experimental |
 |`RlsLiveFlag` | Boolean | Indicates this is a Live Release |
 |`RlsLiveDatetimeTo` |Datetime | End of Release period  |
 |`RlsReservationFlag` |Boolean |Flag to indicate Reservation |
