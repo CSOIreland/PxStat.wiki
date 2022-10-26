@@ -81,3 +81,10 @@ Here you can find the following information about the **API**.
     * [Workflow Request](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowRequest)
     * [Workflow Response](https://github.com/PC-Axis/PXStat/wiki/API-WorkflowResponse)
 
+<hr>
+
+* #### Report
+   
+  * [Report](https://github.com/PC-Axis/PXStat/wiki/API-Report)
+
+<hr>
