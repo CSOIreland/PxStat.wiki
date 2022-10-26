@@ -31,7 +31,7 @@ Reads a Quality Report.
 | `RLS_CODE`| String |Release code|
 | `Release`| String |Release |
 | `Footnote`| String |Foot Note |
-| `ExceptionalFlag`| bool |Exceptional Flag |
+| `ExceptionalFlag`| Boolean |Exceptional Flag |
 | `DateFrom`| Date ('YYYY-MM-DD') |Date From|
 | `DateTo`| Date ('YYYY-MM-DD') |Date To|
 
