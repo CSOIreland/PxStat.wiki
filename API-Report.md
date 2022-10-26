@@ -25,9 +25,14 @@ Reads a Quality Report.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `DateFrom`| DateTime| From Date|
-| `ProductValue`| String | Product value|
-| `SbjCode`| String |Subject code|
-| `SbjValue`| String |Subject value |
+| `GrpCode`| String| Group Code|
+| `MTR_CODE`| String| Matrix Code|
+| `Frequency`| String | Frequency|
+| `RLS_CODE`| String |Release code|
+| `Release`| String |Release |
+| `Footnote`| String |Foot Note |
+| `ExceptionalFlag`| bool |Exceptional Flag |
+| `DateFrom`| Date ('YYYY-MM-DD') |Date From|
+| `DateTo`| Date ('YYYY-MM-DD') |Date To|
 
 <hr>
