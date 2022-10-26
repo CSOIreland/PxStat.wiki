@@ -8,7 +8,7 @@ Reads a Quality Report.
 
 **Privilege :** `Moderator` , `Power User` 
 
-**Method:** `PxStat.Data.ReleaseProductAssociation_API.Read`
+**Method:** `PxStat.Report.ReleaseAudit_API.Read`
 
 **Parameters:**
 
@@ -22,7 +22,7 @@ Reads a Quality Report.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-| `PrcCode`| Int| Product Code|
+| `DateFrom`| DateTime| From Date|
 | `ProductValue`| String | Product value|
 | `SbjCode`| String |Subject code|
 | `SbjValue`| String |Subject value |
