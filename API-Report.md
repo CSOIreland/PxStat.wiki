@@ -14,7 +14,10 @@ Reads a Quality Report.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `RlsCode`| Int | | Release Code|
+| DateFrom| Date ('YYYY-MM-DD') |  | Date From|
+| DateTo| Date ('YYYY-MM-DD') |  |Date To |
+| `GrpCode`| Int | | Group Code|
+| `RsnCode`| Int | | Reason Code|
 | `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
 
 
