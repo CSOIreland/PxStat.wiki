@@ -16,8 +16,8 @@ Reads a Quality Report.
 | :--- | :--- | :--- | :--- | 
 | DateFrom| Date ('YYYY-MM-DD') |  | Date From|
 | DateTo| Date ('YYYY-MM-DD') |  |Date To |
-| `GrpCode`| Int | | Group Code|
-| `RsnCode`| Int | | Reason Code|
+| `GrpCode`| Array[String] | | Group Code|
+| `RsnCode`| Array[String] | | Reason Code|
 | `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
 
 
