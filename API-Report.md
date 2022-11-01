@@ -6,7 +6,7 @@ Reads a Quality Report.
 
 **Authentication:** `Windows` 
 
-**Privilege :** `Moderator` , `Power User` 
+**Privilege :** 
 
 **Method:** `PxStat.Report.ReleaseAudit_API.Read`
 
