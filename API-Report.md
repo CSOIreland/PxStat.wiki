@@ -25,14 +25,20 @@ Reads a Quality Report.
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
+| `RsnCode`| String| Reason Code|
+| `RsnValueExternal`| String| External Reason Value|
+| `RsnValueInternal`| String| Internal Reason Value|
 | `GrpCode`| String| Group Code|
-| `MTR_CODE`| String| Matrix Code|
-| `Frequency`| String | Frequency|
-| `RLS_CODE`| String |Release code|
-| `Release`| String |Release |
-| `Footnote`| String |Foot Note |
-| `ExceptionalFlag`| Boolean |Exceptional Flag |
-| `DateFrom`| Date ('YYYY-MM-DD') |Date From|
-| `DateTo`| Date ('YYYY-MM-DD') |Date To|
+| `GrpName`| String| Group Name|
+| `MtrCode`| String| Matrix Code|
+| `MtrTitle`| String| Matrix Title|
+| `FrqCode`| String| Frequency Code|
+| `FrqValue`| String| Frequency Value|
+| `RlsVersion`| String |Release Version|
+| `RlsRevision`| String |Release Revison|
+| `MtrNote`| String | Matrix Note|
+| `RlsExceptionalFlag`| Boolean | Release Exceptional Flag |
+| `RlsLiveDatetimeFrom`| Date ('YYYY-MM-DD') |Live Release Date From|
+| `RlsLiveDatetimeTo`| Date ('YYYY-MM-DD') |Live Release Date To|
 
 <hr>
