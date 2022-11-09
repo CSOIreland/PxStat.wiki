@@ -14,12 +14,10 @@ Reads a Quality Report.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| DateFrom| Date ('YYYY-MM-DD') |  | Date From|
-| DateTo| Date ('YYYY-MM-DD') |  |Date To |
+| `DateFrom`| Date ('YYYY-MM-DD') |  | Date From|
+| `DateTo`| Date ('YYYY-MM-DD') |  |Date To |
 | `GrpCode`| Array[String] | | Group Code|
 | `RsnCode`| Array[String] | | Reason Code|
-| `LngIsoCode`| String |[Default language ISO code for system] |ISO Language Code |
-
 
 **Return:** `Array` [ `Object` ]
 
