@@ -40,4 +40,7 @@ A config item is returned in code by the following example:
 |regex.phone.placeholder|Placeholder pattern for a phone number|  String|
 |autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
 |autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
+|report|Report object|Object|
+|report.date-validation.minDate|Minimum date allowed in days from now time for date validation|Integer|
+|report.date-validation.maxDate|Maximum date allowed in days from now time for date validation|Integer|
 
