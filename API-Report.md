@@ -8,7 +8,7 @@ Reads a Quality Report.
 
 **Privilege :** n/a
 
-**Method:** `PxStat.Report.ReleaseAudit_API.Read`
+**Method:** `PxStat.Report.TableAudit_API.Read`
 
 **Parameters:**
 
