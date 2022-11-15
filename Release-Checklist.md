@@ -64,6 +64,9 @@ const C_APP_VERSION = "X.Y.Z";
  * `server\PxStat\Resources\Config\config.server.json`
  * `server\PxStat\Resources\FirebaseKey.json`
  * **N.B.** Double-check the above `Web.*.config` to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
+- [ ] Strip references to `PxStat.Test` project in the following **Server** files:
+ * `server\PxStat\PxStat.sln`
+ * `server\PxStat\Properties\AssemblyInfo.cs`
 - [ ] Add / Delete any relevant file where appropriate across the `client`, `server`, `db` folder
 - [ ] Commit the GitHub changes and list the Issues into the commit message
 - [ ] Push the GitHub changes 
