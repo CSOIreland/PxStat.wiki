@@ -139,6 +139,7 @@ Please note these settings can be tuned according to your environment and requir
 ![image](https://user-images.githubusercontent.com/53212047/61702895-74270980-ad38-11e9-9692-05e1f96fb906.png)
 
 ### Add the `Application pool` name (i.e. `PxStat WS`) to the **Performance Monitor Users** group.
+* You must browse the website at least once to initiate the relative AppPool
 * Change the Location to be the local Server.
 * Add the user by typing `IIS APPPOOL\PxStat WS` and click on Check Names to validate.
 
