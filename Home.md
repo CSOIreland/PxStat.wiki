@@ -15,4 +15,7 @@ Here you can find the following information about the system:
   Technical information for developers who wish to deep dive into the code
 * #### [End-User Guide](End-User-Guide) 
   General information about the end-user interface
-* #### [Data Formats](Data-Formats)
+* #### [Data Formats](Data-Formats)  
+  Get to know about the various data formats and standards offered by system
+
+Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
