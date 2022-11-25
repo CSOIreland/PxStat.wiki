@@ -43,6 +43,7 @@ A static item is retrieved in code by the following call example:
 |APP_PX_TRUE|The PX equivalent of true|
 |APP_PX_FALSE|The PX equivalent of false|
 |APP_PX_DEFAULT_UNITS|In the PX document the default value for "UNITS" if no other value exists|
+|APP_PX_TITLE_BY|In the PX document the default separator for "TITLE" value|
 |APP_JSON_STAT_QUERY|The value of the identifier for a JSON-stat query|
 |APP_JSON_STAT_QUERY_VERSION|The version of the JSON-stat query schema|
 |APP_REGEX_EMAIL|Regex for an email address|
