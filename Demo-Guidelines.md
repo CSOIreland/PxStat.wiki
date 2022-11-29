@@ -29,7 +29,7 @@ This demo uses Irish Standard Time (IST, UTC+01:00; Irish: Am Caighdeánach Éir
 ### **Workflows:**
 This demo is setup with fast track for workflows. However multistage and multiuser approval can be enabled.
 
-### **Publication **
+### **Publication:**
 Unless exceptional publication is chosen the files will be published at 8:00 Am the following day.
 
 ### **Contact us:**
