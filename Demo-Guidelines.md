@@ -1,12 +1,14 @@
 [Home](Home) /[Demo](Demo)/ [Demo Guidelines](Demo-Guidelines)
 
-### The PxStat Demo Application Guidelines.
+## The PxStat Demo Application Guidelines.
 
 Do Not Use Confidential Data
 
-Any type of user can be registered but do not adjust those created by other demo users.
+Creation and Alteration of Data:
+Any type of user can be registered but do not alter those created by other demo users.
+Any type of group can be created and manipulated but do not alter those created by other demo users.
 
-**Formats Available:**
+### **Formats Available:**
 * Upload - PX
 * Download - JSON-stat, CSV, PX, XLSX
 These currently cannot be altered. [Further information](https://github.com/CSOIreland/PxStat/wiki/Data-Formats) 
