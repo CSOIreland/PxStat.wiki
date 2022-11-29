@@ -2,5 +2,30 @@
 
 ### The PxStat Demo Application Guidelines.
 
+Do Not Use Confidential Data
+
+Any type of user can be registered but do not adjust those created by other demo users.
+
+**Formats Available:**
+* Upload - PX
+* Download - JSON-stat, CSV, PX, XLSX
+These currently cannot be altered. [Further information](https://github.com/CSOIreland/PxStat/wiki/Data-Formats) 
+
+**Hard limits:**
+For this demo files are limited to no more than 10 Million data points.
+
+**Confidential Information:**
+.. Denotes confidential information.
+
+**Time:**
+This demo uses Irish Standard Time (IST, UTC+01:00; Irish: Am Caighdeánach Éireannach) in the summer months and Greenwich Mean Time (UTC+00:00; Meán-Am Greenwich) in the winter months.
+
+**Workflows:**
+This demo is setup with fast track for workflows. However multistage and multiuser approval can be enabled.
+
+  
+
+**Contact us:**
+
 
 Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
