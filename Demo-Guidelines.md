@@ -8,7 +8,7 @@
 * Any type of release can be created and manipulated but do not alter those created by other demo users.
 * Any type of keyword can be created and manipulated but do not alter those created by other demo users.
 
-### _**Do Not Use Sensitive Data**_ : for this demo Consider all data publicly available.
+### _**Do Not Use Sensitive Data**_ : for this demo consider all data publicly available.
 
 ### _**All data in the demo system may be deleted without notice**_
 
