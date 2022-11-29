@@ -31,3 +31,4 @@ This demo is setup with fast track for workflows. However multistage and multius
 
 
 Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
+Or email dissemination@cso.ie
