@@ -1,28 +1,32 @@
 [Home](Home) /[Demo](Demo)/ [Demo Guidelines](Demo-Guidelines)
 
-### The PxStat Demo Application Guidelines.
+## The PxStat Demo Application Guidelines.
 
-## _**Do Not Use Confidential Data**_
+### **Creation and Alteration of Data:**
+* Any type of user can be registered but do not alter those created by other demo users.
+* Any type of group can be created and manipulated but do not alter those created by other demo users.
+* Any type of release can be created and manipulated but do not alter those created by other demo users.
+* Any type of keyword can be created and manipulated but do not alter those created by other demo users.
 
-## **Creation and Alteration of Data:**
-Any type of user can be registered but do not alter those created by other demo users.
-Any type of group can be created and manipulated but do not alter those created by other demo users.
+### _**Do Not Use Sensitive Data**_ : for this demo Consider all data publicly available.
 
-## **Formats Available:**
+### _**All data in the demo system may be deleted without notice**_
+
+### **Formats Available:**
 * Upload - PX
 * Download - JSON-stat, CSV, PX, XLSX
 These currently cannot be altered. [Further information](https://github.com/CSOIreland/PxStat/wiki/Data-Formats) 
 
-## **Hard limits:**
+### **Hard limits:**
 For this demo files are limited to no more than 10 Million data points.
 
-## **Confidential Information:**
+### **Confidential Information:**
 .. Denotes confidential information.
 
-## **Time:**
+### **Time:**
 This demo uses Irish Standard Time (IST, UTC+01:00; Irish: Am Caighdeánach Éireannach) in the summer months and Greenwich Mean Time (UTC+00:00; Meán-Am Greenwich) in the winter months.
 
-## **Workflows:**
+### **Workflows:**
 This demo is setup with fast track for workflows. However multistage and multiuser approval can be enabled.
 
   
