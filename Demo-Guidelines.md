@@ -21,7 +21,7 @@ These currently cannot be altered. [Further information](https://github.com/CSOI
 For this demo files are limited to no more than 10 Million data points.
 
 ### **Confidential Information:**
-.. Denotes confidential information.
+**..** Denotes confidential information.
 
 ### **Time:**
 This demo uses Irish Standard Time (IST, UTC+01:00; Irish: Am Caighdeánach Éireannach) in the summer months and Greenwich Mean Time (UTC+00:00; Meán-Am Greenwich) in the winter months.
