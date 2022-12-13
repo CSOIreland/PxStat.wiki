@@ -20,4 +20,4 @@ Here you can find the following information about the system:
 * #### [Demo](Demo)  
   Guide for the Demo site. 
 
-Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
+Pllease raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
