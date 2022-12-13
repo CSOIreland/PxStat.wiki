@@ -38,6 +38,7 @@ A config item is returned in code by the following example:
 |regex.phone|Phone number|  Object|
 |regex.phone.pattern|Regex pattern for a phone number|  String|
 |regex.phone.placeholder|Placeholder pattern for a phone number|  String|
+|regex.matrix-name|Regex pattern for a matrix name|  String|
 |autoResponse|List of Security Privileges that are allowed skip the Response stage in a Workflow| String array|
 |autoSignoff|List of Security Privileges that are allowed skip the Signoff stage in a Workflow| String array|
 |report|Report object|Object|
