@@ -1,7 +1,7 @@
 Welcome to the **PxStat Wiki** in GitHub.  
 Here you can find the following information about the system:
 [Home](Home) 
-* ### [Requirements](Requirements)
+* ## [Requirements](Requirements)
   This outlines the Architecture of the system, Bench-marking about performance and Non Functional, Software, Hardware, Accessibility requirements
 * ### [Installation](Installation)
   A step-by step guide for system administrators on how to install and host the system
