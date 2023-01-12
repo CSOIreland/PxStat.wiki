@@ -25,6 +25,16 @@
 
 These currently cannot be altered. [Further information](https://github.com/CSOIreland/PxStat/wiki/Data-Formats)
 
+### **Copyright Information:**
+
+In order to upload PX files  a source copyright needs to be created. [Copyrights Information](https://github.com/CSOIreland/PxStat/wiki/EUG-Copyrights)
+
+### **Languages:**
+
+For this demo English(en) is the default language for PX files.
+
+Additional languages can be added as required.
+
 ### **Hard limits:**
 
 For this demo files are limited to no more than 10 Million data points.
