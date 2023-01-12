@@ -23,7 +23,7 @@
   * PX
   * XLS
 
-These currently cannot be altered. [Further information](https://github.com/CSOIreland/PxStat/wiki/Data-Formats)
+These currently cannot be altered. [Formats information](https://github.com/CSOIreland/PxStat/wiki/Data-Formats)
 
 ### **Copyright Information:**
 
