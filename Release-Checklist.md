@@ -22,6 +22,7 @@ const C_APP_VERSION = "X.Y.Z";
 
 ### Step 2. Deployment
 **N.B.** The following procedure must be repeated for every environment, starting from `Test`. If successful, then proceed with the `Live` one.
+**N.B.** Take a backup of the currently deployed system.
 
   #### Server Code
   - [ ] Enable the maintenance mode by setting the key `API_JSONRPC_MAINTENANCE` to `TRUE` in the **Web.config**. This is highly recommended for the `Live` environment to freeze the application and avoid any issue during the upgrade of all Tiers (Server, Database, Client).
