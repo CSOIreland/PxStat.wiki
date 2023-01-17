@@ -14,6 +14,7 @@ Languages are managed via PxStat.System.Settings.Language_API. All languages use
 * Languages are identified by their ISO Code (LngIsoCode in the application). For details see https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes . 
 * The ISO code must consist of 2 characters and _must_ correspond to a valid ISO_639-1 code.
 * A PxStat implementation must define a default language. This is defined in Static.Config under APP_DEFAULT_LANGUAGE.
+* Language specific code is managed by use of language plugins. A language plugin must be written for each language and added to PxStat. The PxStat code does NOT need to be amended to cater for additional languages. For details on how to create a language plugin, please go to .
 
 ### Matrix.
 A .px file contains a definition for language. Provided the language has already been set up in the system, the uploaded matrix will contain a language attribute. It is therefore possible to upload multiple language versions of the same .px file.
