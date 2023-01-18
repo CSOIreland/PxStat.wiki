@@ -3,7 +3,7 @@
 PxStat Application **Server Side Multilingual Support** including required steps to accommodate another language.
 
 ### Summary.
-PxStat may be extended to cater for languages other than English but may also be adapted to use multiple languages in the same implementation. Language support is a necessary feature of the following aspects of the application:
+PxStat may be extended to cater for languages other than English but may also be adapted to use multiple languages in the same implementation. Server side language support is enabled via specific language plugins, one per language. Language support is a necessary feature of the following aspects of the application:
 * Versions of the same Matrix in other languages.
 * Product and Subject names in multiple language versions.
 * Efficient searching using multiple language search terms.
@@ -36,7 +36,50 @@ General rules for Keywords:
 * Keywords should be the simplest version of a word possible. 
 * Keywords can be transformed in order create a simple version. Search terms should then undergo exactly the same process in order to match them with the keywords.
 * When searching for Releases we need to state our language preference. 
-* Different languages will require very different transformation processes. The complexity of this transformation will depend on the grammar rules of the language, most especially the degree to which nouns are inflected. Therefore, to enable efficient keyword searching, it will be necessary to develop a specific Keyword Extractor for each language. Any new extractor _must_ implement the PxStat.System.Navigation.IKeywordExtractor interface.
-* If a Keyword extractor is not defined, then PxStat will use a default version. However the default version treats every version of the search word as a new keyword and thus leads to much less efficient searching.
+* Different languages will require very different transformation processes. The complexity of this transformation will depend on the grammar rules of the language, most especially the degree to which nouns are inflected. This must be reflected in the details of the language plugin DLL.
 
 ### Required steps for extending PxStat to accommodate another language.
+* If a plugin for the language doesn't exist, you will need to create one. Please see https://github.com/CSOIreland/PxLanguagePlugins/wiki for details of how to create one for your language.
+* Place the DLL into the folder at \server\PxStat\Resources\Internationalisation\LanguagePlugins
+* Configure the language settings in the server.config file as outlined in the next section
+
+### Language configuration settings
+The config.server file is found at \server\PxStat\Resources\Config\config.server.json
+An live example of language settings is shown below. In this case there are two languages in the system, English and Gaeilge. A default is also included but will not be normally accessed by the application because is-live is shown as false. The default language will substitute itself for any language that does not have a defined plugin.
+```csharp
+  "language-resource": [
+    {
+      "iso": "en",
+      "name": "English",
+      "plugin-location": "Resources\\Internationalisation\\LanguagePlugins\\EnglishLanguagePlugin.dll",
+      "namespace-class": "EnglishLanguagePlugin.Language",
+      "is-live": true
+    },
+    {
+      "iso": "ga",
+      "name": "Gaeilge",
+      "plugin-location": "Resources\\Internationalisation\\LanguagePlugins\\GaeilgePlugin.dll",
+      "namespace-class": "GaeilgePlugin.Language",
+      "is-live": true
+    },
+    {
+      "iso": "default",
+      "name": "Generic",
+      "plugin-location": "Resources\\Internationalisation\\LanguagePlugins\\GenericLanguagePlugin.dll",
+      "namespace-class": "GenericLanguagePlugin.Language",
+      "is-live": false
+    }
+  ]
+````
+Tags are as shown below:
+* "iso" - The 2 letter ISO 639-1 code for the language
+* "name" - The name of the language
+* "plugin-location" - The relative path of the plugin dll
+* "namespace-class" - The namespace followed by the class name in dot notation for the class that implements the interface
+* "is-live" - Denotes whether or not the plugin is currently live in the system. This is generally set to true in all cases apart from the Default plugin.
+
+### Next Steps
+This completes the server side setup. You will also need to:
+* Create a dictionary file for the front end. You can do this by copying \client\internationalisation\label\en.json, renaming it with the iso code of your language and translating all of the terms in the file.
+* Add the language to the system via the System menu on the PxStat client
+
