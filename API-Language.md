@@ -86,4 +86,24 @@ Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be chan
 | :--- | :--- | :--- | :--- | 
 | `LngIsoCode `| String | | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
 
-**Return:** String with value of `success`.
+**Return:** String with value of `result`.
+
+<hr>
+
+## Language check.
+
+ The Language check method must receive ISO Language Name ``LngIsoCode`` as a parameter. If these are validated successfully, and the ISO Language Code ``LngIsoCode`` has an associated language plugin.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Power User`  
+
+**Method:** `PxStat.System.Settings.Language_API.LanguageCheck`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `LngIsoCode `| String |  | ISO 639-1: two-letter codes [ISO Codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|
+
+**Return:** bool with value of `result`.
