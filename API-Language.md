@@ -90,15 +90,15 @@ Updates a language entity. Only the ISO Language Name ``LngIsoName`` can be chan
 
 <hr>
 
-## Check.
+## CheckIsLngIsoCode.
 
- The check method must receive ISO Language Name ``LngIsoCode`` as a parameter. If this are validated successfully, and the ISO Language Code ``LngIsoCode`` has an associated language plugin.
+ The CheckIsLngIsoCode method must receive ISO Language Name ``LngIsoCode`` as a parameter. If this are validated successfully, and the ISO Language Code ``LngIsoCode`` has an associated language plugin.
 
 **Authentication:** `Windows` 
 
 **Privilege :** `Administrator` , `Power User`  
 
-**Method:** `PxStat.System.Settings.Language_API.Check`
+**Method:** `PxStat.System.Settings.Language_API.CheckIsLngIsoCode`
 
 **Parameters:**
 
