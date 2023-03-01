@@ -8,6 +8,8 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ### Click on `Clone or download` and select the `Download ZIP` option.
 
+![download](https://user-images.githubusercontent.com/85613974/222177264-9dc542ba-cf2a-486a-b037-2d7734c82e22.png)
+
 ![Download1](https://user-images.githubusercontent.com/5030226/60880380-7c148300-a23b-11e9-9325-a4ab580cfa1a.png)
 
 ### Create  a new folder and name it to the latest stable version number (i.e. `1.5.15`) and extract the Zipped files to this folder.
