@@ -19,7 +19,7 @@ Change eventually the version number to the one you downloaded.
 `C:\memcached-master\nssm\x64/nssm-2.25.0 install MemCacheD-<version>`. - where <version> is the version number of MemcacheD
 
 ### Configure the MemCacheD service 
-* Set the **Path **to the memcached.exe file you downloaded. 
+* Set the **Path **to the memcached.exe file that you downloaded. 
 * Set the **Startup directory** to the parent folder of the above executable.
 * Set the **Arguments** (i.e. `-m 20480 -I 128m`) to configure the MemCacheD environment:
 
