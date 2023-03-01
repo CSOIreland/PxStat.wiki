@@ -15,11 +15,11 @@ Please read the [Requirements](Installation-Requirements) first.
 ![memcache](https://user-images.githubusercontent.com/85613974/222178796-c3ecf215-b7e3-4e43-a640-0a4e31fce5ce.png)
 
 ### Open the Command Prompt as Administrator and run the following command to install **MemCacheD** as a service.
-Change eventually the version number to the one you downloaded (i.e. `1.6.18`).
-`C:\memcached-master\nssm\x64/nssm-2.25.0 install MemCacheD-1.6.18`.
+Change eventually the version number to the one you downloaded.
+`C:\memcached-master\nssm\x64/nssm-2.25.0 install MemCacheD-<version>`. - where <version> is the version number of MemcacheD
 
 ### Configure the MemCacheD service 
-* Set the **Path **to the memcached.exe file you downloaded.stored 
+* Set the **Path **to the memcached.exe file you downloaded. 
 * Set the **Startup directory** to the parent folder of the above executable.
 * Set the **Arguments** (i.e. `-m 20480 -I 128m`) to configure the MemCacheD environment:
 
@@ -29,7 +29,7 @@ Change eventually the version number to the one you downloaded (i.e. `1.6.18`).
 
 ![runnssm2](https://user-images.githubusercontent.com/5030226/60880467-a1a18c80-a23b-11e9-8e29-1ca36f414625.png)
 
-### Start the `MemCacheD-1.5.15` that should be available under your Local Services.
+### Start the `MemCacheD-<version>`(where <version> is the version of MemCacheD) that should be available under your Local Services.
 ![runnssm3](https://user-images.githubusercontent.com/5030226/60880473-a36b5000-a23b-11e9-8639-d98ebcad6a62.png)
 
 
