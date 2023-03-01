@@ -14,10 +14,6 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![memcache](https://user-images.githubusercontent.com/85613974/222178796-c3ecf215-b7e3-4e43-a640-0a4e31fce5ce.png)
 
-### Extract the Zip files into a versioned folder.
-
-![runnssm1](https://user-images.githubusercontent.com/5030226/60880460-9ea69c00-a23b-11e9-8ecb-1324935b7a73.png)
-
 ### Open the Command Prompt as Administrator and run the following command to install **MemCacheD** as a service.
 Change eventually the version number to the one you downloaded (i.e. `1.6.18`).
 `C:\memcached-master\nssm\x64/nssm-2.25.0 install MemCacheD-1.6.18`.
