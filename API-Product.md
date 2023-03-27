@@ -29,6 +29,7 @@ If ISO Language Code `LngIsoCode` is supplied then the API will return a transla
 |`SbjValue` | String  | Subject Name | 
 |`RlsLiveCount` | Integer  | Release Live Count |  
 |`MtrCount` | Integer  | Count of Tables featuring this Product | 
+|`MtrAssociatedCount` | Integer  | Count of Associated Tables featuring this Product | 
 
 <hr>
 
