@@ -8,6 +8,12 @@ Here you can find the following information about the **API**.
 
 <hr>
 
+* #### Config
+   
+  * [Config](https://github.com/PC-Axis/PXStat/wiki/API-Config)
+
+<hr>
+
 * #### Data
   * [Classification](https://github.com/PC-Axis/PxStat/wiki/API-Classification)
   * [Compare](https://github.com/PC-Axis/PxStat/wiki/API-Compare)
