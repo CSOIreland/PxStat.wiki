@@ -15,7 +15,7 @@ Reads an API or APP configuration value
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 | `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
-| `Type`|String |null  | The type of the configuration (API or APP).v If null, the Type defaults to APP.|
+| `Type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
 | `Name`|String | | The name of the configuration.|
 
 
