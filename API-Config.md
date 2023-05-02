@@ -23,7 +23,7 @@ Reads an API or APP configuration value
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`result`         |String | The Configuration Value|  
+|`result`         |String | The configuration value|  
 
 <hr>
 
