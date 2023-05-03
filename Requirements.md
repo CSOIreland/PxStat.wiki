@@ -2,7 +2,7 @@
 
 Here you can find the following information about the **Requirements**:
 
-* #### [Home (this page)](Requirements)
+* #### [Home (this page)](Requirements).
 * #### [Architecture](Architecture).
 Describes the required components of the system.
 * #### [Infrastructure](Infrastructure).
