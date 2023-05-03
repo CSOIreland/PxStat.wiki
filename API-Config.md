@@ -2,7 +2,7 @@
 
 ## Read.
 
-Reads an API or APP configuration value
+Reads an API or APP configuration value.
 
 **Authentication:** `Windows` 
 
@@ -23,13 +23,13 @@ Reads an API or APP configuration value
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`result`         |String | The configuration value|  
+|`result`         |String | The configuration value.|  
 
 <hr>
 
 ## Create.
 
-Creates or updates an API or APP configuration value
+Creates or updates an API or APP configuration value.
 
 **Authentication:** `Windows` 
 
@@ -52,6 +52,6 @@ Creates or updates an API or APP configuration value
 
 | Name | Type |  Description  |
 | :--- | :--- |  :--- | 
-|`Version`         |String | The current version|  
+|`Version`         |String | The current version.|  
 
 <hr>
