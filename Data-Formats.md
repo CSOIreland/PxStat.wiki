@@ -100,13 +100,13 @@ Please view the [JSON-stat schema.](https://json-stat.org/format/schema/2.0/)
 ```
  </details>
 
-### CSV  
+### CSV.  
 CSV (Comma Separated Values) is a simple file format used to store tabular data, such as a spreadsheet
     or database.   
 
- * For further information see: [Wiki Comma-separated values](https://en.wikipedia.org/wiki/Comma-separated_values)
+ * For further information see: [Wiki Comma-separated values.](https://en.wikipedia.org/wiki/Comma-separated_values)
 
-### PX   
+### PX.   
 PX is a plain file format for statistical files used by a large number of organisation and members of the **PcAxis** community.
 The latest version is [PX 2013](https://github.com/CSOIreland/PxStat/files/3475849/px-file_format_specification_2013.pdf)
 
