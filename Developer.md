@@ -16,13 +16,13 @@
   * [BSO](Server-BSO).
   * [ADO](Server-ADO).
   * [API](Server-API).
-  * [Validation](Server-Validation)
-  * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing)
-  * [Cache](Server-Cache)
-  * [Error Handling and Logging](Server-Error-handling-and-Logging) 
-  * [Security](Server-Security)
-  * [Add Languages](Server-Add-Languages)
-* #### Database Tier
-  * [Summary](Database-Summary)
-  * [Management](Database-Management)
-  * [Entities](Database-Entities)
+  * [Validation](Server-Validation).
+  * [Sanitization and Cleansing](Server-Sanitization-and-Cleansing).
+  * [Cache](Server-Cache).
+  * [Error Handling and Logging](Server-Error-handling-and-Logging). 
+  * [Security](Server-Security).
+  * [Add Languages](Server-Add-Languages).
+* #### Database Tier.
+  * [Summary](Database-Summary).
+  * [Management](Database-Management).
+  * [Entities](Database-Entities).
