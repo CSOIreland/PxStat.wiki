@@ -3,38 +3,38 @@
 ### The PxStat Application End User Guide include entities description, functionality walk through and business rules.
  **Table of contents**:
 
-* [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/End-User-Guide)   
-* [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation)
-* [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data)
-* [Upload](https://github.com/PC-Axis/PXStat/wiki/EUG-Upload)
-* [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Releases)
+* [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/End-User-Guide).   
+* [General Navigation](https://github.com/PC-Axis/PXStat/wiki/General-Navigation).
+* [Data](https://github.com/PC-Axis/PXStat/wiki/EUG-Data).
+* [Upload](https://github.com/PC-Axis/PXStat/wiki/EUG-Upload).
+* [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Releases).
 
 <hr>
 
-* Manage
+* Manage.
 
-  * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users)
-  * [Groups](https://github.com/PC-Axis/PXStat/wiki/EUG-Groups)
-  * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Subjects)
-  * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Products) 
-  * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts)
-  * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics)
-  * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing)
-  * [Logging](https://github.com/PC-Axis/PXStat/wiki/EUG-Logging)
-
-<hr>
-
-* Configuration
-
-  * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages)
-  * [Formats](https://github.com/PC-Axis/PXStat/wiki/EUG-Formats)
-  * [Copyrights](https://github.com/PC-Axis/PXStat/wiki/EUG-Copyrights)
-  * [Reasons](https://github.com/PC-Axis/PXStat/wiki/EUG-Reasons) 
+  * [Users](https://github.com/PC-Axis/PXStat/wiki/EUG-Manage-Users).
+  * [Groups](https://github.com/PC-Axis/PXStat/wiki/EUG-Groups).
+  * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Subjects).
+  * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Products). 
+  * [Alerts](https://github.com/PC-Axis/PXStat/wiki/EUG-Alerts).
+  * [Analytics](https://github.com/PC-Axis/PXStat/wiki/EUG-Analytics).
+  * [Tracing](https://github.com/PC-Axis/PXStat/wiki/EUG-Tracing).
+  * [Logging](https://github.com/PC-Axis/PXStat/wiki/EUG-Logging).
 
 <hr>
 
-* Keywords
+* Configuration.
 
-  * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Subject)
-  * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Product)
-  * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Release) 
+  * [Languages](https://github.com/PC-Axis/PXStat/wiki/EUG-Languages).
+  * [Formats](https://github.com/PC-Axis/PXStat/wiki/EUG-Formats).
+  * [Copyrights](https://github.com/PC-Axis/PXStat/wiki/EUG-Copyrights).
+  * [Reasons](https://github.com/PC-Axis/PXStat/wiki/EUG-Reasons). 
+
+<hr>
+
+* Keywords.
+
+  * [Subjects](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Subject).
+  * [Products](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Product).
+  * [Releases](https://github.com/PC-Axis/PXStat/wiki/EUG-Keyword-Release). 
