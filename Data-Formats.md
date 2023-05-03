@@ -1,30 +1,30 @@
 [Home](Home) /  [Data Formats](Data-Formats)
 
 List of implemented data and meta-data formats:
-*  JSON-stat
-*  CSV
-*  PX
-*  XLSX
-*  GeoJSON
-*  RDF `work in progress`
+*  JSON-stat.
+*  CSV.
+*  PX.
+*  XLSX.
+*  GeoJSON.
+*  RDF `work in progress.`
 
-### JSON-stat
+### JSON-stat.
 
 The JSON-stat format is a simple lightweight JSON format best suited for data visualization, mobile
 apps or open data initiatives, that has been designed for all kinds of disseminators. 
 
-* For further information see: [JSON-stat](https://json-stat.org)  
-* JSON-stat Viewer: [JSON-stat View](https://json-stat.org/format/viewer/)  
-* JSON-stat Explorer: [JSON-stat Explorer](href="http://json.parser.online.fr/)
-* The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT)](https://github.com/badosa/JSON-stat)
-* JSON-stat Example: [JSON-stat Example](https://json-stat.org/samples/oecd.json)    
+* For further information see: [JSON-stat](https://json-stat.org).  
+* JSON-stat Viewer: [JSON-stat View](https://json-stat.org/format/viewer/).  
+* JSON-stat Explorer: [JSON-stat Explorer](href="http://json.parser.online.fr/).
+* The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT)](https://github.com/badosa/JSON-stat).
+* JSON-stat Example: [JSON-stat Example](https://json-stat.org/samples/oecd.json).    
 
  <details>
 <summary><b>JSON-stat - Query Schema</b></summary>
 
 This schema defines JSON-stat as a schema for how data may be queried.
 Please view the [JSON-stat schema](https://json-stat.org/format/schema/2.0/)
-```json
+```json.
 {
 	"$schema": "http://json-schema.org/draft-04/schema#",
 	"title": "JSON-stat 2.0 Dataset Query Schema",
@@ -113,7 +113,7 @@ The latest version is [PX 2013](https://github.com/CSOIreland/PxStat/files/34758
 Please note that while PxStat follows the same mandatory requirements set in the PX 2013 format, there are some additional requirements and restrictions as outlined below.
 
  <details>
-<summary><b>PX Requirements</b></summary>
+<summary><b>PX Requirements</b></summary>.
 
 | Name |  Required| Default Value| Description | Language Specific | Example |
 | :--- | :--- | :--- | :--- |  :--- | :--- | 
@@ -161,19 +161,19 @@ XLSX is the [Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML) sta
 
 ### GeoJSON   
 GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on JSON, the JavaScript Object Notation.
-    The features include points (addresses and locations), line strings (streets, highways and boundaries), polygons (countries, provinces, tracts of land), and multi-part collections of these types  
+    The features include points (addresses and locations), line strings (streets, highways and boundaries), polygons (countries, provinces, tracts of land), and multi-part collections of these types.  
 
- * GeoJSON: [GeoJSON](https://geojson.org/) 
- * GeoJSON Wiki: [GeoJSON Wiki](https://en.wikipedia.org/wiki/GeoJSON) 
+ * GeoJSON: [GeoJSON](https://geojson.org/). 
+ * GeoJSON Wiki: [GeoJSON Wiki](https://en.wikipedia.org/wiki/GeoJSON). 
 
-### RDF `work in progress`
+### RDF `work in progress.`
 
 The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model. 
 
 It has come to be used as a general method for conceptual description or modelling of information that is implemented in web resources, using a variety of syntax notations and data serialisation formats. It is also used in knowledge management applications. 
 
-RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was published in 2004, the RDF 1.1 specification in 2014
+RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was published in 2004, the RDF 1.1 specification in 2014.
   
- * The RDF Data Cube Vocabulary: [The RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/)  
- * The RDF W3C: [The RDF W3C](https://www.w3.org/RDF/) 
- * The RDF Wiki: [The RDF Wiki](https://en.wikipedia.org/wiki/Resource_Description_Framework)  
+ * The RDF Data Cube Vocabulary: [The RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/).  
+ * The RDF W3C: [The RDF W3C](https://www.w3.org/RDF/). 
+ * The RDF Wiki: [The RDF Wiki](https://en.wikipedia.org/wiki/Resource_Description_Framework).  
