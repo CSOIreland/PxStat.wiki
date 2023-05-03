@@ -13,17 +13,17 @@ List of implemented data and meta-data formats:
 The JSON-stat format is a simple lightweight JSON format best suited for data visualization, mobile
 apps or open data initiatives, that has been designed for all kinds of disseminators. 
 
-* For further information see: [JSON-stat](https://json-stat.org).  
-* JSON-stat Viewer: [JSON-stat View](https://json-stat.org/format/viewer/).  
-* JSON-stat Explorer: [JSON-stat Explorer](href="http://json.parser.online.fr/).
-* The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT)](https://github.com/badosa/JSON-stat).
-* JSON-stat Example: [JSON-stat Example](https://json-stat.org/samples/oecd.json).    
+* For further information see: [JSON-stat.](https://json-stat.org)  
+* JSON-stat Viewer: [JSON-stat View.](https://json-stat.org/format/viewer/)  
+* JSON-stat Explorer: [JSON-stat Explorer.](href="http://json.parser.online.fr/)
+* The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT).](https://github.com/badosa/JSON-stat)
+* JSON-stat Example: [JSON-stat Example.](https://json-stat.org/samples/oecd.json)    
 
- <details>
-<summary><b>JSON-stat - Query Schema</b></summary>
+ <details.>
+<summary><b>JSON-stat - Query Schema.</b></summary>
 
 This schema defines JSON-stat as a schema for how data may be queried.
-Please view the [JSON-stat schema](https://json-stat.org/format/schema/2.0/)
+Please view the [JSON-stat schema.](https://json-stat.org/format/schema/2.0/)
 ```json.
 {
 	"$schema": "http://json-schema.org/draft-04/schema#",
@@ -156,15 +156,15 @@ Please note that while PxStat follows the same mandatory requirements set in the
 "TLIST(D1)" | Use for daily|
  </details>
 
-### XLSX   
+### XLSX.   
 XLSX is the [Office Open XML](https://en.wikipedia.org/wiki/Office_Open_XML) standard used by any modern spreadsheet software such as _Microsoft Excel_, _Google Sheets_, _Open Office_, _Libre Office_,  etc...
 
-### GeoJSON   
+### GeoJSON.   
 GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on JSON, the JavaScript Object Notation.
     The features include points (addresses and locations), line strings (streets, highways and boundaries), polygons (countries, provinces, tracts of land), and multi-part collections of these types.  
 
- * GeoJSON: [GeoJSON](https://geojson.org/). 
- * GeoJSON Wiki: [GeoJSON Wiki](https://en.wikipedia.org/wiki/GeoJSON). 
+ * GeoJSON: [GeoJSON.](https://geojson.org/). 
+ * GeoJSON Wiki: [GeoJSON Wiki.](https://en.wikipedia.org/wiki/GeoJSON). 
 
 ### RDF `work in progress.`
 
@@ -174,6 +174,6 @@ It has come to be used as a general method for conceptual description or modelli
 
 RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was published in 2004, the RDF 1.1 specification in 2014.
   
- * The RDF Data Cube Vocabulary: [The RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/).  
- * The RDF W3C: [The RDF W3C](https://www.w3.org/RDF/). 
- * The RDF Wiki: [The RDF Wiki](https://en.wikipedia.org/wiki/Resource_Description_Framework).  
+ * The RDF Data Cube Vocabulary: [The RDF Data Cube Vocabulary.](https://www.w3.org/TR/vocab-data-cube/)  
+ * The RDF W3C: [The RDF W3C.](https://www.w3.org/RDF/) 
+ * The RDF Wiki: [The RDF Wiki.](https://en.wikipedia.org/wiki/Resource_Description_Framework)  
