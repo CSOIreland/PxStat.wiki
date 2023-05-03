@@ -113,7 +113,7 @@ The latest version is [PX 2013](https://github.com/CSOIreland/PxStat/files/34758
 Please note that while PxStat follows the same mandatory requirements set in the PX 2013 format, there are some additional requirements and restrictions as outlined below.
 
  <details>
-<summary><b>PX Requirements</b></summary>.
+<summary><b>PX Requirements.</b></summary>.
 
 | Name |  Required| Default Value| Description | Language Specific | Example |
 | :--- | :--- | :--- | :--- |  :--- | :--- | 
