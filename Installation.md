@@ -3,7 +3,7 @@
 Here you can find the following information about the **Installation**:
 
 * #### [Home (this page)](Installation).
-* #### [Client Tier](Installation-of-Client-tier.
+* #### [Client Tier](Installation-of-Client-tier).
 Instructions for installing the Client tier.
 
 * #### [Server Tier](Installation-of-Server-tier).
