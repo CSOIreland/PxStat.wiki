@@ -1,10 +1,12 @@
 [Home](Home) /[Demo](Demo)/[Demo Access](Demo-Access)
 
-## Approval for management access to PxStat Demo
+## Approval for Management Access to PxStat Demo
 
 Access to the PxStat Demo is wholly at the discretion of the Central Statistics Office, Dissemination.
 
-You are responsible for all content posted and activity that occurs under your Account. CSO cannot and will not be liable for any loss or damage resulting from misuse or erroneous data.
+You are responsible for all content posted and activity that occurs under your Account.
+
+CSO cannot and will not be liable for any loss or damage resulting from misuse or erroneous data.
 
 Additionally, as this is a Demo application, elements and access may be altered, limited, and revoked at any stage without prior notification. This could include but not limited to removal of account access, alteration of APIs, deletion of data. The persistence, accuracy, or veracity of data in the Demo is not checked and as such should not be relied on for any production applications.
 All data used in the demo is available publicly.
