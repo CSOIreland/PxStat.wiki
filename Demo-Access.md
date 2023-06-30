@@ -22,7 +22,7 @@ Requirements for registration are the following:
 * Please provide a description of your purpose for using PxStat so we might be able to best assist with feature recommendations and support.
 
 This list is not exhaustive and will be reviewed on an ongoing basis and may be updated at any time.
-The usage of the Demo is subject to the [Demo Guidelines] (https://github.com/CSOIreland/PxStat/wiki/Demo-Guidelines) 
+The usage of the Demo is subject to the [Demo Guidelines](https://github.com/CSOIreland/PxStat/wiki/Demo-Guidelines)
 
 You are responsible for keeping your Account secure.
 
