@@ -34,3 +34,8 @@ We offer tools such as two-factor authentication to help you maintain your Accou
 For operational and security reasons some elements of PxStat are disabled in the Demo version. Actions that would normally be possible but have been disabled for this reason will result in the following information/error message.
 
 ![demosetup error](https://github.com/CSOIreland/PxStat/assets/55874862/33bfb275-5544-4367-871f-cea3aeb47278)
+
+### **Contact us:**
+
+Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any query about the documentation or the system.
+Or email dissemination@cso.ie

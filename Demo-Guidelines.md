@@ -2,6 +2,10 @@
 
 ## The PxStat Demo Application Guidelines
 
+### How to request management access for the PxStat Demo Website
+
+Request [Demo Access](https://github.com/CSOIreland/PxStat/wiki/Demo-Access)
+
 ### **Creation and Alteration of Data:**
 
 * Any type of user can be registered but do not alter those created by other demo users.
