@@ -31,7 +31,7 @@ You are responsible for keeping your Account secure.
 We offer tools such as two-factor authentication to help you maintain your Account's security, but the content of your Account and its security are up to you.
 
 * You are responsible for all content posted and activity that occurs under your Account.
-* You will promptly notify dissemination@cso.ie if you become aware of any unauthorised use of, or access to, our Service through your Account, including any unauthorised use of your password or Account.
+* Please promptly notify dissemination@cso.ie if you become aware of any unauthorised use of, or access to, our Service through your Account, including any unauthorised use of your password or Account.
 
 For operational and security reasons some elements of PxStat are disabled in the Demo version. Actions that would normally be possible but have been disabled for this reason will result in the following information/error message.
 
