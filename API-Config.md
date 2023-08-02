@@ -43,7 +43,7 @@ Reads an API or APP configuration value.
 | :--- | :--- | :--- | :--- | 
 | `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
 | `Type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
-| `Name`|String |null | The name of the configuration.|
+| `Name`|String | | The name of the configuration.|
 
 
 **Return:** `Array` [ `Object` ]
