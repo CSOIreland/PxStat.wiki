@@ -1,5 +1,32 @@
 [Home](Home) / [API](API) / [Config](API-Config)
 
+## ReadAdmin.
+
+Reads an API or APP configuration value.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator`
+
+**Method:** `PxStat.Data.Config_API.ReadAdmin`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
+| `Type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
+| `Name`|String |null | The name of the configuration. If null, returns all of the configuration|
+
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`result`         |String | The configuration value.|  
+
+<hr>
+
 ## Read.
 
 Reads an API or APP configuration value.
@@ -16,7 +43,7 @@ Reads an API or APP configuration value.
 | :--- | :--- | :--- | :--- | 
 | `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
 | `Type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
-| `Name`|String | | The name of the configuration.|
+| `Name`|String |null | The name of the configuration.|
 
 
 **Return:** `Array` [ `Object` ]
