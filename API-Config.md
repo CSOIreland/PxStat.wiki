@@ -54,6 +54,31 @@ Reads an API or APP configuration value.
 
 <hr>
 
+## ReadSchema.
+
+Reads an APP schema value.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.Config_API.ReadSchema`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `Name`|String | | The name of the  file associated with the schema.|
+
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`result`         |String | The schema value.|  
+
+<hr>
+
 ## Create.
 
 Creates or updates an API or APP configuration value.
