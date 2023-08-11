@@ -99,7 +99,7 @@ Creates or updates an API or APP configuration value.
 | `name`|String | | The name of the configuration.|
 | `value`|String | | The value of the configuration.|
 | `description`|String| null | The name of the configuration. If null, the Description defaults to a blank string.|
-
+| `sensitive`|bool| false| The sensitive value of the configuration.|
 
 **Return:** `Array` [ `Object` ]
 
