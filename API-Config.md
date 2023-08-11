@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Config](API-Config)
 
-## ReadAdmin.
+## ReadApi.
 
 Reads an API or APP configuration value.
 
@@ -14,9 +14,10 @@ Reads an API or APP configuration value.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
-| `Type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
-| `Name`|String |null | The name of the configuration. If null, returns all of the configuration|
+| `version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
+| `type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
+| `name`|String |null | The name of the configuration. If null, returns all of the configuration.|
+| `sensitive`|bool |false| The sensitive value of the configuration.|
 
 
 **Return:** `Array` [ `Object` ]
@@ -27,7 +28,7 @@ Reads an API or APP configuration value.
 
 <hr>
 
-## Read.
+## ReadApp.
 
 Reads an API or APP configuration value.
 
@@ -41,9 +42,9 @@ Reads an API or APP configuration value.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
-| `Type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
-| `Name`|String | | The name of the configuration.|
+| `version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
+| `type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
+| `name`|String | | The name of the configuration.|
 
 
 **Return:** `Array` [ `Object` ]
@@ -93,11 +94,11 @@ Creates or updates an API or APP configuration value.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-| `Version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
-| `Type`|String |null  | The type of the configuration (API or APP).v If null, the Type defaults to APP.|
-| `Name`|String | | The name of the configuration.|
-| `Value`|String | | The value of the configuration.|
-| `Description`|String| null | The name of the configuration. If null, the Description defaults to a blank string.|
+| `version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
+| `type`|String |null  | The type of the configuration (API or APP).v If null, the Type defaults to APP.|
+| `name`|String | | The name of the configuration.|
+| `value`|String | | The value of the configuration.|
+| `description`|String| null | The name of the configuration. If null, the Description defaults to a blank string.|
 
 
 **Return:** `Array` [ `Object` ]
