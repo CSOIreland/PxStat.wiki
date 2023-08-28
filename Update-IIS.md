@@ -7,8 +7,8 @@
 2. Open a command prompt and cd to the physical path of the website. Create public and private directories.
 Make hard links from the public and private directories to the server directory using the command:
 
-mklink /j public server
-mklink /j private server
+`mklink /j public server`
+`mklink /j private server`
 
 3. Create a new application pool with the .NET CLR Version: No Managed Code for the public hard link.
 
