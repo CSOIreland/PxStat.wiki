@@ -1,3 +1,15 @@
+This documentation shows how to update Web applications in IIS when migration from .NET Framework 4.X.X to .NET 6.
+
+
+Prerequisites:
+
+1. Download hosting bundle for .NET6 IIS: 
+
+https://download.visualstudio.microsoft.com/download/pr/df42b901-8ce2-4131-941a-b3fa094ff3d8/556da65f7a2f6164bf3df932e030898a/dotnet-sdk-6.0.408-win-x64.exe
+
+
+2. Run the executable to install the hosting bundle.
+
 
 ***
 [Home](Home) / [Update](Update) / [IIS](Update-IIS)
