@@ -9,3 +9,5 @@ How to updating the **Client Code**.
 How to updating the **Server Code**.
 * #### [Database](Update-Database).
 How to updating the **Database**.
+* #### [ISS](Update-IIS).
+How to update **IIS**.
