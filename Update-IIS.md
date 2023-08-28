@@ -37,4 +37,14 @@ Make hard links from the public and private directories to the server directory 
 
 ![image](https://github.com/CSOIreland/PxStat/assets/85613974/a7921cdb-cce9-4b50-a740-3913010bee13)
 
-9.
+9. Repeat steps 5. to 8. for the creation a new application pool with the .NET CLR Version: No Managed Code for the private hard link.
+
+10. Add the user used in the Identity of the application pools to the Performance Monitor Users Group:
+
+![image](https://github.com/CSOIreland/PxStat/assets/85613974/85c0f340-1747-46c7-893d-74f430490e18)
+
+11. Check that Site Binding for https on port 443 has the appropriate SSL Certificate:
+
+![image](https://github.com/CSOIreland/PxStat/assets/85613974/98b15fa7-43fd-49df-a447-c71f43ad2e7f)
+
+
