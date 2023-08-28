@@ -1,3 +1,5 @@
+
+***
 [Home](Home) / [Update](Update) / [IIS](Update-IIS)
 
 1. Create a directory for the website (i.e. the physical path, see below) and then create the website.
@@ -9,6 +11,8 @@ Make hard links from the public and private directories to the server directory 
 
 **mklink /j public server**
 **mklink /j private server**
+***
+
 
 3. Create a new application pool with the .NET CLR Version: No Managed Code for the public hard link.
 
