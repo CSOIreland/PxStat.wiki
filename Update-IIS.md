@@ -1,4 +1,4 @@
-This documentation shows how to update Web applications in IIS when migration from .NET Framework 4.X.X to .NET 6.
+This documentation shows how to update Web applications in IIS when migrating from .NET Framework 4.X.X to .NET 6.
 
 
 Prerequisites:
