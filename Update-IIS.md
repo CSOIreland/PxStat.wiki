@@ -1,3 +1,6 @@
+***
+[Home](Home) / [Update](Update) / [IIS](Update-IIS)
+
 This documentation shows how to update Web applications in IIS when migrating from .NET Framework 4.X.X to .NET 6.
 
 
@@ -10,9 +13,6 @@ https://download.visualstudio.microsoft.com/download/pr/df42b901-8ce2-4131-941a-
 
 2. Run the executable to install the hosting bundle.
 
-
-***
-[Home](Home) / [Update](Update) / [IIS](Update-IIS)
 
 
 1. Create a directory for the website (i.e. the physical path, see below) and then create the website.
