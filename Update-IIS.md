@@ -18,7 +18,7 @@ https://download.visualstudio.microsoft.com/download/pr/df42b901-8ce2-4131-941a-
 1. Create a directory for the website (i.e. the physical path, see below) and then create the website.
 
 
-![image](https://github.com/CSOIreland/PxStat/assets/85613974/f8fe5221-8ba5-4b17-a64a-81fdaeddba00)
+![image](https://github.com/CSOIreland/PxStat/assets/85613974/32b42053-2803-42cf-8eb9-ee38e22308f1)
 
 
 2. Open a command prompt and cd to the physical path of the website. Create public and private directories.
