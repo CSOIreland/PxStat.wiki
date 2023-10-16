@@ -121,7 +121,7 @@ The ItemGroup specifies the files that should not be copied to the publish direc
   </Target>
 ```
 
-The CopyTestAppSettings target copies files from the $(OutputDir) to the $(publishUrl) directory. The $(publishUrl) is a field in the PropertyGroup tag.
+The CopyTestAppSettings target copies files from the _$(OutputDir)_ to the _$(publishUrl)_ directory. The _$(publishUrl)_ is a field in the PropertyGroup tag.
 
 ```xml
 <PropertyGroup>
@@ -140,7 +140,7 @@ The CopyTestAppSettings target copies files from the $(OutputDir) to the $(publi
   </PropertyGroup>
 ```
 
-To copy the appsettings.Test.json from the $(OutputDir) to the $(publishUrl) and be renamed to appsettings.json two copy tags are used:
+To copy the appsettings.Test.json from the _$(OutDir)_ to the _$(publishUrl)_ and be renamed to appsettings.json two copy tags are used:
 
 ```xml
     <Copy SourceFiles="appsettings.Test.json" DestinationFiles="appsettings.json"></Copy>
