@@ -37,3 +37,14 @@ _$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _**
 The Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.Test.json**_ to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.json**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.Test.json**_ exists.
 
 The second Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.Test.config**_ to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.config**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.Test.config**_ exists.
+
+``` xml
+<Target Name="RemoveAppSettings" AfterTargets="Build">
+    <Delete Files="$(OutDir)appsettings.Debug.json" />
+    <Delete Files="$(OutDir)appsettings.Test.json" />
+    <Delete Files="$(OutDir)appsettings.UAT.json" />
+    <Delete Files="$(OutDir)appsettings.Demo.json" />
+    <Delete Files="$(OutDir)appsettings.Live.json" />
+    <Delete Files="$(OutDir)appsettings.Dev.json" />
+  </Target>
+```
