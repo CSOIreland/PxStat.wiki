@@ -20,7 +20,7 @@ The table shows the different build locations for the different environments bas
 
 The build file to build to all the different environments is located at <ROOT_DIRECTORY>/server/PxStat/PxStat.csproj.
 
-This csproj file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
+This _.csproj_ file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
 For example, to build the Test environment the targets CopyTestAppSettings, RemoveAppSettings and RemoveConfig are used:
 
 ```` xml
@@ -29,3 +29,7 @@ For example, to build the Test environment the targets CopyTestAppSettings, Remo
     <Copy SourceFiles="$(Outdir)appsettings.Test.json" DestinationFiles="$(Outdir)appsettings.json" Condition="Exists('$(Outdir)appsettings.Test.json')" />
     <Copy SourceFiles="$(Outdir)log4net.Test.config" DestinationFiles="$(Outdir)log4net.config" Condition="Exists('$(Outdir)log4net.Test.config')" />
   </Target>```
+
+
+This target will be run after the build target and is conditional on the Test Solution configuration being set in Visual Studio.
+_$(Outdir)_ is a Visual Studio Build Property Macro.
