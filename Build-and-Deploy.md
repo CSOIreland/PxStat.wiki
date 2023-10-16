@@ -24,6 +24,7 @@ The build file _**<ROOT_DIRECTORY>/server/PxStat/PxStat.csproj**_, is used, to b
 This _.csproj_ file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
 For example, to build the Test environment the targets CopyTestAppSettings, RemoveAppSettings and RemoveConfig are used:
 <br>
+<br>
 ``` xml
 <Target Name="CopyTestAppSettings" AfterTargets="Build" Condition="'$(Configuration)'=='Test'">
     <Message Text="Copying $(Outdir)appsettings.Test.json to $(Outdir)appsettings.json" />
@@ -38,6 +39,7 @@ _$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _**
 The Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.Test.json**_ to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.json**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.Test.json**_ exists.
 <br>
 The second Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.Test.config**_ to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.config**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.Test.config**_ exists.
+<br>
 <br>
 ``` xml
 <Target Name="RemoveAppSettings" AfterTargets="Build">
