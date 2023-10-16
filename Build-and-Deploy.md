@@ -3,9 +3,11 @@
 The build and deploy setup for the C# code has changed from version 5.7.x to 6.0.0.
 <br />
 <br />
-When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
+## Build
 
-For example if you want to build Test, choose the Test Solution in Visual Studion and the Test build will be built in the 
+When you build there is a dependency on the Solution configurations in Visual Studio.
+
+For example if you want to build Test, choose the Test Solution in Visual Studio and the Test build will be built in the 
 _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
 <br />
 <br />
@@ -66,3 +68,23 @@ The Delete tags delete the files appsettings.Debug.json, appsettings.Test.json, 
 
 The RemoveConfig target will be run after the build target and is used to delete unnecessary files in the build output directory.
 The Delete tags delete the files log4net.Live.config, log4net.Test.config, log4net.Demo.config, log4net.UAT.config and web.Live.config in the build output directory.
+
+##Deploy or Publish
+
+When you deploy or publish there is a dependency on the Solution configurations in Visual Studio.
+
+For example if you want to publish Test, choose the Test Solution in Visual Studio and the Test build will be built in the 
+_**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This publication will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
+
+The publish file _**<ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/Test.pubxml, is used, to publish, to the Test environment.
+<br />
+The table shows the different names for the publish files for the different environments based on their Solution configurations.
+
+| Environment | Solution configuration | Publish Location |
+| :--- | :--- | :--- |
+| Demo | Demo | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/Demo.pubxml |
+| Dev | Dev | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/Dev.pubxml |
+| Live | Live | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/Live.pubxml |
+| Test | Test | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/Test.pubxml |
+| UAT | UAT | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/UAT.pubxml |
+
