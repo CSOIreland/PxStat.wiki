@@ -1,7 +1,7 @@
 [Home](Home) / [Developer](Developer) / [Build and Deploy](Build-and-Deploy)
-
+<br>
 The build and deploy setup for the C# code has changed from version 5.7.x to 6.0.0.
-
+<br>
 When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
 <br>
 For example if you want to build Test, choose the Test Solution in Visual Studion and the Test build will be built in the 
@@ -9,7 +9,7 @@ _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_(where <ROOT_DIRECTORY> is t
 <br>
 <br>
 The table shows the different build locations for the different environments based on their Solution configurations.
-
+<br>
 | Environment | Solution configuration | Build Location |
 | :--- | :--- | :--- |
 | Debug | Debug | bin/net6.0 |
