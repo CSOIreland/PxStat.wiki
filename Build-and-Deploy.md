@@ -6,7 +6,7 @@ The build and deploy setup for the C# code has changed from version 5.7.x to 6.0
 
 When you build there is a dependency on the Solution configurations in Visual Studio.
 
-For example if you want to build Test, choose the Test Solution Configuration in Visual Studio and the Test build will be built in the 
+For example if you want to build Test, choose the Test Solution Configuration in Visual Studio(see Test in image below) and the Test build will be built in the 
 _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
 
 ![solutionConfiguration](https://github.com/CSOIreland/PxStat/assets/85613974/4d2579d2-aa6a-4bf9-9897-5bc724ca74f9)
