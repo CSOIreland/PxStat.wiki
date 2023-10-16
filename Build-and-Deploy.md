@@ -6,7 +6,7 @@ The build and deploy setup for the C# code has changed from version 5.7.x to 6.0
 
 When you build there is a dependency on the Solution configurations in Visual Studio.
 
-For example if you want to build Test, choose the Test Solution Configuration in Visual Studio(see Test in image below) and the Test build will be built in the 
+For example, if you want to build Test, choose the Test Solution Configuration in Visual Studio(see Test in image below) and the Test build will be built in the 
 _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
 
 ![solutionConfiguration](https://github.com/CSOIreland/PxStat/assets/85613974/4d2579d2-aa6a-4bf9-9897-5bc724ca74f9)
@@ -69,6 +69,8 @@ The Delete tags delete the files appsettings.Debug.json, appsettings.Test.json, 
 The RemoveConfig target will be run after the build target and is used to delete unnecessary files in the build output directory.
 The Delete tags delete the files log4net.Live.config, log4net.Test.config, log4net.Demo.config, log4net.UAT.config and web.Live.config in the build output directory.
 
+### Note: There are other targets in the .csproj file for the other environments. These targets can be slightly different for the various environments.
+
 ## Deploy or Publish
 
 When you deploy or publish there is a dependency on the Solution configurations in Visual Studio.
@@ -88,3 +90,59 @@ The table shows the different names for the publish files for the different envi
 | Test | Test | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/Test.pubxml |
 | UAT | UAT | <ROOT_DIRECTORY>/server/PxStat/Properties/PublishProfiles/UAT.pubxml |
 
+The publish file uses an ItemGroup and a Target tag to prepare the PxStat output directory before publishing.
+
+```xml
+<ItemGroup>
+    <Content Update="appsettings.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.Debug.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.Demo.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.Dev.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.Live.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.Test.json" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.UAT.json" CopyToPublishDirectory="Never" />
+    <Content Update="log4net.Live.config" CopyToPublishDirectory="Never" />
+    <Content Update="log4net.UAT.config" CopyToPublishDirectory="Never" />
+    <Content Update="log4net.Demo.config" CopyToPublishDirectory="Never" />
+    <Content Update="log4net.Test.config" CopyToPublishDirectory="Never" />
+    <Content Update="web.Live.config" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+```
+
+The ItemGroup specifies the files that should not be copied to the publish directory.
+
+```xml
+  <Target Name="CopyTestAppSettings" AfterTargets="AfterPublish">
+    <Copy SourceFiles="appsettings.Test.json" DestinationFiles="appsettings.json"></Copy>
+    <Copy SourceFiles="appsettings.Test.json" DestinationFiles="$(publishUrl)appsettings.json"></Copy>
+    <Copy SourceFiles="log4net.Test.config" DestinationFiles="log4net.config"></Copy>
+    <Copy SourceFiles="log4net.Test.config" DestinationFiles="$(publishUrl)log4net.config"></Copy>
+    <Copy SourceFiles="web.config" DestinationFiles="$(publishUrl)web.config"></Copy>
+  </Target>
+```
+
+The CopyTestAppSettings target copies files from the $(OutputDir) to the $(publishUrl) directory. The $(publishUrl) is a field in the PropertyGroup tag.
+
+```xml
+<PropertyGroup>
+    <WebPublishMethod>FileSystem</WebPublishMethod>
+    <PublishProvider>FileSystem</PublishProvider>
+    <LastUsedBuildConfiguration>Test</LastUsedBuildConfiguration>
+    <LastUsedPlatform>Any CPU</LastUsedPlatform>
+    <SiteUrlToLaunchAfterPublish />
+    <LaunchSiteAfterPublish>true</LaunchSiteAfterPublish>
+    <ExcludeApp_Data>false</ExcludeApp_Data>
+    <publishUrl>\\serverIP\inetpub\cso.ie\test-ws-netcore\server</publishUrl>
+    <DeleteExistingFiles>true</DeleteExistingFiles>
+    <TargetFramework>net6.0</TargetFramework>
+    <ProjectGuid>41c45653-c643-45b8-902d-4755a647f0fb</ProjectGuid> 
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+```
+
+To copy the appsettings.Test.json from the $(OutputDir) to the $(publishUrl) and be renamed to appsettings.json two copy tags are used:
+
+```xml
+    <Copy SourceFiles="appsettings.Test.json" DestinationFiles="appsettings.json"></Copy>
+    <Copy SourceFiles="appsettings.Test.json" DestinationFiles="$(publishUrl)appsettings.json"></Copy>
+```
