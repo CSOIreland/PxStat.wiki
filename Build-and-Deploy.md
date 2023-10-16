@@ -21,7 +21,7 @@ The table shows the different build locations for the different environments bas
 | UAT | UAT | bin/UAT/net6.0 |
 <br />
 The build file _**<ROOT_DIRECTORY>/server/PxStat/PxStat.csproj**_, is used, to build, to all the different environments.
-
+<br />
 This _.csproj_ file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
 For example, to build the Test environment the targets CopyTestAppSettings, RemoveAppSettings and RemoveConfig are used:
 <br />
@@ -33,7 +33,7 @@ For example, to build the Test environment the targets CopyTestAppSettings, Remo
     <Copy SourceFiles="$(Outdir)log4net.Test.config" DestinationFiles="$(Outdir)log4net.config" Condition="Exists('$(Outdir)log4net.Test.config')" />
   </Target>
 ```
-<br />
+
 The CopyTestAppSettings target will be run after the build target and is conditional on the Test Solution configuration being set in Visual Studio.
 _$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_ directory. 
 <br />
