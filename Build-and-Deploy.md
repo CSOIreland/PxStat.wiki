@@ -68,7 +68,7 @@ The Delete tags delete the files appsettings.Debug.json, appsettings.Test.json, 
 The RemoveConfig target will be run after the build target and is used to delete unnecessary files in the build output directory.
 The Delete tags delete the files log4net.Live.config, log4net.Test.config, log4net.Demo.config, log4net.UAT.config and web.Live.config in the build output directory.
 <br />
-##Deploy or Publish
+## Deploy or Publish
 
 When you deploy or publish there is a dependency on the Solution configurations in Visual Studio.
 
