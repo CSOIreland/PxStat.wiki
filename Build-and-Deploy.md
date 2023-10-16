@@ -3,10 +3,11 @@
 The build and deploy setup for the C# code has changed from version 5.7.x to 6.0.0.
 
 When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
-
+<br>
 For example if you want to build Test, choose the Test Solution in Visual Studion and the Test build will be built in the 
 _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
-
+<br>
+<br>
 The table shows the different build locations for the different environments based on their Solution configurations.
 
 | Environment | Solution configuration | Build Location |
@@ -17,12 +18,12 @@ The table shows the different build locations for the different environments bas
 | Live | Live | bin/Live/net6.0 |
 | Test | Test | bin/Test/net6.0 |
 | UAT | UAT | bin/UAT/net6.0 |
-
+<br>
 The build file _**<ROOT_DIRECTORY>/server/PxStat/PxStat.csproj**_, is used, to build, to all the different environments.
-
+<br>
 This _.csproj_ file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
 For example, to build the Test environment the targets CopyTestAppSettings, RemoveAppSettings and RemoveConfig are used:
-
+<br>
 ``` xml
 <Target Name="CopyTestAppSettings" AfterTargets="Build" Condition="'$(Configuration)'=='Test'">
     <Message Text="Copying $(Outdir)appsettings.Test.json to $(Outdir)appsettings.json" />
@@ -30,14 +31,14 @@ For example, to build the Test environment the targets CopyTestAppSettings, Remo
     <Copy SourceFiles="$(Outdir)log4net.Test.config" DestinationFiles="$(Outdir)log4net.config" Condition="Exists('$(Outdir)log4net.Test.config')" />
   </Target>
 ```
-
+<br>
 This target will be run after the build target and is conditional on the Test Solution configuration being set in Visual Studio.
 _$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0**_ directory. 
-
+<br>
 The Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.Test.json**_ to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.json**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/appsettings.Test.json**_ exists.
-
+<br>
 The second Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.Test.config**_ to the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.config**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0/log4net.Test.config**_ exists.
-
+<br>
 ``` xml
 <Target Name="RemoveAppSettings" AfterTargets="Build">
     <Delete Files="$(OutDir)appsettings.Debug.json" />
@@ -48,3 +49,4 @@ The second Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0
     <Delete Files="$(OutDir)appsettings.Dev.json" />
   </Target>
 ```
+<br>
