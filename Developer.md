@@ -4,7 +4,7 @@
 * [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Developer).
 * [Data Formats](Data-Formats).
 * [Developer Tools](Developer-Tools).
-* [Build and Deploy](Build-Deploy)
+* [Build and Deploy](Build-Deploy).
 * #### Client Tier.
   * [Folder Structure](Client-Folder-Structure).
   * [Resources](Client-Resources).
