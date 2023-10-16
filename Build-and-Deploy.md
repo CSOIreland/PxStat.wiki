@@ -23,7 +23,8 @@ The build file to build to all the different environments is located at <ROOT_DI
 This csproj file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
 For example, to build the Test environment the targets CopyTestAppSettings, RemoveAppSettings and RemoveConfig are used:
 
-```<Target Name="CopyTestAppSettings" AfterTargets="Build" Condition="'$(Configuration)'=='Test'">
+```` xml
+<Target Name="CopyTestAppSettings" AfterTargets="Build" Condition="'$(Configuration)'=='Test'">
     <Message Text="Copying $(Outdir)appsettings.Test.json to $(Outdir)appsettings.json" />
     <Copy SourceFiles="$(Outdir)appsettings.Test.json" DestinationFiles="$(Outdir)appsettings.json" Condition="Exists('$(Outdir)appsettings.Test.json')" />
     <Copy SourceFiles="$(Outdir)log4net.Test.config" DestinationFiles="$(Outdir)log4net.config" Condition="Exists('$(Outdir)log4net.Test.config')" />
