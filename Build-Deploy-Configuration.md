@@ -1,3 +1,5 @@
+[Home](Home) / [Configuration](Configuration) / [Build and Deploy Server Code](Build-Deploy-Configuration)
+
 The build and deploy setup for the C# code has changed from version 5.7.x to 6.0.0.
 
 When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
