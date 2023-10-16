@@ -32,8 +32,8 @@ For example, to build the Test environment the targets CopyTestAppSettings, Remo
 ```
 
 This target will be run after the build target and is conditional on the Test Solution configuration being set in Visual Studio.
-_$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _<ROOT_DIRECTORY>/server/PxStat_ directory. 
+_$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _**<ROOT_DIRECTORY>/server/PxStat**_ directory. 
 
-The Copy tag copies the _<ROOT_DIRECTORY>/server/PxStat/appsettings.Test.json_ to the _<ROOT_DIRECTORY>/server/PxStat/appsettings.json_ on condition that _<ROOT_DIRECTORY>/server/PxStat/appsettings.Test.json_ exists.
+The Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/appsettings.Test.json**_ to the _<ROOT_DIRECTORY>/server/PxStat/appsettings.json_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/appsettings.Test.json**_ exists.
 
-The second Copy tag copies the _<ROOT_DIRECTORY>/server/PxStat/log4net.Test.config_ to the _<ROOT_DIRECTORY>/server/PxStat/log4net.config_ on condition that _<ROOT_DIRECTORY>/server/PxStat/log4net.Test.config_ exists.
+The second Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/log4net.Test.config**_ to the _**<ROOT_DIRECTORY>/server/PxStat/log4net.config**_ on condition that _**<ROOT_DIRECTORY>/server/PxStat/log4net.Test.config**_ exists.
