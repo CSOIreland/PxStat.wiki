@@ -140,9 +140,13 @@ The CopyTestAppSettings target copies files from the _$(OutputDir)_ to the _$(pu
   </PropertyGroup>
 ```
 
-To copy the appsettings.Test.json from the _$(OutDir)_ to the _$(publishUrl)_ and be renamed to appsettings.json two copy tags are used:
+To copy the appsettings.Test.json from the _$(OutDir)_ to the _$(publishUrl)_ and be renamed to appsettings.json, two copy tags, are used:
 
 ```xml
     <Copy SourceFiles="appsettings.Test.json" DestinationFiles="appsettings.json"></Copy>
     <Copy SourceFiles="appsettings.Test.json" DestinationFiles="$(publishUrl)appsettings.json"></Copy>
 ```
+
+The first copy, copies appsettings.Test.json to appsettings.json. the second copy copies appsettings.Test.json to $(publishUrl)appsettings.json.
+
+### Note: There are other .pubxml files for the other environments. These .pubxml files can be slightly different for the various environments.
