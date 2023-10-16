@@ -1,7 +1,9 @@
 [Home](Home) / [Developer](Developer) / [Build and Deploy](Build-and-Deploy)
 
 The build and deploy setup for the C# code has changed from version 5.7.x to 6.0.0.
-
+<br />
+<br />
+<br />
 When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
 
 For example if you want to build Test, choose the Test Solution in Visual Studion and the Test build will be built in the 
