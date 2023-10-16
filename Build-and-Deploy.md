@@ -19,7 +19,7 @@ The table shows the different build locations for the different environments bas
 | Live | Live | bin/Live/net6.0 |
 | Test | Test | bin/Test/net6.0 |
 | UAT | UAT | bin/UAT/net6.0 |
-<br />
+
 The build file _**<ROOT_DIRECTORY>/server/PxStat/PxStat.csproj**_, is used, to build, to all the different environments.
 <br />
 This _.csproj_ file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
