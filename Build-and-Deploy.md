@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / [Build and Deploy](Build-Deploy)
+[Home](Home) / [Developer](Developer) / [Build and Deploy](Build-and-Deploy)
 
 The build and deploy setup for the C# code has changed from version 5.7.x to 6.0.0.
 
