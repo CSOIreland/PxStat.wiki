@@ -53,3 +53,16 @@ The second Copy tag copies the _**<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0
 
 The RemoveAppSettings target will be run after the build target and is used to delete unnecessary files in the build output directory.
 The Delete tags delete the files appsettings.Debug.json, appsettings.Test.json, appsettings.UAT.json, appsettings.Demo.json, appsettings.Live.json and appsettings.Dev.json in the build output directory.
+
+```xml
+  <Target Name="RemoveConfig" AfterTargets="Build">
+    <Delete Files="$(OutDir)log4net.Live.config" />
+    <Delete Files="$(OutDir)log4net.Test.config" />
+    <Delete Files="$(OutDir)log4net.Demo.config" />
+    <Delete Files="$(OutDir)log4net.UAT.config" />
+    <Delete Files="$(OutDir)web.Live.config" />
+  </Target>
+```
+
+The RemoveConfig target will be run after the build target and is used to delete unnecessary files in the build output directory.
+The Delete tags delete the files log4net.Live.config, log4net.Test.config, log4net.Demo.config, log4net.UAT.config and web.Live.config in the build output directory.
