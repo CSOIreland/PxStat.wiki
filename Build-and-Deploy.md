@@ -5,7 +5,7 @@ The build and deploy setup for the C# code has changed from version 5.7.x to 6.0
 When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
 
 For example if you want to build Test, choose the Test Solution in Visual Studion and the Test build will be built in the 
-<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
+_<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0_(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
 
 The table shows the different build locations for the different environments based on their Solution configurations.
 
@@ -32,4 +32,8 @@ For example, to build the Test environment the targets CopyTestAppSettings, Remo
 ```
 
 This target will be run after the build target and is conditional on the Test Solution configuration being set in Visual Studio.
-_$(Outdir)_ is a Visual Studio Build Property Macro.
+_$(Outdir)_ is a Visual Studio Build Property Macro. This corresponds to the _<ROOT_DIRECTORY>/server/PxStat_ directory. 
+
+The Copy tag copies the _<ROOT_DIRECTORY>/server/PxStat/appsettings.Test.json_ to the _<ROOT_DIRECTORY>/server/PxStat/appsettings.json_ on condition that _<ROOT_DIRECTORY>/server/PxStat/appsettings.Test.json_ exists.
+
+The second Copy tag copies the _<ROOT_DIRECTORY>/server/PxStat/log4net.Test.config_ to the _<ROOT_DIRECTORY>/server/PxStat/log4net.config_ on condition that _<ROOT_DIRECTORY>/server/PxStat/log4net.Test.config_ exists.
