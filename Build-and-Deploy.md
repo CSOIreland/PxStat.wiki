@@ -4,11 +4,10 @@ The build and deploy setup for the C# code has changed from version 5.7.x to 6.0
 
 When you build or deploy there is a dependency on the Solution configurations in Visual Studio.
 
-For example if you want to build Test, choose the Test Solution in Visual Studio and the Test build will be built in the 
-bin/Test/net6.0. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config.
-These files will contain the correct settings for the Test environment.
+For example if you want to build Test, choose the Test Solution in Visual Studion and the Test build will be built in the 
+<ROOT_DIRECTORY>/server/PxStat/bin/Test/net6.0(where <ROOT_DIRECTORY> is the root directory of the PxStat checkout. This build will have all of the configuration files needed to run the Test build. i.e. appSettings.json, log4net.xml and web.config. These files will contain the correct settings for the Test environment.
 
-The table shows the different build locations for the different environments based on their Solution configuration.
+The table shows the different build locations for the different environments based on their Solution configurations.
 
 | Environment | Solution configuration | Build Location |
 | :--- | :--- | :--- |
@@ -18,3 +17,14 @@ The table shows the different build locations for the different environments bas
 | Live | Live | bin/Live/net6.0 |
 | Test | Test | bin/Test/net6.0 |
 | UAT | UAT | bin/UAT/net6.0 |
+
+The build file to build to all the different environments is located at <ROOT_DIRECTORY>/server/PxStat/PxStat.csproj.
+
+This csproj file uses targets to copy or remove various configuration files to correctly build PxStat for the specific environment.
+For example, to build the Test environment the targets CopyTestAppSettings, RemoveAppSettings and RemoveConfig are used:
+
+`<Target Name="CopyTestAppSettings" AfterTargets="Build" Condition="'$(Configuration)'=='Test'">
+    <Message Text="Copying $(Outdir)appsettings.Test.json to $(Outdir)appsettings.json" />
+    <Copy SourceFiles="$(Outdir)appsettings.Test.json" DestinationFiles="$(Outdir)appsettings.json" Condition="Exists('$(Outdir)appsettings.Test.json')" />
+    <Copy SourceFiles="$(Outdir)log4net.Test.config" DestinationFiles="$(Outdir)log4net.config" Condition="Exists('$(Outdir)log4net.Test.config')" />
+  </Target>`
