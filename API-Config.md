@@ -8,7 +8,7 @@ Reads an API or APP configuration value.
 
 **Privilege :** `Administrator`
 
-**Method:** `PxStat.Data.Config_API.ReadAdmin`
+**Method:** `PxStat.Data.Config_API.ReadApi`
 
 **Parameters:**
 
