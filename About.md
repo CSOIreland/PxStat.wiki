@@ -19,6 +19,8 @@ Some of PxStat’s main features are:
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
 
 
+
+
 PxStat is designed to allow greater flexibility for End Users and consumers of data and management functionality for data owners and controllers. PxStat is a web-based application which makes it easy to deploy for owners and easy to use for all users. It is available on all modern browsers and can also be accessed via an API interface for streamlined use and automation. 
 
 End-Users can:
@@ -32,6 +34,7 @@ End-Users can:
 
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatMap_pic.png)
 
+![image](https://github.com/CSOIreland/PxStat/blob/master/population__labour_force.png)
 
 Data-Owners can manage the publication of their data through a Workflow:
  Workflow Management allows for: 
