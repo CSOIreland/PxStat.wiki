@@ -1,7 +1,7 @@
 PxStat is a Data Dissemination Management system. This means it provides many useful functions for data owners to provide managed access to their data by consumers while providing flexibility to comply with the often-conflicting priorities of open data, privacy control and business policy. PxStat has embraced an open approach to data and systems. PxStat is a free, open source, web-based software to encourage collaboration between statistical producers with support for integration with the PX Standard. PxStat is RDF and LOD (Linked Open Data) ready to enable achieving of "5 Star Linked Open Data". It is supportive of the Px standard international community, with easy import and production of Px dataset files.
 
 Some of PxStat’s main features are:
-  * [Global Code](Global-Code-Configuration)  
+  
 * 	It allows for the publishing of Statistics in several open data formats.
 * 	Its lightweight design provides a modern responsive and efficient web interface for human centred interaction on many different devices and browsers.
 * 	It allows for dividing of data by intuitive human user interaction to create custom tables, charts, and maps.
