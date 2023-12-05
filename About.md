@@ -16,6 +16,8 @@ Some of PxStat’s main features are:
 * 	Automation by API calls allow for repeatable results and automatic updates over different time periods in real-time as new data is published.
 * 	It provides an interface that reflects your own branding across charts, maps, and widgets.
 
+![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
+
 
 PxStat is designed to allow greater flexibility for End Users and consumers of data and management functionality for data owners and controllers. PxStat is a web-based application which makes it easy to deploy for owners and easy to use for all users. It is available on all modern browsers and can also be accessed via an API interface for streamlined use and automation. 
 
