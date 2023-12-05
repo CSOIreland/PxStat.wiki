@@ -6,7 +6,7 @@
 
 TortoiseGit is a Windows Shell Interface to Git and based on TortoiseSVN. It's open source and can fully be build with freely available software.
 
-* [Tortoise Git](https://tortoisegit.org/)
+* [Tortoise Git](https://tortoisegit.org/).
 * [Tortoise Git Download](https://tortoisegit.org/download/)
 
 The PxStat repository is available in GitHub at https://github.com/CSOIreland/PxStat.git.
