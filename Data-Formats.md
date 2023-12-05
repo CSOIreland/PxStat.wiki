@@ -19,7 +19,7 @@ apps or open data initiatives, that has been designed for all kinds of dissemina
 * The JSON-stat Javascript Toolkit (JJT): [The JSON-stat Javascript Toolkit (JJT).](https://github.com/badosa/JSON-stat)
 * JSON-stat Example: [JSON-stat Example.](https://json-stat.org/samples/oecd.json)    
 
- <details.>
+
 <summary><b>JSON-stat - Query Schema.</b></summary>
 
 This schema defines JSON-stat as a schema for how data may be queried.
