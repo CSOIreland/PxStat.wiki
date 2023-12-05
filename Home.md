@@ -19,4 +19,7 @@ Here you can find the following information about the system:
 * [Demo](Demo)  
   Guide for the Demo site. 
 
+* [About](About)  
+  About PxStat. 
+
 Please raise a [New Issue](https://github.com/CSOIreland/PxStat/issues/new/choose) if you have any queries about the documentation or the system.
