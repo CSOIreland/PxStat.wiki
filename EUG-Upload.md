@@ -2,11 +2,11 @@
 
 
 This entity provides a platform for to allows users to Upload and track files for Releases under the following headings:
-* Upload Data
-* Upload History
-* Copyrights
-* Allowed Languages
-* Allowed File Formats
+* Upload Data.
+* Upload History.
+* Copyrights.
+* Allowed Languages.
+* Allowed File Formats.
 
 ## Upload Data:
 * Allows a user to upload a px file to the database. 
