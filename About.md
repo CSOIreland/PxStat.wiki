@@ -30,6 +30,8 @@ End-Users can:
 * 	Subscribe to store favourite tables and sign up to status notifications.
 * 	Visualise data with charts and maps.
 
+![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatMap_pic.png)
+
 
 Data-Owners can manage the publication of their data through a Workflow:
  Workflow Management allows for: 
