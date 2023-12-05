@@ -17,6 +17,7 @@ Some of PxStat’s main features are:
 * 	It provides an interface that reflects your own branding across charts, maps, and widgets.
 
 * A Pie chart:
+
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
 
 
