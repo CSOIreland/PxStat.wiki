@@ -6,6 +6,7 @@ PxStat is RDF and LOD (Linked Open Data) ready to enable achieving of "5 Star Li
 
 
 ![image](https://user-images.githubusercontent.com/5030226/60879016-bfb9bd80-a238-11e9-9ce0-67c8ec328398.png)
+![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
 
 
 Some of PxStat’s main features are:
