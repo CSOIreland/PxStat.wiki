@@ -18,6 +18,8 @@ Some of PxStat’s main features are:
 
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
 
+![image](https://github.com/CSOIreland/PxStat/blob/master/population__labour_force.png)
+
 
 
 
@@ -36,7 +38,7 @@ End-Users can:
 
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatMap_pic.png)
 
-![image](https://github.com/CSOIreland/PxStat/blob/master/population__labour_force.png)
+
 
 Data-Owners can manage the publication of their data through a Workflow:
  Workflow Management allows for: 
