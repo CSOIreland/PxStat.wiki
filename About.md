@@ -16,8 +16,11 @@ Some of PxStat’s main features are:
 * 	Automation by API calls allow for repeatable results and automatic updates over different time periods in real-time as new data is published.
 * 	It provides an interface that reflects your own branding across charts, maps, and widgets.
 
+
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
 
+
+* A Column chart:
 ![image](https://github.com/CSOIreland/PxStat/blob/master/population__labour_force.png)
 
 
