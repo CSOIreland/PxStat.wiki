@@ -1,5 +1,4 @@
-PxStat is a Data Dissemination Management system. This means it provides many useful functions for data owners to provide managed access to their data by consumers while providing flexibility to comply with the often-conflicting priorities of open data, privacy control and business policy. 
-
+PxStat is a Data Dissemination Management system. This means it provides many useful functions for data owners to provide managed access to their data by consumers while providing flexibility to comply with the often-conflicting priorities of open data, privacy control and business policy.
 <br>
 PxStat has embraced an open approach to data and systems. PxStat is a free, open source, web-based software to encourage collaboration between statistical producers with support for integration with the PX Standard. 
 <br>
