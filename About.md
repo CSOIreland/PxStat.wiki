@@ -30,7 +30,7 @@ Data-Owners can manage the publication of their data through a Workflow:
 * 	Collaboration between different team members and roles at all stages.
 
 
-* 	The identifying and prevention of issues before going public with the data.
+* 	The identifying of and prevention of issues before going public with the data.
 * 	The addition of Maps to support geographical information.
 * 	Version control and the scheduling of releases in advance or publish immediately.
 * 	The Implementation of Embargo policies.
