@@ -14,7 +14,7 @@ This is the folder structure at the root level of the Client Code
 ### `/config`
 
 This folder contains the Client Code configuration files in JSON format.
-Please refer to the documentation about the [Client Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Client-Code-Configuration)
+Please refer to the documentation about the [Client Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Client-Code-Configuration).
 
 ### `/css`
 
