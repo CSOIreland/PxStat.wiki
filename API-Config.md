@@ -81,7 +81,7 @@ Reads an APP schema value.
 
 ## Create.
 
-Creates or updates an API or APP configuration value.
+Creates an API or APP configuration value.
 
 **Authentication:** `Windows` 
 
