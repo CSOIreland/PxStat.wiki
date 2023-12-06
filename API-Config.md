@@ -2,7 +2,7 @@
 
 ## ReadApi.
 
-Reads an API or APP configuration value.
+Reads an API configuration value.
 
 **Authentication:** `Windows` 
 
@@ -17,7 +17,6 @@ Reads an API or APP configuration value.
 | `version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
 | `type`|String |null  | The type of the configuration (API or APP). If null, the Type defaults to APP.|
 | `name`|String |null | The name of the configuration. If null, returns all of the configuration.|
-| `sensitive`|bool |false| The sensitive value of the configuration.|
 
 
 **Return:** `Array` [ `Object` ]
@@ -36,7 +35,7 @@ Reads an API or APP configuration value.
 
 **Privilege :** `Administrator` , `Moderator` , `Power User` 
 
-**Method:** `PxStat.Data.Config_API.Read`
+**Method:** `PxStat.Data.Config_API.ReadApp`
 
 **Parameters:**
 
@@ -83,6 +82,35 @@ Reads an APP schema value.
 ## Create.
 
 Creates or updates an API or APP configuration value.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Data.Config_API.Create`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| `version`|String |null  | The version of the configuration. If null, the Version defaults to the current version.|
+| `type`|String |null  | The type of the configuration (API or APP).v If null, the Type defaults to APP.|
+| `name`|String | | The name of the configuration.|
+| `value`|String | | The value of the configuration.|
+| `description`|String| null | The name of the configuration. If null, the Description defaults to a blank string.|
+| `sensitive`|bool| false| The sensitive value of the configuration.|
+
+**Return:** `Array` [ `Object` ]
+
+| Name | Type |  Description  |
+| :--- | :--- |  :--- | 
+|`Version`         |String | The current version.|  
+
+<hr>
+
+## Update.
+
+Updates an API or APP configuration value.
 
 **Authentication:** `Windows` 
 
