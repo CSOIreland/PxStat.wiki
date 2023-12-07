@@ -2,9 +2,9 @@
 
 
 This entity allows a user to search for Releases under the following headings:
-*  Latest Releases, 
-*  Browse
-*  Search
+*  Latest Releases.
+*  Browse.
+*  Search.
 
 ## Latest Releases:
 * This table by default displays all the latest releases. 
