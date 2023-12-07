@@ -3,10 +3,10 @@
 
 This entity allows users to view and edit Releases under the following headings :
 
-* Select
-* Work In Progress
-* Awaiting Response
-* Awaiting Sign-Off
+* Select.
+* Work In Progress.
+* Awaiting Response.
+* Awaiting Sign-Off.
 
 
 ## Select:
