@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) /[Database Deployment](Database Deployment) / [Summary](Database-Deployment)
+[Home](Home) / [Developer](Developer) /Database Deployment/ [Summary](Database-Deployment)
 
 **Database** PxStat Database Tier.
 
