@@ -4,5 +4,5 @@ This entity allows viewing of events logged by the applications.
 
 Records can be viewed by dates.
 
-Access is restricted to users with the following privileges.
+Access is restricted to users with the following privileges:
 * `Administrators`
