@@ -15,7 +15,7 @@ FYI, `ws` stands for Web-Service.
 
 ### Open Command Prompt and go to the `ws` folder created above.
 
-### Run the following code to create the `public `and `private `Hard Links / Directory Junctions
+### Run the following code to create the `public `and `private `Hard Links / Directory Junctions.
 `mklink /j private server`. 
 
 `mklink /j public server`.
