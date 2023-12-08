@@ -23,7 +23,7 @@ Reads data to the supplied Release Code. Data include "Corrected flag" ("status"
 
 <hr>
 
-## ReadAddition
+## ReadAddition.
 .
 Reads data to the supplied Release Code. Data include "Added flag" ("status") for each record.
 
