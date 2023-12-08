@@ -1,6 +1,6 @@
 [Home](Home) / [End User Guide](End-User-Guide) / [General Navigation](General-Navigation)
 
-# General Navigation
+# General Navigation.
 
 ### Search Bar:
 The search bar allows you to search for a Release by text and language.
