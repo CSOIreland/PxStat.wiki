@@ -26,7 +26,7 @@ Different powershell scripts are used depending on (a) if this is a new installa
 
 ### Database scripts for use by update.ps1. 
 
-* All scripts in the Drop folder
+* All scripts in the Drop folder.
 * All scripts in the Scripts folder between the previous version and the current version inclusive. These will be run sequentially by version.
 * All of the scripts for entities (see below).
 
