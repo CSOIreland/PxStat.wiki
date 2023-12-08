@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Account](API-Account)
 
-## Refresh
+## Refresh.
 
 Refreshes the static configuration after the config files have been modified externally
 
