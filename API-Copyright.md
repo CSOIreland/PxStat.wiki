@@ -49,7 +49,7 @@ Creates a new Copyright.
 
 <hr>
 
-## Update..
+## Update.
 
 Updates an existing copyright
 
