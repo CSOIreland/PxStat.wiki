@@ -106,7 +106,7 @@ These instructions must be followed for any *.json file that is to be added to t
 * Ensure that the type of the new item is System.String. Change it if necessary.
 * Go to Resources.Designer.cs. Ensure that the property declaration of the new item (a) returns a string and (b) uses the ResourceManager.GetString() method.
 
-&nbsp;
+
 ## Adding a new language to the API &ndash; general approach.
 You must complete the following steps to implement a new language.
 
@@ -117,7 +117,7 @@ You must complete the following steps to implement a new language.
 * Create a dictionary of word equivalence for singularization (i.e. a morphology database), stored as dictionary_[iso].json in \Resources\Internationalisation. This will be used in cases where singularization needs to search for equivalents. Where another singularization method is used (e.g. in the case of English), you must still create an empty version of this file.
 * Write a class called Keyword_[iso]. This must implement the IKeywordExtractor interface. While you must implement the functions of the interface, the workings of each function must depend on the rules of the specific language.
 
-&nbsp;
+
 ## Adding a new language to the API &ndash; Resource description.
 ### [iso].json.
 This is a translation of the general system messages for the application. These may either be returned to the user or recorded in logging. To create a version in the new language, save the existing English language version (en.json) as [iso].json. Then translate the values (not the keys!) to the new language.
