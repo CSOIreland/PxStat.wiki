@@ -1,14 +1,14 @@
-[Home](Home) / [Developer](Developer) / Server Tier / [Custom Attributes](Server-Custom-Attributes)
+[Home](Home) / [Developer](Developer) / Server Tier / [Custom Attributes](Server-Custom-Attributes.)
 
 A number of Custom Attributes have been defined in the CustomAttributes.cs file. These attributes give specific directions to some APIs, classes and methods. All of the attributes assume that the method in question extends one of the BaseTemplate classes. The attributes are listed below:
 
 ###  LowerCase.
 Applied to a DTO property. This means that any input to this field will be transformed to Lower Case by the Sanitizer. 
 
-###  UpperCase
+###  UpperCase.
 Applied to a DTO property. This means that any input to this field will be transformed to Upper Case by the Sanitizer. 
 
-### NoTrace
+### NoTrace.
 Applied to an API method. By default, all API calls are traced and recorded in the database. If this attribute is asserted then that method will not leave a trace.
 
 ### Analytic.
