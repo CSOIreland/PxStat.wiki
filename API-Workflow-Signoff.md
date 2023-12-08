@@ -55,4 +55,4 @@ Creates a Workflow Signoff. On approval, a Notification is sent to the Group and
 |CmmValue | String |  | Comment for Signoff|
 |CcnUsername |String  | System User  |System User |
 
-**Return:** String with value of `success` or error
+**Return:** String with value of `success` or error.
