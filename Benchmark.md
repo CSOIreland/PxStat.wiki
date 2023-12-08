@@ -13,7 +13,7 @@ The performance has been tested by using the open-source application [RESTful St
 * **Virtual** environment.
 * **Standard** requirements.
 
-### Normal Load Test
+### Normal Load Test.
 This stress-test simulate a kind of normal workload, with a hypothetical scenario of **100 Users** hitting continuously **every second** and fetching a selection of about **3,000 data-points** from a database containing about 200,000,000 data-points.
 
 **RESTful Stress** configuration:
@@ -33,7 +33,7 @@ The average response time is **283ms.** (0.28 seconds) with the **Cache Tier** `
 ![image](https://user-images.githubusercontent.com/53212047/83521103-a2d44b80-a4d6-11ea-9bc4-c5257fcdd751.png)
 
 
-### Heavy Load Test
+### Heavy Load Test.
 Considering the good capacity of the web server to deal with a high number of user-requests, this stress-test simulates a kind of heavy workload **increased of about 40 times** in the same hypothetical scenario of **100 Users** hitting continuously **every second** and fetching a selection of about **120,000 data-points** (40 times bigger) from a database containing about 200,000,000 data-points.
 
 **RESTful Stress** configuration:
