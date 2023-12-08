@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Email](API-Email)
 
-## GroupMessageCreate
+## GroupMessageCreate.
 
 Sends a message to all members of the Groups passed in via the parameters. If no group codes are passed in, then the message will be sent to all Groups.
 
