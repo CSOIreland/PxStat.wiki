@@ -1,6 +1,6 @@
 [Home](Home) / [Developer](Developer) / Client Tier / [Folder Structure](Client-Folder-Structure).
 
-This is the folder structure at the root level of the Client Code
+This is the folder structure at the root level of the Client Code:
 
 ### `root/`
 * /config
