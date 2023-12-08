@@ -1,15 +1,15 @@
 [Home](Home) / [Requirements](Requirements) / [Benchmark](Benchmark)
 
-### Benchmark
+### Benchmark.
 
 The benchmark aims to provide an insight about the performance of the APIs (Web Services) operating across **Server Tier**, **DB Tier** and **Cache Tier** all jointly assessed. Please note the **Client Tier** is not covered by the present stress test because it depends on the client's device/hardware/software.
 
 The performance has been tested by using the open-source application [RESTful Stress](https://github.com/maurobussini/restful-stress) and the results are are based on the following environment:
 
-#### [Architecture Requirements](Architecture)
+#### [Architecture Requirements](Architecture).
 * Infrastructure in **Configuration (B)**.
 
-#### [Hardware Requirements](Hardware-Requirements)
+#### [Hardware Requirements](Hardware-Requirements).
 * **Virtual** environment.
 * **Standard** requirements.
 
