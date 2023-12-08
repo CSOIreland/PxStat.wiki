@@ -35,5 +35,5 @@ Table of releases awaiting approval.
 
 Table of releases awaiting sign off. 
 
-## Access
+## Access.
 * `All Users`
