@@ -7,21 +7,21 @@ Different powershell scripts are used depending on (a) if this is a new installa
 
 ### Installation.
 
-* Use install.ps1 where we have access to the SQL client, otherwise use SqlScriptInstall.ps1
+* Use install.ps1 where we have access to the SQL client, otherwise use SqlScriptInstall.ps1.
 
 
 ### Update.
 
-* Use update.ps1 where we have access to the SQL client, otherwise use SqlScriptUpdate.ps1
+* Use update.ps1 where we have access to the SQL client, otherwise use SqlScriptUpdate.ps1.
 
 
  
 ### Database scripts for use by install.ps1. 
 
-* database.sql -  This will create the initial database without entities
+* database.sql -  This will create the initial database without entities.
 * datamodel.sql - This will define the database entities, tables, indexes, constraints. It will also load some minimum data.
-* login.sql - This creates a pxstat login for use by the C# application
-* msdb.sql - This assigns roles to the pxstat user
+* login.sql - This creates a pxstat login for use by the C# application.
+* msdb.sql - This assigns roles to the pxstat user.
 
 
 ### Database scripts for use by update.ps1. 
