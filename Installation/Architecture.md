@@ -2,7 +2,7 @@
 
 Here you can find information about the **Architecture**.
 
-### Multi-Tier Architecture
+### Multi-Tier Architecture.
 
 The core-system is based on a Four-Tier architecture:
 1. **Client.**
@@ -12,20 +12,20 @@ The core-system is based on a Four-Tier architecture:
 
 ![image](https://user-images.githubusercontent.com/5030226/60878652-ffcc7080-a237-11e9-8ddc-e15f973b14b2.png)
 
-### Client
+### Client.
 The Client tier provides the user's interface based on the [Bootstrap 4](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)) and [JQuery 3.x](https://en.wikipedia.org/wiki/JQuery) frameworks (`HTML5`/`Javascript`/`CSS`).
 
-### Server
+### Server.
 The Server tier powers the Web-Services (API) through `public `(anonymous) and `private `(authenticated) interfaces.
 The coding language adopted is [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) (aka C Sharp / .NET 4.7.2)
 
 _If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)._
 
-### Cache
+### Cache.
 The Cache tier enables the server-side caching, to speed up Web-Service requests against the Server tier, reduce the network traffic between the Server / DB tiers and scale down the workload on the DB tier.
 The technology behind is [MemCacheD](https://en.wikipedia.org/wiki/Memcached), available for both Linux and Windows.
 
-### DB
+### Database.
 The Database tier is based on **SQL Server 2016** (Standard Edition) or higher.
 This version (or higher) come shipped with the [Always Encrypted](https://docs.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-2016) feature to enable _Confidential Computing_.
 
