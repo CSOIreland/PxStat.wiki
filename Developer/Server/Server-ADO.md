@@ -1,4 +1,4 @@
-[Home](Home) / [Developer](Developer) / Server Tier / [ADO](Server-ADO)
+[Home](Home) / [Developer](Developer) / Server Tier / [ADO](Server-ADO).
 
  **ADO** (Active Data Object) definition.
 
