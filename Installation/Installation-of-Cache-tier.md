@@ -10,7 +10,7 @@ Please read the [Requirements](Installation-Requirements) first.
 
 ![download](https://user-images.githubusercontent.com/85613974/222177264-9dc542ba-cf2a-486a-b037-2d7734c82e22.png)
 
-### Extract the Zipped files to C:.
+### Extract the Zipped files to C:
 
 ![memcache](https://user-images.githubusercontent.com/85613974/222178796-c3ecf215-b7e3-4e43-a640-0a4e31fce5ce.png)
 
