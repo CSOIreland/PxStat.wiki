@@ -1,6 +1,6 @@
 [Home](Home) / [API](API) / [Channel](API-Subscription-Channel)
 
-## Read
+## Read.
 
 Read all of the available subscription channels. If the ChnCode parameter is supplied then only that channel will be returned, otherwise all channels are returned
 
