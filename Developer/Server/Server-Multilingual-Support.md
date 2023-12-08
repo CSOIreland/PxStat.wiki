@@ -43,7 +43,7 @@ General rules for Keywords:
 * Place the DLL into the folder at \server\PxStat\Resources\Internationalisation\LanguagePlugins
 * Configure the language settings in the server.config file as outlined in the next section
 
-### Language configuration settings
+### Language configuration settings.
 The config.server file is found at \server\PxStat\Resources\Config\config.server.json
 An live example of language settings is shown below. In this case there are two languages in the system, English and Gaeilge. A default is also included but will not be normally accessed by the application because is-live is shown as false. The default language will substitute itself for any language that does not have a defined plugin.
 ```csharp
