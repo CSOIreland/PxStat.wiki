@@ -15,7 +15,7 @@ By default, the `config.json` contains the configuration parameters for the Deve
 Each deployment environment has a specific version of the `config.json` file, named after their environment (`.test`, `.UAT`, `.live`).
 During deployment, simply replace the `config.json` with the relevant file. 
 
-###  URL 
+###  URL.
 * `url.application`.
 The base URL of the application with a trailing slash.
 
