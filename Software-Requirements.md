@@ -2,7 +2,7 @@
 
 The following are the minimum software requirements for each Tier.
 
-### Client tier
+### Client tier.
 The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and can technically run on any Operating System and Web Server. The present documentation is based on a Microsoft environment:
 
 * **Windows Server 2012 R2 Standard** (or higher).
@@ -11,7 +11,7 @@ The Client tier is based on Web technologies (HTML5, JS, CSS etc...) and can tec
 
 **N.B.** It is recommended to have an **SSL Certificate** for the system to run over **HTTPS**.
  
-### Server tier
+### Server tier.
 
 The Server tier requires a .NET Framework which is Microsoft native.
 The .NET Framework is available on Linux too, please check out the [Mono-Project](https://www.mono-project.com).
@@ -24,7 +24,7 @@ The present documentation is based on a Microsoft environment:
 
 **N.B.** It is recommended to have an **SSL Certificate** for the system to run over **HTTPS**.
 
-### Cache tier (optional)
+### Cache tier (optional).
 
 The Cache tier is based on the popular [MemCacheD](https://memcached.org) solution. 
 This is a free and open source, high-performance, distributed memory object caching system.
@@ -38,7 +38,7 @@ The present documentation is based on:
 
 **N.B.** The NSSM is recommended in order to run MemCacheD as a Service.
 
-### DB tier 
+### Database tier.
 
 The Database tier is based on the **SQL server** solution and the present documentation is based on a Microsoft environment:
 * **SQL Server 2016 (Standard Edition)** (or higher). 
