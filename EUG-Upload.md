@@ -8,22 +8,22 @@ This entity provides a platform for to allows users to Upload and track files fo
 * Allowed Languages.
 * Allowed File Formats.
 
-## Upload Data:
+## Upload Data.
 * Allows a user to upload a px file to the database. 
 
 **N.B.** The px file must be assigned to a group. 
 
-## Upload History:
+## Upload History.
 Table showing the status of files uploaded to the database.
 
-## Copyrights:
+## Copyrights.
 List of allowed copyright owners.
 
-## Allowed Languages:
+## Allowed Languages.
 List of allowed languages.
 
-## Allowed File Formats:
+## Allowed File Formats.
 List of allowed file formats. 
 
-## Access
+## Access.
 * `All Users`
