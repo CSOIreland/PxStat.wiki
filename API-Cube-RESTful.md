@@ -3,7 +3,7 @@
 
 This page contains the RESTful versions of the Cube methods. For the JSON-RPC methods, please go to the [JSON-RPC page](API-Cube) for Cube.
 
-## ReadCollection
+## ReadCollection.
 
 Returns a Collection of JsonStat items. Please refer to JSON-stat documentation for a full explanation of the structure: https://json-stat.org/format/.
 
