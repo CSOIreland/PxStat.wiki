@@ -9,7 +9,7 @@ The PxAPIvi interface uses a REST-like endpoint to return data and metadata. Thi
 * Current data tables for a Product.
 * Metadata for a table.
 * Data for a table. This will require a query object being passed, as a Query Definition . The query will filter the data to be returned. Data requested in the formats "csv" and "xlsx" will be pivoted on the time dimension by default. This data may be pivoted on any of the other dimensions by specifying it in the url.
-
+.
 ## Request url.
 
 The format of the Request url is as follows:
