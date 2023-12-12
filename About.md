@@ -26,7 +26,7 @@ A Column chart:
 
 A Line chart:
 
-![image](https://github.com/CSOIreland/PxStat/blob/master/Line Chart.png)
+![image](https://github.com/CSOIreland/PxStat/blob/master/Line%20Chart.png)
 
 
 
