@@ -29,7 +29,7 @@ The Json format follows the JSON-Stat schema. Please refer to the JSON-stat docu
         "link": {
             "item": [
                 {
-extension: {
+"extension": {
 copyright: {
 name: "Central Statistics Office, Ireland",
 code: "CSO",
