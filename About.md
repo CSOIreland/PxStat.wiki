@@ -24,6 +24,8 @@ A Pie chart:
 A Column chart:
 ![image](https://github.com/CSOIreland/PxStat/blob/master/population__labour_force.png)
 
+A Line chart:
+
 
 
 
