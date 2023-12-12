@@ -28,7 +28,10 @@ A Line chart:
 
 ![image](https://github.com/CSOIreland/PxStat/blob/master/Line%20Chart.png)
 
+A Polar Chart:
 
+
+![image](https://github.com/CSOIreland/PxStat/blob/master/Polar%20Chart.png)
 
 
 
