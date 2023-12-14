@@ -31,20 +31,20 @@ Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/:
 ```json
 
 [
-{
-id: "11",
-type: "l",
-text: "Business Expenditure on Research and Development"
-},
-{
-id: "4",
-type: "l",
-text: "Census 2016"
-},
-{
-id: "7",
-type: "l",
-text: "jcsubject"
+             {
+              "id": "11",
+              "type": "l",
+              "text": "Business Expenditure on Research and Development"
+              },
+              {
+              "id": "4",
+              "type": "l",
+              "text": "Census 2016"
+              },
+              {
+              "id": "7",
+              "type": "l",
+              "text": "jcsubject"
 },
 {
 id: "8",
