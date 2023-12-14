@@ -45,22 +45,22 @@ Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/:
               "id": "7",
               "type": "l",
               "text": "jcsubject"
-},
-{
-id: "8",
-type: "l",
-text: "LMNEW"
-},
-{
-id: "3",
-type: "l",
-text: "Prices"
-},
-{
-id: "2",
-type: "l",
-text: "RPSubject"
-}
+              },
+              {
+              "id": "8",
+              "type": "l",
+              "text": "LMNEW"
+              },
+              {
+              "id": "3",
+              "type": "l",
+              "text": "Prices"
+              },
+              {
+              "id": "2",
+              "type": "l",
+              "text": "RPSubject"
+              }
 ]
 
 ```
@@ -80,26 +80,26 @@ The call shown below will return a list of valid live Products for a given Subje
 Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4:
 ```json
 [
-{
-id: "C2016P3",
-type: "l",
-text: "Profile 3 - An Age Profile of Ireland"
-},
-{
-id: "CODE2",
-type: "l",
-text: "Profile 1 - Housing in Ireland"
-},
-{
-id: "CODE3",
-type: "l",
-text: "Profile 1 - Housing in Ireland"
-},
-{
-id: "CP1HII",
-type: "l",
-text: "Profile 1 - Housing in Ireland"
-}
+              {
+               "id": "C2016P3",
+               "type": "l",
+               "text": "Profile 3 - An Age Profile of Ireland"
+               },
+               {
+               "id": "CODE2",
+               "type": "l",
+               "text": "Profile 1 - Housing in Ireland"
+               },
+               {
+               "id": "CODE3",
+               "type: "l",
+               "text": "Profile 1 - Housing in Ireland"
+               },
+               {
+              "id": "CP1HII",
+              "type": "l",
+              "text": "Profile 1 - Housing in Ireland"
+              }
 ]
 ```
 **Product:**
@@ -118,36 +118,36 @@ The call shown below will return a list of live tables for a given Product.
 Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3
 ```json
 [
-{
-id: "E3002ENOnly",
-type: "t",
-text: "Population 2011 to 2016"
-},
-{
-id: "CENSUS2",
-type: "t",
-text: "Population by local gov districts"
-},
-{
-id: "AHM04",
-type: "t",
-text: "Agricultural Input and Output Price Indices (Base 2015=100)"
-},
-{
-id: "AHM04DR123",
-type: "t",
-text: "Agricultural Input and Output Price Indices (Base 2015=100)"
-},
-{
-id: "LIAMTESTFNA08",
-type: "t",
-text: "Foreign Nationals in Employment (Number)"
-},
-{
-id: "LIAMTESTPEC18",
-type: "t",
-text: "Projected Annual Births"
-}
+                 {
+                  "id": "E3002ENOnly",
+                  "type": "t",
+                  "text": "Population 2011 to 2016"
+                  },
+                  {
+                  "id": "CENSUS2",
+                  "type": "t",
+                  "text": "Population by local gov districts"
+                  },
+                  {
+                  "id": "AHM04",
+                  "type": "t",
+                  "text": "Agricultural Input and Output Price Indices (Base 2015=100)"
+                  },
+                  {
+                  "id": "AHM04DR123",
+                  "type": "t",
+                  "text": "Agricultural Input and Output Price Indices (Base 2015=100)"
+                  },
+                  {
+                   "id": "LIAMTESTFNA08",
+                   "type": "t",
+                   "text": "Foreign Nationals in Employment (Number)"
+                   },
+                   {
+                   "id": "LIAMTESTPEC18",
+                   "type": "t",
+                   "text": "Projected Annual Births"
+                   }
 ]
 ```
 
@@ -167,12 +167,12 @@ The call shown below will return the metadata for a table.
 
 Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02.
 ```json
-{
-title: "Greenhouse Gas Emissions",
-variables: [
-{
-code: "Statistic",
-text: "Greenhouse Gas Emissions",
+            {
+             "title": "Greenhouse Gas Emissions",
+             "variables": [
+             {
+             "code": "Statistic",
+             "text": "Greenhouse Gas Emissions",
 values: [
 "EAA09C1",
 "EAA09C2",
