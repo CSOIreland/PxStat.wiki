@@ -42,32 +42,32 @@ The Json format follows the JSON-Stat schema. Please refer to the JSON-stat docu
                     },
                     "matrix": "SAPTHM4TBL4"
                     },
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/2.0/en",
-label: "Families by age of youngest child",
-link: {
-alternate: [
-{
-type: "text/csv",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/CSV/1.0/en"
-},
-{
-type: "application/json",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/1.0/en"
-},
-{
-type: "text/plain",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/PX/2013/en"
-},
-{
-type: "application/base64",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/XLSX/2007/en"
-}
-]
-},
-updated: "2020-01-22T14:54:39.680Z"
-},
-{
-extension: {
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/2.0/en",
+                    "label": "Families by age of youngest child",
+                    "link": {
+                    "alternate": [
+                    {
+                    "type": "text/csv",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/CSV/1.0/en"
+                    },
+                    {
+                    "type": "application/json",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/1.0/en"
+                    },
+                    {
+                    "type": "text/plain",
+                    "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/PX/2013/en"
+                    },
+                   {
+                   "type": "application/base64",
+                   "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/XLSX/2007/en"
+                   }
+                   ]
+                   },
+                   "updated": "2020-01-22T14:54:39.680Z"
+                   },
+                   {
+                   "extension": {
 copyright: {
 name: "Central Statistics Office, Ireland",
 code: "CSO",
