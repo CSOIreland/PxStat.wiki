@@ -68,46 +68,46 @@ The Json format follows the JSON-Stat schema. Please refer to the JSON-stat docu
                    },
                    {
                    "extension": {
-copyright: {
-name: "Central Statistics Office, Ireland",
-code: "CSO",
-href: "https://www.cso.ie"
-},
-exceptional: true,
-language: {
-code: "en",
-name: "English"
-},
-matrix: "SAPTHM4TBL6"
-},
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/2.0/en",
-label: "Females aged 20 years or over by number of children born",
-link: {
-alternate: [
-{
-type: "text/csv",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/CSV/1.0/en"
-},
-{
-type: "application/json",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/1.0/en"
-},
-{
-type: "text/plain",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/PX/2013/en"
-},
-{
-type: "application/base64",
-href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/XLSX/2007/en"
-}
-]
-},
-updated: "2020-01-23T9:36:48.480Z"
-}
-            ]
-        },
-        "version": "2.0"
-    },
+                   "copyright": {
+                   "name": "Central Statistics Office, Ireland",
+                   "code": "CSO",
+                   "href": "https://www.cso.ie"
+                   },
+                   "exceptional": true,
+                   "language": {
+                   "code": "en",
+                   "name": "English"
+                   },
+                   "matrix": "SAPTHM4TBL6"
+                   },
+                   "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/2.0/en",
+                   "label": "Females aged 20 years or over by number of children born",
+                   "link": {
+                   "alternate": [
+                   {
+                   "type": "text/csv",
+                   "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/CSV/1.0/en"
+                   },
+                   {
+                   "type": "application/json",
+                   "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/JSON-stat/1.0/en"
+                   },
+                   {
+                   "type": "text/plain",
+                   "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/PX/2013/en"
+                   },
+                   {
+                   "type": "application/base64",
+                   "href": "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL6/XLSX/2007/en"
+                   }
+                   ]
+                   },
+                   "updated": "2020-01-23T9:36:48.480Z"
+                   }
+                   ]
+                   },
+                   "version": "2.0"
+                   },
     "id": "2"
 }
 ```
