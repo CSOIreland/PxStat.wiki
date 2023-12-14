@@ -34,14 +34,14 @@ The Json format follows the JSON-Stat schema. Please refer to the JSON-stat docu
                         "name": "Central Statistics Office, Ireland",
                         "code": "CSO",
                         "href": "https://www.cso.ie"
-},
-exceptional: true,
-language: {
-code: "en",
-name: "English"
-},
-matrix: "SAPTHM4TBL4"
-},
+                        },
+                    "exceptional": true,
+                    "language": {
+                    "code": "en",
+                    "name": "English"
+                    },
+                    "matrix": "SAPTHM4TBL4"
+                    },
 href: "https://dev-ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAPTHM4TBL4/JSON-stat/2.0/en",
 label: "Families by age of youngest child",
 link: {
