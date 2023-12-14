@@ -92,7 +92,7 @@ Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4:
                },
                {
                "id": "CODE3",
-               "type: "l",
+               "type": "l",
                "text": "Profile 1 - Housing in Ireland"
                },
                {
