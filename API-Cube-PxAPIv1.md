@@ -201,7 +201,7 @@ Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02.
              "2016",
              "2017"
              ],
-             valueTexts: [
+             "valueTexts": [
              "2009",
              "2010",
              "2011",
@@ -246,27 +246,27 @@ Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02.
              "Chemicals and chemical products (20)",
              "Basic pharmaceutical products and preparations (21)",
              "Computer, electronic and optical products (26)",
-"Electrical equipment (27)",
-"Machinery and equipment n.e.c. (28)",
-"Electricity, gas, steam and air conditioning supply (35)",
-"Agriculture, forestry and fishing (01 to 03)",
-"Mining and quarrying (05 to 09)",
-"Industries and construction (05 to 43)",
-"Food products, beverages and tobacco (10 to 12)",
-"Textiles, wearing apparel and leather products (13 to 15)",
-"Wood, paper, printing and reproduction of recorded media (16 to 18)",
-"Rubber and plastic products, other non-metallic mineral products (22,23)",
-"Basic metals and fabricated metal products (24,25)",
-"Transport equipment (29,30)",
-"Furniture, and other manufacturing, repair and installation of machinery and equipment (31 to 33)",
-"Water supply; sewerage, waste management and remediation activities (36 to 39)",
-"Construction (41 to 43)",
-"Services (45 to 96)",
-"Households",
-"Total emissions"
-],
-elimination: false
-}
+             "Electrical equipment (27)",
+             "Machinery and equipment n.e.c. (28)",
+             "Electricity, gas, steam and air conditioning supply (35)",
+             "Agriculture, forestry and fishing (01 to 03)",
+             "Mining and quarrying (05 to 09)",
+             "Industries and construction (05 to 43)",
+             "Food products, beverages and tobacco (10 to 12)",
+             "Textiles, wearing apparel and leather products (13 to 15)",
+             "Wood, paper, printing and reproduction of recorded media (16 to 18)",
+             "Rubber and plastic products, other non-metallic mineral products (22,23)",
+             "Basic metals and fabricated metal products (24,25)",
+             "Transport equipment (29,30)",
+             "Furniture, and other manufacturing, repair and installation of machinery and equipment (31 to 33)",
+             "Water supply; sewerage, waste management and remediation activities (36 to 39)",
+             "Construction (41 to 43)",
+             "Services (45 to 96)",
+             "Households",
+             "Total emissions"
+             ],
+             "elimination": false
+             }
 ]
 }
 
