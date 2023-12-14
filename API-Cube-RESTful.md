@@ -31,9 +31,9 @@ The Json format follows the JSON-Stat schema. Please refer to the JSON-stat docu
                 {
                     "extension": {
                     "copyright": {
-name: "Central Statistics Office, Ireland",
-code: "CSO",
-href: "https://www.cso.ie"
+                        "name": "Central Statistics Office, Ireland",
+                        "code": "CSO",
+                        "href": "https://www.cso.ie"
 },
 exceptional: true,
 language: {
