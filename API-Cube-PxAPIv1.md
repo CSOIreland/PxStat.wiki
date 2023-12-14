@@ -173,79 +173,79 @@ Output example for /api.restful/PxStat.Data.Cube_API.PxAPIv1/en/4/C2016P3/TSA02.
              {
              "code": "Statistic",
              "text": "Greenhouse Gas Emissions",
-values: [
-"EAA09C1",
-"EAA09C2",
-"EAA09C3",
-"EAA09C4"
-],
-valueTexts: [
-"Greenhouse Gas Emissions (CO2, N2O, CH4, HFC, PFC, SF6)",
-"Carbon Dioxide (CO2) Emissions",
-"Nitrous Oxide (N2O) Emissions",
-"Methane (CH4) Emissions"
-],
-elimination: false
-},
-{
-code: "TLIST(A1)",
-text: "Year",
-values: [
-"2009",
-"2010",
-"2011",
-"2012",
-"2013",
-"2014",
-"2015",
-"2016",
-"2017"
-],
-valueTexts: [
-"2009",
-"2010",
-"2011",
-"2012",
-"2013",
-"2014",
-"2015",
-"2016",
-"2017"
-],
-elimination: false
-},
-{
-code: "C02597V03821",
-text: "Sector NACE Rev 2",
-values: [
-"19",
-"20",
-"21",
-"26",
-"27",
-"28",
-"35",
-"V0100",
-"V0800",
-"V1505",
-"V1900",
-"V2400",
-"V2715",
-"V3430",
-"V3500",
-"V3700",
-"V3920",
-"V3945",
-"V3960",
-"V39845",
-"ZXD100",
-"ZXD200"
-],
-valueTexts: [
-"Coke and refined petroleum products (19)",
-"Chemicals and chemical products (20)",
-"Basic pharmaceutical products and preparations (21)",
-"Computer, electronic and optical products (26)",
+             "values": [
+             "EAA09C1",
+             "EAA09C2",
+             "EAA09C3",
+             "EAA09C4"
+             ],
+             "valueTexts": [
+             "Greenhouse Gas Emissions (CO2, N2O, CH4, HFC, PFC, SF6)",
+             "Carbon Dioxide (CO2) Emissions",
+             "Nitrous Oxide (N2O) Emissions",
+             "Methane (CH4) Emissions"
+             ],
+             "elimination": false
+             },
+             {
+             "code": "TLIST(A1)",
+             "text": "Year",
+             "values": [
+             "2009",
+             "2010",
+             "2011",
+             "2012",
+             "2013",
+             "2014",
+             "2015",
+             "2016",
+             "2017"
+             ],
+             valueTexts: [
+             "2009",
+             "2010",
+             "2011",
+             "2012",
+             "2013",
+             "2014",
+             "2015",
+             "2016",
+             "2017"
+             ],
+             "elimination": false
+             },
+             {
+             "code": "C02597V03821",
+             "text": "Sector NACE Rev 2",
+             "values": [
+             "19",
+             "20",
+             "21",
+             "26",
+             "27",
+             "28",
+             "35",
+             "V0100",
+             "V0800",
+             "V1505",
+             "V1900",
+             "V2400",
+             "V2715",
+             "V3430",
+             "V3500",
+             "V3700",
+             "V3920",
+             "V3945",
+             "V3960",
+             "V39845",
+             "ZXD100",
+             "ZXD200"
+             ],
+             "valueTexts": [
+             "Coke and refined petroleum products (19)",
+             "Chemicals and chemical products (20)",
+             "Basic pharmaceutical products and preparations (21)",
+             "Computer, electronic and optical products (26)",
 "Electrical equipment (27)",
 "Machinery and equipment n.e.c. (28)",
 "Electricity, gas, steam and air conditioning supply (35)",
