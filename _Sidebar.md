@@ -41,7 +41,6 @@
   * [Home](Configuration)
   * [Client Code](Client-Code-Configuration)  
   * [Server Code](Server-Code-Configuration)  
-  * [Server Code - Original](Server-Code-Configuration) 
   * [Global Code](Global-Code-Configuration)  
 </details>
  
