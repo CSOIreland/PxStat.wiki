@@ -1,5 +1,3 @@
-Original 2
-
 [Home](Home) / [Configuration](Configuration) / [Server Code](Server-Code-Configuration) 
 
 ## How to configure and customise the Server Interface.
