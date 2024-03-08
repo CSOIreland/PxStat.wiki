@@ -2,8 +2,9 @@
 
 ## How to configure and customise the Server Interface.
 
-#### Link to original Server Configuration Settings..
-[API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC).
+#### Link to original Server Configuration Settings:
+[Server Code Configuration Original](https://github.com/CSOIreland/PxStat/wiki/Server-Code-Configuration-Original).
+
 
 The Server configuration is stored and managed under the **Server Tier**.
 
