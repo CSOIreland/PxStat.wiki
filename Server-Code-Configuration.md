@@ -2,9 +2,6 @@
 
 ## How to configure and customise the Server Interface.
 
-#### API - JSONRPC.
-Link to the Original Server Configuration details  [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC).
-
 The Server configuration is stored and managed under the **Server Tier**.
 
 ### `/Static.config`.
