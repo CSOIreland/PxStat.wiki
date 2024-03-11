@@ -36,33 +36,33 @@ A static item is retrieved in code by the following call example:
 |APP_CSV_MIMETYPE||
 |APP_SALSA||
 |APP_FORMAT_DOWNLOAD_NAME||
-|APP_FORMAT_UPLOAD_NAME|The name used for the UPLOAD action|
-|APP_PX_FREQUENCY_CODES|The list of codes allowed for the FREQUENCY dimension|
-|APP_CSV_DIVIDER|The divider string used for csv outputs|
-|APP_CSV_STATISTIC| The heading for a Statistic in a csv output|
-|APP_CSV_VALUE|The heading for a Value in a csv output|
-|APP_CSV_UNIT|The heading for a Unit in a csv output|
-|APP_PX_DEFAULT_CHARSET|When creating a PX file, the default value for "CHARSET"|
-|APP_PX_MULTILINE_CHAR_LIMIT|For certain lines in a PX file, the maximum length before the text overflows to the next line|
-|APP_PX_DATE_TIME_FORMAT|The date/time format on a PX file|
-|APP_PX_TRUE|The PX equivalent of true|
-|APP_PX_FALSE|The PX equivalent of false|
-|APP_PX_DEFAULT_UNITS|In the PX document the default value for "UNITS" if no other value exists|
-|APP_PX_TITLE_BY|In the PX document the default separator for "TITLE" value|
-|APP_JSON_STAT_QUERY|The value of the identifier for a JSON-stat query|
-|APP_JSON_STAT_QUERY_VERSION|The version of the JSON-stat query schema|
-|APP_REGEX_EMAIL|Regex for an email address|
-|APP_REGEX_URL|Regex for a web address|
-|APP_REGEX_ALPHA|Regex for standard letters|
-|APP_REGEX_ALPHA_NUMERIC|Regex for standard letters and numbers|
-|APP_REGEX_MASKED_IP|Regex for ip address|
-|APP_REGEX_NO_WHITESPACE|Regex to flag whitespaces|
-|APP_BUILD_REGEX_FORBIDDEN_CHARS|Regex to flag named characters|
-|APP_LANGUAGE_CULTURE|Regex for ISO Culture values e.g. "fr-CH"|
-|APP_CACHE_READ_ATTRIBUTE|The custom attribute for reading the cache if it exists|
-|APP_CACHE_FLUSH_ATTRIBUTE|The custom attribute for storing the cache after reading|
-|APP_COOKIELINK_RELEASE|string value for release when calling a dataset from a url|
-|APP_COOKIELINK_TABLE|string value for table when calling a collection from a url|
+|APP_FORMAT_UPLOAD_NAME||
+|APP_PX_FREQUENCY_CODES||
+|APP_CSV_DIVIDER||
+|APP_CSV_STATISTIC||
+|APP_CSV_VALUE||
+|APP_CSV_UNIT||
+|APP_PX_DEFAULT_CHARSET||
+|APP_PX_MULTILINE_CHAR_LIMIT||
+|APP_PX_DATE_TIME_FORMAT||
+|APP_PX_TRUE||
+|APP_PX_FALSE||
+|APP_PX_DEFAULT_UNITS||
+|APP_PX_TITLE_BY||
+|APP_JSON_STAT_QUERY||
+|APP_JSON_STAT_QUERY_VERSION||
+|APP_REGEX_EMAIL||
+|APP_REGEX_URL||
+|APP_REGEX_ALPHA||
+|APP_REGEX_ALPHA_NUMERIC||
+|APP_REGEX_MASKED_IP||
+|APP_REGEX_NO_WHITESPACE||
+|APP_BUILD_REGEX_FORBIDDEN_CHARS||
+|APP_LANGUAGE_CULTURE||
+|APP_CACHE_READ_ATTRIBUTE||
+|APP_CACHE_FLUSH_ATTRIBUTE||
+|APP_COOKIELINK_RELEASE||
+|APP_COOKIELINK_TABLE||
 
 
 ### `/Resources/Config/config.server.json`.This configuration is liable to change during runtime and it is stored as a JSON object.
