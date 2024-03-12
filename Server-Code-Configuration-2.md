@@ -17,21 +17,21 @@ A static item is retrieved in code by the following call example:
 
 | Configuration item| Description |
 | :--- | :--- | 
-|API_FIREBASE_ENABLED || 
-|API_FIREBASE_APP_NAME || 
-|API_FIREBASE_SALSA ||
+|API_FIREBASE_ENABLED | | 
+|API_FIREBASE_APP_NAME | | 
+|API_FIREBASE_SALSA | |
 |API_EMAIL_ENABLED |EMAIL - MAIL - Switch on [TRUE] or off [FALSE] the Email service|
-|API_EMAIL_MAIL-ENABLED |EMAIL - MAIL - NoReply email address|
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
+|API_EMAIL_MAIL-NOREPLY |EMAIL - MAIL - NoReply email address|
+|API_EMAIL_MAIL_SENDER |EMAIL - MAIL - Sender email address|
+|API_EMAIL_SMTP_SERVER |EMAIL - SMTP - Server IP address|
+|API_EMAIL_SMTP_PORT |EMAIL - SMTP - Port number|
+|API_EMAIL_SMTP_AUTHENTICATION |EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the authentication|
+|API_EMAIL_SMTP_USERNAME | |
+|API_EMAIL_SMTP_PASSWORD |EMAIL - SMTP - Set the Password if authentication is required|
+|API_EMAIL_SMTP_SSL |EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the SSL|
+|API_EMAIL_DATETIME_MASK |EMAIL - TEMPLATE - Datetime Mask|
+| API_RECAPTCHA_PRIVATE_KEY|ReCAPTCHA - Private Key |
+| API_RECAPTCHA_URL|ReCAPTCHA - URL |
 | ||
 | ||
 | ||
