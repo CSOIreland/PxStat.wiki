@@ -13,15 +13,15 @@ The Server configuration is stored and managed under the **Server Tier**.
 The `Static.config` file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
 A static item is retrieved in code by the following call example:
-`Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME").
+`Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME").?????????
 
 | Configuration item| Description |
 | :--- | :--- | 
-| || 
-| || 
-| ||
-| ||
-| ||
+|API_FIREBASE_ENABLED || 
+|API_FIREBASE_APP_NAME || 
+|API_FIREBASE_SALSA ||
+|API_EMAIL_ENABLED |EMAIL - MAIL - Switch on [TRUE] or off [FALSE] the Email service|
+|API_EMAIL_MAIL-ENABLED |EMAIL - MAIL - NoReply email address|
 | ||
 | ||
 | ||
