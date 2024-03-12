@@ -51,18 +51,12 @@ A static item is retrieved in code by the following call example:
 |API_FIREBASE_CREDENTIAL ||
 |API_FIREBASE_PATH ||
 |API_AD_CONNECTION |Base query for OpenAD Ldap query|
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
+|API_AD_QUERY_FILTER |Filter for AD Ldap query|
+|API_AD_BLACKLIST_OUS |Blacklist of Organisational Units for AD|
+|API_TRACE_ENABLED||
+|API_TRACE_RECORD_IP ||
+|API_TRACE_RECORD_IP ||
+
 
 
 ### `/Resources/Config/config.server.json`.This configuration is liable to change during runtime and it is stored as a JSON object.
