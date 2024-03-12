@@ -37,20 +37,20 @@ A static item is retrieved in code by the following call example:
 |API_AD_PATH|Active Directory - Path |
 |API_AD_USERNAME|Active Directory - Username|
 |API_AD_PASSWORD |Active Directory - Password|
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
-| ||
+|API_AD_CUSTOM_PROPERTIES |Active Directory - Custom Properties (comas separated, case sensitive)|
+|API_MASK_PARAMETERS ||
+|API_AUTHENTICATION_TYPE |API - Windows Authentication [ANONYMOUS, WINDOWS, ANY]|
+|API_STATELESS |API - Stateless [TRUE, FALSE]|
+|API_SUCCESS |API - Success response (case sensitive)|
+|API_SESSION_COOKIE |API - Session Cookie (case sensitive)|
+|API_RESOURCE_I18N_DIRECTORY ||
+|API_ADO_DB_CONNECTION_TYPE ||
+|API_ADO_DB_AD_DOMAIN ||
+|API_ADO_DB_AD_CONNECTION_USERNAME ||
+|API_ADO_DB_AD_CONNECTION_PASSWORD ||
+|API_FIREBASE_CREDENTIAL ||
+|API_FIREBASE_PATH ||
+|API_AD_CONNECTION |Base query for OpenAD Ldap query|
 | ||
 | ||
 | ||
