@@ -30,13 +30,13 @@ A static item is retrieved in code by the following call example:
 |API_EMAIL_SMTP_PASSWORD |EMAIL - SMTP - Set the Password if authentication is required|
 |API_EMAIL_SMTP_SSL |EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the SSL|
 |API_EMAIL_DATETIME_MASK |EMAIL - TEMPLATE - Datetime Mask|
-| API_RECAPTCHA_PRIVATE_KEY|ReCAPTCHA - Private Key |
-| API_RECAPTCHA_URL|ReCAPTCHA - URL |
-| ||
-| ||
-| ||
-| ||
-| ||
+|API_RECAPTCHA_PRIVATE_KEY|ReCAPTCHA - Private Key |
+|API_RECAPTCHA_URL|ReCAPTCHA - URL |
+|API_RECAPTCHA_ENABLED |ReCAPTCHA - Switch on [TRUE] or off [FALSE] the ReCaptcha|
+|API_AD_DOMAIN |Active Directory - Domain|
+|API_AD_PATH|Active Directory - Path |
+|API_AD_USERNAME|Active Directory - Username|
+|API_AD_PASSWORD |Active Directory - Password|
 | ||
 | ||
 | ||
