@@ -55,7 +55,7 @@ A static item is retrieved in code by the following call example:
 |API_AD_BLACKLIST_OUS |Blacklist of Organisational Units for AD|
 |API_TRACE_ENABLED||
 |API_TRACE_RECORD_IP ||
-|API_TRACE_RECORD_IP ||
+
 
 
 
