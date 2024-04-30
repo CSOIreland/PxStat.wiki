@@ -64,7 +64,7 @@ A static item is retrieved in code by the following call example:
       [API_KEY]
       ,[API_DESCRIPTION]
 
-  FROM [pxstat.net.dev].[dbo].[TS_API_SETTING]
+  FROM [pxstat.net.dev].[dbo].[TS_API_SETTING] ###### values in table last 4 for firebase,server,client and json.
 ### `/Resources/Config/config.server.json`.This configuration is liable to change during runtime and it is stored as a JSON object.
 
 In order to immediately implement any configuration changes from these files, you must call the `PxStat.Security.Configuration_API.Refresh` API after making and saving the changes.
