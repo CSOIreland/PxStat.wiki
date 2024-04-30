@@ -2,7 +2,8 @@
 
 ### How to update the Database to the [Latest Release](https://github.com/CSOIreland/PxStat/releases).
 
-#### Link to the original Server Configuration Settings: [Server Code Original Configuration - .NET Framework 4.7.2](https://github.com/CSOIreland/PxStat/wiki/Update-Database). 
+#### Link to the original Instructions for updating the Database: [Updating the Database]
+(https://github.com/CSOIreland/PxStat/wiki/Update-Database). 
 
 
    
