@@ -39,6 +39,7 @@ A static item is retrieved in code by the following call example:
 |API_AD_PASSWORD |Active Directory - Password|
 |API_AD_CUSTOM_PROPERTIES |Active Directory - Custom Properties (comas separated, case sensitive)|
 |API_MASK_PARAMETERS ||
+|API_JSONRPC_MASK_PARAMETERS ||
 |API_AUTHENTICATION_TYPE |API - Windows Authentication [ANONYMOUS, WINDOWS, ANY]|
 |API_STATELESS |API - Stateless [TRUE, FALSE]|
 |API_SUCCESS |API - Success response (case sensitive)|
