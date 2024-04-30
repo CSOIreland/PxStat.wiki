@@ -81,12 +81,32 @@ A config item is returned in code by the following example:
 |search.synonym-multiplier|Search weighting for synonyms of search terms. A higher number will result in a higher score when a synonym of a search term is found.|Int|
 |subscription.query-threshold|The maximum number of queries a subscriber can save(default = 1000)|Integer|
 
-### `There is no web.config file anymore. This has been replaced by the appSettings.json file. `.
+### `There is no web.config file anymore.` 
+`This has been replaced by the appSettings.json file. `.
 
 
-#### `The appsettings.json file entries listed as below:
+#### `The appsettings.json file entries are listed below:
 
   * #### IIS - Compilation & Worker limit.
+
+{
+  "Blocked_Requests": null,
+  "API_Config": {
+    "version": null,
+    "API_MAINTENANCE": false,
+    "Settings_Type": "DB",
+    "API_TRACE_ENABLED": false,
+    "API_TRACE_RECORD_IP": false
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+
+
+
 
 ```xml
 <configuration>
