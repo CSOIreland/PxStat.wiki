@@ -81,16 +81,10 @@ A config item is returned in code by the following example:
 |search.synonym-multiplier|Search weighting for synonyms of search terms. A higher number will result in a higher score when a synonym of a search term is found.|Int|
 |subscription.query-threshold|The maximum number of queries a subscriber can save(default = 1000)|Integer|
 
-### `/web.config`.
-
-Each deployment environment has a specific `Web.config` file:
-* `Web.config` - Development environment  (Debug).
-* `Web.Live.config` - Production environment  (Live).
-* `Web.Test.config` - Test environment  (Test).
-* `Web.UATconfig` - UAT environment  (UAT).
+### `There is no web.config file anymore. This has been replaced by the appSettings.json file. `.
 
 
-#### `\PxStat\Web.config` entries listed as below:
+#### `The appsettings.json file entries listed as below:
 
   * #### IIS - Compilation & Worker limit.
 
