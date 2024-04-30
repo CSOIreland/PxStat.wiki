@@ -102,6 +102,88 @@ A config item is returned in code by the following example:
       "Microsoft.AspNetCore": "Warning"
     }
   },
+  "Log4NetCore": {
+    "Log4NetConfigFileName": "log4net.config"
+  },
+  "APP_Config": {
+    "version": null,
+    "Settings_Type": "DB",
+    "enabled": true
+  },
+  "API_SETTINGS": {
+    "JSONRPC": {
+      "allowed": true,
+      "verb": [ "GET", "POST" ]
+    },
+    "RESTFUL": {
+      "allowed": true,
+      "verb": [ "GET", "POST", "HEAD" ]
+    },
+    "STATIC": {
+      "allowed": true,
+      "verb": [ "GET", "POST" ]
+    }
+  },
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Integrated Security=true;Server=10.7.4.41;Initial Catalog=pxstat.net.dev;Persist Security Info=False;Column Encryption Setting=enabled;TrustServerCertificate=True"
+  },
+  "ADOSettings": {
+    "API_ADO_DEFAULT_CONNECTION": "DefaultConnection",
+    "API_PERFORMANCE_DATABASE": "DefaultConnection",
+    "API_TRACE_DATABASE": "DefaultConnection",
+    "API_ADO_EXECUTION_TIMEOUT": 3600,
+    "API_ADO_BULKCOPY_TIMEOUT": 3600,
+    "API_ADO_BULKCOPY_BATCHSIZE": 4999,
+    "API_DATABASE_TRACE_ENABLED": false
+  },
+  "APIPerformanceSettings": {
+    "API_PERFORMANCE_ENABLED": false
+  },
+  "CacheSettings": {
+    "API_MEMCACHED_SALSA": "apd_test3",
+    "API_MEMCACHED_MAX_VALIDITY": "2592000",
+    "API_MEMCACHED_MAX_SIZE": "128",
+    "API_MEMCACHED_ENABLED": true,
+    "API_CACHE_TRACE_ENABLED": false
+  },
+  "enyimMemcached": {
+    "Servers": [
+      {
+        "Address": "10.7.2.22",
+        "Port": 11211
+      }
+    ],
+    "socketPool": {
+      "minPoolSize": "5",
+      "maxPoolSize": "25",
+      "connectionTimeout": "00:00:15",
+      "receiveTimeout": "00:00:15",
+      "deadTimeout": "00:00:15",
+      "queueTimeout": "00:00:00.150"
+    }
+  },
+  "LanguageResource": {
+    "languages": [
+      {
+        "ISO": "en",
+        "NAME": "English",
+        "PLUGIN_LOCATION": "PxStat\\bin\\net6.0\\PxLanguagePlugin.en.dll",
+        "NAMESPACE_CLASS": "PxLanguagePlugin.en.Language",
+        "IS_LIVE": true,
+        "TRANSLATION_URL": "https://cdn.jsdelivr.net/gh/CSOIreland/PxLanguagePlugins@dff9187/server/src/en/PxLanguagePlugin/Resources/language.json"
+      },
+      {
+        "ISO": "ga",
+        "NAME": "Gaeilge",
+        "PLUGIN_LOCATION": "PxStat\\bin\\net6.0\\PxLanguagePlugin.ga.dll",
+        "NAMESPACE_CLASS": "PxLanguagePlugin.ga.Language",
+        "IS_LIVE": true,
+        "TRANSLATION_URL": "https://cdn.jsdelivr.net/gh/CSOIreland/PxLanguagePlugins@dff9187/server/src/ga/PxLanguagePlugin/Resources/language.json"
+      }
+    ]
+  }
+}
 ```
 
 
