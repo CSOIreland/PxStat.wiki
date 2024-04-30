@@ -82,7 +82,7 @@ A config item is returned in code by the following example:
 |subscription.query-threshold|The maximum number of queries a subscriber can save(default = 1000)|Integer|
 
 ### `There is no web.config file anymore.` 
-`This has been replaced by the appSettings.json file. `
+This has been replaced by the appSettings.json file. 
 
 
 `The appsettings.json file entries are listed below:`
