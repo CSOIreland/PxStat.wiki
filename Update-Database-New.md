@@ -16,7 +16,10 @@ Updating the Database is very straight forward.
 
 
 Please enter the database server name or ip address
+
 Please enter the database name
+
+
 Please enter a database user name (with at least dbo privilege). If your are using a Windows account, just press Enter to skip this.
 Please enter the path to your database folder, e.g \"C:\\Development\\6.0.0\\db\
 Please enter the version of pxstat from which you are upgrading
