@@ -34,38 +34,51 @@ Updating the Database is very straight forward.
 
   This is the development folder for version 6.0.0
 
-* Please enter the version of pxstat from which you are upgrading
+* Please enter the version of pxstat from which you are upgrading.
+  For each version since the version you enter, the version sql script will be run.
 
 * Do you wish to run a full database upgrade?
 
+  All db programming entities ( e.g. stored procs, types, etc) will be dropped and replaced with the current versions.
+
 * Do you wish to create an API config from the web config?
+
+  In v6.0.0 the API settings that were in web.config must now be written to the database instead. This step will do that.
 
 * Please enter the path of the web.config file from which you wish to read, e.g. C:\\PxStat\\web.config
 
+  Please ensure that this is the OLDER web.config, i.e. th one at the version from which you are upgrading.
+
 * Do you wish to create a Firebase Key API config entry from a Firebase.json file?
+
+  In v6.0.0, the Firebase key is held in the API settings. This step moves the data from the source file to the database entry.
 
 * Do you wish to create an APP config on the database?
 
-* Getting config details. When you have finished entering configurations, just press enter and the application..
+  Answer No if they have been created earlier.
+
+* Getting config details. When you have finished entering configurations, just press enter and the application.
+
+  Answer No if they have been created earlier.
 
 * Do you wish to update the appsettings.json file from the web.config?
 
+  Answer No if they have been created earlier.
+
 * Please create a suitable Memcached salsa for this environment.
+
 
 * Do you wish to create the log4Net.config from the web.config
 
+  Answer No if they have been created earlier.
+
 * Do you wish to create an IIS web.config file from the web.config.
+
+  Answer No if they have been created earlier.
 
 * Do you wish to run all of the json config upgrade scripts after the chosen version to the current version of the API config?
 
-* Ensure new web.config is in the Visual Studio project.
+  Because there are additional API settings apart from the ones in the old web.config, a json file is used to pre-configure each of these. 
 
-* Ensure the new appsettings.json is in the Visual Studio project.
+  This file will be in the migration folder of the db folder.
 
-* Amend the appsettings.json connection string for an AD user.
-
-* Ensure new log4net.config file is in the Visual Studio project.
-
-* Amend the log4net.config file connection string for an AD user.
-
-* Build the project.
