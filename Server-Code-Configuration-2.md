@@ -60,7 +60,7 @@ A static item is retrieved in code by the following call example:
 
 
 ####  REPLACE  WITH DETAILS FROM TABLE 
-###### last values in table  for firebase,server,client and json. 
+###### last values in table  for firebase,server,client and json.    FirebaseKey.json, config.global.json etc..
    SELECT DISTINCT 
       [API_KEY]
       ,[API_DESCRIPTION]
