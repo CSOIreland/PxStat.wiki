@@ -13,13 +13,19 @@
 
 Updating the Database is very straight forward. 
 
+* Please   supply a valid PxStat admin username. Your app config changes will be shown   against this name :
+  Additions to the   config need an admin name for auditing purposes
 
+* Please enter the database server name or ip address :
+  This is the machine name or ip address of the server that runs the db
+  
 
-* Please enter the database server name or ip address
+* Please enter the database name:
+  The SQL Server DB name, e.g. pxstat.test
 
-* Please enter the database name
 
 * Please enter a database user name (with at least dbo privilege). If your are using a Windows account, just press Enter to skip this.
+  If you enter a name, you must entner a password. Otherwise it is assumed you have AD rights to the database
 
 * Please enter the path to your database folder, e.g \"C:\\Development\\6.0.0\\db\
 
