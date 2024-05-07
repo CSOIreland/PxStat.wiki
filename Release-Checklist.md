@@ -46,6 +46,7 @@ const C_APP_VERSION = "X.Y.Z";
 - [ ] Diff (merge where appropriate) the following **Client** files:
  * `client\index.html` (Pay attention to retain the _white label_ Favicons)
  * `client\Web.config`
+ * `client\js\env\app.env.js`
 - [ ] Diff (merge where appropriate) the following **Server** files:
  * `server\Web.config` 
  * `server\Web.Test.config` 
