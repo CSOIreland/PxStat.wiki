@@ -16,6 +16,7 @@ Some of PxStat’s main features are:
 * 	Automation by API calls allow for repeatable results and automatic updates over different time periods in real-time as new data is published.
 * 	It provides an interface that reflects your own branding across charts, maps, and widgets.
 
+Some Chart Examples - 
 A Pie chart:
 
 ![Pie Chart](https://github.com/CSOIreland/PxStat/assets/44837351/0f3a6e02-7aeb-4487-962f-a8773b9e9ef4)
