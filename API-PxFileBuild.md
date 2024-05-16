@@ -574,7 +574,6 @@ Update a px file by release code. New data for a period(s) may be added or data 
 |`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
 |`MtrOfficialFlag`  | boolean || Indicates if this is an Official Statistic|
 |`CprCode`  | String || Copyright code (where it needs to be amended)|
-|`MtrCode`  | String|| Matrix code (where it needs to be amended)|
 |`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
 
 **Dimension:**  [Object]
@@ -635,7 +634,6 @@ Example Parameters - Details
         "FrqCodeTimeval": "TLIST(Q1)",
         "MtrOfficialFlag": true,
         "CprCode":"CSO",
-        "MtrCode":"SPQ23x",
         "Dimension": [
             {
                 "LngIsoCode": "en",
