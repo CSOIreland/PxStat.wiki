@@ -616,7 +616,6 @@ Update a px file by release code. New data for a period(s) may be added or data 
 | _Statistic Code_  | String  | |The value corresponding to _Statistic Code_ |
 | _Frequency Code_  | String  | |The value corresponding to _Frequency Code_|
 | _Classification Code_  | String  | |The variable value corresponding to _Classification Code_ for this data point|
-|`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
 
 The Classification Code entry will be repeated for each Classification in the Matrix
 
