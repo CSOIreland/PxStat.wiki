@@ -9,11 +9,7 @@
 <br>
 The Server configuration is stored and managed under the **Server Tier**.
 
-### `/Static.config`.
-The `Static.config` file contains the non-changing configuration items for the server application. It is expected that these items are not liable to require amendment during runtime.
 
-A static item is retrieved in code by the following call example:
-`Utility.GetCustomConfig("APP_CONFIG_ITEM_NAME").?????????
 
 | Configuration item| Description |
 | :--- | :--- | 
