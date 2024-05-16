@@ -31,8 +31,6 @@ A Line chart:
 A Polar Chart:
 
 
-![image](https://github.com/CSOIreland/PxStat/blob/master/Polar%20Chart.png)
-
 ![Polar Chart](https://github.com/CSOIreland/PxStat/assets/44837351/219a2693-640f-4f57-98f7-472d6620e8fd)
 
 
