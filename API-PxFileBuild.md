@@ -594,6 +594,50 @@ Example Parameters - Details
 
 <hr>
 
+## ReadTemplateByRelease
+
+
+Reads a CSV template by release code to allow the front end to create an array of Data objects (see Update)
+
+
+Validate Period for Matrix Properties
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.Build_API.ReadTemplateByRelease`
+
+**Parameters:**  
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode`  | Integer| |Release code|
+|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+
+
+**Example Parameters:**
+
+
+Example Parameters - Details
+
+
+```json
+{
+    	"RlsCode": 83,
+        "FrqValueTimeval": "Quarter",
+        "FrqCodeTimeval": "TLIST(Q1)"
+    }
+```
+
+
+**Return:**  CSV Template object
+
+
+
+<hr>
+
 ## Read
 
 
