@@ -893,8 +893,3 @@ Example Parameters - Details
 ```
 
 **Return:**  CSV Template object
-
-<hr>
-
- 
-<hr>
