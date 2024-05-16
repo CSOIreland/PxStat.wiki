@@ -550,6 +550,223 @@ Validations for Data array:
 Note - These validations will not result in the request being refused. Invalid items in the data array will be ignored and the response report will show them as not updated.
 <hr>
 
+## UpdateByRelease
+
+
+UpdateByRelease- Details
+
+
+Update a px file by release code. New data for a period(s) may be added or data for existing periods may be updated. Other properties may be updated as outlined below.
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.Build_API.UpdateByRelease`
+
+**Parameters:**  [Object] 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode`  | Integer| |Release code|
+|`format`  | String  || "px" or "json"|
+|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`MtrOfficialFlag`  | boolean || Indicates if this is an Official Statistic|
+|`CprCode`  | String || Copyright code (where it needs to be amended)|
+|`MtrCode`  | String|| Matrix code (where it needs to be amended)|
+|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
+
+**Dimension:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode`  | String  | |Language ISO Code |
+|`MtrTitle`  | String  | |Matrix Title |
+|`MtrNote`  | String  | |Notes |
+|`Classification`  | Classification Object array | |Classification objects (see below)|
+|`Frequency`  | Frequency Object | |Frequency Object(see below) |
+|`StatisticLabel`  | String  | |Label for statistics |
+
+
+**Frequency:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`FrqValue`  | String  | |Statistic Code |
+|`Period`  | Object Array| |List of Period objects (see below)|
+
+**Period:**  [Object] . If any of the Data pertains to new periods, then those periods must be described below.
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrdCode`  | String  | |Period Code |
+|`PrdValue`  | String  | |Period Name|
+
+**Classification:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`ClsCode`  | String  | |Classification Code |
+|`ClsGeoUrl`  | String  | |Classification Geo url |
+
+**Data:**  [Object array] Note - Each item represents an individual data point that is being added/amended. Each data point will have one statistic and one time period and one or more classifications. The number of items in the object will therefore depend on the number of classifications in the matrix. 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+| _Statistic Code_  | String  | |The value corresponding to _Statistic Code_ |
+| _Frequency Code_  | String  | |The value corresponding to _Frequency Code_|
+| _Classification Code_  | String  | |The variable value corresponding to _Classification Code_ for this data point|
+|`Signature`  | String  | |The output from the validation process - see PxStat.Build.Build_API.Validate|
+
+The Classification Code entry will be repeated for each Classification in the Matrix
+
+**Example Parameters:**
+
+
+Example Parameters - Details
+
+
+```json
+ {
+        "RlsCode": 83,
+        "format": "px",
+        "FrqValueTimeval": "Quarter",
+        "FrqCodeTimeval": "TLIST(Q1)",
+        "MtrOfficialFlag": true,
+        "CprCode":"CSO",
+        "MtrCode":"SPQ23x",
+        "Dimension": [
+            {
+                "LngIsoCode": "en",
+                "MtrTitle": "This is the amended title",
+                "MtrNote": "This is a new test note",
+                "StatisticLabel": "StatisticXXX",
+                "Frequency": {
+                    "FrqValue": "3month",
+                    "Period": [
+                        {
+                            "PrdCode": "2013Q3",
+                            "PrdValue": "2013Q3en"
+                        }
+                    ]
+                },
+                "Classification": [
+                    {
+                        "ClsCode": "SPSPORT",
+                        "ClsGeoUrl": "https://cdn.cso.ie/client/2.0.0/map/en/ie_nuts2.json"
+                    },
+                    {
+                        "ClsCode": "CNJOBS",
+                        "ClsGeoUrl": null
+                    }
+                ]
+            }
+        ],
+        "Data": [
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "2",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "02",
+                "VALUE": "1.1"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "02",
+                "VALUE": "3.3"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "03",
+                "VALUE": "4.4"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "2",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "03",
+                "VALUE": "5.5"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "03",
+                "VALUE": "6.6"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "04",
+                "VALUE": "7.7"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "2",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "04",
+                "VALUE": "7.8"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "02",
+                "VALUE": "11.1"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q3",
+                "SPSPORT": "04",
+                "VALUE": "77.9"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "1",
+                "TLIST(Q1)": "2013Q2",
+                "SPSPORT": "02",
+                "VALUE": "11.3"
+            },
+            {
+                "STATISTIC": "29797791",
+                "CNJOBS": "3",
+                "TLIST(Q1)": "2013Q2",
+                "SPSPORT": "04",
+                "VALUE": "77.3"
+            }
+        ]
+    }
+```
+
+
+**Return:** String with value of `success`
+
+**Validation Rules**
+
+* Period codes must not be duplicated
+* Languages must be unique in each dimension parameter
+* Requested format must be a valid format configured in the system
+* Any dimension codes must not equal "value" or "unit"
+* The signature field must correspond to the signature returned for a validation of the same px file
+
+Validations for Data array:
+
+* Each data object must contain a value
+* Each data object must contain a statistic
+* Each data object must contain a period
+* Each data object must contain a variable for each classification 
+
+Note - These validations will not result in the request being refused. Invalid items in the data array will be ignored and the response report will show them as not updated.
+
+<hr>
+
 ## ReadTemplate
 
 
