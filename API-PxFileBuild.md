@@ -812,7 +812,7 @@ Example Parameters - Details
 ## ReadTemplateByRelease
 
 
-Reads a CSV template by release code to allow the front end to create an array of Data objects (see Update)
+Reads a CSV template, by release code, to allow the front end to create an array of Data objects (see Update)
 
 
 Validate Period for Matrix Properties
@@ -840,10 +840,10 @@ Example Parameters - Details
 
 ```json
 {
-    	"RlsCode": 83,
-        "FrqValueTimeval": "Quarter",
-        "FrqCodeTimeval": "TLIST(Q1)"
-    }
+   "RlsCode": 83,
+   "FrqValueTimeval": "Quarter",
+   "FrqCodeTimeval": "TLIST(Q1)"
+}
 ```
 
 
@@ -1077,11 +1077,11 @@ Example Parameters - Details
 
 ```json
 {
-	"jsonrpc": "2.0",
-	"method": "PxStat.Build.Build_API.ReadDataset",
-	"params": {
+  "jsonrpc": "2.0",
+  "method": "PxStat.Build.Build_API.ReadDataset",
+  "params": {
   "RlsCode": 83,
- "FrqCodeTimeval": null,
+  "FrqCodeTimeval": null,
   "FrqValueTimeval": null,
   "Labels" : true,
   "Dimension": [
