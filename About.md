@@ -27,6 +27,7 @@ A Column chart:
 A Line chart:
 
 ![image](https://github.com/CSOIreland/PxStat/blob/master/Line%20Chart.png)
+![Line Chart](https://github.com/CSOIreland/PxStat/assets/44837351/3379ca8f-5570-4a9e-a26c-5ce798c12520)
 
 A Polar Chart:
 
