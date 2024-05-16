@@ -20,6 +20,8 @@ A Pie chart:
 
 ![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatChart_pic.png)
 
+![Pie Chart](https://github.com/CSOIreland/PxStat/assets/44837351/0f3a6e02-7aeb-4487-962f-a8773b9e9ef4)
+
 
 A Column chart:
 ![Column chart](https://github.com/CSOIreland/PxStat/assets/44837351/2021a191-7088-4f98-939b-5cf6bb69e94d)
