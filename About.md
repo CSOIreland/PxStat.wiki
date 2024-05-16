@@ -56,7 +56,6 @@ End-Users can:
 * 	Subscribe to store favourite tables and sign up to status notifications.
 * 	Visualise data with charts and maps.
 
-![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatMap_pic.png)
 
 
 ![PxStatMap_pic](https://github.com/CSOIreland/PxStat/assets/44837351/3b36351d-59fb-4a69-95e5-f6caf4f45602)
