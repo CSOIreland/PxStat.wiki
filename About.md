@@ -4,8 +4,6 @@ PxStat has embraced an open approach to data and systems. PxStat is a free, open
 
 PxStat is RDF and LOD (Linked Open Data) ready to enable achieving of "5 Star Linked Open Data". It is supportive of the Px standard international community, with easy import and production of Px dataset files.
 
-![image](https://github.com/CSOIreland/PxStat/blob/master/PxStatData_pic.png)
-
 
 ![PxStatData_pic](https://github.com/CSOIreland/PxStat/assets/44837351/1b9b9538-0711-48d8-8d1c-b183a10c9c69)
 
