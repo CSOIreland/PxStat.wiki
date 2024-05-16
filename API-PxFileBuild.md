@@ -818,3 +818,88 @@ Example Parameters - Details
 
  
 <hr>
+
+## ReadDatasetByRelease
+
+
+Reads a CSV template, by release code, to allow the front end to create an array of Data objects (see Update). This template will include all of the dimensions required for the existing periods (with their values) and new periods (with empty data). This enables users to fill in the template with the required values prior to update. 
+
+
+
+**Authentication:** `Windows` 
+
+**Privilege :** `Administrator` , `Moderator` , `Power User` 
+
+**Method:** `PxStat.Build.Build_API.ReadDatasetByRelease`
+
+**Parameters:**  
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`RlsCode`  | Integer| |Release code|
+|`FrqValueTimeval`  | String  || Where there is no TIMEVAL in the px file, this indicates which dimension is for time|
+|`FrqCodeTimeval`  | String || Where there is no TIMEVAL in the px file, this indicates the Frequency Code. Must conform to TIMEVAL in https://www.scb.se/globalassets/vara-tjanster/px-programmen/px-file_format_specification_2013.pdf|
+|`Labels`  | Boolean| |Indicates whether or not we want to see column headers on the returned csv file|
+|`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
+
+
+**Dimension:**  [Object]
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`LngIsoCode`  | String  | |Language ISO Code |
+|`Frequency`  | Frequency Object | |Frequency Object(see below) |
+
+**Period:**  [Object] . If the data is to be limited to certain periods then these periods must be listed below.
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`PrdCode`  | String  | |Period Code |
+|`PrdValue`  | String  | |Period Name|
+
+
+**Example Parameters:**
+
+
+Example Parameters - Details
+
+
+```json
+{
+	"jsonrpc": "2.0",
+	"method": "PxStat.Build.Build_API.ReadDataset",
+	"params": {
+  "RlsCode": 83,
+ "FrqCodeTimeval": null,
+  "FrqValueTimeval": null,
+  "Labels" : true,
+  "Dimension": [
+    {
+      "LngIsoCode": "en",
+
+      "Frequency": {
+        "FrqValue": "Year",
+        "Period": [
+          {
+            "PrdCode": "2020M06",
+            "PrdValue": "2020M06"
+          },
+          {
+            "PrdCode": "2020M07",
+            "PrdValue": "2020M07"
+          }
+        ]
+      }
+    }
+  ]
+}
+}
+
+**Return:**  CSV Template object
+
+
+
+<hr>
+
+ 
+<hr>
