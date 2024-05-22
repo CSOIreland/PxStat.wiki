@@ -56,6 +56,117 @@ The Classification Code entry will be repeated for each Classification in the Ma
 **Example Parameters:**
 
 
+Example Parameters - Details.
+
+
+```json
+{
+	"jsonrpc": "2.0",
+	"method": "PxStat.Build.Build_API.UpdatePublish",
+	"params": {
+		"MtrCode": "MIM04",
+		"WrqDatetime": "2024-05-22T12:40",
+		"Dimension": [
+			{
+				"LngIsoCode": "en",
+				"MtrNote": "This is a note",
+				"Frequency": {
+					"Period": [
+						{
+							"PrdCode": "2021M01",
+							"PrdValue": "2021M01"
+						}
+					]
+				}
+			}
+		],
+		"Data": [
+			[
+				"NACE2",
+				"STATISTIC",
+				"TLIST(M1)",
+				"VALUE"
+			],
+			[
+				"10",
+				"MIM04C01",
+				"2020M99",
+				"114.4"
+			],
+			[
+				"10",
+				"MIM04C01",
+				"2021M01",
+				"11"
+			],
+			[
+				"10",
+				"MIM04C02",
+				"2020M99",
+				"77"
+			],
+			[
+				"10",
+				"MIM04C02",
+				"2021M01",
+				"22"
+			],
+			[
+				"101",
+				"MIM04C01",
+				"2020M99",
+				"112.1"
+			],
+			[
+				"101",
+				"MIM04C01",
+				"2021M01",
+				"33"
+			],
+			[
+				"101",
+				"MIM04C02",
+				"2020M99",
+				"100.8"
+			],
+			[
+				"101",
+				"MIM04C02",
+				"2021M01",
+				"44"
+			],
+			[
+				"105",
+				"MIM04C01",
+				"2020M99",
+				"151.1"
+			],
+			[
+				"105",
+				"MIM04C01",
+				"2021M01",
+				"55"
+			],
+			[
+				"105",
+				"MIM04C02",
+				"2020M99",
+				"157.7"
+			],
+			[
+				"105",
+				"MIM04C02",
+				"2021M01",
+				"66"
+			]
+		]
+	},
+	"id": 225426639
+}
+```
+
+
+
 
 
 **Return:** success.
