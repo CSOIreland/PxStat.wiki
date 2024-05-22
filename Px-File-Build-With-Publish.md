@@ -1,6 +1,6 @@
-## ReadAmendment.
+## UpdatePublish.
 
-Reads data to the supplied Release Code. Data include "Corrected flag" ("status") for each record.
+Updates an existing live dataset, creates a new Release and submits that release for a Workflow. The starting point of the Workflow depends on the User privileges for Workflow fast track. This will be set at config.global at workflow.fastrack.
 
 **Authentication:** `Token based` 
 
