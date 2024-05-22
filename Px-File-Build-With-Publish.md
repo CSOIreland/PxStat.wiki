@@ -170,3 +170,33 @@ Example Parameters - Details.
 
 
 **Return:** success.
+
+**Error handling:** 
+Errors will be returned as a JSON-RPC object. An example is shown below:
+```json
+{
+    "jsonrpc": "2.0",
+    "error": {
+        "code": -32099,
+        "message": "Application error",
+        "data": [
+            {
+                "PropertyName": "MtrCode",
+                "ErrorMessage": "Matrix code must not be empty",
+                "AttemptedValue": "",
+                "CustomState": null,
+                "Severity": 0,
+                "ErrorCode": "LengthValidator",
+                "FormattedMessagePlaceholderValues": {
+                    "MinLength": 1,
+                    "MaxLength": 20,
+                    "TotalLength": 0,
+                    "PropertyName": "Mtr Code",
+                    "PropertyValue": ""
+                }
+            }
+        ]
+    },
+    "id": "225426639"
+}
+```
