@@ -3,6 +3,13 @@
 Updates an existing live dataset, creates a new Release and submits that release for a Workflow. The starting point of the Workflow depends on the User privileges for Workflow fast track. This will be set at config.global at workflow.fastrack.
 
 **Authentication:** `Token based` 
+To call this API you must either be currently logged in as an Active Directory user and be able to send you Windows NTLM identity to the web server or else, you may use your own subscription token along with your AD identity. In the latter case, these must be transferred as request headers as shown below:
+| Name |  Description  |
+| :--- | :--- | 
+|`ccnusername`  | Windows Identity| 
+|`aprtoken`  | Access key| 
+
+Furthermore, you may only call this from subnets on the server whitelist
 
 **Privilege :** `Administrator` ,  `Power User` 
 
