@@ -20,7 +20,7 @@ Furthermore, you may only call this from subnets on the server whitelist
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`MtrCode`  | String  | |Matrix code of an existing live dataset|
-|`WrqDatetime`  | Date/Time|| yyyy-MM-ddThh:mm:ss|
+|`WrqDatetime`  | Date/Time|| Release date and time. Format is yyyy-MM-ddThh:mm:ss|
 |`Dimension`  | Array [Object] || There will be one dimension per language in the px file|
 
 **Dimension:**  [Object]
