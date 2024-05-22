@@ -31,6 +31,8 @@ Here you can find the following information about the **API**.
 * #### Px Build.
    
   * [Px File Build](https://github.com/PC-Axis/PXStat/wiki/API-PxFileBuild)
+  * [Px Build with Publish](https://github.com/CSOIreland/PxStat/wiki/Px-File-Build-With-Publish)
+ 
 
 <hr>
 
