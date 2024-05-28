@@ -33,6 +33,9 @@ Change eventually the version number to the one you downloaded.
 ![runnssm3](https://user-images.githubusercontent.com/5030226/60880473-a36b5000-a23b-11e9-8639-d98ebcad6a62.png)
 
 
+#### Memcache Installation Settings: [Memcache Installation](https://github.com/CSOIreland/PxStat/wiki/Memcache-Setup). 
+
+
 
 
 
