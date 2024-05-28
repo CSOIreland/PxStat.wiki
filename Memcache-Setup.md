@@ -63,6 +63,4 @@ Signal handled: Interrupt.
 C:\Users\********\memcached\1.6.12\libevent-2.1\x64>memcached.exe -A -e D:\backup
 [restart] no metadata save file, starting with a clean cache
 
-I think the issue may be here as I would not expect to restart with a clean cache.
 
-When I run the telent session again and type the get mykey command it does not find the data value.
