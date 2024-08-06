@@ -54,7 +54,10 @@ const C_APP_VERSION = "X.Y.Z";
  * `server\appsettings.json`
  * `server\appsettings.Test.json`
  * `server\appsettings.Live.json`
- * **N.B.** Double-check the above `Web.*.config` and `appsettings.*.json` to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
+ * `server\log4net.json`
+ * `server\log4net.Test.json`
+ * `server\log4net.Live.json`
+ * **N.B.** Double-check the above files to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
 - [ ] Diff (merge where appropriate) the following **UnitTest** files:
  * `server\PxStatCore.Test\appsettings.json`
  * **N.B.** Double-check the above `appsettings.json` to ensure that all sensitive information have been stripped/anonymised (_i.e. usernames, passwords, IP addresses, etc..._)
