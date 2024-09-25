@@ -13,13 +13,11 @@ The core-system is based on a Four-Tier architecture:
 ![image](https://user-images.githubusercontent.com/5030226/60878652-ffcc7080-a237-11e9-8ddc-e15f973b14b2.png)
 
 ### Client.
-The Client tier provides the user's interface based on the [Bootstrap 4](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)) and [JQuery 3.x](https://en.wikipedia.org/wiki/JQuery) frameworks (`HTML5`/`Javascript`/`CSS`).
+The Client tier provides the user's interface based on the [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)) and [JQuery](https://en.wikipedia.org/wiki/JQuery) frameworks (`HTML5`/`Javascript`/`CSS`).
 
 ### Server.
 The Server tier powers the Web-Services (API) through `public `(anonymous) and `private `(authenticated) interfaces.
-The coding language adopted is [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) (aka C Sharp / .NET 4.7.2)
-
-_If you look for running C# on Linux, then you can check out the [Mono-Project](https://www.mono-project.com)._
+The coding language adopted is [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) (aka C Sharp / .NET) and compatible with both Windows and Linux webservers.
 
 ### Cache.
 The Cache tier enables the server-side caching, to speed up Web-Service requests against the Server tier, reduce the network traffic between the Server / DB tiers and scale down the workload on the DB tier.
