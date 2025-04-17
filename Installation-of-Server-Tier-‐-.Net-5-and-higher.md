@@ -4,7 +4,7 @@
 
 Please read the [Requirements](Installation-Requirements) first.
 
-### Download and install the [.NET Hosting Bundle](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (or higher).
+### Download and install the [.NET Hosting Bundle 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (or higher).
 
 ### Download and install the [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) module for IIS.
 
